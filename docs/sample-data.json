@@ -1,0 +1,199 @@
+{
+  "characters": {
+    "Moon Guard-Plow": {
+      "bags": [
+        {
+          "freeSlots": 13,
+          "index": 0,
+          "items": [
+            {
+              "count": 20,
+              "icon": 132889,
+              "id": 2589,
+              "isBound": false,
+              "itemLevel": 5,
+              "link": "item:2589",
+              "marketValueInCopper": 560,
+              "name": "Linen Cloth",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 1,
+              "subType": "Cloth",
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 10,
+              "verdict": "auction"
+            },
+            {
+              "count": 8,
+              "id": 2589,
+              "marketValueInCopper": 220,
+              "name": "Linen Cloth",
+              "quality": 1,
+              "slot": 2,
+              "vendorPriceInCopper": 4,
+              "verdict": "auction"
+            },
+            {
+              "count": 3,
+              "id": 117,
+              "marketValueInCopper": 4,
+              "name": "Tough Jerky",
+              "quality": 1,
+              "slot": 3,
+              "vendorPriceInCopper": 9,
+              "verdict": "vendor"
+            }
+          ],
+          "slots": 16
+        },
+        {
+          "freeSlots": 6,
+          "index": 1,
+          "items": {},
+          "slots": 6
+        }
+      ],
+      "bank": {
+        "bags": [
+          {
+            "freeSlots": 27,
+            "index": -1,
+            "items": [
+              {
+                "count": 4,
+                "id": 2589,
+                "marketValueInCopper": 112,
+                "name": "Linen Cloth",
+                "quality": 1,
+                "slot": 1,
+                "vendorPriceInCopper": 2,
+                "verdict": "auction"
+              }
+            ],
+            "slots": 28
+          }
+        ],
+        "savedAt": "2026-12-06 18:05:56"
+      },
+      "equipment": [
+        {
+          "count": 1,
+          "durability": 16,
+          "durabilityMax": 40,
+          "icon": 135616,
+          "id": 2098,
+          "isBound": false,
+          "itemLevel": 24,
+          "link": "item:2098",
+          "marketValueInCopper": 4100,
+          "name": "Double-barreled Shotgun",
+          "quality": 2,
+          "requiredLevel": 19,
+          "slot": "Ranged",
+          "subType": "Guns",
+          "type": "Weapon",
+          "vendorPriceInCopper": 2400,
+          "verdict": "auction"
+        }
+      ],
+      "identity": {
+        "class": "Rogue",
+        "classFile": "ROGUE",
+        "faction": "Alliance",
+        "guild": "The Wayfarers",
+        "guildRank": "Member",
+        "level": 18,
+        "name": "Plow",
+        "race": "Human",
+        "realm": "Moon Guard",
+        "restedXp": 3200,
+        "xp": 14320,
+        "xpMax": 18500
+      },
+      "location": {
+        "subZone": "Goldshire",
+        "zone": "Elwynn Forest"
+      },
+      "money": 123456,
+      "played": {
+        "levelSeconds": 5400,
+        "totalSeconds": 345600
+      },
+      "quests": [
+        {
+          "isComplete": false,
+          "isHeader": false,
+          "level": 18,
+          "title": "The Defias Brotherhood"
+        }
+      ],
+      "reputations": [
+        {
+          "isHeader": false,
+          "max": 9000,
+          "min": 3000,
+          "name": "Stormwind",
+          "standingLabel": "Friendly",
+          "value": 2350
+        }
+      ],
+      "savedAt": "2026-12-06 18:05:56",
+      "savedAtEpoch": 1796601956,
+      "sectionErrors": {},
+      "skills": [
+        {
+          "isHeader": false,
+          "maxRank": 90,
+          "name": "Daggers",
+          "rank": 85
+        },
+        {
+          "isHeader": false,
+          "maxRank": 90,
+          "name": "Lockpicking",
+          "rank": 42
+        }
+      ],
+      "stats": {
+        "agility": 71,
+        "armor": 310,
+        "attackPower": 156,
+        "critChance": 4.25,
+        "dodgeChance": 6.1,
+        "health": 1250,
+        "healthMax": 1250,
+        "intellect": 28,
+        "power": 100,
+        "powerMax": 100,
+        "powerType": "ENERGY",
+        "resistances": {
+          "Arcane": 0,
+          "Fire": 5,
+          "Frost": 0,
+          "Holy": 0,
+          "Nature": 0,
+          "Shadow": 0
+        },
+        "spirit": 31,
+        "stamina": 54,
+        "strength": 42
+      },
+      "talents": [
+        {
+          "name": "Improved Sinister Strike",
+          "pointsSpent": 2,
+          "talents": [
+            {
+              "column": 1,
+              "maxRank": 2,
+              "name": "Improved Sinister Strike",
+              "rank": 2,
+              "tier": 1
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "generatedAt": "2026-12-06T23:25:22+00:00"
+}

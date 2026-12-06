@@ -1,0 +1,21 @@
+{
+  "characters": {
+    "Unknown-Plow": {
+      "bags": {},
+      "equipment": {},
+      "identity": {
+        "class": "Rogue",
+        "level": 18,
+        "name": "Plow",
+        "realm": "Unknown"
+      },
+      "location": {
+        "zone": "Lakeshire Inn"
+      },
+      "money": 0,
+      "savedAt": "2026-12-06 18:05:56",
+      "skills": {}
+    }
+  },
+  "generatedAt": "2026-12-06T23:27:00+00:00"
+}

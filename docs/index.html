@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11151b">
+  <title>Inventory Reporter</title>
+  <link rel="stylesheet" href="styles.css">
+  <script>const whTooltips = {colorLinks: true, iconizeLinks: true, renameLinks: false};</script>
+  <script src="https://wow.zamimg.com/js/tooltips.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main class="page-shell">
+    <header class="hero panel">
+      <div class="hero-topline"><span class="eyebrow">INVENTORY REPORTER</span><span id="updatedAt" class="updated">Waiting for data</span></div>
+      <div id="characterControls" class="character-controls"></div>
+      <div id="characterHeader" class="character-header"><h1>Loading character</h1></div>
+      <div id="xpArea" class="xp-area"></div>
+    </header>
+    <section id="summaryCards" class="summary-grid" aria-label="Inventory value summary"></section>
+    <nav id="tabNavigation" class="tab-navigation" aria-label="Character details"></nav>
+    <section id="tabContent" class="panel tab-content" aria-live="polite"></section>
+    <footer class="footer-line"><span>Data refreshes automatically every minute.</span><span id="lastRefresh"></span></footer>
+  </main>
+</body>
+</html>

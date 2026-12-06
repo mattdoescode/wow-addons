@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: Sell or List
+## Notes: Item tooltips say whether to sell to a vendor or list on the auction house. /sol for commands.
+## Version: 1.0
+## Category: Auctions
+## OptionalDeps: Auctionator, TradeSkillMaster
+## SavedVariables: SellOrListDB
+
+SellOrList.lua

@@ -1,0 +1,430 @@
+local ADDON_NAME = ...
+
+local EQUIPMENT_SLOT_NAMES = {
+  [0] = "Ammo", "Head", "Neck", "Shoulder", "Shirt", "Chest", "Waist", "Legs", "Feet", "Wrist",
+  "Hands", "Finger 1", "Finger 2", "Trinket 1", "Trinket 2", "Back", "Main Hand", "Off Hand", "Ranged", "Tabard",
+}
+local RESISTANCE_NAMES = { "Holy", "Fire", "Nature", "Frost", "Shadow", "Arcane" }
+local PRIMARY_STAT_NAMES = { "strength", "agility", "stamina", "intellect", "spirit" }
+local FIRST_BAG_INDEX = 0
+local LAST_BAG_INDEX = NUM_BAG_SLOTS or 4
+local BANK_CONTAINER_INDEX = BANK_CONTAINER or -1
+local BANK_BAG_COUNT = NUM_BANKBAGSLOTS or 6
+local SNAPSHOT_DELAY_SECONDS = 1
+
+local isBankOpen = false
+local isRequestingTimePlayed = false
+local timePlayed
+local isWaitingForItemData = false
+
+local function readItemInfo(itemReference)
+  local getItemInfo = (C_Item and C_Item.GetItemInfo) or GetItemInfo
+  if not getItemInfo then return nil end
+  return getItemInfo(itemReference)
+end
+
+local function requestItemData(itemId)
+  if not (C_Item and C_Item.RequestLoadItemDataByID) then return end
+  pcall(C_Item.RequestLoadItemDataByID, itemId)
+end
+
+local function marketValueOf(itemId)
+  if not (TSM_API and TSM_API.GetCustomPriceValue) then return nil end
+  local didSucceed, priceInCopper = pcall(TSM_API.GetCustomPriceValue, "dbmarket", "i:" .. itemId)
+  if not didSucceed or not priceInCopper or priceInCopper <= 0 then return nil end
+  return priceInCopper
+end
+
+local function verdictFor(itemId, vendorPrice, isBound)
+  if not (SellOrList and SellOrList.JudgeItem) then return nil end
+  local didSucceed, judgement = pcall(SellOrList.JudgeItem, itemId, vendorPrice, isBound)
+  if not didSucceed or not judgement then return nil end
+  return judgement.verdict
+end
+
+local function describeItem(itemLink, stackCount, isBound)
+  local itemId = tonumber(itemLink:match("item:(%d+)"))
+  local itemName, _, itemQuality, itemLevel, requiredLevel, itemType, itemSubType, _, _, iconFileId, vendorPrice = readItemInfo(itemLink)
+  if not itemName then
+    isWaitingForItemData = true
+    requestItemData(itemId)
+  end
+  return {
+    id = itemId,
+    name = itemName or itemLink:match("%[(.-)%]"),
+    link = itemLink,
+    count = stackCount or 1,
+    quality = itemQuality,
+    itemLevel = itemLevel,
+    requiredLevel = requiredLevel,
+    type = itemType,
+    subType = itemSubType,
+    icon = iconFileId,
+    isBound = isBound and true or false,
+    vendorPriceInCopper = vendorPrice or 0,
+    marketValueInCopper = itemId and marketValueOf(itemId) or nil,
+    verdict = itemId and verdictFor(itemId, vendorPrice or 0, isBound) or nil,
+  }
+end
+
+local function containerSlotCount(bagIndex)
+  if C_Container and C_Container.GetContainerNumSlots then return C_Container.GetContainerNumSlots(bagIndex) or 0 end
+  if GetContainerNumSlots then return GetContainerNumSlots(bagIndex) or 0 end
+  return 0
+end
+
+local function readContainerSlot(bagIndex, slotIndex)
+  local containerInfo = C_Container and C_Container.GetContainerItemInfo and C_Container.GetContainerItemInfo(bagIndex, slotIndex)
+  if type(containerInfo) == "table" then
+    return containerInfo.hyperlink, containerInfo.stackCount, containerInfo.isBound
+  end
+  local readItemLink = (C_Container and C_Container.GetContainerItemLink) or GetContainerItemLink
+  local itemLink = readItemLink and readItemLink(bagIndex, slotIndex)
+  if not itemLink then return nil end
+  local readSlotInfo = GetContainerItemInfo or (C_Container and C_Container.GetContainerItemInfo)
+  local _, stackCount = readSlotInfo(bagIndex, slotIndex)
+  return itemLink, tonumber(stackCount) or 1, false
+end
+
+local function collectContainer(bagIndex)
+  local slotCount = containerSlotCount(bagIndex)
+  if slotCount == 0 then return nil end
+  local container = { index = bagIndex, slots = slotCount, items = {} }
+  for slotIndex = 1, slotCount do
+    local itemLink, stackCount, isBound = readContainerSlot(bagIndex, slotIndex)
+    if itemLink then
+      local item = describeItem(itemLink, stackCount, isBound)
+      item.slot = slotIndex
+      table.insert(container.items, item)
+    end
+  end
+  container.freeSlots = slotCount - #container.items
+  return container
+end
+
+local function collectContainers(bagIndexes)
+  local containers = {}
+  for _, bagIndex in ipairs(bagIndexes) do
+    local container = collectContainer(bagIndex)
+    if container then table.insert(containers, container) end
+  end
+  return containers
+end
+
+local function bagIndexes()
+  local indexes = {}
+  for bagIndex = FIRST_BAG_INDEX, LAST_BAG_INDEX do table.insert(indexes, bagIndex) end
+  return indexes
+end
+
+local function bankIndexes()
+  local indexes = { BANK_CONTAINER_INDEX }
+  for bankBagOffset = 1, BANK_BAG_COUNT do table.insert(indexes, LAST_BAG_INDEX + bankBagOffset) end
+  return indexes
+end
+
+local function collectIdentity()
+  local guildName, guildRank = GetGuildInfo("player")
+  local localizedClass, classFile = UnitClass("player")
+  local realmName = GetRealmName()
+  return {
+    name = UnitName("player"),
+    realm = (realmName and realmName ~= "") and realmName or "Forever",
+    race = UnitRace("player"),
+    class = localizedClass,
+    classFile = classFile,
+    faction = UnitFactionGroup("player"),
+    sex = ({ "Unknown", "Male", "Female" })[UnitSex("player") or 1],
+    guild = guildName,
+    guildRank = guildRank,
+    level = UnitLevel("player"),
+    xp = UnitXP("player"),
+    xpMax = UnitXPMax("player"),
+    restedXp = GetXPExhaustion and GetXPExhaustion() or 0,
+  }
+end
+
+local function collectStats()
+  local _, powerType = UnitPowerType("player")
+  local stats = {
+    health = UnitHealth("player"),
+    healthMax = UnitHealthMax("player"),
+    powerType = powerType,
+    power = UnitPower("player"),
+    powerMax = UnitPowerMax("player"),
+    resistances = {},
+  }
+  for statIndex, statName in ipairs(PRIMARY_STAT_NAMES) do
+    local _, effectiveValue = UnitStat("player", statIndex)
+    stats[statName] = effectiveValue
+  end
+  local _, effectiveArmor = UnitArmor("player")
+  stats.armor = effectiveArmor
+  local baseAttackPower, attackPowerBonus, attackPowerPenalty = UnitAttackPower("player")
+  stats.attackPower = (baseAttackPower or 0) + (attackPowerBonus or 0) + (attackPowerPenalty or 0)
+  if UnitRangedAttackPower then
+    local baseRangedPower, rangedBonus, rangedPenalty = UnitRangedAttackPower("player")
+    stats.rangedAttackPower = (baseRangedPower or 0) + (rangedBonus or 0) + (rangedPenalty or 0)
+  end
+  stats.critChance = GetCritChance and GetCritChance() or nil
+  stats.rangedCritChance = GetRangedCritChance and GetRangedCritChance() or nil
+  stats.spellCritChance = GetSpellCritChance and GetSpellCritChance(2) or nil
+  stats.dodgeChance = GetDodgeChance and GetDodgeChance() or nil
+  stats.parryChance = GetParryChance and GetParryChance() or nil
+  stats.blockChance = GetBlockChance and GetBlockChance() or nil
+  for resistanceIndex, resistanceName in ipairs(RESISTANCE_NAMES) do
+    local _, totalResistance = UnitResistance("player", resistanceIndex)
+    stats.resistances[resistanceName] = totalResistance
+  end
+  return stats
+end
+
+local function readTalentTab(tabIndex)
+  local tabInfo = { GetTalentTabInfo(tabIndex) }
+  local hasLeadingId = type(tabInfo[1]) == "number"
+  local talentTab = {
+    name = hasLeadingId and tabInfo[2] or tabInfo[1],
+    pointsSpent = hasLeadingId and tabInfo[5] or tabInfo[3],
+    talents = {},
+  }
+  for talentIndex = 1, GetNumTalents(tabIndex) do
+    local talentName, _, tier, column, rank, maxRank = GetTalentInfo(tabIndex, talentIndex)
+    if talentName then
+      table.insert(talentTab.talents, { name = talentName, rank = rank, maxRank = maxRank, tier = tier, column = column })
+    end
+  end
+  return talentTab
+end
+
+local function collectTalents()
+  local talentTabs = {}
+  if not (GetNumTalentTabs and GetTalentTabInfo and GetNumTalents and GetTalentInfo) then return talentTabs end
+  for tabIndex = 1, GetNumTalentTabs() do table.insert(talentTabs, readTalentTab(tabIndex)) end
+  return talentTabs
+end
+
+local function collectSkills()
+  local skills = {}
+  if not (GetNumSkillLines and GetSkillLineInfo) then return skills end
+  for skillIndex = 1, GetNumSkillLines() do
+    local skillName, isHeader, _, skillRank, _, skillModifier, skillMaxRank = GetSkillLineInfo(skillIndex)
+    if skillName then
+      table.insert(skills, { name = skillName, isHeader = isHeader and true or false, rank = (skillRank or 0) + (skillModifier or 0), maxRank = skillMaxRank })
+    end
+  end
+  return skills
+end
+
+local function standingLabelFor(standingId)
+  return _G["FACTION_STANDING_LABEL" .. tostring(standingId)] or tostring(standingId)
+end
+
+local function collectModernReputations()
+  local reputations = {}
+  for factionIndex = 1, C_Reputation.GetNumFactions() do
+    local factionData = C_Reputation.GetFactionDataByIndex(factionIndex)
+    if factionData and factionData.name then
+      table.insert(reputations, {
+        name = factionData.name,
+        isHeader = factionData.isHeader and true or false,
+        standingLabel = standingLabelFor(factionData.reaction),
+        value = factionData.currentStanding,
+        min = factionData.currentReactionThreshold,
+        max = factionData.nextReactionThreshold,
+      })
+    end
+  end
+  return reputations
+end
+
+local function collectReputations()
+  if C_Reputation and C_Reputation.GetNumFactions and C_Reputation.GetFactionDataByIndex then return collectModernReputations() end
+  local reputations = {}
+  if not (GetNumFactions and GetFactionInfo) then return reputations end
+  for factionIndex = 1, GetNumFactions() do
+    local factionName, _, standingId, barMin, barMax, barValue, _, _, isHeader = GetFactionInfo(factionIndex)
+    if factionName then
+      table.insert(reputations, {
+        name = factionName,
+        isHeader = isHeader and true or false,
+        standingLabel = standingLabelFor(standingId),
+        value = barValue,
+        min = barMin,
+        max = barMax,
+      })
+    end
+  end
+  return reputations
+end
+
+local function collectModernQuests()
+  local quests = {}
+  for questIndex = 1, C_QuestLog.GetNumQuestLogEntries() do
+    local questInfo = C_QuestLog.GetInfo(questIndex)
+    if questInfo and questInfo.title then
+      local isComplete = questInfo.questID and C_QuestLog.IsComplete and C_QuestLog.IsComplete(questInfo.questID)
+      table.insert(quests, { title = questInfo.title, level = questInfo.level, isHeader = questInfo.isHeader and true or false, isComplete = isComplete and true or false })
+    end
+  end
+  return quests
+end
+
+local function collectQuests()
+  if GetNumQuestLogEntries and GetQuestLogTitle then
+    local quests = {}
+    for questIndex = 1, GetNumQuestLogEntries() do
+      local questTitle, questLevel, _, isHeader, _, isComplete = GetQuestLogTitle(questIndex)
+      if questTitle then
+        table.insert(quests, { title = questTitle, level = questLevel, isHeader = isHeader and true or false, isComplete = isComplete == 1 or isComplete == true })
+      end
+    end
+    return quests
+  end
+  if C_QuestLog and C_QuestLog.GetNumQuestLogEntries and C_QuestLog.GetInfo then return collectModernQuests() end
+  return {}
+end
+
+local function collectEquipment()
+  local equipment = {}
+  for slotId = 0, 19 do
+    local itemLink = GetInventoryItemLink("player", slotId)
+    if itemLink then
+      local item = describeItem(itemLink, GetInventoryItemCount("player", slotId), true)
+      item.slot = EQUIPMENT_SLOT_NAMES[slotId]
+      local currentDurability, maxDurability = GetInventoryItemDurability(slotId)
+      item.durability = currentDurability
+      item.durabilityMax = maxDurability
+      table.insert(equipment, item)
+    end
+  end
+  return equipment
+end
+
+local function collectLocation()
+  return { zone = GetZoneText(), subZone = GetSubZoneText and GetSubZoneText() or nil }
+end
+
+local function characterKeyFor(identity)
+  return identity.realm .. "-" .. (identity.name or "Unknown")
+end
+
+local function runSection(snapshot, sectionName, collector)
+  local didSucceed, sectionValue = pcall(collector)
+  if didSucceed then
+    snapshot[sectionName] = sectionValue
+    return
+  end
+  snapshot.sectionErrors[sectionName] = tostring(sectionValue)
+end
+
+local function takeSnapshot()
+  InventoryReporterDB = type(InventoryReporterDB) == "table" and InventoryReporterDB or {}
+  InventoryReporterDB.characters = InventoryReporterDB.characters or {}
+  local snapshot = { sectionErrors = {} }
+  isWaitingForItemData = false
+  runSection(snapshot, "identity", collectIdentity)
+  if not snapshot.identity or not snapshot.identity.name then return end
+
+  local characterKey = characterKeyFor(snapshot.identity)
+  local previousSnapshot = InventoryReporterDB.characters[characterKey] or {}
+  snapshot.money = GetMoney()
+  snapshot.savedAt = date("%Y-%m-%d %H:%M:%S")
+  snapshot.savedAtEpoch = time()
+  snapshot.played = timePlayed or previousSnapshot.played
+  runSection(snapshot, "location", collectLocation)
+  runSection(snapshot, "stats", collectStats)
+  runSection(snapshot, "talents", collectTalents)
+  runSection(snapshot, "skills", collectSkills)
+  runSection(snapshot, "reputations", collectReputations)
+  runSection(snapshot, "quests", collectQuests)
+  runSection(snapshot, "equipment", collectEquipment)
+  runSection(snapshot, "bags", function() return collectContainers(bagIndexes()) end)
+  snapshot.bank = previousSnapshot.bank
+  if isBankOpen then
+    runSection(snapshot, "bank", function() return { savedAt = snapshot.savedAt, bags = collectContainers(bankIndexes()) } end)
+  end
+  InventoryReporterDB.characters[characterKey] = snapshot
+end
+
+local isSnapshotPending = false
+
+local function scheduleSnapshot()
+  if isSnapshotPending then return end
+  isSnapshotPending = true
+  C_Timer.After(SNAPSHOT_DELAY_SECONDS, function()
+    isSnapshotPending = false
+    takeSnapshot()
+  end)
+end
+
+local function requestTimePlayedQuietly()
+  if not RequestTimePlayed then return end
+  isRequestingTimePlayed = true
+  RequestTimePlayed()
+end
+
+local function hideOurTimePlayedMessage()
+  if type(ChatFrame_DisplayTimePlayed) ~= "function" then return end
+  local originalDisplayTimePlayed = ChatFrame_DisplayTimePlayed
+  ChatFrame_DisplayTimePlayed = function(...)
+    if isRequestingTimePlayed then return end
+    return originalDisplayTimePlayed(...)
+  end
+end
+
+local EVENT_HANDLERS = {
+  ADDON_LOADED = function(loadedAddonName)
+    if loadedAddonName ~= ADDON_NAME then return end
+    hideOurTimePlayedMessage()
+  end,
+  PLAYER_LOGIN = function()
+    C_Timer.After(5, requestTimePlayedQuietly)
+    scheduleSnapshot()
+  end,
+  TIME_PLAYED_MSG = function(totalSeconds, levelSeconds)
+    timePlayed = { totalSeconds = totalSeconds, levelSeconds = levelSeconds }
+    C_Timer.After(1, function() isRequestingTimePlayed = false end)
+    scheduleSnapshot()
+  end,
+  BANKFRAME_OPENED = function()
+    isBankOpen = true
+    scheduleSnapshot()
+  end,
+  BANKFRAME_CLOSED = function()
+    takeSnapshot()
+    isBankOpen = false
+  end,
+  GET_ITEM_INFO_RECEIVED = function()
+    if not isWaitingForItemData then return end
+    scheduleSnapshot()
+  end,
+  PLAYER_LOGOUT = takeSnapshot,
+}
+
+local SNAPSHOT_EVENTS = {
+  "PLAYER_ENTERING_WORLD", "BAG_UPDATE_DELAYED", "PLAYER_EQUIPMENT_CHANGED", "PLAYER_MONEY", "SKILL_LINES_CHANGED",
+  "UPDATE_INVENTORY_DURABILITY", "ZONE_CHANGED_NEW_AREA", "PLAYER_LEVEL_UP", "PLAYER_XP_UPDATE", "UPDATE_FACTION",
+  "QUEST_LOG_UPDATE", "CHARACTER_POINTS_CHANGED", "PLAYERBANKSLOTS_CHANGED", "PLAYER_GUILD_UPDATE",
+}
+for _, eventName in ipairs(SNAPSHOT_EVENTS) do
+  EVENT_HANDLERS[eventName] = EVENT_HANDLERS[eventName] or scheduleSnapshot
+end
+
+local eventFrame = CreateFrame("Frame")
+for eventName in pairs(EVENT_HANDLERS) do
+  pcall(eventFrame.RegisterEvent, eventFrame, eventName)
+end
+
+local hasReportedError = false
+eventFrame:SetScript("OnEvent", function(_, eventName, ...)
+  local didSucceed, errorMessage = pcall(EVENT_HANDLERS[eventName], ...)
+  if didSucceed or hasReportedError then return end
+  hasReportedError = true
+  DEFAULT_CHAT_FRAME:AddMessage("|cff33ff99Inventory Reporter|r |cffff4040error (shown once):|r " .. tostring(errorMessage))
+end)
+
+SLASH_INVENTORYREPORTER1 = "/invreport"
+SlashCmdList.INVENTORYREPORTER = function()
+  takeSnapshot()
+  ReloadUI()
+end
