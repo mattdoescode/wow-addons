@@ -378,8 +378,8 @@ local QUESTION_MARK_ICON_FILE_ID = 134400
 local function createUpdateSiteMacro()
   if not (CreateMacro and GetMacroIndexByName) then return end
   if GetMacroIndexByName(UPDATE_SITE_MACRO_NAME) > 0 then return end
-  local didCreateMacro = pcall(CreateMacro, UPDATE_SITE_MACRO_NAME, QUESTION_MARK_ICON_FILE_ID, "/invreport", nil)
-  if not didCreateMacro then return end
+  local didCreateMacro, newMacroIndex = pcall(CreateMacro, UPDATE_SITE_MACRO_NAME, QUESTION_MARK_ICON_FILE_ID, "/invreport", nil)
+  if not didCreateMacro or not newMacroIndex then return end
   DEFAULT_CHAT_FRAME:AddMessage("|cff33ff99Inventory Reporter|r made an \"Update Site\" macro. Open /macro and drag it to your bars.")
 end
 
