@@ -17,7 +17,7 @@ from lua_table import parse_saved_variables
 REPOSITORY_ROOT = Path(__file__).resolve().parent.parent
 OUTPUT_PATH = REPOSITORY_ROOT / "docs" / "data.json"
 DEFAULT_GLOB = r"C:\Program Files (x86)\World of Warcraft\_forever_\WTF\Account\*\SavedVariables\InventoryReporter.lua"
-POLL_SECONDS = 20
+POLL_SECONDS = 5
 
 
 def configure_logging() -> logging.Logger:

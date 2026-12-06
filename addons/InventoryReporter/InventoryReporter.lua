@@ -372,12 +372,28 @@ local function hideOurTimePlayedMessage()
   end
 end
 
+local UPDATE_SITE_MACRO_NAME = "Update Site"
+local UPDATE_SITE_MACRO_ICONS = { "INV_Misc_Note_01", 134400 }
+
+local function createUpdateSiteMacro()
+  if not (CreateMacro and GetMacroIndexByName) then return end
+  if GetMacroIndexByName(UPDATE_SITE_MACRO_NAME) > 0 then return end
+  for _, macroIcon in ipairs(UPDATE_SITE_MACRO_ICONS) do
+    local didCreate, macroIndex = pcall(CreateMacro, UPDATE_SITE_MACRO_NAME, macroIcon, "/invreport", nil)
+    if didCreate and macroIndex then
+      DEFAULT_CHAT_FRAME:AddMessage("|cff33ff99Inventory Reporter|r made an \"Update Site\" macro. Open /macro and drag it to your bars.")
+      return
+    end
+  end
+end
+
 local EVENT_HANDLERS = {
   ADDON_LOADED = function(loadedAddonName)
     if loadedAddonName ~= ADDON_NAME then return end
     hideOurTimePlayedMessage()
   end,
   PLAYER_LOGIN = function()
+    createUpdateSiteMacro()
     C_Timer.After(5, requestTimePlayedQuietly)
     scheduleSnapshot()
   end,
