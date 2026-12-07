@@ -42,7 +42,7 @@
         },
         {
           "command": "/sol min 0.5",
-          "description": "Only suggest the AH when it beats the vendor by at least this much gold"
+          "description": "Only suggest the AH when a stack beats the vendor by at least this much gold"
         },
         {
           "command": "/sol percent 30",

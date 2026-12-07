@@ -35,9 +35,9 @@ local function marketValueOf(itemId)
   return priceInCopper
 end
 
-local function verdictFor(itemId, vendorPrice, isBound)
+local function verdictFor(itemId, vendorPrice, isBound, stackCount)
   if not (SellOrList and SellOrList.JudgeItem) then return nil end
-  local didSucceed, judgement = pcall(SellOrList.JudgeItem, itemId, vendorPrice, isBound)
+  local didSucceed, judgement = pcall(SellOrList.JudgeItem, itemId, vendorPrice, isBound, stackCount)
   if not didSucceed or not judgement then return nil end
   return judgement.verdict
 end
@@ -63,7 +63,7 @@ local function describeItem(itemLink, stackCount, isBound)
     isBound = isBound and true or false,
     vendorPriceInCopper = vendorPrice or 0,
     marketValueInCopper = itemId and marketValueOf(itemId) or nil,
-    verdict = itemId and verdictFor(itemId, vendorPrice or 0, isBound) or nil,
+    verdict = itemId and verdictFor(itemId, vendorPrice or 0, isBound, stackCount or 1) or nil,
   }
 end
 

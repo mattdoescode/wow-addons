@@ -5,7 +5,7 @@ screenshot: img/sell-or-list.png
 command: /sol bags | List everything in your bags worth putting on the AH, best first, with totals
 command: /sol scan | Scan the whole auction house for prices (AH must be open; only needed without TSM or Auctionator)
 command: /sol status | Show your thresholds and where prices come from
-command: /sol min 0.5 | Only suggest the AH when it beats the vendor by at least this much gold
+command: /sol min 0.5 | Only suggest the AH when a stack beats the vendor by at least this much gold
 command: /sol percent 30 | Only suggest the AH when it beats the vendor by at least this percent
 command: /sol deposit 15 | AH deposit to assume, as a percent of the vendor price
 ---
@@ -14,7 +14,7 @@ command: /sol deposit 15 | AH deposit to assume, as a percent of the vendor pric
 
 Hover any item and the tooltip adds one line:
 
-- **List on AH, +1g 20s**: the auction house pays that much more than a vendor, after the 5% AH cut and the deposit.
+- **List on AH, +12s each**: the auction house pays that much more per item than a vendor, after the 5% AH cut and the deposit. The 10s minimum counts the whole stack, so cheap cloth and herbs still qualify once you have a pile.
 - **Vendor it**: not worth the trip.
 - **Vendor (bound)**: soulbound or bind-on-pickup, so it cannot go on the AH.
 

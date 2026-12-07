@@ -61,11 +61,18 @@ local function itemIdFromLink(itemLink)
   return tonumber(itemLink:match("item:(%d+)"))
 end
 
-local function vendorPriceOf(itemLink)
+local function readItemInfoFor(itemLink)
   local readItemInfo = (C_Item and C_Item.GetItemInfo) or GetItemInfo
   if not readItemInfo then error("this client has no GetItemInfo or C_Item.GetItemInfo") end
-  local sellPriceInCopper = select(11, readItemInfo(itemLink))
-  return sellPriceInCopper or 0
+  return readItemInfo(itemLink)
+end
+
+local function vendorPriceOf(itemLink)
+  return select(11, readItemInfoFor(itemLink)) or 0
+end
+
+local function maxStackSizeOf(itemLink)
+  return select(8, readItemInfoFor(itemLink)) or 1
 end
 
 local function priceFromTradeSkillMaster(itemId)
@@ -98,7 +105,7 @@ local function findAuctionPrice(itemId)
   return priceFromTradeSkillMaster(itemId) or priceFromAuctionator(itemId) or priceFromOwnScans(itemId)
 end
 
-local function judgeItem(itemId, vendorPrice, isBound)
+local function judgeItem(itemId, vendorPrice, isBound, listingCount)
   if isBound then return { verdict = "vendor", vendorPrice = vendorPrice, reason = "bound" } end
   local auctionPrice = findAuctionPrice(itemId)
   if not auctionPrice then return { verdict = "unknown", vendorPrice = vendorPrice } end
@@ -108,7 +115,7 @@ local function judgeItem(itemId, vendorPrice, isBound)
   local auctionProceeds = auctionPrice.unitPrice * (1 - AUCTION_HOUSE_CUT) - depositCost
   local extraProfit = auctionProceeds - vendorPrice
   local profitPercentOverVendor = vendorPrice > 0 and (extraProfit / vendorPrice * 100) or math.huge
-  local isWorthListing = extraProfit >= settings.minProfitCopper and profitPercentOverVendor >= settings.minProfitPercent
+  local isWorthListing = extraProfit * (listingCount or 1) >= settings.minProfitCopper and profitPercentOverVendor >= settings.minProfitPercent
 
   return {
     verdict = isWorthListing and "auction" or "vendor",
@@ -120,9 +127,9 @@ local function judgeItem(itemId, vendorPrice, isBound)
 end
 
 SellOrList = SellOrList or {}
-SellOrList.JudgeItem = function(itemId, vendorPrice, isBound)
+SellOrList.JudgeItem = function(itemId, vendorPrice, isBound, listingCount)
   if not database then return nil end
-  return judgeItem(itemId, vendorPrice or 0, isBound)
+  return judgeItem(itemId, vendorPrice or 0, isBound, listingCount)
 end
 
 local BOUND_TOOLTIP_TEXTS = {}
@@ -156,7 +163,7 @@ local function addVerdictLines(tooltip, judgement)
   local staleWarning = (auctionPrice.ageSeconds or 0) > STALE_PRICE_AGE_SECONDS and " (old price)" or ""
 
   if judgement.verdict == "auction" then
-    tooltip:AddDoubleLine("Sell or List", COLOR_AUCTION .. "List on AH, +" .. formatMoney(judgement.extraProfit) .. staleWarning .. COLOR_RESET)
+    tooltip:AddDoubleLine("Sell or List", COLOR_AUCTION .. "List on AH, +" .. formatMoney(judgement.extraProfit) .. " each" .. staleWarning .. COLOR_RESET)
     tooltip:AddDoubleLine(COLOR_MUTED .. "Vendor " .. formatMoney(judgement.vendorPrice) .. COLOR_RESET, COLOR_MUTED .. priceDetail .. COLOR_RESET)
     return
   end
@@ -173,7 +180,7 @@ local function annotateItemTooltip(tooltip)
   local isBound = tooltipShowsBound(tooltip)
   if vendorPrice == 0 and isBound then return end
 
-  addVerdictLines(tooltip, judgeItem(itemId, vendorPrice, isBound))
+  addVerdictLines(tooltip, judgeItem(itemId, vendorPrice, isBound, maxStackSizeOf(itemLink)))
   tooltip:Show()
 end
 
@@ -322,7 +329,7 @@ local function judgeBagSlot(bagIndex, slotIndex, verdictsSoFar)
   if not itemId then return end
   local vendorPrice = vendorPriceOf(itemLink)
   if vendorPrice == 0 and isBound then return end
-  local judgement = judgeItem(itemId, vendorPrice, isBound)
+  local judgement = judgeItem(itemId, vendorPrice, isBound, stackCount or 1)
   judgement.itemLink = itemLink
   judgement.stackCount = stackCount or 1
   table.insert(verdictsSoFar[judgement.verdict], judgement)
@@ -379,7 +386,7 @@ end
 local function printHelp()
   printMessage("/sol scan: scan the whole auction house (AH must be open)")
   printMessage("/sol bags: list what in your bags to sell where")
-  printMessage("/sol min <gold>: minimum extra profit to bother listing (now " .. formatMoney(database.settings.minProfitCopper) .. ")")
+  printMessage("/sol min <gold>: minimum extra profit per stack to bother listing (now " .. formatMoney(database.settings.minProfitCopper) .. ")")
   printMessage("/sol percent <number>: minimum % over vendor price (now " .. database.settings.minProfitPercent .. "%)")
   printMessage("/sol deposit <number>: AH deposit as % of vendor price (now " .. database.settings.depositPercent .. "%)")
   printMessage("/sol status: show settings and price sources")
