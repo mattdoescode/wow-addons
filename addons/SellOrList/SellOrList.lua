@@ -71,8 +71,9 @@ local function vendorPriceOf(itemLink)
   return select(11, readItemInfoFor(itemLink)) or 0
 end
 
-local function maxStackSizeOf(itemLink)
-  return select(8, readItemInfoFor(itemLink)) or 1
+local function vendorPriceAndMaxStackOf(itemLink)
+  local _, _, _, _, _, _, _, maxStackSize, _, _, sellPriceInCopper = readItemInfoFor(itemLink)
+  return sellPriceInCopper or 0, maxStackSize or 1
 end
 
 local function priceFromTradeSkillMaster(itemId)
@@ -176,11 +177,11 @@ local function annotateItemTooltip(tooltip)
   local _, itemLink = tooltip:GetItem()
   local itemId = itemIdFromLink(itemLink)
   if not itemId then return end
-  local vendorPrice = vendorPriceOf(itemLink)
+  local vendorPrice, maxStackSize = vendorPriceAndMaxStackOf(itemLink)
   local isBound = tooltipShowsBound(tooltip)
   if vendorPrice == 0 and isBound then return end
 
-  addVerdictLines(tooltip, judgeItem(itemId, vendorPrice, isBound, maxStackSizeOf(itemLink)))
+  addVerdictLines(tooltip, judgeItem(itemId, vendorPrice, isBound, maxStackSize))
   tooltip:Show()
 end
 
