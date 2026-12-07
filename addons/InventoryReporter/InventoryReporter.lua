@@ -238,7 +238,49 @@ local function listTalentRelatedGlobals()
   return table.concat(talentGlobalNames, ", ", 1, math.min(#talentGlobalNames, 40))
 end
 
+local function spellNameFor(spellId)
+  if C_Spell and C_Spell.GetSpellName then return C_Spell.GetSpellName(spellId) end
+  if GetSpellInfo then return (GetSpellInfo(spellId)) end
+  return nil
+end
+
+local function readPurchasedTrait(configId, treeNodeId)
+  local nodeInfo = C_Traits.GetNodeInfo(configId, treeNodeId)
+  local activeEntry = nodeInfo and nodeInfo.activeEntry
+  if not activeEntry or (activeEntry.rank or 0) <= 0 then return nil end
+  local entryInfo = C_Traits.GetEntryInfo(configId, activeEntry.entryID)
+  local definitionInfo = entryInfo and C_Traits.GetDefinitionInfo(entryInfo.definitionID)
+  if not definitionInfo then return nil end
+  local spellId = definitionInfo.overriddenSpellID or definitionInfo.spellID
+  return {
+    name = definitionInfo.overrideName or (spellId and spellNameFor(spellId)) or ("Talent " .. tostring(treeNodeId)),
+    spellId = spellId,
+    rank = activeEntry.rank,
+    maxRank = nodeInfo.maxRanks,
+  }
+end
+
+local function collectTraitTalents()
+  local configId = C_ClassTalents.GetActiveConfigID()
+  if not configId then error("no active talent config yet", 0) end
+  local configInfo = C_Traits.GetConfigInfo(configId)
+  local talentTabs = {}
+  for _, treeId in ipairs(configInfo and configInfo.treeIDs or {}) do
+    local talentTab = { name = "Talents", pointsSpent = 0, talents = {} }
+    for _, treeNodeId in ipairs(C_Traits.GetTreeNodes(treeId) or {}) do
+      local purchasedTrait = readPurchasedTrait(configId, treeNodeId)
+      if purchasedTrait then
+        table.insert(talentTab.talents, purchasedTrait)
+        talentTab.pointsSpent = talentTab.pointsSpent + purchasedTrait.rank
+      end
+    end
+    table.insert(talentTabs, talentTab)
+  end
+  return talentTabs
+end
+
 local function collectTalents()
+  if C_ClassTalents and C_ClassTalents.GetActiveConfigID and C_Traits and C_Traits.GetConfigInfo then return collectTraitTalents() end
   if not GetNumTalentTabs then error("talent API missing; available: " .. listTalentRelatedGlobals(), 0) end
   requireGlobalApis("talent", { "GetNumTalentTabs", "GetTalentTabInfo", "GetNumTalents", "GetTalentInfo" })
   local talentTabs = {}
