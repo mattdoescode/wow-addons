@@ -845,7 +845,7 @@
         "name": "Plow",
         "race": "Dwarf",
         "realm": "Forever",
-        "restedXp": 102,
+        "restedXp": 128,
         "sex": "Male",
         "xp": 17666,
         "xpMax": 19400
@@ -856,8 +856,8 @@
       },
       "money": 20132,
       "played": {
-        "levelSeconds": 8543,
-        "totalSeconds": 123023
+        "levelSeconds": 8634,
+        "totalSeconds": 123114
       },
       "quests": [
         {
@@ -1153,10 +1153,199 @@
           "value": 600
         }
       ],
-      "savedAt": "2026-12-06 20:05:18",
-      "savedAtEpoch": 1796605518,
-      "sectionErrors": {},
-      "skills": {},
+      "savedAt": "2026-12-06 20:17:45",
+      "savedAtEpoch": 1796606265,
+      "sectionErrors": {
+        "talents": "talent API missing: GetNumTalentTabs, GetTalentTabInfo, GetNumTalents, GetTalentInfo"
+      },
+      "skills": [
+        {
+          "isHeader": true,
+          "maxRank": 0,
+          "name": "Class Skills",
+          "rank": 0
+        },
+        {
+          "isHeader": false,
+          "maxRank": 1,
+          "name": "Assassination",
+          "rank": 1
+        },
+        {
+          "isHeader": false,
+          "maxRank": 1,
+          "name": "Combat",
+          "rank": 1
+        },
+        {
+          "isHeader": false,
+          "maxRank": 1,
+          "name": "Subtlety",
+          "rank": 1
+        },
+        {
+          "isHeader": true,
+          "maxRank": 0,
+          "name": "Professions",
+          "rank": 0
+        },
+        {
+          "isHeader": false,
+          "maxRank": 150,
+          "name": "Engineering",
+          "rank": 77
+        },
+        {
+          "isHeader": false,
+          "maxRank": 150,
+          "name": "Engineering",
+          "rank": 77
+        },
+        {
+          "isHeader": false,
+          "maxRank": 150,
+          "name": "Mining",
+          "rank": 72
+        },
+        {
+          "isHeader": false,
+          "maxRank": 150,
+          "name": "Mining",
+          "rank": 72
+        },
+        {
+          "isHeader": true,
+          "maxRank": 0,
+          "name": "Secondary Skills",
+          "rank": 0
+        },
+        {
+          "isHeader": false,
+          "maxRank": 75,
+          "name": "Cooking",
+          "rank": 6
+        },
+        {
+          "isHeader": false,
+          "maxRank": 75,
+          "name": "Cooking",
+          "rank": 6
+        },
+        {
+          "isHeader": false,
+          "maxRank": 75,
+          "name": "First Aid",
+          "rank": 21
+        },
+        {
+          "isHeader": false,
+          "maxRank": 75,
+          "name": "First Aid",
+          "rank": 21
+        },
+        {
+          "isHeader": false,
+          "maxRank": 75,
+          "name": "Fishing",
+          "rank": 17
+        },
+        {
+          "isHeader": false,
+          "maxRank": 75,
+          "name": "Fishing",
+          "rank": 17
+        },
+        {
+          "isHeader": true,
+          "maxRank": 0,
+          "name": "Weapon Skills",
+          "rank": 0
+        },
+        {
+          "isHeader": false,
+          "maxRank": 90,
+          "name": "Axes",
+          "rank": 1
+        },
+        {
+          "isHeader": false,
+          "maxRank": 90,
+          "name": "Crossbows",
+          "rank": 1
+        },
+        {
+          "isHeader": false,
+          "maxRank": 90,
+          "name": "Daggers",
+          "rank": 89
+        },
+        {
+          "isHeader": false,
+          "maxRank": 90,
+          "name": "Defense",
+          "rank": 88
+        },
+        {
+          "isHeader": false,
+          "maxRank": 90,
+          "name": "Guns",
+          "rank": 63
+        },
+        {
+          "isHeader": false,
+          "maxRank": 90,
+          "name": "Swords",
+          "rank": 90
+        },
+        {
+          "isHeader": false,
+          "maxRank": 90,
+          "name": "Thrown",
+          "rank": 11
+        },
+        {
+          "isHeader": false,
+          "maxRank": 90,
+          "name": "Unarmed",
+          "rank": 69
+        },
+        {
+          "isHeader": true,
+          "maxRank": 0,
+          "name": "Armor Proficiencies",
+          "rank": 0
+        },
+        {
+          "isHeader": false,
+          "maxRank": 1,
+          "name": "Cloth",
+          "rank": 1
+        },
+        {
+          "isHeader": false,
+          "maxRank": 1,
+          "name": "Leather",
+          "rank": 1
+        },
+        {
+          "isHeader": true,
+          "maxRank": 0,
+          "name": "Languages",
+          "rank": 0
+        },
+        {
+          "isHeader": false,
+          "maxRank": 300,
+          "name": "Language: Common",
+          "rank": 300
+        },
+        {
+          "isHeader": false,
+          "maxRank": 300,
+          "name": "Language: Dwarven",
+          "rank": 300
+        }
+      ],
       "stats": {
         "agility": 45,
         "armor": 420,
@@ -1185,9 +1374,8 @@
         "spirit": 32,
         "stamina": 47,
         "strength": 36
-      },
-      "talents": {}
+      }
     }
   },
-  "generatedAt": "2026-12-07T01:10:35+00:00"
+  "generatedAt": "2026-12-07T01:17:48+00:00"
 }
