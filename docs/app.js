@@ -15,6 +15,11 @@ const characterHeader = document.querySelector("#characterHeader");
 const summaryCards = document.querySelector("#summaryCards");
 const tabNavigation = document.querySelector("#tabNavigation");
 const tabContent = document.querySelector("#tabContent");
+const ICON_BASE_URL = "https://wow.zamimg.com/images/wow/icons/large/";
+const FALLBACK_ICON_NAME = "inv_misc_questionmark";
+const ICON_CACHE_KEY = "inventoryReporterIconNames";
+const iconNamesByItemId = JSON.parse(localStorage.getItem(ICON_CACHE_KEY) || "{}");
+const pendingIconLookups = new Map();
 
 function escapeHtml(value) {
   return String(value ?? "").replace(/[&<>"']/g, (character) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[character]);
@@ -149,13 +154,55 @@ function renderTabs() {
   }));
 }
 
+function iconUrlFor(iconName) {
+  return `${ICON_BASE_URL}${encodeURIComponent(iconName)}.jpg`;
+}
+
+function lookUpIconName(itemId) {
+  if (pendingIconLookups.has(itemId)) return pendingIconLookups.get(itemId);
+  const lookup = fetch(`https://nether.wowhead.com/tooltip/item/${encodeURIComponent(itemId)}?dataEnv=4&locale=0`)
+    .then((response) => (response.ok ? response.json() : {}))
+    .then((tooltip) => tooltip.icon || FALLBACK_ICON_NAME)
+    .catch(() => FALLBACK_ICON_NAME)
+    .then((iconName) => {
+      iconNamesByItemId[itemId] = iconName;
+      localStorage.setItem(ICON_CACHE_KEY, JSON.stringify(iconNamesByItemId));
+      return iconName;
+    });
+  pendingIconLookups.set(itemId, lookup);
+  return lookup;
+}
+
+function fillMissingItemIcons() {
+  tabContent.querySelectorAll("img.item-icon[data-item-id]:not([data-resolved])").forEach((iconImage) => {
+    const itemId = iconImage.dataset.itemId;
+    lookUpIconName(itemId).then((iconName) => {
+      iconImage.src = iconUrlFor(iconName);
+      iconImage.dataset.resolved = "true";
+    });
+  });
+}
+
+function renderItemIcon(item, quality) {
+  const knownIconName = item.id ? iconNamesByItemId[item.id] : FALLBACK_ICON_NAME;
+  const resolvedAttribute = knownIconName ? " data-resolved=\"true\"" : "";
+  const itemIdAttribute = item.id ? ` data-item-id="${escapeHtml(item.id)}"` : "";
+  return `<img class="item-icon quality-border-${quality}" src="${iconUrlFor(knownIconName || FALLBACK_ICON_NAME)}" alt="" width="36" height="36" loading="lazy"${itemIdAttribute}${resolvedAttribute}>`;
+}
+
+function renderEmptySlots(emptySlotCount) {
+  if (emptySlotCount <= 0) return "";
+  const emptySlots = Array.from({ length: emptySlotCount }, () => '<span class="empty-slot"></span>').join("");
+  return `<div class="empty-slot-row" aria-label="${emptySlotCount} empty slots">${emptySlots}</div>`;
+}
+
 function renderItem(item) {
   const quality = Math.min(5, Math.max(0, Math.floor(getNumber(item.quality))));
   const count = Math.max(1, getNumber(item.count) || 1);
   const verdict = item.verdict === "auction" ? ["List on AH", "auction"] : item.verdict === "vendor" ? ["Vendor", "vendor"] : ["Unknown", "unknown"];
   const link = item.id ? `https://www.wowhead.com/classic/item=${encodeURIComponent(item.id)}` : "#";
   const name = escapeHtml(item.name ?? `Item ${item.id ?? "?"}`);
-  return `<article class="item-card"><div class="item-top"><span class="item-name quality-${quality}"><a href="${link}" target="_blank" rel="noopener">${name}</a></span><span class="item-count">×${count}</span></div><div class="item-values"><span>Market ${formatCopper(getItemMarketValue(item))}</span><span>Vendor ${formatCopper(getItemVendorValue(item))}</span></div><span class="verdict verdict-${verdict[1]}">${verdict[0]}</span></article>`;
+  return `<article class="item-card">${renderItemIcon(item, quality)}<div class="item-body"><div class="item-top"><span class="item-name quality-${quality}"><a href="${link}" target="_blank" rel="noopener">${name}</a></span><span class="item-count">×${count}</span></div><div class="item-values"><span>Market ${formatCopper(getItemMarketValue(item))}</span><span>Vendor ${formatCopper(getItemVendorValue(item))}</span></div><span class="verdict verdict-${verdict[1]}">${verdict[0]}</span></div></article>`;
 }
 
 function groupItems(items) {
@@ -204,7 +251,9 @@ function renderStorageSection(title, containers, unavailableText) {
   const freeSlots = containers.reduce((total, container) => total + getNumber(container.freeSlots), 0);
   const cards = sortAndFilterItems(getBagItems(containers));
   const itemGrid = cards.length ? `<div class="item-grid">${cards.map(renderItem).join("")}</div>` : `<div class="empty-state">No matching items</div>`;
-  return `<h2 class="section-title">${title} <small class="muted">${totalSlots - freeSlots} / ${totalSlots} slots used, ${freeSlots} free</small></h2><div class="container-row">${containers.map(renderContainerChip).join("")}</div><section class="bag-section">${itemGrid}</section>`;
+  const isShowingEverySlot = !pageState.filterText && !pageState.groupIdentical;
+  const emptySlots = isShowingEverySlot ? renderEmptySlots(freeSlots) : "";
+  return `<h2 class="section-title">${title} <small class="muted">${totalSlots - freeSlots} / ${totalSlots} slots used, ${freeSlots} free</small></h2><div class="container-row">${containers.map(renderContainerChip).join("")}</div><section class="bag-section">${itemGrid}${emptySlots}</section>`;
 }
 
 function renderInventory() {
@@ -233,6 +282,7 @@ function renderInventory() {
     pageState.groupIdentical = event.target.checked;
     renderInventory();
   });
+  fillMissingItemIcons();
 }
 
 function renderGear() {
@@ -316,6 +366,7 @@ function renderDebug() {
 function renderTabContent() {
   const renderers = { inventory: renderInventory, gear: renderGear, stats: renderStats, talents: renderTalents, skills: renderSkills, reputation: renderReputation, quests: renderQuests, debug: renderDebug };
   (renderers[pageState.activeTab] ?? renderInventory)();
+  fillMissingItemIcons();
 }
 
 function renderPage() {
