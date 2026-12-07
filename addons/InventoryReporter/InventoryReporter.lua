@@ -378,13 +378,22 @@ local function questObjectivesFor(questIndex, questId)
   return objectives
 end
 
+local function appendQuestUnderZone(quests, quest, currentZone)
+  table.insert(quests, quest)
+  if quest.isHeader then return quest.title end
+  quest.zone = currentZone
+  return currentZone
+end
+
 local function collectModernQuests()
   local quests = {}
+  local currentZone = nil
   for questIndex = 1, C_QuestLog.GetNumQuestLogEntries() do
     local questInfo = C_QuestLog.GetInfo(questIndex)
     if questInfo and questInfo.title then
       local isComplete = questInfo.questID and C_QuestLog.IsComplete and C_QuestLog.IsComplete(questInfo.questID)
-      table.insert(quests, { id = questInfo.questID, title = questInfo.title, level = questInfo.level, isHeader = questInfo.isHeader and true or false, isComplete = isComplete and true or false, objectives = questObjectivesFor(questIndex, questInfo.questID) })
+      local quest = { id = questInfo.questID, title = questInfo.title, level = questInfo.level, isHeader = questInfo.isHeader and true or false, isComplete = isComplete and true or false, objectives = questObjectivesFor(questIndex, questInfo.questID) }
+      currentZone = appendQuestUnderZone(quests, quest, currentZone)
     end
   end
   return quests
@@ -393,10 +402,12 @@ end
 local function collectQuests()
   if GetNumQuestLogEntries and GetQuestLogTitle then
     local quests = {}
+    local currentZone = nil
     for questIndex = 1, GetNumQuestLogEntries() do
       local questTitle, questLevel, _, isHeader, _, isComplete, _, questId = GetQuestLogTitle(questIndex)
       if questTitle then
-        table.insert(quests, { id = questId, title = questTitle, level = questLevel, isHeader = isHeader and true or false, isComplete = isComplete == 1 or isComplete == true, objectives = questObjectivesFor(questIndex, questId) })
+        local quest = { id = questId, title = questTitle, level = questLevel, isHeader = isHeader and true or false, isComplete = isComplete == 1 or isComplete == true, objectives = questObjectivesFor(questIndex, questId) }
+        currentZone = appendQuestUnderZone(quests, quest, currentZone)
       end
     end
     return quests

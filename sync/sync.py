@@ -5,6 +5,7 @@ import logging
 from logging.handlers import RotatingFileHandler
 import os
 from pathlib import Path
+import re
 import subprocess
 import sys
 import time
@@ -20,7 +21,10 @@ except ImportError:
 
 
 REPOSITORY_ROOT = Path(__file__).resolve().parent.parent
-OUTPUT_PATH = REPOSITORY_ROOT / "docs" / "data.json"
+PLAYERS_PATH = REPOSITORY_ROOT / "docs" / "data" / "players"
+PLAYER_CONFIG_PATH = Path(__file__).resolve().parent / "player.json"
+PLAYER_NAME_PATTERN = re.compile(r"[a-z0-9-]{1,32}\Z")
+MISSING_PLAYER_MESSAGE = "No player name set. Run python sync/setup.py --player <name> first"
 COMMON_WOW_PATHS = (
     Path(r"C:\Program Files (x86)\World of Warcraft"),
     Path(r"C:\Program Files\World of Warcraft"),
@@ -150,11 +154,11 @@ def normalize_database(database: dict[str, Any]) -> dict[str, Any]:
     return {"characters": {character_key: character_record}}
 
 
-def read_data_file() -> dict[str, Any] | None:
-    if not OUTPUT_PATH.is_file():
+def read_data_file(output_path: Path) -> dict[str, Any] | None:
+    if not output_path.is_file():
         return None
     try:
-        with OUTPUT_PATH.open("r", encoding="utf-8") as data_file:
+        with output_path.open("r", encoding="utf-8") as data_file:
             existing_data = json.load(data_file)
     except (OSError, json.JSONDecodeError):
         return None
@@ -176,25 +180,76 @@ def character_names(data: dict[str, Any]) -> str:
     return ", ".join(names) or "Unknown"
 
 
-def update_git(logger: logging.Logger, character_list: str) -> None:
+def update_git(
+    logger: logging.Logger,
+    character_list: str,
+    output_path: Path,
+    run: Callable[..., Any] = subprocess.run,
+    repository_root: Path = REPOSITORY_ROOT,
+) -> None:
     try:
-        subprocess.run(["git", "add", str(OUTPUT_PATH)], cwd=REPOSITORY_ROOT, check=True, capture_output=True, text=True)
-        staged_check = subprocess.run(["git", "diff", "--cached", "--quiet", "--", str(OUTPUT_PATH)], cwd=REPOSITORY_ROOT, check=False, capture_output=True, text=True)
+        run(["git", "add", str(output_path)], cwd=repository_root, check=True, capture_output=True, text=True)
+        staged_check = run(["git", "diff", "--cached", "--quiet", "--", str(output_path)], cwd=repository_root, check=False, capture_output=True, text=True)
         if staged_check.returncode == 0:
             logger.info("No data changes to commit")
             return
-        subprocess.run(["git", "commit", "-m", f"data: update {character_list}", "--", str(OUTPUT_PATH)], cwd=REPOSITORY_ROOT, check=True, capture_output=True, text=True)
-        remote_check = subprocess.run(["git", "remote", "get-url", "origin"], cwd=REPOSITORY_ROOT, check=False, capture_output=True, text=True)
-        if remote_check.returncode != 0:
-            logger.info("No origin remote configured, skipping push")
+        branch_result = run(["git", "branch", "--show-current"], cwd=repository_root, check=False, capture_output=True, text=True)
+        if branch_result.returncode != 0 or not branch_result.stdout.strip():
+            raise subprocess.CalledProcessError(branch_result.returncode or 1, ["git", "branch", "--show-current"])
+        branch_name = branch_result.stdout.strip()
+        remote_check = run(["git", "remote", "get-url", "origin"], cwd=repository_root, check=False, capture_output=True, text=True)
+        has_origin = remote_check.returncode == 0
+        if has_origin:
+            run(["git", "pull", "--rebase", "--autostash", "origin", branch_name], cwd=repository_root, check=True, capture_output=True, text=True)
+        run(["git", "commit", "-m", f"data: update {character_list}", "--", str(output_path)], cwd=repository_root, check=True, capture_output=True, text=True)
+        if not has_origin:
+            logger.info("Committed data without an origin remote, skipping push")
             return
-        subprocess.run(["git", "push", "origin", "HEAD"], cwd=REPOSITORY_ROOT, check=True, capture_output=True, text=True)
-        logger.info("Committed and pushed data for %s", character_list)
+        for push_attempt in range(3):
+            push_result = run(["git", "push", "origin", "HEAD"], cwd=repository_root, check=False, capture_output=True, text=True)
+            if push_result.returncode == 0:
+                logger.info("Committed and pushed data for %s", character_list)
+                return
+            if push_attempt == 2:
+                raise subprocess.CalledProcessError(push_result.returncode, ["git", "push", "origin", "HEAD"], push_result.stderr)
+            run(["git", "pull", "--rebase", "--autostash", "origin", branch_name], cwd=repository_root, check=True, capture_output=True, text=True)
     except (OSError, subprocess.CalledProcessError) as error:
         logger.error("Git update failed: %s", error)
 
 
-def sync_once(saved_variables_path: str | None, logger: logging.Logger, should_push: bool, wow_path: str | None = None) -> bool:
+def normalize_player_slug(player_name: Any) -> str | None:
+    normalized_player = player_name.lower() if isinstance(player_name, str) else ""
+    if not PLAYER_NAME_PATTERN.fullmatch(normalized_player):
+        return None
+    return normalized_player
+
+
+def read_player_name(player_override: str | None = None, config_path: Path = PLAYER_CONFIG_PATH) -> str | None:
+    candidate_player = player_override
+    if candidate_player is None:
+        try:
+            with config_path.open("r", encoding="utf-8") as player_file:
+                player_settings = json.load(player_file)
+        except (OSError, json.JSONDecodeError):
+            return None
+        if not isinstance(player_settings, dict):
+            return None
+        candidate_player = player_settings.get("player")
+    return normalize_player_slug(candidate_player)
+
+
+def sync_once(
+    saved_variables_path: str | None,
+    logger: logging.Logger,
+    should_push: bool,
+    wow_path: str | None = None,
+    player_name: str | None = None,
+    run: Callable[..., Any] = subprocess.run,
+) -> bool:
+    selected_player = read_player_name(player_name)
+    if selected_player is None:
+        logger.error(MISSING_PLAYER_MESSAGE)
+        return False
     try:
         source_path = find_saved_variables(saved_variables_path, wow_path)
         assignments = parse_saved_variables(source_path.read_text(encoding="utf-8-sig"))
@@ -202,17 +257,19 @@ def sync_once(saved_variables_path: str | None, logger: logging.Logger, should_p
     except (OSError, ValueError, UnicodeError) as error:
         logger.error("Could not parse saved variables: %s", error)
         return False
-    existing_data = read_data_file()
-    if existing_data is not None and comparable_content(existing_data) == comparable_content(parsed_database):
+    output_path = PLAYERS_PATH / f"{selected_player}.json"
+    existing_data = read_data_file(output_path)
+    output_data = dict(parsed_database)
+    output_data["player"] = selected_player
+    if existing_data is not None and comparable_content(existing_data) == comparable_content(output_data):
         logger.info("No character data changes in %s", source_path)
         return False
-    output_data = dict(parsed_database)
     output_data["generatedAt"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
-    OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
-    OUTPUT_PATH.write_text(json.dumps(output_data, indent=2, sort_keys=True, ensure_ascii=False) + "\n", encoding="utf-8")
-    logger.info("Wrote %s from %s", OUTPUT_PATH, source_path)
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    output_path.write_text(json.dumps(output_data, indent=2, sort_keys=True, ensure_ascii=False) + "\n", encoding="utf-8")
+    logger.info("Wrote %s from %s", output_path, source_path)
     if should_push:
-        update_git(logger, character_names(output_data))
+        update_git(logger, character_names(output_data), output_path, run)
     return True
 
 
@@ -222,18 +279,30 @@ def main() -> int:
     argument_parser.add_argument("--push", action="store_true", help="Commit changed data and push when origin exists")
     argument_parser.add_argument("--saved-variables", help="Path to InventoryReporter.lua")
     argument_parser.add_argument("--wow-path", help="Path to the World of Warcraft folder")
+    argument_parser.add_argument("--player", help="Player slug to sync")
     arguments = argument_parser.parse_args()
     logger = configure_logging()
     if arguments.once:
-        sync_once(arguments.saved_variables, logger, arguments.push, arguments.wow_path)
+        if read_player_name(arguments.player) is None:
+            logger.error(MISSING_PLAYER_MESSAGE)
+            return 1
+        sync_once(arguments.saved_variables, logger, arguments.push, arguments.wow_path, arguments.player)
         return 0
+    return start_loop(arguments, logger)
+
+
+def start_loop(arguments: argparse.Namespace, logger: logging.Logger) -> int:
     previous_signature: tuple[str, int] | None = None
     while True:
+        if read_player_name(arguments.player) is None:
+            logger.error(MISSING_PLAYER_MESSAGE)
+            time.sleep(POLL_SECONDS)
+            continue
         try:
             source_path = find_saved_variables(arguments.saved_variables, arguments.wow_path)
             signature = (str(source_path.resolve()), source_path.stat().st_mtime_ns)
             if signature != previous_signature:
-                sync_once(arguments.saved_variables, logger, True, arguments.wow_path)
+                sync_once(arguments.saved_variables, logger, True, arguments.wow_path, arguments.player)
                 previous_signature = signature
         except (OSError, FileNotFoundError) as error:
             logger.error("Sync source unavailable: %s", error)

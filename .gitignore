@@ -1,4 +1,6 @@
 __pycache__/
 *.pyc
 sync/sync.log*
+sync/player.json
+docs/data/index.json
 .compiled-commit-tmp/

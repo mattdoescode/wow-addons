@@ -10,11 +10,10 @@ from typing import Any
 from urllib.parse import urlsplit
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from sync import discover_wow_directory
+from sync import discover_wow_directory, normalize_player_slug
 
 
 REPOSITORY_ROOT = Path(__file__).resolve().parent.parent
-DATA_PATH = REPOSITORY_ROOT / "docs" / "data.json"
 ORIGINAL_REPOSITORY = "mattdoescode/wow-addons"
 
 
@@ -107,22 +106,18 @@ def install_addons(
     return actions
 
 
-def reset_fork_data(repository_root: Path, data_path: Path, dry_run: bool, run: Any = subprocess.run) -> str:
-    origin_url = get_origin_url(repository_root, run)
-    repository_name = get_github_repository(origin_url)
-    try:
-        data = json.loads(data_path.read_text(encoding="utf-8"))
-    except (OSError, json.JSONDecodeError):
-        data = {}
-    characters = data.get("characters", {}) if isinstance(data, dict) else {}
-    has_characters = isinstance(characters, dict) and bool(characters)
+def reset_fork_data(players_path: Path, dry_run: bool, repository_name: str, player_name: str, is_first_setup: bool) -> str:
     if repository_name == ORIGINAL_REPOSITORY:
-        return f"SKIP, keep data.json for original repository {ORIGINAL_REPOSITORY}"
-    if not has_characters:
-        return "SKIP, data.json has no characters to reset"
+        return f"SKIP, keep player files for the party repository {ORIGINAL_REPOSITORY}"
+    if not is_first_setup:
+        return "SKIP, this PC already has a player, keep existing player files"
+    other_player_files = [path for path in players_path.glob("*.json") if path.name != f"{player_name}.json"]
+    if not other_player_files:
+        return "SKIP, no other player files to reset"
     if dry_run:
         return f"WOULD, reset character data for fork {repository_name or 'with no origin'}"
-    data_path.write_text(json.dumps({"characters": {}, "generatedAt": None}, indent=2) + "\n", encoding="utf-8")
+    for player_file in other_player_files:
+        player_file.unlink()
     return f"OK, reset character data for fork {repository_name or 'with no origin'}"
 
 
@@ -185,7 +180,11 @@ def run_setup(
     startup_directory: Path | None = None,
     run: Any = subprocess.run,
     environment: dict[str, str] | None = None,
+    player_name: str | None = None,
 ) -> None:
+    selected_player = normalize_player_name(player_name)
+    origin_url = get_origin_url(repository_root, run)
+    repository_name = get_github_repository(origin_url)
     wow_directory = discover_wow_directory(wow_path, environment)
     print_step(1, f"OK found WoW folder {wow_directory}")
 
@@ -195,23 +194,38 @@ def run_setup(
     for addon_action in addon_actions:
         print(f"   {addon_action}")
 
-    data_action = reset_fork_data(repository_root, repository_root / "docs" / "data.json", dry_run, run)
-    print_step(3, f"{data_action}, docs/data.json")
+    player_config_path = repository_root / "sync" / "player.json"
+    is_first_setup = not player_config_path.exists()
+    data_action = reset_fork_data(repository_root / "docs" / "data" / "players", dry_run, repository_name, selected_player, is_first_setup)
+    print_step(3, data_action)
+    if not dry_run:
+        player_config_path.parent.mkdir(parents=True, exist_ok=True)
+        player_config_path.write_text(json.dumps({"player": selected_player}, indent=2) + "\n", encoding="utf-8")
+    print_step(4, f"{'WOULD write' if dry_run else 'OK wrote'} sync/player.json for {selected_player}")
+    if repository_name == ORIGINAL_REPOSITORY:
+        print(f"Joined the party repo as {selected_player}")
 
     shortcut_action = create_startup_shortcut(repository_root, startup_directory or get_startup_directory(), dry_run, run)
-    print_step(4, shortcut_action)
+    print_step(5, shortcut_action)
 
-    origin_url = get_origin_url(repository_root, run)
-    repository_name = get_github_repository(origin_url)
     current_branch = get_current_branch(repository_root, run)
-    if repository_name and "/" in repository_name:
+    if repository_name == ORIGINAL_REPOSITORY:
+        print_step(6, "Party site: https://mattdoescode.github.io/wow-addons/party/")
+    if repository_name != ORIGINAL_REPOSITORY and repository_name and "/" in repository_name:
         owner, repository = repository_name.split("/", 1)
         pages_settings = f"https://github.com/{owner}/{repository}/settings/pages"
         site_url = f"https://{owner}.github.io/{repository}/"
-        print_step(5, f"GitHub Pages: {pages_settings}, Deploy from a branch, branch {current_branch}, folder /docs, site {site_url}")
-    if not repository_name or "/" not in repository_name:
-        print_step(5, f"GitHub Pages: origin URL unavailable ({origin_url or 'no origin'}), current branch {current_branch}, folder /docs")
-    print_step(6, "Next steps: restart WoW fully, log in, then run /reload")
+        print_step(6, f"GitHub Pages: {pages_settings}, Deploy from a branch, branch {current_branch}, folder /docs, site {site_url}")
+    if repository_name != ORIGINAL_REPOSITORY and (not repository_name or "/" not in repository_name):
+        print_step(6, f"GitHub Pages: origin URL unavailable ({origin_url or 'no origin'}), current branch {current_branch}, folder /docs")
+    print_step(7, "Next steps: restart WoW fully, log in, then run /reload")
+
+
+def normalize_player_name(player_name: str | None) -> str:
+    normalized_player = normalize_player_slug(player_name)
+    if normalized_player is None:
+        raise ValueError("Player name must match [a-z0-9-]{1,32}")
+    return normalized_player
 
 
 def main() -> int:
@@ -219,8 +233,16 @@ def main() -> int:
     argument_parser.add_argument("--dry-run", action="store_true", help="Print the setup plan without changing files")
     argument_parser.add_argument("--wow-path", help="Path to the World of Warcraft folder")
     argument_parser.add_argument("--flavor", help="WoW flavor folder name, such as _forever_")
+    argument_parser.add_argument("--player", help="Player slug, such as matt")
     arguments = argument_parser.parse_args()
-    run_setup(arguments.wow_path, arguments.flavor, arguments.dry_run)
+    player_name = arguments.player
+    if player_name is None and sys.stdin.isatty():
+        player_name = input("Player name: ")
+    try:
+        normalized_player = normalize_player_name(player_name)
+    except ValueError as error:
+        argument_parser.error(str(error))
+    run_setup(arguments.wow_path, arguments.flavor, arguments.dry_run, player_name=normalized_player)
     return 0
 
 

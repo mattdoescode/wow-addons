@@ -30,14 +30,26 @@ The site is static (GitHub Pages). A small Python script on your PC watches the 
    ```powershell
    git clone https://github.com/<you>/wow-addons
    cd wow-addons
-   python sync/setup.py --dry-run   # shows what it will do
-   python sync/setup.py
+   python sync/setup.py --player <name> --dry-run   # shows what it will do
+   python sync/setup.py --player <name>
    ```
    Setup finds your WoW folder, links the addons into AddOns, clears the example character data, and adds the sync to Windows Startup.
 3. In your fork go to Settings > Pages, choose "Deploy from a branch", your current branch, folder `/docs`.
 4. Restart WoW fully, log in, and press the "Update Site" macro (or `/reload`). Your site is `https://<you>.github.io/wow-addons/`.
 
 WoW only writes addon data on `/reload`, logout or exit, so the site updates about a minute after one of those. If WoW is installed somewhere unusual, pass `--wow-path "D:\Games\World of Warcraft"` to `setup.py` and `sync.py`. The sync log is `sync/sync.log`.
+
+## Play with friends (party site)
+
+The owner invites friends as collaborators in GitHub repo Settings > Collaborators. Each friend installs [Git for Windows](https://git-scm.com/download/win) and [Python 3.12](https://www.python.org/downloads/), then runs:
+
+```powershell
+git clone https://github.com/mattdoescode/wow-addons
+cd wow-addons
+python sync/setup.py --player <name>
+```
+
+Restart WoW, then press Update Site. The first push opens a browser sign-in once. Each PC writes only its own player file. The party page is https://mattdoescode.github.io/wow-addons/party/. The owner must set Settings > Pages > Source to "GitHub Actions" once. Collaborators can push code too, so only invite trusted friends.
 
 ## WoW Forever client notes
 
@@ -58,7 +70,7 @@ Every collector runs in `pcall`; a failure shows on the site's Debug tab instead
 |---|---|
 | `addons/<Name>/` | One folder per addon: `.toc`, `.lua`, and a `README.md` whose front matter feeds the Addons page |
 | `docs/` | GitHub Pages site: character dashboard (`index.html`) and Addons page (`addons/`) |
-| `sync/` | `sync.py` (SavedVariables to `docs/data.json`, commit, push), `setup.py` (fork setup), tests |
+| `sync/` | `sync.py` (SavedVariables to `docs/data/players/<player>.json`, commit, push), `setup.py` (player setup), tests |
 | `tools/` | `build_addons_manifest.py` (regenerates `docs/addons/addons.json`), `check_addons.py` |
 | `.github/workflows/` | `check.yml` on every push, `release.yml` on version tags |
 

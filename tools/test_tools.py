@@ -1,11 +1,13 @@
 import tempfile
 import unittest
+import json
 from contextlib import redirect_stderr
 from io import StringIO
 from pathlib import Path
 from unittest.mock import patch
 
 import build_addons_manifest
+import build_party_index
 import check_addons
 
 
@@ -74,6 +76,33 @@ class AddonToolTests(unittest.TestCase):
         problems = check_addons.check_addon_layout(self.addons_directory)
         self.assertTrue(any("missing README.md" in problem for problem in problems))
         self.assertTrue(any("missing ## Interface" in problem for problem in problems))
+
+    def test_party_index_sorts_players_and_characters_and_skips_bad_files(self):
+        players_directory = self.root / "data" / "players"
+        players_directory.mkdir(parents=True)
+        (players_directory / "zoe.json").write_text(json.dumps({
+            "player": "zoe",
+            "generatedAt": "2026-12-07T23:00:00+00:00",
+            "characters": {
+                "Realm-Zulu": {"identity": {"name": "Zulu", "level": 12, "class": "Mage"}, "savedAt": "late"},
+                "Realm-Alice": {"identity": {"name": "Alice", "level": 18, "class": "Rogue"}, "savedAt": "early"},
+            },
+        }), encoding="utf-8")
+        (players_directory / "matt.json").write_text(json.dumps({
+            "player": "matt",
+            "generatedAt": "2026-12-07T22:00:00+00:00",
+            "characters": {"Realm-Plow Cushion": {"identity": {"name": "Plow Cushion", "level": 18, "class": "Rogue"}, "savedAt": "2026-12-07 22:59:00"}},
+        }), encoding="utf-8")
+        (players_directory / "bad.json").write_text("{broken", encoding="utf-8")
+        with redirect_stderr(StringIO()) as warning_output:
+            index = build_party_index.build_index(self.root / "data")
+        self.assertEqual([player["player"] for player in index["players"]], ["matt", "zoe"])
+        self.assertEqual(index["players"][0]["file"], "players/matt.json")
+        self.assertEqual(index["players"][0]["characters"], [{
+            "key": "Realm-Plow Cushion", "name": "Plow Cushion", "level": 18, "class": "Rogue", "savedAt": "2026-12-07 22:59:00",
+        }])
+        self.assertEqual([character["name"] for character in index["players"][1]["characters"]], ["Alice", "Zulu"])
+        self.assertIn("Warning: skipping", warning_output.getvalue())
 
 
 if __name__ == "__main__":

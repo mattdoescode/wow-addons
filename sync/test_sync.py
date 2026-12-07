@@ -1,11 +1,12 @@
 import logging
+import json
 import os
 from pathlib import Path
 import tempfile
 import unittest
 from unittest.mock import Mock, patch
 
-from sync import discover_wow_directory, find_saved_variables, read_registry_install_path, update_git
+from sync import discover_wow_directory, find_saved_variables, read_registry_install_path, sync_once, update_git
 
 
 class SavedVariablesDiscoveryTests(unittest.TestCase):
@@ -69,22 +70,61 @@ class SavedVariablesDiscoveryTests(unittest.TestCase):
 
 
 class GitUpdateTests(unittest.TestCase):
-    @patch("sync.subprocess.run")
-    def test_pushes_current_branch_head(self, run_command):
-        run_command.side_effect = [Mock(returncode=0), Mock(returncode=1), Mock(returncode=0), Mock(returncode=0), Mock(returncode=0)]
-        update_git(logging.getLogger("test_sync"), "Plow")
-        commands = [call.args[0] for call in run_command.call_args_list]
-        self.assertEqual(commands[0][0:2], ["git", "add"])
-        self.assertEqual(Path(commands[0][-1]).name, "data.json")
+    def fake_git_runner(self, pushes: list[int] | None = None):
+        pushes = pushes if pushes is not None else []
+        calls = []
+        def run_command(command, **kwargs):
+            calls.append(command)
+            if command[:3] == ["git", "diff", "--cached"]:
+                return Mock(returncode=1)
+            if command[:3] == ["git", "branch", "--show-current"]:
+                return Mock(returncode=0, stdout="develop")
+            if command[:3] == ["git", "push", "origin"]:
+                pushes.append(1)
+                return Mock(returncode=1 if len(pushes) < 3 else 0, stderr="rejected")
+            return Mock(returncode=0, stdout="origin")
+        return run_command, calls, pushes
+
+    def test_stages_own_player_file_rebases_then_pushes(self):
+        with tempfile.TemporaryDirectory() as temporary_directory:
+            output_path = Path(temporary_directory) / "players" / "matt.json"
+            run_command, commands, _ = self.fake_git_runner([])
+            update_git(logging.getLogger("test_sync"), "Plow", output_path, run_command, Path(temporary_directory))
+        self.assertEqual(commands[0][:2], ["git", "add"])
+        self.assertEqual(Path(commands[0][-1]).name, "matt.json")
+        self.assertLess(commands.index(["git", "pull", "--rebase", "--autostash", "origin", "develop"]), commands.index(["git", "commit", "-m", "data: update Plow", "--", str(output_path)]))
         self.assertIn(["git", "push", "origin", "HEAD"], commands)
 
-    @patch("sync.subprocess.run")
-    def test_unchanged_data_is_not_an_error_or_push(self, run_command):
-        run_command.side_effect = [Mock(returncode=0), Mock(returncode=0)]
+    def test_retries_rejected_push_up_to_three_times(self):
+        with tempfile.TemporaryDirectory() as temporary_directory:
+            output_path = Path(temporary_directory) / "matt.json"
+            run_command, commands, pushes = self.fake_git_runner()
+            update_git(logging.getLogger("test_sync"), "Plow", output_path, run_command, Path(temporary_directory))
+        self.assertEqual(len(pushes), 3)
+        self.assertEqual(commands.count(["git", "pull", "--rebase", "--autostash", "origin", "develop"]), 3)
+
+    def test_sync_writes_player_file_and_reports_missing_player(self):
+        with tempfile.TemporaryDirectory() as temporary_directory:
+            output_directory = Path(temporary_directory) / "players"
+            source_path = Path(__file__).parent / "fixtures" / "new_format.lua"
+            logger = Mock()
+            with patch("sync.PLAYERS_PATH", output_directory):
+                self.assertFalse(sync_once(str(source_path), logger, False, player_name=""))
+                logger.error.assert_called_with("No player name set. Run python sync/setup.py --player <name> first")
+                self.assertTrue(sync_once(str(source_path), logger, False, player_name="matt"))
+            player_data = json.loads((output_directory / "matt.json").read_text(encoding="utf-8"))
+            self.assertEqual(player_data["player"], "matt")
+            self.assertEqual(set(player_data), {"player", "generatedAt", "characters"})
+
+    def test_unchanged_data_is_not_an_error_or_push(self):
+        commands = []
+        def run_command(command, **kwargs):
+            commands.append(command)
+            return Mock(returncode=0)
         with patch("sync.logging.Logger.error") as log_error:
-            update_git(logging.getLogger("test_sync"), "Plow")
+            update_git(logging.getLogger("test_sync"), "Plow", Path("matt.json"), run_command)
         log_error.assert_not_called()
-        self.assertEqual(run_command.call_count, 2)
+        self.assertEqual(len(commands), 2)
 
 
 if __name__ == "__main__":

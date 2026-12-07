@@ -1,3 +1,4 @@
+import { escapeHtml, formatCopper, formatDuration, getArray, getNumber, getItemMarketValue, getItemVendorValue, getBagItems, getAllItems, fillMissingItemIcons, fillMissingQuestNames, renderItemIcon, renderItem, loadPartyData, getQuestNameCache } from "./shared.js";
 const tabDefinitions = [
   ["inventory", "Inventory"],
   ["gear", "Gear"],
@@ -9,80 +10,18 @@ const tabDefinitions = [
   ["debug", "Debug"],
 ];
 const classColors = { Warrior: "#c69b6d", Paladin: "#f48cba", Hunter: "#aad372", Rogue: "#fff468", Priest: "#ffffff", Shaman: "#0070dd", Mage: "#3fc7eb", Warlock: "#8788ee", Druid: "#ff7c0a" };
-const pageState = { data: {}, characters: {}, characterKey: "", activeTab: "inventory", sortBy: "value", filterText: "", groupIdentical: false };
+const pageState = { characters: {}, playersByKey: {}, characterKey: "", activeTab: "inventory", sortBy: "value", filterText: "", groupIdentical: false };
 const characterControls = document.querySelector("#characterControls");
 const characterHeader = document.querySelector("#characterHeader");
 const summaryCards = document.querySelector("#summaryCards");
 const tabNavigation = document.querySelector("#tabNavigation");
 const tabContent = document.querySelector("#tabContent");
-const ICON_BASE_URL = "https://wow.zamimg.com/images/wow/icons/large/";
-const FALLBACK_ICON_NAME = "inv_misc_questionmark";
-const ICON_CACHE_KEY = "inventoryReporterIconNames";
-const iconNamesByItemId = JSON.parse(localStorage.getItem(ICON_CACHE_KEY) || "{}");
-const pendingIconLookups = new Map();
-const QUEST_NAME_CACHE_KEY = "inventoryReporterQuestNames";
-const questNamesById = JSON.parse(localStorage.getItem(QUEST_NAME_CACHE_KEY) || "{}");
-const pendingQuestNameLookups = new Map();
-
-function escapeHtml(value) {
-  return String(value ?? "").replace(/[&<>"']/g, (character) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[character]);
-}
-
 function getCharacter() {
   return pageState.characters[pageState.characterKey] ?? {};
 }
 
 function getIdentity() {
   return getCharacter().identity ?? {};
-}
-
-function getArray(value) {
-  if (Array.isArray(value)) return value;
-  if (value && typeof value === "object") return Object.values(value);
-  return [];
-}
-
-function getNumber(value) {
-  const parsedValue = Number(value);
-  return Number.isFinite(parsedValue) ? parsedValue : 0;
-}
-
-function formatCopper(copperAmount) {
-  const safeCopper = Math.max(0, Math.floor(getNumber(copperAmount)));
-  const goldAmount = Math.floor(safeCopper / 10000);
-  const silverAmount = Math.floor((safeCopper % 10000) / 100);
-  const copperRemainder = safeCopper % 100;
-  return `<span class="gold">${goldAmount}g</span> <span class="silver">${silverAmount}s</span> <span class="copper">${copperRemainder}c</span>`;
-}
-
-function formatDuration(seconds) {
-  const totalMinutes = Math.floor(getNumber(seconds) / 60);
-  const days = Math.floor(totalMinutes / 1440);
-  const hours = Math.floor((totalMinutes % 1440) / 60);
-  const minutes = totalMinutes % 60;
-  const parts = [];
-  if (days) parts.push(`${days}d`);
-  if (hours || days) parts.push(`${hours}h`);
-  parts.push(`${minutes}m`);
-  return parts.join(" ");
-}
-
-function getItemMarketValue(item) {
-  return getNumber(item.marketValueInCopper) * Math.max(1, getNumber(item.count) || 1);
-}
-
-function getItemVendorValue(item) {
-  return getNumber(item.vendorPriceInCopper) * Math.max(1, getNumber(item.count) || 1);
-}
-
-function getBagItems(bags) {
-  return getArray(bags).flatMap((bag) => getArray(bag.items));
-}
-
-function getAllItems(character) {
-  const bagItems = getBagItems(character.bags);
-  const bankItems = getBagItems(character.bank?.bags);
-  return [...bagItems, ...bankItems, ...getArray(character.equipment)];
 }
 
 function renderSummary() {
@@ -132,6 +71,7 @@ function renderHeader() {
 }
 
 function renderCharacterPicker() {
+  const players = [...new Set(Object.values(pageState.playersByKey))].sort((firstPlayer, secondPlayer) => firstPlayer.localeCompare(secondPlayer));
   const characterEntries = Object.entries(pageState.characters);
   if (characterEntries.length < 2) {
     characterControls.innerHTML = "";
@@ -144,6 +84,9 @@ function renderCharacterPicker() {
   picker.addEventListener("change", () => {
     pageState.characterKey = picker.value;
     localStorage.setItem("inventoryReporterCharacter", pageState.characterKey);
+    const currentUrl = new URL(window.location.href);
+    currentUrl.searchParams.set("character", pageState.characterKey);
+    window.history.replaceState({}, "", currentUrl);
     renderPage();
   });
 }
@@ -157,80 +100,10 @@ function renderTabs() {
   }));
 }
 
-function iconUrlFor(iconName) {
-  return `${ICON_BASE_URL}${encodeURIComponent(iconName)}.jpg`;
-}
-
-function lookUpIconName(itemId) {
-  if (pendingIconLookups.has(itemId)) return pendingIconLookups.get(itemId);
-  const lookup = fetch(`https://nether.wowhead.com/tooltip/item/${encodeURIComponent(itemId)}?dataEnv=4&locale=0`)
-    .then((response) => (response.ok ? response.json() : {}))
-    .then((tooltip) => tooltip.icon || FALLBACK_ICON_NAME)
-    .catch(() => FALLBACK_ICON_NAME)
-    .then((iconName) => {
-      iconNamesByItemId[itemId] = iconName;
-      localStorage.setItem(ICON_CACHE_KEY, JSON.stringify(iconNamesByItemId));
-      return iconName;
-    });
-  pendingIconLookups.set(itemId, lookup);
-  return lookup;
-}
-
-function fillMissingItemIcons() {
-  tabContent.querySelectorAll("img.item-icon[data-item-id]:not([data-resolved])").forEach((iconImage) => {
-    const itemId = iconImage.dataset.itemId;
-    lookUpIconName(itemId).then((iconName) => {
-      iconImage.src = iconUrlFor(iconName);
-      iconImage.dataset.resolved = "true";
-    });
-  });
-}
-
-function lookUpQuestName(questId) {
-  if (pendingQuestNameLookups.has(questId)) return pendingQuestNameLookups.get(questId);
-  const lookup = fetch(`https://nether.wowhead.com/tooltip/quest/${encodeURIComponent(questId)}?dataEnv=4&locale=0`)
-    .then((response) => (response.ok ? response.json() : {}))
-    .then((tooltip) => tooltip.name || null)
-    .catch(() => null)
-    .then((questName) => {
-      if (!questName) return null;
-      questNamesById[questId] = questName;
-      localStorage.setItem(QUEST_NAME_CACHE_KEY, JSON.stringify(questNamesById));
-      return questName;
-    });
-  pendingQuestNameLookups.set(questId, lookup);
-  return lookup;
-}
-
-function fillMissingQuestNames() {
-  tabContent.querySelectorAll("[data-quest-id]:not([data-resolved])").forEach((questLink) => {
-    lookUpQuestName(questLink.dataset.questId).then((questName) => {
-      questLink.dataset.resolved = "true";
-      if (questName) questLink.textContent = questName;
-    });
-  });
-}
-
-function renderItemIcon(item, quality) {
-  const knownIconName = item.id ? iconNamesByItemId[item.id] : FALLBACK_ICON_NAME;
-  const resolvedAttribute = knownIconName ? " data-resolved=\"true\"" : "";
-  const itemIdAttribute = item.id ? ` data-item-id="${escapeHtml(item.id)}"` : "";
-  return `<img class="item-icon quality-border-${quality}" src="${iconUrlFor(knownIconName || FALLBACK_ICON_NAME)}" alt="" width="36" height="36" loading="lazy"${itemIdAttribute}${resolvedAttribute}>`;
-}
-
 function renderEmptySlots(emptySlotCount) {
   if (emptySlotCount <= 0) return "";
   const emptySlots = Array.from({ length: emptySlotCount }, () => '<span class="empty-slot"></span>').join("");
   return `<div class="empty-slot-row" aria-label="${emptySlotCount} empty slots">${emptySlots}</div>`;
-}
-
-function renderItem(item) {
-  const quality = Math.min(5, Math.max(0, Math.floor(getNumber(item.quality))));
-  const count = Math.max(1, getNumber(item.count) || 1);
-  const verdict = item.verdict === "auction" ? ["List on AH", "auction"] : item.verdict === "vendor" ? ["Vendor", "vendor"] : ["Unknown", "unknown"];
-  const link = item.id ? `https://www.wowhead.com/classic/item=${encodeURIComponent(item.id)}` : "#";
-  const name = escapeHtml(item.name ?? `Item ${item.id ?? "?"}`);
-  return `<article class="item-card">${renderItemIcon(item, quality)}<div class="item-body"><div class="item-top"><span class="item-name quality-${quality}"><a href="${link}" target="_blank" rel="noopener">${name}</a></span><span class="item-count">×${count}</span></div><div class="item-values"><span>Market ${formatCopper(getItemMarketValue(item))}</span><span>Vendor ${formatCopper(getItemVendorValue(item))}</span></div><span class="verdict verdict-${verdict[1]}">${verdict[0]}</span></div></article>`;
 }
 
 function groupItems(items) {
@@ -397,7 +270,7 @@ function renderCompletedQuests() {
   const completedQuests = getArray(getCharacter().completedQuests);
   if (!completedQuests.length) return `<h2 class="section-title">Completed quests</h2><div class="empty-state">No completed quests saved yet. Press Update Site in game.</div>`;
   const rows = completedQuests.map((quest) => {
-    const knownName = quest.title || questNamesById[quest.id];
+    const knownName = quest.title || getQuestNameCache()[quest.id];
     const lookupAttributes = knownName ? "" : ` data-quest-id="${escapeHtml(quest.id)}"`;
     const link = `https://www.wowhead.com/classic/quest=${encodeURIComponent(quest.id)}`;
     return `<article class="data-row"><div class="data-row-title"><a href="${link}" target="_blank" rel="noopener"${lookupAttributes}>${escapeHtml(knownName ?? `Quest ${quest.id}`)}</a></div><span class="muted">#${escapeHtml(quest.id)}</span></article>`;
@@ -415,8 +288,8 @@ function renderDebug() {
 function renderTabContent() {
   const renderers = { inventory: renderInventory, gear: renderGear, stats: renderStats, talents: renderTalents, skills: renderSkills, reputation: renderReputation, quests: renderQuests, debug: renderDebug };
   (renderers[pageState.activeTab] ?? renderInventory)();
-  fillMissingItemIcons();
-  fillMissingQuestNames();
+  fillMissingItemIcons(tabContent);
+  fillMissingQuestNames(tabContent);
 }
 
 function renderPage() {
@@ -428,26 +301,26 @@ function renderPage() {
 }
 
 async function loadCharacterData() {
-  const requestedSample = new URLSearchParams(window.location.search).get("sample") === "1";
-  const dataFile = requestedSample ? "sample-data.json" : "data.json";
+  const query = new URLSearchParams(window.location.search);
+  const dataBase = query.get("sample") === "1" ? "sample-party" : "data";
   try {
-    const response = await fetch(`${dataFile}?t=${Date.now()}`, { cache: "no-store" });
-    if (!response.ok) throw new Error(`Unable to load ${dataFile}: HTTP ${response.status}`);
-    const loadedData = await response.json();
-    pageState.data = loadedData;
-    pageState.characters = loadedData.characters && typeof loadedData.characters === "object" ? loadedData.characters : {};
+    const partyCharacters = await loadPartyData(dataBase);
+    pageState.characters = Object.fromEntries(partyCharacters.map(({ key, record }) => [key, record]));
+    pageState.playersByKey = Object.fromEntries(partyCharacters.map(({ key, player }) => [key, player]));
+    const requestedCharacterKey = query.get("character");
     const savedCharacterKey = localStorage.getItem("inventoryReporterCharacter");
-    pageState.characterKey = pageState.characters[savedCharacterKey] ? savedCharacterKey : Object.keys(pageState.characters)[0] ?? "";
+    const firstCharacterKey = Object.keys(pageState.characters)[0] ?? "";
+    pageState.characterKey = pageState.characters[requestedCharacterKey] ? requestedCharacterKey : pageState.characters[savedCharacterKey] ? savedCharacterKey : firstCharacterKey;
     if (!Object.keys(pageState.characters).length) {
-      tabContent.innerHTML = `<div class="empty-state">No character data found. Run the sync script to create data.json.</div>`;
+      tabContent.innerHTML = `<div class="empty-state">No character data found. Run the sync script to create player data files.</div>`;
       return;
     }
+    localStorage.setItem("inventoryReporterCharacter", pageState.characterKey);
     renderPage();
     document.querySelector("#lastRefresh").textContent = `Refreshed ${new Date().toLocaleTimeString()}`;
   } catch (error) {
     tabContent.innerHTML = `<div class="empty-state">${escapeHtml(error.message)}</div>`;
   }
 }
-
 loadCharacterData();
 window.setInterval(loadCharacterData, 60000);
