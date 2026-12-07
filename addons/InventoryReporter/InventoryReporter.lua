@@ -359,13 +359,32 @@ local function collectReputations()
   return reputations
 end
 
+local function modernQuestObjectivesFor(questId)
+  local objectives = {}
+  for _, objective in ipairs(C_QuestLog.GetQuestObjectives(questId) or {}) do
+    table.insert(objectives, { text = objective.text, isFinished = objective.finished and true or false })
+  end
+  return objectives
+end
+
+local function questObjectivesFor(questIndex, questId)
+  if questId and C_QuestLog and C_QuestLog.GetQuestObjectives then return modernQuestObjectivesFor(questId) end
+  if not (GetNumQuestLeaderBoards and GetQuestLogLeaderBoard) then return {} end
+  local objectives = {}
+  for objectiveIndex = 1, GetNumQuestLeaderBoards(questIndex) or 0 do
+    local objectiveText, _, isFinished = GetQuestLogLeaderBoard(objectiveIndex, questIndex)
+    if objectiveText then table.insert(objectives, { text = objectiveText, isFinished = isFinished and true or false }) end
+  end
+  return objectives
+end
+
 local function collectModernQuests()
   local quests = {}
   for questIndex = 1, C_QuestLog.GetNumQuestLogEntries() do
     local questInfo = C_QuestLog.GetInfo(questIndex)
     if questInfo and questInfo.title then
       local isComplete = questInfo.questID and C_QuestLog.IsComplete and C_QuestLog.IsComplete(questInfo.questID)
-      table.insert(quests, { title = questInfo.title, level = questInfo.level, isHeader = questInfo.isHeader and true or false, isComplete = isComplete and true or false })
+      table.insert(quests, { id = questInfo.questID, title = questInfo.title, level = questInfo.level, isHeader = questInfo.isHeader and true or false, isComplete = isComplete and true or false, objectives = questObjectivesFor(questIndex, questInfo.questID) })
     end
   end
   return quests
@@ -375,15 +394,40 @@ local function collectQuests()
   if GetNumQuestLogEntries and GetQuestLogTitle then
     local quests = {}
     for questIndex = 1, GetNumQuestLogEntries() do
-      local questTitle, questLevel, _, isHeader, _, isComplete = GetQuestLogTitle(questIndex)
+      local questTitle, questLevel, _, isHeader, _, isComplete, _, questId = GetQuestLogTitle(questIndex)
       if questTitle then
-        table.insert(quests, { title = questTitle, level = questLevel, isHeader = isHeader and true or false, isComplete = isComplete == 1 or isComplete == true })
+        table.insert(quests, { id = questId, title = questTitle, level = questLevel, isHeader = isHeader and true or false, isComplete = isComplete == 1 or isComplete == true, objectives = questObjectivesFor(questIndex, questId) })
       end
     end
     return quests
   end
   if C_QuestLog and C_QuestLog.GetNumQuestLogEntries and C_QuestLog.GetInfo then return collectModernQuests() end
   return {}
+end
+
+local function readCompletedQuestIds()
+  if GetQuestsCompleted then
+    local questIds = {}
+    for questId in pairs(GetQuestsCompleted()) do table.insert(questIds, questId) end
+    return questIds
+  end
+  if C_QuestLog and C_QuestLog.GetAllCompletedQuestIDs then return C_QuestLog.GetAllCompletedQuestIDs() or {} end
+  error("completed quest API missing: GetQuestsCompleted, C_QuestLog.GetAllCompletedQuestIDs", 0)
+end
+
+local function questTitleFor(questId)
+  if not (C_QuestLog and C_QuestLog.GetTitleForQuestID) then return nil end
+  return C_QuestLog.GetTitleForQuestID(questId)
+end
+
+local function collectCompletedQuests()
+  local questIds = readCompletedQuestIds()
+  table.sort(questIds)
+  local completedQuests = {}
+  for _, questId in ipairs(questIds) do
+    table.insert(completedQuests, { id = questId, title = questTitleFor(questId) })
+  end
+  return completedQuests
 end
 
 local function collectEquipment()
@@ -441,6 +485,7 @@ local function takeSnapshot()
   runSection(snapshot, "skills", collectSkills)
   runSection(snapshot, "reputations", collectReputations)
   runSection(snapshot, "quests", collectQuests)
+  runSection(snapshot, "completedQuests", collectCompletedQuests)
   runSection(snapshot, "equipment", collectEquipment)
   runSection(snapshot, "bags", function() return collectContainers(bagIndexes()) end)
   if type(snapshot.bags) ~= "table" or #snapshot.bags == 0 then return end

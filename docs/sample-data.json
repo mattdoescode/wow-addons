@@ -127,7 +127,18 @@
           "isComplete": false,
           "isHeader": false,
           "level": 18,
-          "title": "The Defias Brotherhood"
+          "title": "The Defias Brotherhood",
+          "id": 155,
+          "objectives": [
+            {
+              "text": "Defias Thug slain: 7/15",
+              "isFinished": false
+            },
+            {
+              "text": "Red Leather Bandana: 15/15",
+              "isFinished": true
+            }
+          ]
         }
       ],
       "reputations": [
@@ -194,6 +205,21 @@
               "tier": 1
             }
           ]
+        }
+      ],
+      "completedQuests": [
+        {
+          "id": 783,
+          "title": "A Threat Within"
+        },
+        {
+          "id": 7
+        },
+        {
+          "id": 33
+        },
+        {
+          "id": 5261
         }
       ]
     }

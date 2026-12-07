@@ -215,3 +215,5 @@ code { color: #e4bd8e; font: .92em var(--mono-font); overflow-wrap: anywhere; }
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
   .js .reveal { opacity: 1; transform: none; }
 }
+
+.quest-objectives{margin:4px 0 0;padding-left:18px;font-size:.85em}

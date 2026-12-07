@@ -10,7 +10,7 @@ command: /invreport help | Show what the addon saves and when
 
 WoW only lets addons write to disk on logout, `/reload` or exit. Inventory Reporter keeps an up-to-date snapshot of each character you log in, and the game writes it out at those moments.
 
-Saved per character: full name (first name and surname on Forever), level, race, class, guild, XP and rested XP, gold, zone, time played, stats, talents, skills and professions, reputation, quest log, equipped gear with durability, every bag (with the bag names) and the bank (open the bank once to save it). Each item includes its icon, vendor price, its TSM market value when TradeSkillMaster is installed, and the Sell or List verdict (judged per stack) when that addon is installed.
+Saved per character: full name (first name and surname on Forever), level, race, class, guild, XP and rested XP, gold, zone, time played, stats, talents, skills and professions, reputation, quest log (in-progress quests with objective progress), every completed quest, equipped gear with durability, every bag (with the bag names) and the bank (open the bank once to save it). Each item includes its icon, vendor price, its TSM market value when TradeSkillMaster is installed, and the Sell or List verdict (judged per stack) when that addon is installed.
 
 On login it creates an **Update Site** macro (`/invreport`). Type `/macro`, drag "Update Site" from General Macros onto an action bar, and press it whenever you want your website current. Closing the game also saves; if WoW has already unloaded your bags by then, the addon keeps the last full snapshot instead of saving an empty one.
 

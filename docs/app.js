@@ -20,6 +20,9 @@ const FALLBACK_ICON_NAME = "inv_misc_questionmark";
 const ICON_CACHE_KEY = "inventoryReporterIconNames";
 const iconNamesByItemId = JSON.parse(localStorage.getItem(ICON_CACHE_KEY) || "{}");
 const pendingIconLookups = new Map();
+const QUEST_NAME_CACHE_KEY = "inventoryReporterQuestNames";
+const questNamesById = JSON.parse(localStorage.getItem(QUEST_NAME_CACHE_KEY) || "{}");
+const pendingQuestNameLookups = new Map();
 
 function escapeHtml(value) {
   return String(value ?? "").replace(/[&<>"']/g, (character) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[character]);
@@ -179,6 +182,31 @@ function fillMissingItemIcons() {
     lookUpIconName(itemId).then((iconName) => {
       iconImage.src = iconUrlFor(iconName);
       iconImage.dataset.resolved = "true";
+    });
+  });
+}
+
+function lookUpQuestName(questId) {
+  if (pendingQuestNameLookups.has(questId)) return pendingQuestNameLookups.get(questId);
+  const lookup = fetch(`https://nether.wowhead.com/tooltip/quest/${encodeURIComponent(questId)}?dataEnv=4&locale=0`)
+    .then((response) => (response.ok ? response.json() : {}))
+    .then((tooltip) => tooltip.name || null)
+    .catch(() => null)
+    .then((questName) => {
+      if (!questName) return null;
+      questNamesById[questId] = questName;
+      localStorage.setItem(QUEST_NAME_CACHE_KEY, JSON.stringify(questNamesById));
+      return questName;
+    });
+  pendingQuestNameLookups.set(questId, lookup);
+  return lookup;
+}
+
+function fillMissingQuestNames() {
+  tabContent.querySelectorAll("[data-quest-id]:not([data-resolved])").forEach((questLink) => {
+    lookUpQuestName(questLink.dataset.questId).then((questName) => {
+      questLink.dataset.resolved = "true";
+      if (questName) questLink.textContent = questName;
     });
   });
 }
@@ -346,13 +374,35 @@ function renderReputation() {
 function renderQuests() {
   const quests = getArray(getCharacter().quests);
   if (!quests.length) {
-    tabContent.innerHTML = `<div class="empty-state">Quest data is unavailable</div>`;
+    tabContent.innerHTML = `<h2 class="section-title">In progress</h2><div class="empty-state">Quest log is empty</div>${renderCompletedQuests()}`;
     return;
   }
-  tabContent.innerHTML = `<h2 class="section-title">Quest log</h2><div class="data-list">${quests.map((quest) => {
+  const questLogMarkup = `<h2 class="section-title">In progress</h2><div class="data-list">${quests.map((quest) => {
     if (quest.isHeader) return `<h3 class="section-title">${escapeHtml(quest.title ?? "Quest group")}</h3>`;
-    return `<article class="data-row"><div class="data-row-title">${escapeHtml(quest.title ?? "Untitled quest")}</div><span class="${quest.isComplete ? "complete" : "muted"}">${quest.isComplete ? "Complete" : `Level ${escapeHtml(quest.level ?? "?")}`}</span></article>`;
+    return renderInProgressQuest(quest);
   }).join("")}</div>`;
+  tabContent.innerHTML = questLogMarkup + renderCompletedQuests();
+}
+
+function renderInProgressQuest(quest) {
+  const title = escapeHtml(quest.title ?? "Untitled quest");
+  const titleMarkup = quest.id ? `<a href="https://www.wowhead.com/classic/quest=${encodeURIComponent(quest.id)}" target="_blank" rel="noopener">${title}</a>` : title;
+  const objectives = getArray(quest.objectives);
+  const objectivesMarkup = objectives.length ? `<ul class="quest-objectives">${objectives.map((objective) => `<li class="${objective.isFinished ? "complete" : "muted"}">${escapeHtml(objective.text ?? "")}</li>`).join("")}</ul>` : "";
+  const status = quest.isComplete ? "Ready to turn in" : `Level ${escapeHtml(quest.level ?? "?")}`;
+  return `<article class="data-row"><div class="data-row-title">${titleMarkup}${objectivesMarkup}</div><span class="${quest.isComplete ? "complete" : "muted"}">${status}</span></article>`;
+}
+
+function renderCompletedQuests() {
+  const completedQuests = getArray(getCharacter().completedQuests);
+  if (!completedQuests.length) return `<h2 class="section-title">Completed quests</h2><div class="empty-state">No completed quests saved yet. Press Update Site in game.</div>`;
+  const rows = completedQuests.map((quest) => {
+    const knownName = quest.title || questNamesById[quest.id];
+    const lookupAttributes = knownName ? "" : ` data-quest-id="${escapeHtml(quest.id)}"`;
+    const link = `https://www.wowhead.com/classic/quest=${encodeURIComponent(quest.id)}`;
+    return `<article class="data-row"><div class="data-row-title"><a href="${link}" target="_blank" rel="noopener"${lookupAttributes}>${escapeHtml(knownName ?? `Quest ${quest.id}`)}</a></div><span class="muted">#${escapeHtml(quest.id)}</span></article>`;
+  }).join("");
+  return `<h2 class="section-title">Completed quests (${completedQuests.length})</h2><div class="data-list">${rows}</div>`;
 }
 
 function renderDebug() {
@@ -366,6 +416,7 @@ function renderTabContent() {
   const renderers = { inventory: renderInventory, gear: renderGear, stats: renderStats, talents: renderTalents, skills: renderSkills, reputation: renderReputation, quests: renderQuests, debug: renderDebug };
   (renderers[pageState.activeTab] ?? renderInventory)();
   fillMissingItemIcons();
+  fillMissingQuestNames();
 }
 
 function renderPage() {
