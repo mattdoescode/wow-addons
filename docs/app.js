@@ -267,7 +267,7 @@ function renderInventory() {
   tabContent.innerHTML = `${toolbar}${bagSection}${bankSection}`;
   document.querySelector("#itemFilter").addEventListener("input", (event) => {
     pageState.filterText = event.target.value;
-    renderInventory();
+    renderTabContent();
     const newFilter = document.querySelector("#itemFilter");
     newFilter.focus();
     newFilter.setSelectionRange(newFilter.value.length, newFilter.value.length);
@@ -276,13 +276,12 @@ function renderInventory() {
   sortPicker.value = pageState.sortBy;
   sortPicker.addEventListener("change", () => {
     pageState.sortBy = sortPicker.value;
-    renderInventory();
+    renderTabContent();
   });
   document.querySelector("#groupItems").addEventListener("change", (event) => {
     pageState.groupIdentical = event.target.checked;
-    renderInventory();
+    renderTabContent();
   });
-  fillMissingItemIcons();
 }
 
 function renderGear() {
