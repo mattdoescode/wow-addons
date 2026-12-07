@@ -86,10 +86,23 @@ local function readContainerSlot(bagIndex, slotIndex)
   return itemLink, tonumber(stackCount) or 1, false
 end
 
+local function describeEquippedBag(bagIndex, container)
+  if bagIndex <= 0 then return end
+  local containerToInventorySlot = (C_Container and C_Container.ContainerIDToInventoryID) or ContainerIDToInventoryID
+  if not containerToInventorySlot then return end
+  local bagLink = GetInventoryItemLink("player", containerToInventorySlot(bagIndex))
+  if not bagLink then return end
+  local bagName, _, bagQuality = readItemInfo(bagLink)
+  container.id = tonumber(bagLink:match("item:(%d+)"))
+  container.name = bagName or bagLink:match("%[(.-)%]")
+  container.quality = bagQuality
+end
+
 local function collectContainer(bagIndex)
   local slotCount = containerSlotCount(bagIndex)
   if slotCount == 0 then return nil end
   local container = { index = bagIndex, slots = slotCount, items = {} }
+  pcall(describeEquippedBag, bagIndex, container)
   for slotIndex = 1, slotCount do
     local itemLink, stackCount, isBound = readContainerSlot(bagIndex, slotIndex)
     if itemLink then

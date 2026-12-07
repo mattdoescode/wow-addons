@@ -48,8 +48,11 @@
         },
         {
           "freeSlots": 6,
+          "id": 4238,
           "index": 1,
           "items": {},
+          "name": "Linen Bag",
+          "quality": 1,
           "slots": 6
         }
       ],

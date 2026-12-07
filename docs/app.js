@@ -183,11 +183,28 @@ function sortAndFilterItems(items) {
   return visibleItems;
 }
 
-function renderBagSection(bag, bagIndex, items) {
-  const bagLabel = bag.index === undefined ? `Bag ${bagIndex + 1}` : Number(bag.index) < 0 ? "Bank" : `Bag ${Number(bag.index) + 1}`;
-  const capacity = bag.slots === undefined ? "" : `<small>${escapeHtml(bag.freeSlots ?? 0)} free of ${escapeHtml(bag.slots)}</small>`;
-  const cards = sortAndFilterItems(items);
-  return `<section class="bag-section"><div class="bag-heading"><strong>${bagLabel}</strong>${capacity}</div>${cards.length ? `<div class="item-grid">${cards.map(renderItem).join("")}</div>` : `<div class="empty-state">No matching items</div>`}</section>`;
+function describeContainerName(container, position) {
+  if (container.name) return container.name;
+  if (Number(container.index) === 0) return "Backpack";
+  if (Number(container.index) < 0) return "Bank slots";
+  return `Bag ${position + 1}`;
+}
+
+function renderContainerChip(container, position) {
+  const quality = Math.min(5, Math.max(0, Math.floor(getNumber(container.quality ?? 1))));
+  const name = escapeHtml(describeContainerName(container, position));
+  const linkedName = container.id ? `<a href="https://www.wowhead.com/classic/item=${encodeURIComponent(container.id)}" target="_blank" rel="noopener">${name}</a>` : name;
+  const usedSlots = getNumber(container.slots) - getNumber(container.freeSlots);
+  return `<div class="container-chip"><span class="item-name quality-${quality}">${linkedName}</span><small>${usedSlots} / ${escapeHtml(container.slots ?? "?")} used</small></div>`;
+}
+
+function renderStorageSection(title, containers, unavailableText) {
+  if (!containers.length) return `<h2 class="section-title">${title}</h2><div class="empty-state">${unavailableText}</div>`;
+  const totalSlots = containers.reduce((total, container) => total + getNumber(container.slots), 0);
+  const freeSlots = containers.reduce((total, container) => total + getNumber(container.freeSlots), 0);
+  const cards = sortAndFilterItems(getBagItems(containers));
+  const itemGrid = cards.length ? `<div class="item-grid">${cards.map(renderItem).join("")}</div>` : `<div class="empty-state">No matching items</div>`;
+  return `<h2 class="section-title">${title} <small class="muted">${totalSlots - freeSlots} / ${totalSlots} slots used, ${freeSlots} free</small></h2><div class="container-row">${containers.map(renderContainerChip).join("")}</div><section class="bag-section">${itemGrid}</section>`;
 }
 
 function renderInventory() {
@@ -196,9 +213,9 @@ function renderInventory() {
   const bankBags = getArray(character.bank?.bags);
   const filterValue = escapeHtml(pageState.filterText);
   const toolbar = `<div class="tab-toolbar"><div class="control-group"><label class="muted" for="itemFilter">Filter</label><input id="itemFilter" type="search" placeholder="Search items" value="${filterValue}"><label class="muted" for="itemSort">Sort</label><select id="itemSort"><option value="value">Market value</option><option value="name">Name</option><option value="quality">Quality</option></select></div><label class="check-control"><input id="groupItems" type="checkbox"${pageState.groupIdentical ? " checked" : ""}> Group identical items</label></div>`;
-  const bagSections = bags.map((bag, bagIndex) => renderBagSection(bag, bagIndex, getArray(bag.items))).join("") || `<div class="empty-state">Bag data is unavailable</div>`;
-  const bankSections = bankBags.map((bag, bagIndex) => renderBagSection(bag, bagIndex, getArray(bag.items))).join("") || `<div class="empty-state">Bank data is unavailable</div>`;
-  tabContent.innerHTML = `${toolbar}<h2 class="section-title">Bags</h2>${bagSections}<h2 class="section-title">Bank</h2>${bankSections}`;
+  const bagSection = renderStorageSection("Bags", bags, "Bag data is unavailable");
+  const bankSection = renderStorageSection("Bank", bankBags, "Open your bank in game once to save it");
+  tabContent.innerHTML = `${toolbar}${bagSection}${bankSection}`;
   document.querySelector("#itemFilter").addEventListener("input", (event) => {
     pageState.filterText = event.target.value;
     renderInventory();
