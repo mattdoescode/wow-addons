@@ -13,7 +13,7 @@
               "isBound": false,
               "itemLevel": 4,
               "link": "|cnIQ1:|Hitem:2901::::::::18:1488::14:::::::|h[Mining Pick]|h|r",
-              "marketValueInCopper": 69,
+              "marketValueInCopper": 68,
               "name": "Mining Pick",
               "quality": 1,
               "requiredLevel": 1,
@@ -46,7 +46,7 @@
               "isBound": false,
               "itemLevel": 5,
               "link": "|cnIQ1:|Hitem:4471::::::::18:1488:::::::::|h[Flint and Tinder]|h|r",
-              "marketValueInCopper": 145,
+              "marketValueInCopper": 143,
               "name": "Flint and Tinder",
               "quality": 1,
               "requiredLevel": 0,
@@ -211,7 +211,7 @@
               "isBound": false,
               "itemLevel": 1,
               "link": "|cnIQ1:|Hitem:248683::::::::18:1488:::::::::|h[Waylaid Crate: Apprentice Ore]|h|r",
-              "marketValueInCopper": 731,
+              "marketValueInCopper": 737,
               "name": "Waylaid Crate: Apprentice Ore",
               "quality": 1,
               "requiredLevel": 10,
@@ -236,7 +236,7 @@
               "isBound": false,
               "itemLevel": 4,
               "link": "|cnIQ1:|Hitem:279950::::::::18:1488:::::::::|h[Reagent Bot]|h|r",
-              "marketValueInCopper": 267,
+              "marketValueInCopper": 264,
               "name": "Reagent Bot",
               "quality": 1,
               "requiredLevel": 0,
@@ -286,7 +286,7 @@
               "isBound": false,
               "itemLevel": 14,
               "link": "|cnIQ1:|Hitem:4360::::::::18:1488:::::::::|h[Rough Copper Bomb]|h|r",
-              "marketValueInCopper": 70,
+              "marketValueInCopper": 69,
               "name": "Rough Copper Bomb",
               "quality": 1,
               "requiredLevel": 0,
@@ -303,7 +303,7 @@
               "isBound": false,
               "itemLevel": 10,
               "link": "|cnIQ1:|Hitem:6219::::::::18:1488::::::::Player-6935-0305653F:|h[Arclight Spanner]|h|r",
-              "marketValueInCopper": 814,
+              "marketValueInCopper": 840,
               "name": "Arclight Spanner",
               "quality": 1,
               "requiredLevel": 0,
@@ -337,7 +337,7 @@
               "isBound": false,
               "itemLevel": 1,
               "link": "|cnIQ1:|Hitem:6256::::::::18:1488::14:::::::|h[Fishing Pole]|h|r",
-              "marketValueInCopper": 262,
+              "marketValueInCopper": 255,
               "name": "Fishing Pole",
               "quality": 1,
               "requiredLevel": 0,
@@ -640,7 +640,7 @@
           "isBound": true,
           "itemLevel": 1,
           "link": "|cnIQ1:|Hitem:49::::::::18:1488::75:::::::|h[Footpad's Shirt]|h|r",
-          "marketValueInCopper": 12905,
+          "marketValueInCopper": 13970,
           "name": "Footpad's Shirt",
           "quality": 1,
           "requiredLevel": 0,
@@ -659,7 +659,7 @@
           "isBound": true,
           "itemLevel": 20,
           "link": "|cnIQ2:|Hitem:15018::::::::18:1488::1:1:12743:1:28:5254:::::|h[Lupine Vest of Nature Protection]|h|r",
-          "marketValueInCopper": 1672,
+          "marketValueInCopper": 1667,
           "name": "Lupine Vest of Nature Protection",
           "quality": 2,
           "requiredLevel": 15,
@@ -678,7 +678,7 @@
           "isBound": true,
           "itemLevel": 17,
           "link": "|cnIQ1:|Hitem:1843::::::::18:1488::14:::::::|h[Tanned Leather Belt]|h|r",
-          "marketValueInCopper": 2154,
+          "marketValueInCopper": 2142,
           "name": "Tanned Leather Belt",
           "quality": 1,
           "requiredLevel": 12,
@@ -715,7 +715,7 @@
           "isBound": true,
           "itemLevel": 22,
           "link": "|cnIQ2:|Hitem:6582::::::::18:1488:::1:12741::::::|h[Scouting Boots of Fire Protection]|h|r",
-          "marketValueInCopper": 1328,
+          "marketValueInCopper": 1334,
           "name": "Scouting Boots of Fire Protection",
           "quality": 2,
           "requiredLevel": 17,
@@ -753,7 +753,7 @@
           "isBound": true,
           "itemLevel": 22,
           "link": "|cnIQ2:|Hitem:15115::::::::18:1488::1:1:12719:1:28:5237:::::|h[Rigid Gloves of the Whale]|h|r",
-          "marketValueInCopper": 2043,
+          "marketValueInCopper": 2037,
           "name": "Rigid Gloves of the Whale",
           "quality": 2,
           "requiredLevel": 17,
@@ -788,7 +788,7 @@
           "isBound": true,
           "itemLevel": 18,
           "link": "|cnIQ2:|Hitem:2078::::::::18:1488:::1:12719::::::|h[Northern Shortsword of the Whale]|h|r",
-          "marketValueInCopper": 1234,
+          "marketValueInCopper": 1237,
           "name": "Northern Shortsword of the Whale",
           "quality": 2,
           "requiredLevel": 13,
@@ -807,7 +807,7 @@
           "isBound": true,
           "itemLevel": 19,
           "link": "|cnIQ2:|Hitem:899::::::::18:1488:::::::::|h[Venom Web Fang]|h|r",
-          "marketValueInCopper": 2291,
+          "marketValueInCopper": 2290,
           "name": "Venom Web Fang",
           "quality": 2,
           "requiredLevel": 14,
@@ -826,7 +826,7 @@
           "isBound": true,
           "itemLevel": 19,
           "link": "|cnIQ2:|Hitem:3040::::::::18:1488:::::::::|h[Hunter's Muzzle Loader]|h|r",
-          "marketValueInCopper": 983,
+          "marketValueInCopper": 982,
           "name": "Hunter's Muzzle Loader",
           "quality": 2,
           "requiredLevel": 14,
@@ -846,7 +846,7 @@
         "name": "Plow Cushion",
         "race": "Dwarf",
         "realm": "Forever",
-        "restedXp": 162,
+        "restedXp": 306,
         "sex": "Male",
         "xp": 17666,
         "xpMax": 19400
@@ -855,24 +855,12 @@
         "subZone": "Trade District",
         "zone": "Stormwind City"
       },
-      "money": 20132,
+      "money": 23860,
       "played": {
-        "levelSeconds": 10112,
-        "totalSeconds": 124592
+        "levelSeconds": 10252,
+        "totalSeconds": 124732
       },
       "quests": [
-        {
-          "isComplete": false,
-          "isHeader": true,
-          "level": 0,
-          "title": "Stormwind City"
-        },
-        {
-          "isComplete": true,
-          "isHeader": false,
-          "level": 2,
-          "title": "Harlan Needs a Resupply"
-        },
         {
           "isComplete": false,
           "isHeader": true,
@@ -980,6 +968,18 @@
           "isHeader": false,
           "level": 18,
           "title": "Return to Verner"
+        },
+        {
+          "isComplete": false,
+          "isHeader": true,
+          "level": 0,
+          "title": "Stormwind City"
+        },
+        {
+          "isComplete": true,
+          "isHeader": false,
+          "level": 2,
+          "title": "Harlan Needs a Resupply"
         },
         {
           "isComplete": false,
@@ -1154,11 +1154,9 @@
           "value": 600
         }
       ],
-      "savedAt": "2026-12-06 20:35:17",
-      "savedAtEpoch": 1796607317,
-      "sectionErrors": {
-        "talents": "talent API missing; available: AddSpecAndTalentTutorials, AreTalentsLocked, ArtifactBarGetNumArtifactTraitsPurchasableFromXP, ArtifactFrame_OnTraitsRefunded, C_ClassTalents, C_Traits, CheckTalentMasterDist, ClearFailedPVPTalentIDs, ClearFailedTalentIDs, ConfirmTalentWipe, ConfirmTalentWipeDialog_Show, GarrisonTalentAlertFrame_SetUp, GenericTraitUI_LoadUI, GetFailedPVPTalentIDs, GetFailedTalentIDs, GetGarrisonTalentCostString, GetInspectTalent, GetMaxTalentTier, GetNumUnspentPvpTalents, GetNumUnspentTalents, GetPvpTalentInfoByID, GetPvpTalentInfoBySpecialization, GetPvpTalentLink, GetTalentInfoByID, GetTalentInfoBySpecialization, GetTalentLink, GetTalentMicroButton, GetTalentTierInfo, IsStarterTalentTutorialEnabled, IsTalentTutorialEnabled, LearnPvpTalent, LearnPvpTalents, LearnTalent, LearnTalents, OpenOrderHallTalentUI, PickupPvpTalent, PickupTalent, RemovePvpTalent, RemoveTalent, TalentFrame_Clear"
-      },
+      "savedAt": "2026-12-06 21:46:54",
+      "savedAtEpoch": 1796611614,
+      "sectionErrors": {},
       "skills": [
         {
           "costType": 0,
@@ -1747,8 +1745,46 @@
         "spirit": 32,
         "stamina": 47,
         "strength": 36
-      }
+      },
+      "talents": [
+        {
+          "name": "Rogue",
+          "pointsSpent": 9,
+          "talents": [
+            {
+              "maxRank": 3,
+              "name": "Coup de Grace",
+              "rank": 3,
+              "spellId": 14162
+            },
+            {
+              "maxRank": 5,
+              "name": "Malice",
+              "rank": 1,
+              "spellId": 14138
+            },
+            {
+              "maxRank": 3,
+              "name": "Precision",
+              "rank": 2,
+              "spellId": 13705
+            },
+            {
+              "maxRank": 2,
+              "name": "Efficient Strikes",
+              "rank": 2,
+              "spellId": 13732
+            },
+            {
+              "maxRank": 5,
+              "name": "Opportunity",
+              "rank": 1,
+              "spellId": 14057
+            }
+          ]
+        }
+      ]
     }
   },
-  "generatedAt": "2026-12-07T01:35:29+00:00"
+  "generatedAt": "2026-12-07T02:46:55+00:00"
 }
