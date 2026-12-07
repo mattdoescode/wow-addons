@@ -387,12 +387,8 @@ local function takeSnapshot()
 
   local characterKey = characterKeyFor(snapshot.identity)
   local firstNameKey = snapshot.identity.realm .. "-" .. (snapshot.identity.firstName or "Unknown")
-  local previousSnapshot = InventoryReporterDB.characters[characterKey]
-  if not previousSnapshot and firstNameKey ~= characterKey then
-    previousSnapshot = InventoryReporterDB.characters[firstNameKey]
-    InventoryReporterDB.characters[firstNameKey] = nil
-  end
-  previousSnapshot = previousSnapshot or {}
+  local isMigratingFromFirstName = not InventoryReporterDB.characters[characterKey] and firstNameKey ~= characterKey
+  local previousSnapshot = InventoryReporterDB.characters[characterKey] or (isMigratingFromFirstName and InventoryReporterDB.characters[firstNameKey]) or {}
   snapshot.money = GetMoney()
   snapshot.savedAt = date("%Y-%m-%d %H:%M:%S")
   snapshot.savedAtEpoch = time()
@@ -405,10 +401,12 @@ local function takeSnapshot()
   runSection(snapshot, "quests", collectQuests)
   runSection(snapshot, "equipment", collectEquipment)
   runSection(snapshot, "bags", function() return collectContainers(bagIndexes()) end)
+  if type(snapshot.bags) ~= "table" or #snapshot.bags == 0 then return end
   snapshot.bank = previousSnapshot.bank
   if isBankOpen then
     runSection(snapshot, "bank", function() return { savedAt = snapshot.savedAt, bags = collectContainers(bankIndexes()) } end)
   end
+  if isMigratingFromFirstName then InventoryReporterDB.characters[firstNameKey] = nil end
   InventoryReporterDB.characters[characterKey] = snapshot
 end
 
