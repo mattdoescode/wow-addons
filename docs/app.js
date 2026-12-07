@@ -187,15 +187,15 @@ function describeContainerName(container, position) {
   if (container.name) return container.name;
   if (Number(container.index) === 0) return "Backpack";
   if (Number(container.index) < 0) return "Bank slots";
-  return `Bag ${position + 1}`;
+  return container.index === undefined ? `Bag ${position + 1}` : `Bag ${Number(container.index) + 1}`;
 }
 
 function renderContainerChip(container, position) {
   const quality = Math.min(5, Math.max(0, Math.floor(getNumber(container.quality ?? 1))));
   const name = escapeHtml(describeContainerName(container, position));
   const linkedName = container.id ? `<a href="https://www.wowhead.com/classic/item=${encodeURIComponent(container.id)}" target="_blank" rel="noopener">${name}</a>` : name;
-  const usedSlots = getNumber(container.slots) - getNumber(container.freeSlots);
-  return `<div class="container-chip"><span class="item-name quality-${quality}">${linkedName}</span><small>${usedSlots} / ${escapeHtml(container.slots ?? "?")} used</small></div>`;
+  const slotUsage = container.freeSlots === undefined ? `${escapeHtml(container.slots ?? "?")} slots` : `${getNumber(container.slots) - getNumber(container.freeSlots)} / ${escapeHtml(container.slots)} used`;
+  return `<div class="container-chip"><span class="item-name quality-${quality}">${linkedName}</span><small>${slotUsage}</small></div>`;
 }
 
 function renderStorageSection(title, containers, unavailableText) {
