@@ -846,7 +846,7 @@
         "name": "Plow Cushion",
         "race": "Dwarf",
         "realm": "Forever",
-        "restedXp": 160,
+        "restedXp": 162,
         "sex": "Male",
         "xp": 17666,
         "xpMax": 19400
@@ -857,10 +857,22 @@
       },
       "money": 20132,
       "played": {
-        "levelSeconds": 9832,
-        "totalSeconds": 124312
+        "levelSeconds": 10112,
+        "totalSeconds": 124592
       },
       "quests": [
+        {
+          "isComplete": false,
+          "isHeader": true,
+          "level": 0,
+          "title": "Stormwind City"
+        },
+        {
+          "isComplete": true,
+          "isHeader": false,
+          "level": 2,
+          "title": "Harlan Needs a Resupply"
+        },
         {
           "isComplete": false,
           "isHeader": true,
@@ -968,18 +980,6 @@
           "isHeader": false,
           "level": 18,
           "title": "Return to Verner"
-        },
-        {
-          "isComplete": false,
-          "isHeader": true,
-          "level": 0,
-          "title": "Stormwind City"
-        },
-        {
-          "isComplete": true,
-          "isHeader": false,
-          "level": 2,
-          "title": "Harlan Needs a Resupply"
         },
         {
           "isComplete": false,
@@ -1154,8 +1154,8 @@
           "value": 600
         }
       ],
-      "savedAt": "2026-12-06 20:34:04",
-      "savedAtEpoch": 1796607244,
+      "savedAt": "2026-12-06 20:35:17",
+      "savedAtEpoch": 1796607317,
       "sectionErrors": {
         "talents": "talent API missing; available: AddSpecAndTalentTutorials, AreTalentsLocked, ArtifactBarGetNumArtifactTraitsPurchasableFromXP, ArtifactFrame_OnTraitsRefunded, C_ClassTalents, C_Traits, CheckTalentMasterDist, ClearFailedPVPTalentIDs, ClearFailedTalentIDs, ConfirmTalentWipe, ConfirmTalentWipeDialog_Show, GarrisonTalentAlertFrame_SetUp, GenericTraitUI_LoadUI, GetFailedPVPTalentIDs, GetFailedTalentIDs, GetGarrisonTalentCostString, GetInspectTalent, GetMaxTalentTier, GetNumUnspentPvpTalents, GetNumUnspentTalents, GetPvpTalentInfoByID, GetPvpTalentInfoBySpecialization, GetPvpTalentLink, GetTalentInfoByID, GetTalentInfoBySpecialization, GetTalentLink, GetTalentMicroButton, GetTalentTierInfo, IsStarterTalentTutorialEnabled, IsTalentTutorialEnabled, LearnPvpTalent, LearnPvpTalents, LearnTalent, LearnTalents, OpenOrderHallTalentUI, PickupPvpTalent, PickupTalent, RemovePvpTalent, RemoveTalent, TalentFrame_Clear"
       },
@@ -1750,5 +1750,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-07T01:34:05+00:00"
+  "generatedAt": "2026-12-07T01:35:29+00:00"
 }
