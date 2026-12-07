@@ -1,0 +1,466 @@
+{
+  "player": "matt",
+  "generatedAt": "2026-12-07T23:00:00+00:00",
+  "characters": {
+    "Forever-Alder Finch": {
+      "identity": {
+        "name": "Alder Finch",
+        "firstName": "Alder",
+        "realm": "Forever",
+        "level": 16,
+        "class": "Warrior",
+        "race": "Human",
+        "faction": "Alliance",
+        "guild": "Sample Company"
+      },
+      "money": 49380,
+      "savedAt": "2026-12-07 22:59:00",
+      "location": {
+        "zone": "Westfall",
+        "subZone": "Westfall"
+      },
+      "stats": {
+        "strength": 18,
+        "agility": 16,
+        "stamina": 20,
+        "intellect": 12,
+        "spirit": 14,
+        "armor": 110
+      },
+      "talents": [],
+      "skills": [],
+      "reputations": [],
+      "quests": [
+        {
+          "title": "Westfall",
+          "level": 0,
+          "isHeader": true,
+          "isComplete": false
+        },
+        {
+          "id": 155,
+          "title": "The Defias Brotherhood",
+          "level": 18,
+          "isHeader": false,
+          "isComplete": false,
+          "zone": "Westfall",
+          "objectives": [
+            {
+              "text": "Complete the The Defias Brotherhood objectives",
+              "isFinished": true
+            }
+          ]
+        },
+        {
+          "title": "Westfall",
+          "level": 0,
+          "isHeader": true,
+          "isComplete": false
+        },
+        {
+          "id": 12,
+          "title": "The People's Militia",
+          "level": 12,
+          "isHeader": false,
+          "isComplete": false,
+          "zone": "Westfall",
+          "objectives": [
+            {
+              "text": "Help with The People's Militia",
+              "isFinished": false
+            }
+          ]
+        }
+      ],
+      "completedQuests": [],
+      "equipment": [
+        {
+          "count": 1,
+          "durability": 70,
+          "durabilityMax": 70,
+          "icon": 132715,
+          "id": 15018,
+          "isBound": true,
+          "itemLevel": 20,
+          "link": "|cnIQ2:|Hitem:15018::::::::19:1488::1:1:12743:1:28:5254:::::|h[Lupine Vest of Nature Protection]|h|r",
+          "marketValueInCopper": 1662,
+          "name": "Lupine Vest of Nature Protection",
+          "quality": 2,
+          "requiredLevel": 15,
+          "slot": "Chest",
+          "subType": "Leather",
+          "type": "Armor",
+          "vendorPriceInCopper": 706,
+          "verdict": "vendor"
+        },
+        {
+          "count": 1,
+          "durability": 20,
+          "durabilityMax": 20,
+          "icon": 132512,
+          "id": 1843,
+          "isBound": true,
+          "itemLevel": 17,
+          "link": "|cnIQ1:|Hitem:1843::::::::19:1488::14:::::::|h[Tanned Leather Belt]|h|r",
+          "marketValueInCopper": 2129,
+          "name": "Tanned Leather Belt",
+          "quality": 1,
+          "requiredLevel": 12,
+          "slot": "Waist",
+          "subType": "Leather",
+          "type": "Armor",
+          "vendorPriceInCopper": 145,
+          "verdict": "vendor"
+        },
+        {
+          "count": 1,
+          "durability": 50,
+          "durabilityMax": 50,
+          "icon": 134581,
+          "id": 279900,
+          "isBound": true,
+          "itemLevel": 17,
+          "link": "|cnIQ2:|Hitem:279900::::::::19:1488::11:::::::|h[Deepgrave Trousers]|h|r",
+          "name": "Deepgrave Trousers",
+          "quality": 2,
+          "requiredLevel": 1,
+          "slot": "Legs",
+          "subType": "Leather",
+          "type": "Armor",
+          "vendorPriceInCopper": 483,
+          "verdict": "vendor"
+        },
+        {
+          "count": 1,
+          "durability": 35,
+          "durabilityMax": 35,
+          "icon": 132539,
+          "id": 6582,
+          "isBound": true,
+          "itemLevel": 22,
+          "link": "|cnIQ2:|Hitem:6582::::::::19:1488:::1:12741::::::|h[Scouting Boots of Fire Protection]|h|r",
+          "marketValueInCopper": 1337,
+          "name": "Scouting Boots of Fire Protection",
+          "quality": 2,
+          "requiredLevel": 17,
+          "slot": "Feet",
+          "subType": "Leather",
+          "type": "Armor",
+          "vendorPriceInCopper": 731,
+          "verdict": "vendor"
+        },
+        {
+          "count": 1,
+          "icon": 133753,
+          "id": 2240,
+          "isBound": true,
+          "itemLevel": 15,
+          "link": "|cnIQ1:|Hitem:2240::::::::19:1488::11:::::::|h[Rugged Cape]|h|r",
+          "name": "Rugged Cape",
+          "quality": 1,
+          "requiredLevel": 0,
+          "slot": "Back",
+          "subType": "Cloth",
+          "type": "Armor",
+          "vendorPriceInCopper": 151,
+          "verdict": "vendor"
+        },
+        {
+          "id": 7005,
+          "name": "Skinning Knife",
+          "quality": 2,
+          "count": 1,
+          "type": "Weapon",
+          "subType": "Miscellaneous",
+          "slot": "Main Hand",
+          "durability": 32,
+          "durabilityMax": 40
+        }
+      ],
+      "bags": [
+        {
+          "index": 0,
+          "name": "Backpack",
+          "slots": 16,
+          "freeSlots": 8,
+          "items": [
+            {
+              "id": 2589,
+              "name": "Linen Cloth",
+              "quality": 1,
+              "count": 4,
+              "type": "Trade Goods",
+              "subType": "Trade Goods"
+            },
+            {
+              "id": 2592,
+              "name": "Wool Cloth",
+              "quality": 1,
+              "count": 2,
+              "type": "Trade Goods",
+              "subType": "Trade Goods"
+            },
+            {
+              "id": 2835,
+              "name": "Rough Stone",
+              "quality": 1,
+              "count": 3,
+              "type": "Trade Goods",
+              "subType": "Trade Goods"
+            },
+            {
+              "id": 7005,
+              "name": "Skinning Knife",
+              "quality": 2,
+              "count": 1,
+              "type": "Trade Goods",
+              "subType": "Trade Goods"
+            }
+          ]
+        }
+      ],
+      "bank": {
+        "savedAt": "2026-12-07 22:59:00",
+        "bags": [
+          {
+            "index": -1,
+            "name": "Bank slots",
+            "slots": 24,
+            "freeSlots": 18,
+            "items": [
+              {
+                "id": 2835,
+                "name": "Rough Stone",
+                "quality": 1,
+                "count": 2,
+                "type": "Trade Goods",
+                "subType": "Trade Goods"
+              }
+            ]
+          }
+        ]
+      },
+      "sectionErrors": {}
+    },
+    "Forever-Mira Hollow": {
+      "identity": {
+        "name": "Mira Hollow",
+        "firstName": "Mira",
+        "realm": "Forever",
+        "level": 12,
+        "class": "Mage",
+        "race": "Gnome",
+        "faction": "Alliance",
+        "guild": "Sample Company"
+      },
+      "money": 61725,
+      "savedAt": "2026-12-07 22:59:00",
+      "location": {
+        "zone": "Elwynn Forest",
+        "subZone": "Elwynn Forest"
+      },
+      "stats": {
+        "strength": 20,
+        "agility": 17,
+        "stamina": 21,
+        "intellect": 13,
+        "spirit": 15,
+        "armor": 135
+      },
+      "talents": [],
+      "skills": [],
+      "reputations": [],
+      "quests": [
+        {
+          "title": "Elwynn Forest",
+          "level": 0,
+          "isHeader": true,
+          "isComplete": false
+        },
+        {
+          "id": 60,
+          "title": "Kobold Candles",
+          "level": 5,
+          "isHeader": false,
+          "isComplete": false,
+          "zone": "Elwynn Forest",
+          "objectives": [
+            {
+              "text": "Complete the Kobold Candles objectives",
+              "isFinished": false
+            }
+          ]
+        },
+        {
+          "title": "Westfall",
+          "level": 0,
+          "isHeader": true,
+          "isComplete": false
+        },
+        {
+          "id": 12,
+          "title": "The People's Militia",
+          "level": 12,
+          "isHeader": false,
+          "isComplete": false,
+          "zone": "Westfall",
+          "objectives": [
+            {
+              "text": "Help with The People's Militia",
+              "isFinished": true
+            }
+          ]
+        }
+      ],
+      "completedQuests": [
+        {
+          "id": 155,
+          "title": "The Defias Brotherhood"
+        }
+      ],
+      "equipment": [
+        {
+          "count": 1,
+          "icon": 135009,
+          "id": 49,
+          "isBound": true,
+          "itemLevel": 1,
+          "link": "|cnIQ1:|Hitem:49::::::::19:1488::75:::::::|h[Footpad's Shirt]|h|r",
+          "marketValueInCopper": 13490,
+          "name": "Footpad's Shirt",
+          "quality": 1,
+          "requiredLevel": 0,
+          "slot": "Shirt",
+          "subType": "Miscellaneous",
+          "type": "Armor",
+          "vendorPriceInCopper": 1,
+          "verdict": "vendor"
+        },
+        {
+          "count": 1,
+          "durability": 20,
+          "durabilityMax": 20,
+          "icon": 132607,
+          "id": 1844,
+          "isBound": true,
+          "itemLevel": 17,
+          "link": "|cnIQ1:|Hitem:1844::::::::19:1488::14:::::::|h[Tanned Leather Bracers]|h|r",
+          "marketValueInCopper": 1168,
+          "name": "Tanned Leather Bracers",
+          "quality": 1,
+          "requiredLevel": 12,
+          "slot": "Wrist",
+          "subType": "Leather",
+          "type": "Armor",
+          "vendorPriceInCopper": 145,
+          "verdict": "vendor"
+        },
+        {
+          "count": 1,
+          "durability": 25,
+          "durabilityMax": 25,
+          "icon": 132958,
+          "id": 15115,
+          "isBound": true,
+          "itemLevel": 22,
+          "link": "|cnIQ2:|Hitem:15115::::::::19:1488::1:1:12719:1:28:5237:::::|h[Rigid Gloves of the Whale]|h|r",
+          "marketValueInCopper": 2038,
+          "name": "Rigid Gloves of the Whale",
+          "quality": 2,
+          "requiredLevel": 17,
+          "slot": "Hands",
+          "subType": "Leather",
+          "type": "Armor",
+          "vendorPriceInCopper": 473,
+          "verdict": "vendor"
+        },
+        {
+          "count": 1,
+          "durability": 40,
+          "durabilityMax": 40,
+          "icon": 135637,
+          "id": 3184,
+          "isBound": true,
+          "itemLevel": 20,
+          "link": "|cnIQ2:|Hitem:3184::::::::19:1488:::1:12744::::::|h[Hook Dagger of Shadow Protection]|h|r",
+          "marketValueInCopper": 1615,
+          "name": "Hook Dagger of Shadow Protection",
+          "quality": 2,
+          "requiredLevel": 15,
+          "slot": "Off Hand",
+          "subType": "Daggers",
+          "type": "Weapon",
+          "vendorPriceInCopper": 1394,
+          "verdict": "vendor"
+        },
+        {
+          "id": 7005,
+          "name": "Skinning Knife",
+          "quality": 2,
+          "count": 1,
+          "type": "Weapon",
+          "subType": "Miscellaneous",
+          "slot": "Main Hand",
+          "durability": 32,
+          "durabilityMax": 40
+        }
+      ],
+      "bags": [
+        {
+          "index": 0,
+          "name": "Backpack",
+          "slots": 16,
+          "freeSlots": 8,
+          "items": [
+            {
+              "id": 2589,
+              "name": "Linen Cloth",
+              "quality": 1,
+              "count": 5,
+              "type": "Trade Goods",
+              "subType": "Trade Goods"
+            },
+            {
+              "id": 2592,
+              "name": "Wool Cloth",
+              "quality": 1,
+              "count": 3,
+              "type": "Trade Goods",
+              "subType": "Trade Goods"
+            },
+            {
+              "id": 2835,
+              "name": "Rough Stone",
+              "quality": 1,
+              "count": 4,
+              "type": "Trade Goods",
+              "subType": "Trade Goods"
+            }
+          ]
+        }
+      ],
+      "bank": {
+        "savedAt": "2026-12-07 22:59:00",
+        "bags": [
+          {
+            "index": -1,
+            "name": "Bank slots",
+            "slots": 24,
+            "freeSlots": 18,
+            "items": [
+              {
+                "id": 2589,
+                "name": "Linen Cloth",
+                "quality": 1,
+                "count": 2,
+                "type": "Trade Goods",
+                "subType": "Trade Goods"
+              }
+            ]
+          }
+        ]
+      },
+      "sectionErrors": {}
+    }
+  }
+}

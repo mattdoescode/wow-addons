@@ -1,0 +1,54 @@
+{
+  "generatedAt": "2026-12-07T23:00:00+00:00",
+  "players": [
+    {
+      "player": "alex",
+      "file": "players/alex.json",
+      "generatedAt": "2026-12-07T23:00:00+00:00",
+      "characters": [
+        {
+          "key": "Forever-Tamsin Reed",
+          "name": "Tamsin Reed",
+          "level": 19,
+          "class": "Hunter",
+          "savedAt": "2026-12-07 22:59:00"
+        }
+      ]
+    },
+    {
+      "player": "matt",
+      "file": "players/matt.json",
+      "generatedAt": "2026-12-07T23:00:00+00:00",
+      "characters": [
+        {
+          "key": "Forever-Alder Finch",
+          "name": "Alder Finch",
+          "level": 16,
+          "class": "Warrior",
+          "savedAt": "2026-12-07 22:59:00"
+        },
+        {
+          "key": "Forever-Mira Hollow",
+          "name": "Mira Hollow",
+          "level": 12,
+          "class": "Mage",
+          "savedAt": "2026-12-07 22:59:00"
+        }
+      ]
+    },
+    {
+      "player": "sam",
+      "file": "players/sam.json",
+      "generatedAt": "2026-12-07T23:00:00+00:00",
+      "characters": [
+        {
+          "key": "Forever-Perrin Moss",
+          "name": "Perrin Moss",
+          "level": 22,
+          "class": "Druid",
+          "savedAt": "2026-12-07 22:59:00"
+        }
+      ]
+    }
+  ]
+}

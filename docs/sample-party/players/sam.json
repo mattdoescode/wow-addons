@@ -1,0 +1,223 @@
+{
+  "player": "sam",
+  "generatedAt": "2026-12-07T23:00:00+00:00",
+  "characters": {
+    "Forever-Perrin Moss": {
+      "identity": {
+        "name": "Perrin Moss",
+        "firstName": "Perrin",
+        "realm": "Forever",
+        "level": 22,
+        "class": "Druid",
+        "race": "Night Elf",
+        "faction": "Alliance",
+        "guild": "Sample Company"
+      },
+      "money": 86415,
+      "savedAt": "2026-12-07 22:59:00",
+      "location": {
+        "zone": "Westfall",
+        "subZone": "Westfall"
+      },
+      "stats": {
+        "strength": 24,
+        "agility": 19,
+        "stamina": 23,
+        "intellect": 15,
+        "spirit": 17,
+        "armor": 185
+      },
+      "talents": [],
+      "skills": [],
+      "reputations": [],
+      "quests": [
+        {
+          "title": "Westfall",
+          "level": 0,
+          "isHeader": true,
+          "isComplete": false
+        },
+        {
+          "id": 155,
+          "title": "The Defias Brotherhood",
+          "level": 18,
+          "isHeader": false,
+          "isComplete": false,
+          "zone": "Westfall",
+          "objectives": [
+            {
+              "text": "Complete the The Defias Brotherhood objectives",
+              "isFinished": false
+            }
+          ]
+        },
+        {
+          "title": "Redridge Mountains",
+          "level": 0,
+          "isHeader": true,
+          "isComplete": false
+        },
+        {
+          "id": 124,
+          "title": "A Baying of Gnolls",
+          "level": 17,
+          "isHeader": false,
+          "isComplete": false,
+          "zone": "Redridge Mountains",
+          "objectives": [
+            {
+              "text": "Help with A Baying of Gnolls",
+              "isFinished": true
+            }
+          ]
+        }
+      ],
+      "completedQuests": [],
+      "equipment": [
+        {
+          "count": 1,
+          "durability": 20,
+          "durabilityMax": 20,
+          "icon": 132512,
+          "id": 1843,
+          "isBound": true,
+          "itemLevel": 17,
+          "link": "|cnIQ1:|Hitem:1843::::::::19:1488::14:::::::|h[Tanned Leather Belt]|h|r",
+          "marketValueInCopper": 2129,
+          "name": "Tanned Leather Belt",
+          "quality": 1,
+          "requiredLevel": 12,
+          "slot": "Waist",
+          "subType": "Leather",
+          "type": "Armor",
+          "vendorPriceInCopper": 145,
+          "verdict": "vendor"
+        },
+        {
+          "count": 1,
+          "durability": 35,
+          "durabilityMax": 35,
+          "icon": 132539,
+          "id": 6582,
+          "isBound": true,
+          "itemLevel": 22,
+          "link": "|cnIQ2:|Hitem:6582::::::::19:1488:::1:12741::::::|h[Scouting Boots of Fire Protection]|h|r",
+          "marketValueInCopper": 1337,
+          "name": "Scouting Boots of Fire Protection",
+          "quality": 2,
+          "requiredLevel": 17,
+          "slot": "Feet",
+          "subType": "Leather",
+          "type": "Armor",
+          "vendorPriceInCopper": 731,
+          "verdict": "vendor"
+        },
+        {
+          "count": 1,
+          "durability": 25,
+          "durabilityMax": 25,
+          "icon": 132958,
+          "id": 15115,
+          "isBound": true,
+          "itemLevel": 22,
+          "link": "|cnIQ2:|Hitem:15115::::::::19:1488::1:1:12719:1:28:5237:::::|h[Rigid Gloves of the Whale]|h|r",
+          "marketValueInCopper": 2038,
+          "name": "Rigid Gloves of the Whale",
+          "quality": 2,
+          "requiredLevel": 17,
+          "slot": "Hands",
+          "subType": "Leather",
+          "type": "Armor",
+          "vendorPriceInCopper": 473,
+          "verdict": "vendor"
+        },
+        {
+          "count": 1,
+          "durability": 40,
+          "durabilityMax": 40,
+          "icon": 135637,
+          "id": 3184,
+          "isBound": true,
+          "itemLevel": 20,
+          "link": "|cnIQ2:|Hitem:3184::::::::19:1488:::1:12744::::::|h[Hook Dagger of Shadow Protection]|h|r",
+          "marketValueInCopper": 1615,
+          "name": "Hook Dagger of Shadow Protection",
+          "quality": 2,
+          "requiredLevel": 15,
+          "slot": "Off Hand",
+          "subType": "Daggers",
+          "type": "Weapon",
+          "vendorPriceInCopper": 1394,
+          "verdict": "vendor"
+        },
+        {
+          "id": 2075,
+          "name": "Heavy Mace",
+          "quality": 4,
+          "count": 1,
+          "type": "Weapon",
+          "subType": "Maces",
+          "slot": "Main Hand",
+          "durability": 32,
+          "durabilityMax": 40
+        }
+      ],
+      "bags": [
+        {
+          "index": 0,
+          "name": "Backpack",
+          "slots": 16,
+          "freeSlots": 8,
+          "items": [
+            {
+              "id": 2589,
+              "name": "Linen Cloth",
+              "quality": 1,
+              "count": 7,
+              "type": "Trade Goods",
+              "subType": "Trade Goods"
+            },
+            {
+              "id": 2592,
+              "name": "Wool Cloth",
+              "quality": 1,
+              "count": 2,
+              "type": "Trade Goods",
+              "subType": "Trade Goods"
+            },
+            {
+              "id": 2835,
+              "name": "Rough Stone",
+              "quality": 1,
+              "count": 6,
+              "type": "Trade Goods",
+              "subType": "Trade Goods"
+            }
+          ]
+        }
+      ],
+      "bank": {
+        "savedAt": "2026-12-07 22:59:00",
+        "bags": [
+          {
+            "index": -1,
+            "name": "Bank slots",
+            "slots": 24,
+            "freeSlots": 18,
+            "items": [
+              {
+                "id": 2589,
+                "name": "Linen Cloth",
+                "quality": 1,
+                "count": 2,
+                "type": "Trade Goods",
+                "subType": "Trade Goods"
+              }
+            ]
+          }
+        ]
+      },
+      "sectionErrors": {}
+    }
+  }
+}

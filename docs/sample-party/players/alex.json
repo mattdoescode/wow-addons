@@ -1,0 +1,246 @@
+{
+  "player": "alex",
+  "generatedAt": "2026-12-07T23:00:00+00:00",
+  "characters": {
+    "Forever-Tamsin Reed": {
+      "identity": {
+        "name": "Tamsin Reed",
+        "firstName": "Tamsin",
+        "realm": "Forever",
+        "level": 19,
+        "class": "Hunter",
+        "race": "Dwarf",
+        "faction": "Alliance",
+        "guild": "Sample Company"
+      },
+      "money": 74070,
+      "savedAt": "2026-12-07 22:59:00",
+      "location": {
+        "zone": "Redridge Mountains",
+        "subZone": "Redridge Mountains"
+      },
+      "stats": {
+        "strength": 22,
+        "agility": 18,
+        "stamina": 22,
+        "intellect": 14,
+        "spirit": 16,
+        "armor": 160
+      },
+      "talents": [],
+      "skills": [],
+      "reputations": [],
+      "quests": [
+        {
+          "title": "Redridge Mountains",
+          "level": 0,
+          "isHeader": true,
+          "isComplete": false
+        },
+        {
+          "id": 124,
+          "title": "A Baying of Gnolls",
+          "level": 17,
+          "isHeader": false,
+          "isComplete": false,
+          "zone": "Redridge Mountains",
+          "objectives": [
+            {
+              "text": "Complete the A Baying of Gnolls objectives",
+              "isFinished": true
+            }
+          ]
+        },
+        {
+          "title": "Westfall",
+          "level": 0,
+          "isHeader": true,
+          "isComplete": false
+        },
+        {
+          "id": 155,
+          "title": "The Defias Brotherhood",
+          "level": 18,
+          "isHeader": false,
+          "isComplete": true,
+          "zone": "Westfall",
+          "objectives": [
+            {
+              "text": "Help with The Defias Brotherhood",
+              "isFinished": false
+            }
+          ]
+        }
+      ],
+      "completedQuests": [],
+      "equipment": [
+        {
+          "count": 1,
+          "durability": 70,
+          "durabilityMax": 70,
+          "icon": 132715,
+          "id": 15018,
+          "isBound": true,
+          "itemLevel": 20,
+          "link": "|cnIQ2:|Hitem:15018::::::::19:1488::1:1:12743:1:28:5254:::::|h[Lupine Vest of Nature Protection]|h|r",
+          "marketValueInCopper": 1662,
+          "name": "Lupine Vest of Nature Protection",
+          "quality": 2,
+          "requiredLevel": 15,
+          "slot": "Chest",
+          "subType": "Leather",
+          "type": "Armor",
+          "vendorPriceInCopper": 706,
+          "verdict": "vendor"
+        },
+        {
+          "count": 1,
+          "durability": 50,
+          "durabilityMax": 50,
+          "icon": 134581,
+          "id": 279900,
+          "isBound": true,
+          "itemLevel": 17,
+          "link": "|cnIQ2:|Hitem:279900::::::::19:1488::11:::::::|h[Deepgrave Trousers]|h|r",
+          "name": "Deepgrave Trousers",
+          "quality": 2,
+          "requiredLevel": 1,
+          "slot": "Legs",
+          "subType": "Leather",
+          "type": "Armor",
+          "vendorPriceInCopper": 483,
+          "verdict": "vendor"
+        },
+        {
+          "count": 1,
+          "icon": 133753,
+          "id": 2240,
+          "isBound": true,
+          "itemLevel": 15,
+          "link": "|cnIQ1:|Hitem:2240::::::::19:1488::11:::::::|h[Rugged Cape]|h|r",
+          "name": "Rugged Cape",
+          "quality": 1,
+          "requiredLevel": 0,
+          "slot": "Back",
+          "subType": "Cloth",
+          "type": "Armor",
+          "vendorPriceInCopper": 151,
+          "verdict": "vendor"
+        },
+        {
+          "count": 1,
+          "durability": 45,
+          "durabilityMax": 45,
+          "icon": 135610,
+          "id": 3040,
+          "isBound": true,
+          "itemLevel": 19,
+          "link": "|cnIQ2:|Hitem:3040::::::::19:1488:::::::::|h[Hunter's Muzzle Loader]|h|r",
+          "marketValueInCopper": 982,
+          "name": "Hunter's Muzzle Loader",
+          "quality": 2,
+          "requiredLevel": 14,
+          "slot": "Ranged",
+          "subType": "Guns",
+          "type": "Weapon",
+          "vendorPriceInCopper": 940,
+          "verdict": "vendor"
+        },
+        {
+          "count": 1,
+          "durability": 20,
+          "durabilityMax": 20,
+          "icon": 132607,
+          "id": 1844,
+          "isBound": true,
+          "itemLevel": 17,
+          "link": "|cnIQ1:|Hitem:1844::::::::19:1488::14:::::::|h[Tanned Leather Bracers]|h|r",
+          "marketValueInCopper": 1168,
+          "name": "Tanned Leather Bracers",
+          "quality": 1,
+          "requiredLevel": 12,
+          "slot": "Wrist",
+          "subType": "Leather",
+          "type": "Armor",
+          "vendorPriceInCopper": 145,
+          "verdict": "vendor"
+        },
+        {
+          "id": 2075,
+          "name": "Heavy Mace",
+          "quality": 3,
+          "count": 1,
+          "type": "Weapon",
+          "subType": "Maces",
+          "slot": "Main Hand",
+          "durability": 32,
+          "durabilityMax": 40
+        }
+      ],
+      "bags": [
+        {
+          "index": 0,
+          "name": "Backpack",
+          "slots": 16,
+          "freeSlots": 8,
+          "items": [
+            {
+              "id": 2589,
+              "name": "Linen Cloth",
+              "quality": 1,
+              "count": 6,
+              "type": "Trade Goods",
+              "subType": "Trade Goods"
+            },
+            {
+              "id": 2592,
+              "name": "Wool Cloth",
+              "quality": 1,
+              "count": 4,
+              "type": "Trade Goods",
+              "subType": "Trade Goods"
+            },
+            {
+              "id": 2835,
+              "name": "Rough Stone",
+              "quality": 1,
+              "count": 5,
+              "type": "Trade Goods",
+              "subType": "Trade Goods"
+            },
+            {
+              "id": 7005,
+              "name": "Skinning Knife",
+              "quality": 2,
+              "count": 1,
+              "type": "Trade Goods",
+              "subType": "Trade Goods"
+            }
+          ]
+        }
+      ],
+      "bank": {
+        "savedAt": "2026-12-07 22:59:00",
+        "bags": [
+          {
+            "index": -1,
+            "name": "Bank slots",
+            "slots": 24,
+            "freeSlots": 18,
+            "items": [
+              {
+                "id": 2835,
+                "name": "Rough Stone",
+                "quality": 1,
+                "count": 2,
+                "type": "Trade Goods",
+                "subType": "Trade Goods"
+              }
+            ]
+          }
+        ]
+      },
+      "sectionErrors": {}
+    }
+  }
+}
