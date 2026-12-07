@@ -1,7 +1,6 @@
 import logging
 import os
 from pathlib import Path
-import subprocess
 import tempfile
 import unittest
 from unittest.mock import Mock, patch
@@ -72,7 +71,7 @@ class SavedVariablesDiscoveryTests(unittest.TestCase):
 class GitUpdateTests(unittest.TestCase):
     @patch("sync.subprocess.run")
     def test_pushes_current_branch_head(self, run_command):
-        run_command.side_effect = [Mock(returncode=0), Mock(returncode=0), Mock(returncode=0), Mock(returncode=0)]
+        run_command.side_effect = [Mock(returncode=0), Mock(returncode=1), Mock(returncode=0), Mock(returncode=0), Mock(returncode=0)]
         update_git(logging.getLogger("test_sync"), "Plow")
         commands = [call.args[0] for call in run_command.call_args_list]
         self.assertEqual(commands[0][0:2], ["git", "add"])
@@ -80,11 +79,8 @@ class GitUpdateTests(unittest.TestCase):
         self.assertIn(["git", "push", "origin", "HEAD"], commands)
 
     @patch("sync.subprocess.run")
-    def test_nothing_to_commit_is_not_an_error_or_push(self, run_command):
-        run_command.side_effect = [
-            Mock(returncode=0),
-            subprocess.CalledProcessError(1, ["git", "commit"], stderr="nothing to commit, working tree clean"),
-        ]
+    def test_unchanged_data_is_not_an_error_or_push(self, run_command):
+        run_command.side_effect = [Mock(returncode=0), Mock(returncode=0)]
         with patch("sync.logging.Logger.error") as log_error:
             update_git(logging.getLogger("test_sync"), "Plow")
         log_error.assert_not_called()

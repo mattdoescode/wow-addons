@@ -9,7 +9,7 @@ import subprocess
 import sys
 import time
 from datetime import datetime, timezone
-from typing import Any
+from typing import Any, Callable, Iterator
 
 from lua_table import parse_saved_variables
 
@@ -24,8 +24,6 @@ OUTPUT_PATH = REPOSITORY_ROOT / "docs" / "data.json"
 COMMON_WOW_PATHS = (
     Path(r"C:\Program Files (x86)\World of Warcraft"),
     Path(r"C:\Program Files\World of Warcraft"),
-    Path(r"D:\World of Warcraft"),
-    Path(r"D:\Games\World of Warcraft"),
 )
 WOW_REGISTRY_KEY = r"SOFTWARE\WOW6432Node\Blizzard Entertainment\World of Warcraft"
 INVENTORY_REPORTER_NAME = "InventoryReporter.lua"
@@ -59,30 +57,33 @@ def read_registry_install_path() -> Path | None:
     return normalize_wow_directory(Path(install_path))
 
 
+def candidate_wow_directories(
+    wow_path: str | Path | None,
+    environment: dict[str, str],
+    registry_lookup: Callable[[], str | Path | None],
+    common_paths: tuple[Path, ...],
+) -> Iterator[Path]:
+    if wow_path:
+        yield Path(wow_path)
+    if environment.get("WOW_PATH"):
+        yield Path(environment["WOW_PATH"])
+    registry_path = registry_lookup()
+    if registry_path:
+        yield Path(registry_path)
+    yield from common_paths
+
+
 def discover_wow_directory(
     wow_path: str | Path | None = None,
     environment: dict[str, str] | None = None,
-    registry_lookup: Any = read_registry_install_path,
+    registry_lookup: Callable[[], str | Path | None] = read_registry_install_path,
     common_paths: tuple[Path, ...] = COMMON_WOW_PATHS,
 ) -> Path:
     environment = os.environ if environment is None else environment
-    if wow_path:
-        configured_wow_path = normalize_wow_directory(Path(wow_path))
-        if configured_wow_path.is_dir():
-            return configured_wow_path
-    if environment.get("WOW_PATH"):
-        environment_wow_path = normalize_wow_directory(Path(environment["WOW_PATH"]))
-        if environment_wow_path.is_dir():
-            return environment_wow_path
-    registry_path = registry_lookup()
-    if registry_path:
-        normalized_registry_path = normalize_wow_directory(Path(registry_path))
-        if normalized_registry_path.is_dir():
-            return normalized_registry_path
-    for common_path in common_paths:
-        normalized_common_path = normalize_wow_directory(common_path)
-        if normalized_common_path.is_dir():
-            return normalized_common_path
+    for candidate_path in candidate_wow_directories(wow_path, environment, registry_lookup, common_paths):
+        normalized_wow_directory = normalize_wow_directory(candidate_path)
+        if normalized_wow_directory.is_dir():
+            return normalized_wow_directory
     raise FileNotFoundError("Could not find the World of Warcraft folder")
 
 
@@ -90,7 +91,7 @@ def find_saved_variables(
     saved_variables_path: str | None = None,
     wow_path: str | Path | None = None,
     environment: dict[str, str] | None = None,
-    registry_lookup: Any = read_registry_install_path,
+    registry_lookup: Callable[[], str | Path | None] = read_registry_install_path,
     common_paths: tuple[Path, ...] = COMMON_WOW_PATHS,
 ) -> Path:
     environment = os.environ if environment is None else environment
@@ -178,13 +179,11 @@ def character_names(data: dict[str, Any]) -> str:
 def update_git(logger: logging.Logger, character_list: str) -> None:
     try:
         subprocess.run(["git", "add", str(OUTPUT_PATH)], cwd=REPOSITORY_ROOT, check=True, capture_output=True, text=True)
-        try:
-            subprocess.run(["git", "commit", "-m", f"data: update {character_list}"], cwd=REPOSITORY_ROOT, check=True, capture_output=True, text=True)
-        except subprocess.CalledProcessError as error:
-            if "nothing to commit" in (error.stdout or "") + (error.stderr or ""):
-                logger.info("No data changes to commit")
-                return
-            raise
+        staged_check = subprocess.run(["git", "diff", "--cached", "--quiet", "--", str(OUTPUT_PATH)], cwd=REPOSITORY_ROOT, check=False, capture_output=True, text=True)
+        if staged_check.returncode == 0:
+            logger.info("No data changes to commit")
+            return
+        subprocess.run(["git", "commit", "-m", f"data: update {character_list}", "--", str(OUTPUT_PATH)], cwd=REPOSITORY_ROOT, check=True, capture_output=True, text=True)
         remote_check = subprocess.run(["git", "remote", "get-url", "origin"], cwd=REPOSITORY_ROOT, check=False, capture_output=True, text=True)
         if remote_check.returncode != 0:
             logger.info("No origin remote configured, skipping push")
