@@ -2,8 +2,6 @@
   color-scheme: dark;
   --ground: #18120d;
   --ground-deep: #120d09;
-  --surface: #201810;
-  --surface-raised: #271e15;
   --ink: #efe4d0;
   --muted: #c2b39b;
   --faint: #a9977d;
@@ -159,8 +157,8 @@ code { color: #e4bd8e; font: .92em var(--mono-font); overflow-wrap: anywhere; }
 .step-number { color: var(--copper); font: 12px var(--mono-font); }
 .own-site-steps h3 { margin: 0; font-family: var(--display-font); font-size: 20px; font-weight: 600; }
 .own-site-steps p { margin: 5px 0 0; color: var(--muted); font-size: 13px; line-height: 1.65; }
-.reveal { opacity: 0; transform: translateY(12px); transition: opacity 400ms ease, transform 400ms ease; }
-.reveal.is-visible { opacity: 1; transform: translateY(0); }
+.js .reveal { opacity: 0; transform: translateY(12px); transition: opacity 400ms ease, transform 400ms ease; }
+.js .reveal.is-visible { opacity: 1; transform: translateY(0); }
 
 @media (max-width: 760px) {
   .page-shell, .addons-page { width: calc(100% - 32px); margin-top: 15px; }
@@ -210,5 +208,5 @@ code { color: #e4bd8e; font: .92em var(--mono-font); overflow-wrap: anywhere; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
-  .reveal { opacity: 1; transform: none; }
+  .js .reveal { opacity: 1; transform: none; }
 }
