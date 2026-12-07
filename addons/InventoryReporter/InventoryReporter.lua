@@ -449,7 +449,19 @@ eventFrame:SetScript("OnEvent", function(_, eventName, ...)
 end)
 
 SLASH_INVENTORYREPORTER1 = "/invreport"
-SlashCmdList.INVENTORYREPORTER = function()
+local HELP_LINES = {
+  "/invreport: save a snapshot and reload the UI so your character site updates now.",
+  "Saves bags (with bag names), bank (open it once), gear, stats, talents, skills, reputation, quests, gold and time played for every character you log in.",
+  "WoW writes the file on logout, /reload or exit. The \"Update Site\" macro runs /invreport for you.",
+}
+
+SlashCmdList.INVENTORYREPORTER = function(input)
+  if strtrim(input or ""):lower() == "help" then
+    for _, helpLine in ipairs(HELP_LINES) do
+      DEFAULT_CHAT_FRAME:AddMessage("|cff33ff99Inventory Reporter|r " .. helpLine)
+    end
+    return
+  end
   takeSnapshot()
   ReloadUI()
 end

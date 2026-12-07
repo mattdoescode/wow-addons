@@ -2,6 +2,7 @@
 ## Title: Inventory Reporter
 ## Notes: Saves every character's bags, bank, gear, stats, talents, skills, reputations, quests and gold so the character website can show them. Updates on logout or /reload.
 ## Version: 2.0
+## X-Website: https://mattdoescode.github.io/wow-addons/addons/
 ## Category: Data
 ## OptionalDeps: TradeSkillMaster, SellOrList
 ## SavedVariables: InventoryReporterDB

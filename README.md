@@ -1,10 +1,33 @@
-# wow-addons
+# WoW Forever addons
 
-WoW Forever addons plus an auto-updating character website.
+This repository contains WoW Forever addons and a static character site that displays data saved by Inventory Reporter.
 
-- `addons/SellOrList`: item tooltips say whether to vendor an item or list it on the auction house (TSM or Auctionator prices, or its own scans). `/sol` for commands.
-- `addons/InventoryReporter`: saves every character's bags, bank, gear, stats, talents, skills, reputations, quests and gold on logout or `/reload`.
-- `sync/sync.py`: watches the Inventory Reporter SavedVariables file and pushes `docs/data.json`; run `python sync/sync.py --once` for a single pass, or `pythonw sync/sync.py` from a Startup shortcut to keep it running.
-- `docs/`: the static site served by GitHub Pages; open `?sample=1` to preview with sample data.
+- [Browse addon guides and downloads](https://mattdoescode.github.io/wow-addons/addons/)
+- [Download the latest release](https://github.com/mattdoescode/wow-addons/releases/latest)
 
-The game's AddOns folders for both addons are directory junctions to `addons/`, so edits here load on the next `/reload`.
+## Install an addon
+
+Download an addon zip from the latest release and unzip it into `World of Warcraft\_forever_\Interface\AddOns`. Restart WoW and enable the addon in the AddOns list. The [Addons page](https://mattdoescode.github.io/wow-addons/addons/) has addon commands and setup details.
+
+## Release
+
+Create and push a version tag. The release workflow builds one zip per addon and an `AllAddons.zip` archive.
+
+```powershell
+git tag v1.1.0
+git push origin v1.1.0
+```
+
+## Run checks locally
+
+Use Python 3.12 and Node.js 20. Lua syntax validation installs `luaparse` into a temporary folder.
+
+```powershell
+python tools/check_addons.py
+python -m unittest discover -s tools
+python -m unittest discover -s sync
+```
+
+## Host your own character site
+
+Fork this repository, install Git and Python 3.12, then run `git clone https://github.com/<you>/wow-addons` and `python sync/setup.py` from that folder. In GitHub Settings > Pages, choose "Deploy from a branch", your current branch, and `/docs`. For complete setup steps, see [Get your own character site](https://mattdoescode.github.io/wow-addons/addons/).

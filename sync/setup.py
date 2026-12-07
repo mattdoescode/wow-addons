@@ -85,7 +85,8 @@ def install_addons(
     now: datetime | None = None,
 ) -> list[str]:
     addon_root = wow_directory / flavor / "Interface" / "AddOns"
-    addon_root.mkdir(parents=True, exist_ok=True) if not dry_run else None
+    if not dry_run:
+        addon_root.mkdir(parents=True, exist_ok=True)
     actions = []
     timestamp = (now or datetime.now()).strftime("%Y%m%d-%H%M%S")
     for repository_addon in find_addons(repository_root):
