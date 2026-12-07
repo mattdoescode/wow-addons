@@ -138,6 +138,7 @@ end
 
 local function readPlayerNames()
   local firstName, surname = UnitName("player")
+  firstName = firstName or "Unknown"
   if type(surname) ~= "string" or surname == "" then return firstName, firstName end
   return firstName .. " " .. surname, firstName
 end
@@ -373,8 +374,12 @@ local function takeSnapshot()
 
   local characterKey = characterKeyFor(snapshot.identity)
   local firstNameKey = snapshot.identity.realm .. "-" .. (snapshot.identity.firstName or "Unknown")
-  local previousSnapshot = InventoryReporterDB.characters[characterKey] or InventoryReporterDB.characters[firstNameKey] or {}
-  if firstNameKey ~= characterKey then InventoryReporterDB.characters[firstNameKey] = nil end
+  local previousSnapshot = InventoryReporterDB.characters[characterKey]
+  if not previousSnapshot and firstNameKey ~= characterKey then
+    previousSnapshot = InventoryReporterDB.characters[firstNameKey]
+    InventoryReporterDB.characters[firstNameKey] = nil
+  end
+  previousSnapshot = previousSnapshot or {}
   snapshot.money = GetMoney()
   snapshot.savedAt = date("%Y-%m-%d %H:%M:%S")
   snapshot.savedAtEpoch = time()
