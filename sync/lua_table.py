@@ -4,6 +4,7 @@ import re
 from typing import Any
 
 
+LONG_BRACKET_OPEN_PATTERN = re.compile(r"--\[(=*)\[")
 TOKEN_PATTERN = re.compile(
     r"(?P<space>\s+)|(?P<number>-?(?:\d+\.\d*|\.\d+|\d+)(?:[eE][+-]?\d+)?)|"
     r"(?P<identifier>[A-Za-z_][A-Za-z0-9_]*)|(?P<string>\"(?:\\.|[^\"\\])*\"|'(?:\\.|[^'\\])*')|"
@@ -16,6 +17,14 @@ def tokenize(text: str) -> list[tuple[str, Any]]:
     tokens: list[tuple[str, Any]] = []
     position = 0
     while position < len(text):
+        long_comment_open = LONG_BRACKET_OPEN_PATTERN.match(text, position)
+        if long_comment_open:
+            closing_bracket = "]" + long_comment_open.group(1) + "]"
+            comment_end = text.find(closing_bracket, long_comment_open.end())
+            if comment_end < 0:
+                raise ValueError(f"Unclosed Lua block comment at character {position}")
+            position = comment_end + len(closing_bracket)
+            continue
         if text.startswith("--", position):
             comment_end = text.find("\n", position)
             position = len(text) if comment_end < 0 else comment_end + 1

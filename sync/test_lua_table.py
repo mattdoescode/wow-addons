@@ -30,6 +30,13 @@ Empty = {}
         self.assertEqual(parsed["Fourth"], {2: "second", 5: "fifth"})
         self.assertEqual(parsed["Empty"], {})
 
+    def test_block_comments_after_values_keep_the_separator(self):
+        source = 'Stats = { ["power"] = nil --[[ secret value ]], ["rangedAttackPower"] = 93, ["note"] = 1 --[==[ a ]] b ]==], }'
+        parsed = parse_saved_variables(source)
+        self.assertIsNone(parsed["Stats"]["power"])
+        self.assertEqual(parsed["Stats"]["rangedAttackPower"], 93)
+        self.assertEqual(parsed["Stats"]["note"], 1)
+
     def test_parses_old_format_sample_and_normalizes_it(self):
         assignments = parse_saved_variables(OLD_SAMPLE_PATH.read_text(encoding="utf-8"))
         normalized = normalize_database(unwrap_database(assignments))

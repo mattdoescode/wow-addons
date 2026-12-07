@@ -209,16 +209,40 @@ local function readTalentTab(tabIndex)
   return talentTab
 end
 
+local TALENT_API_NAMES = { "GetNumTalentTabs", "GetTalentTabInfo", "GetNumTalents", "GetTalentInfo" }
+
 local function collectTalents()
+  local missingApiNames = {}
+  for _, apiName in ipairs(TALENT_API_NAMES) do
+    if not _G[apiName] then table.insert(missingApiNames, apiName) end
+  end
+  if #missingApiNames > 0 then error("talent API missing: " .. table.concat(missingApiNames, ", "), 0) end
   local talentTabs = {}
-  if not (GetNumTalentTabs and GetTalentTabInfo and GetNumTalents and GetTalentInfo) then return talentTabs end
   for tabIndex = 1, GetNumTalentTabs() do table.insert(talentTabs, readTalentTab(tabIndex)) end
+  if #talentTabs == 0 then error("GetNumTalentTabs returned 0", 0) end
   return talentTabs
 end
 
-local function collectSkills()
+local function collectModernSkills()
   local skills = {}
-  if not (GetNumSkillLines and GetSkillLineInfo) then return skills end
+  for skillIndex = 1, C_SkillInfo.GetNumSkillLines() do
+    local skillLine = C_SkillInfo.GetSkillLineInfo(skillIndex)
+    if skillLine and skillLine.name then
+      table.insert(skills, {
+        name = skillLine.name,
+        isHeader = skillLine.isHeader and true or false,
+        rank = (skillLine.rank or 0) + (skillLine.modifier or skillLine.skillModifier or 0),
+        maxRank = skillLine.maxRank or skillLine.skillMaxRank,
+      })
+    end
+  end
+  return skills
+end
+
+local function collectSkills()
+  if C_SkillInfo and C_SkillInfo.GetNumSkillLines and C_SkillInfo.GetSkillLineInfo then return collectModernSkills() end
+  if not (GetNumSkillLines and GetSkillLineInfo) then error("skill API missing: C_SkillInfo and GetSkillLineInfo", 0) end
+  local skills = {}
   for skillIndex = 1, GetNumSkillLines() do
     local skillName, isHeader, _, skillRank, _, skillModifier, skillMaxRank = GetSkillLineInfo(skillIndex)
     if skillName then
