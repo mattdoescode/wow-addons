@@ -3,37 +3,42 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#11151b">
+  <meta name="theme-color" content="#18120d">
   <title>WoW Forever Addons</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,600..800,20,1&family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../styles.css">
   <script defer src="addons.js"></script>
 </head>
 <body>
   <main class="page-shell addons-page">
-    <header class="hero panel addons-hero">
-      <div class="hero-topline"><span class="eyebrow">WOW FOREVER ADDONS</span><a class="site-link" href="../">Character site</a></div>
-      <h1>Addons</h1>
-      <p class="addons-intro">Small addons for the WoW Forever client.</p>
+    <header class="addons-masthead reveal">
+      <div class="masthead-copy">
+        <div class="hero-topline"><span class="eyebrow">WOW FOREVER ADDONS</span><a class="site-link" href="../">Character site</a></div>
+        <h1>Field tools for<br>the long road.</h1>
+        <p class="addons-intro">Useful little companions for the old world: keep your trade honest, and your bags in view.</p>
+      </div>
+      <aside class="install-margin" aria-labelledby="installTitle">
+        <span class="eyebrow">AT THE INN</span>
+        <h2 id="installTitle">Install in three steps</h2>
+        <ol class="install-steps">
+          <li><span>Download the addon zip.</span></li>
+          <li><span>Unzip it into <code>World of Warcraft\_forever_\Interface\AddOns</code>. Keep the addon folder, such as <code>AddOns\SellOrList\SellOrList.toc</code>.</span></li>
+          <li><span>Restart WoW and tick the addon in the AddOns list.</span></li>
+        </ol>
+        <a class="button-link secondary-button" href="https://github.com/mattdoescode/wow-addons/releases/latest/download/AllAddons.zip">Download all</a>
+      </aside>
     </header>
-    <section class="panel install-panel" aria-labelledby="installTitle">
-      <div class="row-between install-heading"><div><span class="eyebrow">GET STARTED</span><h2 id="installTitle">How to install</h2></div><a class="button-link secondary-button" href="https://github.com/mattdoescode/wow-addons/releases/latest/download/AllAddons.zip">Download all</a></div>
-      <ol class="install-steps">
-        <li>Download the addon zip.</li>
-        <li>Unzip it into <code>World of Warcraft\_forever_\Interface\AddOns</code> so you get a folder such as <code>AddOns\SellOrList\SellOrList.toc</code>.</li>
-        <li>Restart WoW and tick the addon in the AddOns list.</li>
+    <section id="addonCards" class="addons-grid" aria-label="Available addons" aria-live="polite"><div class="empty-state">Loading addons</div></section>
+    <section class="own-site-section reveal" aria-labelledby="ownSiteTitle">
+      <div class="own-site-heading"><span class="eyebrow">MAKE IT YOURS</span><h2 id="ownSiteTitle">Keep your character close.</h2><p>Put your bags, bank and gear on a page you can open from Discord.</p><a class="site-link" href="../">View the character site</a></div>
+      <ol class="own-site-steps">
+        <li><span class="step-number">01</span><div><h3>Fork the repository</h3><p>Start with <a href="https://github.com/mattdoescode/wow-addons">wow-addons on GitHub</a>.</p></div></li>
+        <li><span class="step-number">02</span><div><h3>Set up your local copy</h3><p>Install Git and Python 3.12, then run <code>git clone https://github.com/&lt;you&gt;/wow-addons</code> and <code>python sync/setup.py</code> in that folder. Setup finds WoW, installs the addons, clears the example data, and adds background sync to Startup.</p></div></li>
+        <li><span class="step-number">03</span><div><h3>Publish from GitHub Pages</h3><p>In GitHub Settings &gt; Pages, choose “Deploy from a branch”, your current branch, and folder <code>/docs</code>.</p></div></li>
+        <li><span class="step-number">04</span><div><h3>Refresh your character record</h3><p>Restart WoW, log in, and run <code>/reload</code>. Your site will be <code>https://&lt;you&gt;.github.io/wow-addons/</code>.</p></div></li>
       </ol>
-    </section>
-    <section id="addonCards" class="addons-grid" aria-label="Available addons" aria-live="polite"><div class="panel empty-state">Loading addons</div></section>
-    <section class="panel own-site-panel" aria-labelledby="ownSiteTitle">
-      <span class="eyebrow">MAKE IT YOURS</span>
-      <h2 id="ownSiteTitle">Get your own character site</h2>
-      <ol class="install-steps">
-        <li>Fork <a href="https://github.com/mattdoescode/wow-addons">wow-addons on GitHub</a>.</li>
-        <li>Install Git and Python 3.12, then run <code>git clone https://github.com/&lt;you&gt;/wow-addons</code> and <code>python sync/setup.py</code> in that folder. Setup finds WoW, installs the addons, clears the example data, and adds background sync to Startup.</li>
-        <li>In GitHub Settings &gt; Pages, choose "Deploy from a branch", your current branch, and folder <code>/docs</code>.</li>
-        <li>Restart WoW, log in, and run <code>/reload</code>. Your site will be <code>https://&lt;you&gt;.github.io/wow-addons/</code>.</li>
-      </ol>
-      <a class="site-link" href="../">Character site</a>
     </section>
     <footer class="footer-line"><span>WoW Forever addon downloads and guides</span><a href="https://github.com/mattdoescode/wow-addons/releases/latest">Latest release</a></footer>
   </main>

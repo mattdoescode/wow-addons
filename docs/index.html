@@ -3,8 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#11151b">
-  <title>Inventory Reporter</title>
+  <meta name="theme-color" content="#18120d">
+  <title>Inventory Reporter | WoW Forever</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,600..800,20,1&family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script>const whTooltips = {colorLinks: true, iconizeLinks: true, renameLinks: false};</script>
   <script src="https://wow.zamimg.com/js/tooltips.js"></script>
@@ -12,16 +15,16 @@
 </head>
 <body>
   <main class="page-shell">
-    <header class="hero panel">
-      <div class="hero-topline"><span class="eyebrow">INVENTORY REPORTER</span><span class="header-links"><a class="site-link" href="addons/">Addons</a><span id="updatedAt" class="updated">Waiting for data</span></span></div>
+    <header class="hero ledger-hero">
+      <div class="hero-topline"><a class="eyebrow brand-link" href="./">INVENTORY REPORTER</a><div class="header-links"><a class="site-link" href="addons/">Addons</a><span id="updatedAt" class="updated">Waiting for data</span></div></div>
       <div id="characterControls" class="character-controls"></div>
       <div id="characterHeader" class="character-header"><h1>Loading character</h1></div>
       <div id="xpArea" class="xp-area"></div>
     </header>
-    <section id="summaryCards" class="summary-grid" aria-label="Inventory value summary"></section>
+    <section id="summaryCards" class="summary-ledger" aria-label="Inventory value summary"></section>
     <nav id="tabNavigation" class="tab-navigation" aria-label="Character details"></nav>
-    <section id="tabContent" class="panel tab-content" aria-live="polite"></section>
-    <footer class="footer-line"><span>Data refreshes automatically every minute.</span><span id="lastRefresh"></span></footer>
+    <section id="tabContent" class="tab-content" aria-live="polite"></section>
+    <footer class="footer-line"><span>Character records refresh automatically every minute.</span><span id="lastRefresh"></span></footer>
   </main>
 </body>
 </html>
