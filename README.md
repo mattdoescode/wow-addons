@@ -7,7 +7,7 @@ Small addons for the WoW Forever client (`_forever_`, Interface 16001), plus a c
 | Addon | What it does | Download |
 |---|---|---|
 | [Sell or List](addons/SellOrList/README.md) | Adds a line to every item tooltip: sell it to a vendor, or list it on the auction house and how much more the AH pays after cut and deposit. Prices from TSM, Auctionator, or its own scans. | [SellOrList.zip](https://github.com/mattdoescode/wow-addons/releases/latest/download/SellOrList.zip) |
-| [Inventory Reporter](addons/InventoryReporter/README.md) | Saves every character's bags, bank, gear, stats, talents, skills, reputation, quests and gold for the character site. Creates an "Update Site" macro. | [InventoryReporter.zip](https://github.com/mattdoescode/wow-addons/releases/latest/download/InventoryReporter.zip) |
+| [Inventory Reporter](addons/InventoryReporter/README.md) | Saves every character's bags, bank, gear, stats, talents, skills, reputation, quests and gold for the character site. Creates an "Update Site" macro. The site shows item icons and empty bag slots. | [InventoryReporter.zip](https://github.com/mattdoescode/wow-addons/releases/latest/download/InventoryReporter.zip) |
 
 Both at once: [AllAddons.zip](https://github.com/mattdoescode/wow-addons/releases/latest/download/AllAddons.zip)
 
@@ -37,7 +37,20 @@ The site is static (GitHub Pages). A small Python script on your PC watches the 
 3. In your fork go to Settings > Pages, choose "Deploy from a branch", your current branch, folder `/docs`.
 4. Restart WoW fully, log in, and press the "Update Site" macro (or `/reload`). Your site is `https://<you>.github.io/wow-addons/`.
 
-WoW only writes addon data on `/reload`, logout or exit, so the site updates a few seconds after one of those. If WoW is installed somewhere unusual, pass `--wow-path "D:\Games\World of Warcraft"` to `setup.py` and `sync.py`. The sync log is `sync/sync.log`.
+WoW only writes addon data on `/reload`, logout or exit, so the site updates about a minute after one of those. If WoW is installed somewhere unusual, pass `--wow-path "D:\Games\World of Warcraft"` to `setup.py` and `sync.py`. The sync log is `sync/sync.log`.
+
+## WoW Forever client notes
+
+The Forever client (Interface 16001) runs on a modern engine with a classic-era game. Several classic globals are gone, so the addons use the modern equivalents:
+
+| Need | Classic global gap | Used instead |
+|---|---|---|
+| Item info | `GetItemInfo` | `C_Item.GetItemInfo` |
+| Skills | `GetSkillLineInfo` | `C_SkillInfo.GetSkillLineInfo` |
+| Talents | `GetTalentTabInfo`, `GetTalentInfo` | `C_ClassTalents` + `C_Traits` |
+| Character name | `UnitName` only reads the first return value | `UnitName` first name plus surname (second return value) |
+
+Every collector runs in `pcall`; a failure shows on the site's Debug tab instead of breaking the save.
 
 ## Repository layout
 
