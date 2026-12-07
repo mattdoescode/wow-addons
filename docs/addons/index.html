@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11151b">
+  <title>WoW Forever Addons</title>
+  <link rel="stylesheet" href="../styles.css">
+  <script defer src="addons.js"></script>
+</head>
+<body>
+  <main class="page-shell addons-page">
+    <header class="hero panel addons-hero">
+      <div class="hero-topline"><span class="eyebrow">WOW FOREVER ADDONS</span><a class="site-link" href="../">Character site</a></div>
+      <h1>Addons</h1>
+      <p class="addons-intro">Small addons for the WoW Forever client.</p>
+    </header>
+    <section class="panel install-panel" aria-labelledby="installTitle">
+      <div class="row-between install-heading"><div><span class="eyebrow">GET STARTED</span><h2 id="installTitle">How to install</h2></div><a class="button-link secondary-button" href="https://github.com/mattdoescode/wow-addons/releases/latest/download/AllAddons.zip">Download all</a></div>
+      <ol class="install-steps">
+        <li>Download the addon zip.</li>
+        <li>Unzip it into <code>World of Warcraft\_forever_\Interface\AddOns</code> so you get a folder such as <code>AddOns\SellOrList\SellOrList.toc</code>.</li>
+        <li>Restart WoW and tick the addon in the AddOns list.</li>
+      </ol>
+    </section>
+    <section id="addonCards" class="addons-grid" aria-label="Available addons" aria-live="polite"><div class="panel empty-state">Loading addons</div></section>
+    <section class="panel own-site-panel" aria-labelledby="ownSiteTitle">
+      <span class="eyebrow">MAKE IT YOURS</span>
+      <h2 id="ownSiteTitle">Get your own character site</h2>
+      <ol class="install-steps">
+        <li>Fork <a href="https://github.com/mattdoescode/wow-addons">wow-addons on GitHub</a>.</li>
+        <li>Install Git and Python 3.12, then run <code>git clone https://github.com/&lt;you&gt;/wow-addons</code> and <code>python sync/setup.py</code> in that folder. Setup finds WoW, installs the addons, clears the example data, and adds background sync to Startup.</li>
+        <li>In GitHub Settings &gt; Pages, choose "Deploy from a branch", your current branch, and folder <code>/docs</code>.</li>
+        <li>Restart WoW, log in, and run <code>/reload</code>. Your site will be <code>https://&lt;you&gt;.github.io/wow-addons/</code>.</li>
+      </ol>
+      <a class="site-link" href="../">Character site</a>
+    </section>
+    <footer class="footer-line"><span>WoW Forever addon downloads and guides</span><a href="https://github.com/mattdoescode/wow-addons/releases/latest">Latest release</a></footer>
+  </main>
+</body>
+</html>

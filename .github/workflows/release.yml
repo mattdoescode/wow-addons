@@ -1,0 +1,71 @@
+name: Release addons
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build addon archives
+        env:
+          RELEASE_TAG: ${{ github.ref_name }}
+        run: |
+          python - <<'PY'
+          import os
+          import shutil
+          import zipfile
+          from pathlib import Path
+
+          repository = Path.cwd()
+          build_directory = repository / "release-build"
+          build_directory.mkdir()
+          version = os.environ["RELEASE_TAG"].removeprefix("v")
+          addon_directories = []
+          for addon_directory in sorted((repository / "addons").iterdir()):
+              toc_path = addon_directory / f"{addon_directory.name}.toc"
+              if not addon_directory.is_dir() or not toc_path.is_file():
+                  continue
+              copied_addon = build_directory / addon_directory.name
+              shutil.copytree(addon_directory, copied_addon)
+              toc_text = toc_path.read_text(encoding="utf-8-sig")
+              version_lines = [line for line in toc_text.splitlines() if line.startswith("## Version:")]
+              if len(version_lines) != 1:
+                  raise SystemExit(f"{toc_path}: expected exactly one ## Version line")
+              updated_toc = "\n".join(
+                  f"## Version: {version}" if line.startswith("## Version:") else line
+                  for line in toc_text.splitlines()
+              ) + "\n"
+              (copied_addon / toc_path.name).write_text(updated_toc, encoding="utf-8", newline="\n")
+              addon_directories.append(copied_addon)
+
+          if not addon_directories:
+              raise SystemExit("No addon folders with TOC files were found")
+
+          archives_directory = repository / "release"
+          archives_directory.mkdir()
+          for addon_directory in addon_directories:
+              with zipfile.ZipFile(archives_directory / f"{addon_directory.name}.zip", "w", zipfile.ZIP_DEFLATED) as archive:
+                  for file_path in sorted(addon_directory.rglob("*")):
+                      if file_path.is_file():
+                          archive.write(file_path, file_path.relative_to(build_directory))
+
+          with zipfile.ZipFile(archives_directory / "AllAddons.zip", "w", zipfile.ZIP_DEFLATED) as archive:
+              for addon_directory in addon_directories:
+                  for file_path in sorted(addon_directory.rglob("*")):
+                      if file_path.is_file():
+                          archive.write(file_path, file_path.relative_to(build_directory))
+          PY
+      - uses: softprops/action-gh-release@v2
+        with:
+          generate_release_notes: true
+          files: release/*.zip

@@ -1,0 +1,60 @@
+{
+  "addons": [
+    {
+      "folder": "InventoryReporter",
+      "title": "Inventory Reporter",
+      "summary": "Saves every character's bags, bank, gear, stats, talents, skills, reputation, quests and gold so they can be shown on your own character website.",
+      "version": "2.0",
+      "interface": "16001",
+      "screenshot": "img/inventory-reporter.png",
+      "commands": [
+        {
+          "command": "/invreport",
+          "description": "Save a snapshot and reload the UI so the website updates now"
+        },
+        {
+          "command": "/invreport help",
+          "description": "Show what the addon saves and when"
+        }
+      ],
+      "downloadUrl": "https://github.com/mattdoescode/wow-addons/releases/latest/download/InventoryReporter.zip",
+      "readmeUrl": "https://github.com/mattdoescode/wow-addons/blob/develop/addons/InventoryReporter/README.md"
+    },
+    {
+      "folder": "SellOrList",
+      "title": "Sell or List",
+      "summary": "Every item tooltip tells you whether to sell it to a vendor or list it on the auction house, and how much more the AH pays.",
+      "version": "1.0",
+      "interface": "16001",
+      "screenshot": "img/sell-or-list.png",
+      "commands": [
+        {
+          "command": "/sol bags",
+          "description": "List everything in your bags worth putting on the AH, best first, with totals"
+        },
+        {
+          "command": "/sol scan",
+          "description": "Scan the whole auction house for prices (AH must be open; only needed without TSM or Auctionator)"
+        },
+        {
+          "command": "/sol status",
+          "description": "Show your thresholds and where prices come from"
+        },
+        {
+          "command": "/sol min 0.5",
+          "description": "Only suggest the AH when it beats the vendor by at least this much gold"
+        },
+        {
+          "command": "/sol percent 30",
+          "description": "Only suggest the AH when it beats the vendor by at least this percent"
+        },
+        {
+          "command": "/sol deposit 15",
+          "description": "AH deposit to assume, as a percent of the vendor price"
+        }
+      ],
+      "downloadUrl": "https://github.com/mattdoescode/wow-addons/releases/latest/download/SellOrList.zip",
+      "readmeUrl": "https://github.com/mattdoescode/wow-addons/blob/develop/addons/SellOrList/README.md"
+    }
+  ]
+}
