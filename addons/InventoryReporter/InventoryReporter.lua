@@ -256,7 +256,7 @@ local function readPurchasedTrait(configId, treeNodeId)
     name = definitionInfo.overrideName or (spellId and spellNameFor(spellId)) or ("Talent " .. tostring(treeNodeId)),
     spellId = spellId,
     rank = activeEntry.rank,
-    maxRank = nodeInfo.maxRanks,
+    maxRank = nodeInfo.maxRanks or activeEntry.rank,
   }
 end
 
@@ -266,7 +266,7 @@ local function collectTraitTalents()
   local configInfo = C_Traits.GetConfigInfo(configId)
   local talentTabs = {}
   for _, treeId in ipairs(configInfo and configInfo.treeIDs or {}) do
-    local talentTab = { name = "Talents", pointsSpent = 0, talents = {} }
+    local talentTab = { name = configInfo.name or "Talents", pointsSpent = 0, talents = {} }
     for _, treeNodeId in ipairs(C_Traits.GetTreeNodes(treeId) or {}) do
       local purchasedTrait = readPurchasedTrait(configId, treeNodeId)
       if purchasedTrait then
