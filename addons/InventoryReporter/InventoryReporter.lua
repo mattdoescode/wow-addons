@@ -226,7 +226,20 @@ local function requireGlobalApis(sectionLabel, apiNames)
   if #missingApiNames > 0 then error(sectionLabel .. " API missing: " .. table.concat(missingApiNames, ", "), 0) end
 end
 
+local function listTalentRelatedGlobals()
+  local talentGlobalNames = {}
+  for globalName, globalValue in pairs(_G) do
+    local isApi = type(globalValue) == "function" or (type(globalValue) == "table" and globalName:match("^C_"))
+    if isApi and (globalName:find("Talent") or globalName:find("Trait")) then
+      table.insert(talentGlobalNames, globalName)
+    end
+  end
+  table.sort(talentGlobalNames)
+  return table.concat(talentGlobalNames, ", ", 1, math.min(#talentGlobalNames, 40))
+end
+
 local function collectTalents()
+  if not GetNumTalentTabs then error("talent API missing; available: " .. listTalentRelatedGlobals(), 0) end
   requireGlobalApis("talent", { "GetNumTalentTabs", "GetTalentTabInfo", "GetNumTalents", "GetTalentInfo" })
   local talentTabs = {}
   for tabIndex = 1, GetNumTalentTabs() do table.insert(talentTabs, readTalentTab(tabIndex)) end
