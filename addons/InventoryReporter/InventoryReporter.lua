@@ -209,17 +209,18 @@ local function readTalentTab(tabIndex)
   return talentTab
 end
 
-local TALENT_API_NAMES = { "GetNumTalentTabs", "GetTalentTabInfo", "GetNumTalents", "GetTalentInfo" }
-
-local function collectTalents()
+local function requireGlobalApis(sectionLabel, apiNames)
   local missingApiNames = {}
-  for _, apiName in ipairs(TALENT_API_NAMES) do
+  for _, apiName in ipairs(apiNames) do
     if not _G[apiName] then table.insert(missingApiNames, apiName) end
   end
-  if #missingApiNames > 0 then error("talent API missing: " .. table.concat(missingApiNames, ", "), 0) end
+  if #missingApiNames > 0 then error(sectionLabel .. " API missing: " .. table.concat(missingApiNames, ", "), 0) end
+end
+
+local function collectTalents()
+  requireGlobalApis("talent", { "GetNumTalentTabs", "GetTalentTabInfo", "GetNumTalents", "GetTalentInfo" })
   local talentTabs = {}
   for tabIndex = 1, GetNumTalentTabs() do table.insert(talentTabs, readTalentTab(tabIndex)) end
-  if #talentTabs == 0 then error("GetNumTalentTabs returned 0", 0) end
   return talentTabs
 end
 
@@ -228,12 +229,12 @@ local function collectModernSkills()
   for skillIndex = 1, C_SkillInfo.GetNumSkillLines() do
     local skillLine = C_SkillInfo.GetSkillLineInfo(skillIndex)
     if skillLine and skillLine.name then
-      table.insert(skills, {
-        name = skillLine.name,
-        isHeader = skillLine.isHeader and true or false,
-        rank = (skillLine.rank or 0) + (skillLine.modifier or skillLine.skillModifier or 0),
-        maxRank = skillLine.maxRank or skillLine.skillMaxRank,
-      })
+      local skill = {}
+      for fieldName, fieldValue in pairs(skillLine) do
+        if type(fieldValue) ~= "table" then skill[fieldName] = fieldValue end
+      end
+      skill.isHeader = skill.isHeader and true or false
+      table.insert(skills, skill)
     end
   end
   return skills
@@ -241,7 +242,7 @@ end
 
 local function collectSkills()
   if C_SkillInfo and C_SkillInfo.GetNumSkillLines and C_SkillInfo.GetSkillLineInfo then return collectModernSkills() end
-  if not (GetNumSkillLines and GetSkillLineInfo) then error("skill API missing: C_SkillInfo and GetSkillLineInfo", 0) end
+  requireGlobalApis("skill", { "GetNumSkillLines", "GetSkillLineInfo" })
   local skills = {}
   for skillIndex = 1, GetNumSkillLines() do
     local skillName, isHeader, _, skillRank, _, skillModifier, skillMaxRank = GetSkillLineInfo(skillIndex)
