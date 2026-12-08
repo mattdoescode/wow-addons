@@ -33,6 +33,10 @@
           "description": "List everything in your bags worth putting on the AH, best first, with totals"
         },
         {
+          "command": "/sol drop",
+          "description": "Show your 3 least valuable stacks (quest items skipped) so you know what to drop when bags are full"
+        },
+        {
           "command": "/sol scan",
           "description": "Scan the whole auction house for prices (AH must be open; only needed without TSM or Auctionator)"
         },

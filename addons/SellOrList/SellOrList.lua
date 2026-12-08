@@ -9,6 +9,9 @@ local COLOR_AUCTION = "|cff33ff99"
 local COLOR_VENDOR = "|cffffd100"
 local COLOR_MUTED = "|cff999999"
 local COLOR_RESET = "|r"
+local DROP_SUGGESTION_COUNT = 3
+local BAGS_FULL_REMINDER_COOLDOWN_SECONDS = 30
+local QUEST_ITEM_CLASS_ID = (Enum and Enum.ItemClass and Enum.ItemClass.Questitem) or 12
 
 local DEFAULT_SETTINGS = {
   minProfitCopper = 1000,
@@ -18,6 +21,7 @@ local DEFAULT_SETTINGS = {
 
 local database
 local isAuctionHouseOpen = false
+local lastBagsFullReminderAt = 0
 local fullScanState = "idle"
 
 local function printMessage(text)
@@ -67,8 +71,9 @@ local function readItemInfoFor(itemLink)
   return readItemInfo(itemLink)
 end
 
-local function vendorPriceOf(itemLink)
-  return select(11, readItemInfoFor(itemLink)) or 0
+local function vendorPriceAndClassOf(itemLink)
+  local _, _, _, _, _, _, _, _, _, _, sellPriceInCopper, itemClassId = readItemInfoFor(itemLink)
+  return sellPriceInCopper or 0, itemClassId
 end
 
 local function vendorPriceAndMaxStackOf(itemLink)
@@ -328,21 +333,27 @@ local function judgeBagSlot(bagIndex, slotIndex, verdictsSoFar)
   local itemLink, stackCount, isBound = readBagItem(bagIndex, slotIndex)
   local itemId = itemIdFromLink(itemLink)
   if not itemId then return end
-  local vendorPrice = vendorPriceOf(itemLink)
+  local vendorPrice, itemClassId = vendorPriceAndClassOf(itemLink)
   if vendorPrice == 0 and isBound then return end
   local judgement = judgeItem(itemId, vendorPrice, isBound, stackCount or 1)
   judgement.itemLink = itemLink
   judgement.stackCount = stackCount or 1
+  judgement.isQuestItem = itemClassId == QUEST_ITEM_CLASS_ID
   table.insert(verdictsSoFar[judgement.verdict], judgement)
 end
 
-local function reportBags()
+local function judgeAllBagSlots()
   local verdictsByKind = { auction = {}, vendor = {}, unknown = {} }
   for bagIndex = FIRST_BAG_INDEX, LAST_BAG_INDEX do
     for slotIndex = 1, bagSlotCount(bagIndex) do
       judgeBagSlot(bagIndex, slotIndex, verdictsByKind)
     end
   end
+  return verdictsByKind
+end
+
+local function reportBags()
+  local verdictsByKind = judgeAllBagSlots()
 
   table.sort(verdictsByKind.auction, function(first, second)
     return first.extraProfit * first.stackCount > second.extraProfit * second.stackCount
@@ -363,13 +374,61 @@ local function reportBags()
 end
 
 local function countBagItemsWorthListing()
-  local verdictsByKind = { auction = {}, vendor = {}, unknown = {} }
-  for bagIndex = FIRST_BAG_INDEX, LAST_BAG_INDEX do
-    for slotIndex = 1, bagSlotCount(bagIndex) do
-      judgeBagSlot(bagIndex, slotIndex, verdictsByKind)
+  return #judgeAllBagSlots().auction
+end
+
+local function stackValueOf(judgement)
+  return math.max(judgement.vendorPrice, judgement.auctionProceeds or 0) * judgement.stackCount
+end
+
+local function isDropCandidate(judgement)
+  if judgement.isQuestItem then return false end
+  return judgement.verdict ~= "unknown" or judgement.vendorPrice > 0
+end
+
+local function findLeastValuableStacks()
+  local candidates = {}
+  for _, judgements in pairs(judgeAllBagSlots()) do
+    for _, judgement in ipairs(judgements) do
+      if isDropCandidate(judgement) then table.insert(candidates, judgement) end
     end
   end
-  return #verdictsByKind.auction
+  table.sort(candidates, function(first, second) return stackValueOf(first) < stackValueOf(second) end)
+  local leastValuable = {}
+  for rank = 1, math.min(DROP_SUGGESTION_COUNT, #candidates) do leastValuable[rank] = candidates[rank] end
+  return leastValuable
+end
+
+local function describeValueSource(judgement)
+  if (judgement.auctionProceeds or 0) > judgement.vendorPrice then return "AH" end
+  return "vendor"
+end
+
+local function reportDropSuggestions()
+  local leastValuable = findLeastValuableStacks()
+  if #leastValuable == 0 then
+    printMessage("nothing in your bags has a known price to compare.")
+    return
+  end
+  printMessage("least valuable stacks to drop:")
+  for rank, judgement in ipairs(leastValuable) do
+    printMessage(string.format("%d. %s x%d: worth %s (%s)", rank, judgement.itemLink, judgement.stackCount,
+      formatMoney(stackValueOf(judgement)), describeValueSource(judgement)))
+  end
+end
+
+local function isBagsFullError(...)
+  for argumentIndex = 1, select("#", ...) do
+    if ERR_INV_FULL and select(argumentIndex, ...) == ERR_INV_FULL then return true end
+  end
+  return false
+end
+
+local function remindWhenBagsFull(...)
+  if not isBagsFullError(...) then return end
+  if time() - lastBagsFullReminderAt < BAGS_FULL_REMINDER_COOLDOWN_SECONDS then return end
+  lastBagsFullReminderAt = time()
+  reportDropSuggestions()
 end
 
 local function printStatus()
@@ -387,6 +446,7 @@ end
 local function printHelp()
   printMessage("/sol scan: scan the whole auction house (AH must be open)")
   printMessage("/sol bags: list what in your bags to sell where")
+  printMessage("/sol drop: your 3 least valuable stacks, to make bag space")
   printMessage("/sol min <gold>: minimum extra profit per stack to bother listing (now " .. formatMoney(database.settings.minProfitCopper) .. ")")
   printMessage("/sol percent <number>: minimum % over vendor price (now " .. database.settings.minProfitPercent .. "%)")
   printMessage("/sol deposit <number>: AH deposit as % of vendor price (now " .. database.settings.depositPercent .. "%)")
@@ -406,6 +466,7 @@ end
 local SLASH_COMMANDS = {
   scan = startFullScan,
   bags = reportBags,
+  drop = reportDropSuggestions,
   status = printStatus,
   min = function(rawValue) updateNumberSetting("minProfitCopper", rawValue, 10000) end,
   percent = function(rawValue) updateNumberSetting("minProfitPercent", rawValue, 1) end,
@@ -443,6 +504,7 @@ local EVENT_HANDLERS = {
     if itemsWorthListing == 0 then return end
     printMessage(string.format("%d stacks in your bags are worth more on the AH. Type /sol bags to see them.", itemsWorthListing))
   end,
+  UI_ERROR_MESSAGE = remindWhenBagsFull,
 }
 
 local eventFrame = CreateFrame("Frame")
