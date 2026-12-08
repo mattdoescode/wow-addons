@@ -3,7 +3,7 @@
     "Forever-Plow Cushion": {
       "bags": [
         {
-          "freeSlots": 3,
+          "freeSlots": 2,
           "index": 0,
           "items": [
             {
@@ -167,6 +167,23 @@
               "subType": "Quest",
               "type": "Quest",
               "vendorPriceInCopper": 0,
+              "verdict": "vendor"
+            },
+            {
+              "count": 3,
+              "icon": 133884,
+              "id": 730,
+              "isBound": false,
+              "itemLevel": 11,
+              "link": "|cnIQ1:|Hitem:730::::::::19:1488:::::::::|h[Murloc Eye]|h|r",
+              "marketValueInCopper": 51,
+              "name": "Murloc Eye",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 11,
+              "subType": "Cooking",
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 16,
               "verdict": "vendor"
             },
             {
@@ -716,7 +733,7 @@
           "slots": 12
         },
         {
-          "freeSlots": 8,
+          "freeSlots": 10,
           "id": 5765,
           "index": 3,
           "items": [
@@ -738,7 +755,7 @@
               "verdict": "vendor"
             },
             {
-              "count": 200,
+              "count": 82,
               "icon": 132384,
               "id": 8067,
               "isBound": false,
@@ -753,40 +770,6 @@
               "type": "Projectile",
               "vendorPriceInCopper": 0,
               "verdict": "vendor"
-            },
-            {
-              "count": 200,
-              "icon": 132384,
-              "id": 8067,
-              "isBound": false,
-              "itemLevel": 10,
-              "link": "|cnIQ1:|Hitem:8067::::::::19:1488:::::::::|h[Crafted Light Shot]|h|r",
-              "marketValueInCopper": 1,
-              "name": "Crafted Light Shot",
-              "quality": 1,
-              "requiredLevel": 5,
-              "slot": 3,
-              "subType": "Bullet",
-              "type": "Projectile",
-              "vendorPriceInCopper": 0,
-              "verdict": "vendor"
-            },
-            {
-              "count": 82,
-              "icon": 132384,
-              "id": 8067,
-              "isBound": false,
-              "itemLevel": 10,
-              "link": "|cnIQ1:|Hitem:8067::::::::19:1488:::::::::|h[Crafted Light Shot]|h|r",
-              "marketValueInCopper": 1,
-              "name": "Crafted Light Shot",
-              "quality": 1,
-              "requiredLevel": 5,
-              "slot": 4,
-              "subType": "Bullet",
-              "type": "Projectile",
-              "vendorPriceInCopper": 0,
-              "verdict": "vendor"
             }
           ],
           "name": "Black Silk Pack",
@@ -794,15 +777,200 @@
           "slots": 12
         },
         {
-          "freeSlots": 12,
+          "freeSlots": 11,
           "id": 5765,
           "index": 4,
-          "items": {},
+          "items": [
+            {
+              "count": 1,
+              "icon": 132512,
+              "id": 1843,
+              "isBound": false,
+              "itemLevel": 17,
+              "link": "|cnIQ1:|Hitem:1843::::::::19:1488::14:::::::|h[Tanned Leather Belt]|h|r",
+              "marketValueInCopper": 1904,
+              "name": "Tanned Leather Belt",
+              "quality": 1,
+              "requiredLevel": 12,
+              "slot": 6,
+              "subType": "Leather",
+              "type": "Armor",
+              "vendorPriceInCopper": 145,
+              "verdict": "auction"
+            }
+          ],
           "name": "Black Silk Pack",
           "quality": 1,
           "slots": 12
         }
       ],
+      "bank": {
+        "bags": [
+          {
+            "freeSlots": 32,
+            "index": -1,
+            "items": {},
+            "slots": 32
+          },
+          {
+            "freeSlots": 0,
+            "id": 253664,
+            "index": 5,
+            "items": [
+              {
+                "count": 2,
+                "icon": 236994,
+                "id": 248702,
+                "isBound": false,
+                "itemLevel": 1,
+                "link": "|cnIQ2:|Hitem:248702::::::::19:1488:::::::::|h[Waylaid Crate: Apprentice Fabrics]|h|r",
+                "marketValueInCopper": 5318,
+                "name": "Waylaid Crate: Apprentice Fabrics",
+                "quality": 2,
+                "requiredLevel": 10,
+                "slot": 1,
+                "subType": "Other",
+                "type": "Consumable",
+                "vendorPriceInCopper": 0,
+                "verdict": "auction"
+              },
+              {
+                "count": 2,
+                "icon": 134074,
+                "id": 1210,
+                "isBound": false,
+                "itemLevel": 20,
+                "link": "|cnIQ2:|Hitem:1210::::::::19:1488:::::::::|h[Shadowgem]|h|r",
+                "marketValueInCopper": 384,
+                "name": "Shadowgem",
+                "quality": 2,
+                "requiredLevel": 0,
+                "slot": 2,
+                "subType": "Other",
+                "type": "Trade Goods",
+                "vendorPriceInCopper": 250,
+                "verdict": "vendor"
+              },
+              {
+                "count": 2,
+                "icon": 134118,
+                "id": 818,
+                "isBound": false,
+                "itemLevel": 15,
+                "link": "|cnIQ2:|Hitem:818::::::::19:1488:::::::::|h[Tigerseye]|h|r",
+                "marketValueInCopper": 157,
+                "name": "Tigerseye",
+                "quality": 2,
+                "requiredLevel": 0,
+                "slot": 3,
+                "subType": "Other",
+                "type": "Trade Goods",
+                "vendorPriceInCopper": 100,
+                "verdict": "vendor"
+              },
+              {
+                "count": 1,
+                "icon": 133918,
+                "id": 6289,
+                "isBound": false,
+                "itemLevel": 15,
+                "link": "|cnIQ1:|Hitem:6289::::::::19:1488:::::::::|h[Raw Longjaw Mud Snapper]|h|r",
+                "marketValueInCopper": 11,
+                "name": "Raw Longjaw Mud Snapper",
+                "quality": 1,
+                "requiredLevel": 5,
+                "slot": 4,
+                "subType": "Cooking",
+                "type": "Trade Goods",
+                "vendorPriceInCopper": 1,
+                "verdict": "vendor"
+              },
+              {
+                "count": 2,
+                "icon": 133972,
+                "id": 2677,
+                "isBound": false,
+                "itemLevel": 14,
+                "link": "|cnIQ1:|Hitem:2677::::::::19:1488:::::::::|h[Boar Ribs]|h|r",
+                "marketValueInCopper": 85,
+                "name": "Boar Ribs",
+                "quality": 1,
+                "requiredLevel": 0,
+                "slot": 5,
+                "subType": "Cooking",
+                "type": "Trade Goods",
+                "vendorPriceInCopper": 15,
+                "verdict": "vendor"
+              },
+              {
+                "count": 3,
+                "icon": 135997,
+                "id": 731,
+                "isBound": false,
+                "itemLevel": 12,
+                "link": "|cnIQ1:|Hitem:731::::::::19:1488:::::::::|h[Goretusk Snout]|h|r",
+                "marketValueInCopper": 47,
+                "name": "Goretusk Snout",
+                "quality": 1,
+                "requiredLevel": 0,
+                "slot": 6,
+                "subType": "Cooking",
+                "type": "Trade Goods",
+                "vendorPriceInCopper": 27,
+                "verdict": "vendor"
+              }
+            ],
+            "name": "Linen Reagent Bag",
+            "quality": 1,
+            "slots": 6
+          },
+          {
+            "freeSlots": 46,
+            "id": 242709,
+            "index": 6,
+            "items": [
+              {
+                "count": 200,
+                "icon": 132384,
+                "id": 8067,
+                "isBound": false,
+                "itemLevel": 10,
+                "link": "|cnIQ1:|Hitem:8067::::::::19:1488:::::::::|h[Crafted Light Shot]|h|r",
+                "marketValueInCopper": 1,
+                "name": "Crafted Light Shot",
+                "quality": 1,
+                "requiredLevel": 5,
+                "slot": 46,
+                "subType": "Bullet",
+                "type": "Projectile",
+                "vendorPriceInCopper": 0,
+                "verdict": "vendor"
+              },
+              {
+                "count": 200,
+                "icon": 132384,
+                "id": 8067,
+                "isBound": false,
+                "itemLevel": 10,
+                "link": "|cnIQ1:|Hitem:8067::::::::19:1488:::::::::|h[Crafted Light Shot]|h|r",
+                "marketValueInCopper": 1,
+                "name": "Crafted Light Shot",
+                "quality": 1,
+                "requiredLevel": 5,
+                "slot": 47,
+                "subType": "Bullet",
+                "type": "Projectile",
+                "vendorPriceInCopper": 0,
+                "verdict": "vendor"
+              }
+            ],
+            "name": "Character Bank Tab Bag (DNT)",
+            "quality": 1,
+            "slots": 48
+          }
+        ],
+        "savedAt": "2026-12-07 20:48:50"
+      },
       "completedQuests": [
         {
           "id": 9,
@@ -1153,6 +1321,10 @@
           "title": "Old Ironforge Incursion"
         },
         {
+          "id": 96394,
+          "title": "The Restless Dead"
+        },
+        {
           "id": 96395,
           "title": "An Ancient Grudge"
         },
@@ -1384,19 +1556,18 @@
           "count": 1,
           "durability": 20,
           "durabilityMax": 20,
-          "icon": 132512,
-          "id": 1843,
+          "icon": 132492,
+          "id": 279897,
           "isBound": true,
           "itemLevel": 17,
-          "link": "|cnIQ1:|Hitem:1843::::::::19:1488::14:::::::|h[Tanned Leather Belt]|h|r",
-          "marketValueInCopper": 1904,
-          "name": "Tanned Leather Belt",
-          "quality": 1,
-          "requiredLevel": 12,
+          "link": "|cnIQ2:|Hitem:279897::::::::19:1488::11:::::::|h[Dusty Belt]|h|r",
+          "name": "Dusty Belt",
+          "quality": 2,
+          "requiredLevel": 1,
           "slot": "Waist",
           "subType": "Leather",
           "type": "Armor",
-          "vendorPriceInCopper": 145,
+          "vendorPriceInCopper": 240,
           "verdict": "vendor"
         },
         {
@@ -1557,19 +1728,19 @@
         "name": "Plow Cushion",
         "race": "Dwarf",
         "realm": "Forever",
-        "restedXp": 2912,
+        "restedXp": 2928,
         "sex": "Male",
-        "xp": 4720,
+        "xp": 7020,
         "xpMax": 21300
       },
       "location": {
         "subZone": "Ironforge",
         "zone": "Ironforge"
       },
-      "money": 21943,
+      "money": 22523,
       "played": {
-        "levelSeconds": 4322,
-        "totalSeconds": 129745
+        "levelSeconds": 4736,
+        "totalSeconds": 130159
       },
       "quests": [
         {
@@ -1971,32 +2142,6 @@
           "isHeader": true,
           "level": 0,
           "objectives": {},
-          "title": "The Hall of Thanes"
-        },
-        {
-          "id": 96394,
-          "isComplete": true,
-          "isHeader": false,
-          "level": 15,
-          "objectives": [
-            {
-              "isFinished": true,
-              "text": "15/15 Enraged Apparition slain"
-            },
-            {
-              "isFinished": true,
-              "text": "10/10 Tormented Soul slain"
-            }
-          ],
-          "title": "The Restless Dead",
-          "zone": "The Hall of Thanes"
-        },
-        {
-          "id": 0,
-          "isComplete": false,
-          "isHeader": true,
-          "level": 0,
-          "objectives": {},
           "title": "Warsong Gulch"
         },
         {
@@ -2032,8 +2177,8 @@
               "text": "3/3 Stringy Vulture Meat"
             },
             {
-              "isFinished": false,
-              "text": "0/3 Murloc Eye"
+              "isFinished": true,
+              "text": "3/3 Murloc Eye"
             },
             {
               "isFinished": true,
@@ -2218,7 +2363,7 @@
           "min": 3000,
           "name": "Ironforge",
           "standingLabel": "Friendly",
-          "value": 8422
+          "value": 8522
         },
         {
           "isHeader": false,
@@ -2245,8 +2390,8 @@
           "value": 600
         }
       ],
-      "savedAt": "2026-12-07 20:45:38",
-      "savedAtEpoch": 1796694338,
+      "savedAt": "2026-12-07 20:53:06",
+      "savedAtEpoch": 1796694786,
       "sectionErrors": {},
       "skills": [
         {
@@ -2827,12 +2972,12 @@
         }
       ],
       "stats": {
-        "agility": 47,
-        "armor": 424,
-        "attackPower": 105,
+        "agility": 49,
+        "armor": 430,
+        "attackPower": 107,
         "blockChance": 0,
-        "critChance": 7.145199775695801,
-        "dodgeChance": 12.25040054321289,
+        "critChance": 7.408400058746338,
+        "dodgeChance": 12.77679920196533,
         "health": null,
         "healthMax": 931,
         "intellect": 22,
@@ -2840,8 +2985,8 @@
         "power": null,
         "powerMax": 100,
         "powerType": "ENERGY",
-        "rangedAttackPower": 98,
-        "rangedCritChance": 6.545200347900391,
+        "rangedAttackPower": 102,
+        "rangedCritChance": 6.80840015411377,
         "resistances": {
           "Arcane": 0,
           "Fire": 3,
@@ -2851,7 +2996,7 @@
           "Shadow": 0
         },
         "spellCritChance": 1,
-        "spirit": 32,
+        "spirit": 34,
         "stamina": 46,
         "strength": 40
       },
@@ -2895,6 +3040,6 @@
       ]
     }
   },
-  "generatedAt": "2026-12-08T01:45:39+00:00",
+  "generatedAt": "2026-12-08T01:53:10+00:00",
   "player": "matt"
 }
