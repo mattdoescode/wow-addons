@@ -71,14 +71,9 @@ local function readItemInfoFor(itemLink)
   return readItemInfo(itemLink)
 end
 
-local function vendorPriceAndClassOf(itemLink)
-  local _, _, _, _, _, _, _, _, _, _, sellPriceInCopper, itemClassId = readItemInfoFor(itemLink)
-  return sellPriceInCopper or 0, itemClassId
-end
-
-local function vendorPriceAndMaxStackOf(itemLink)
-  local _, _, _, _, _, _, _, maxStackSize, _, _, sellPriceInCopper = readItemInfoFor(itemLink)
-  return sellPriceInCopper or 0, maxStackSize or 1
+local function readSellInfoOf(itemLink)
+  local _, _, _, _, _, _, _, maxStackSize, _, _, sellPriceInCopper, itemClassId = readItemInfoFor(itemLink)
+  return sellPriceInCopper or 0, maxStackSize or 1, itemClassId
 end
 
 local function priceFromTradeSkillMaster(itemId)
@@ -182,7 +177,7 @@ local function annotateItemTooltip(tooltip)
   local _, itemLink = tooltip:GetItem()
   local itemId = itemIdFromLink(itemLink)
   if not itemId then return end
-  local vendorPrice, maxStackSize = vendorPriceAndMaxStackOf(itemLink)
+  local vendorPrice, maxStackSize = readSellInfoOf(itemLink)
   local isBound = tooltipShowsBound(tooltip)
   if vendorPrice == 0 and isBound then return end
 
@@ -333,7 +328,7 @@ local function judgeBagSlot(bagIndex, slotIndex, verdictsSoFar)
   local itemLink, stackCount, isBound = readBagItem(bagIndex, slotIndex)
   local itemId = itemIdFromLink(itemLink)
   if not itemId then return end
-  local vendorPrice, itemClassId = vendorPriceAndClassOf(itemLink)
+  local vendorPrice, _, itemClassId = readSellInfoOf(itemLink)
   if vendorPrice == 0 and isBound then return end
   local judgement = judgeItem(itemId, vendorPrice, isBound, stackCount or 1)
   judgement.itemLink = itemLink
@@ -418,10 +413,8 @@ local function reportDropSuggestions()
 end
 
 local function isBagsFullError(...)
-  for argumentIndex = 1, select("#", ...) do
-    if ERR_INV_FULL and select(argumentIndex, ...) == ERR_INV_FULL then return true end
-  end
-  return false
+  local errorMessage = select(select("#", ...), ...)
+  return ERR_INV_FULL ~= nil and errorMessage == ERR_INV_FULL
 end
 
 local function remindWhenBagsFull(...)
