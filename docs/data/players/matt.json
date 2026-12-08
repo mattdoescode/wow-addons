@@ -3,7 +3,7 @@
     "Forever-Plow Cushion": {
       "bags": [
         {
-          "freeSlots": 0,
+          "freeSlots": 3,
           "index": 0,
           "items": [
             {
@@ -171,23 +171,6 @@
             },
             {
               "count": 1,
-              "icon": 135321,
-              "id": 2078,
-              "isBound": true,
-              "itemLevel": 18,
-              "link": "|cnIQ2:|Hitem:2078::::::::19:1488:::1:12719::::::|h[Northern Shortsword of the Whale]|h|r",
-              "marketValueInCopper": 1211,
-              "name": "Northern Shortsword of the Whale",
-              "quality": 2,
-              "requiredLevel": 13,
-              "slot": 11,
-              "subType": "One-Handed Swords",
-              "type": "Weapon",
-              "vendorPriceInCopper": 1070,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
               "icon": 134830,
               "id": 858,
               "isBound": false,
@@ -255,40 +238,6 @@
               "verdict": "auction"
             },
             {
-              "count": 3,
-              "icon": 132832,
-              "id": 6889,
-              "isBound": false,
-              "itemLevel": 5,
-              "link": "|cnIQ1:|Hitem:6889::::::::19:1488:::::::::|h[Small Egg]|h|r",
-              "marketValueInCopper": 197,
-              "name": "Small Egg",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 16,
-              "subType": "Cooking",
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 4,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 133916,
-              "id": 6308,
-              "isBound": false,
-              "itemLevel": 25,
-              "link": "|cnIQ1:|Hitem:6308::::::::19:1488:::::::::|h[Raw Bristle Whisker Catfish]|h|r",
-              "marketValueInCopper": 26,
-              "name": "Raw Bristle Whisker Catfish",
-              "quality": 1,
-              "requiredLevel": 15,
-              "slot": 17,
-              "subType": "Cooking",
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 2,
-              "verdict": "vendor"
-            },
-            {
               "count": 8,
               "icon": 134297,
               "id": 725,
@@ -347,23 +296,6 @@
           "index": 1,
           "items": [
             {
-              "count": 6,
-              "icon": 7808148,
-              "id": 279981,
-              "isBound": false,
-              "itemLevel": 4,
-              "link": "|cnIQ1:|Hitem:279981::::::::19:1488:::::::::|h[Basic Campfire Kit]|h|r",
-              "marketValueInCopper": 116,
-              "name": "Basic Campfire Kit",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 1,
-              "subType": "Other",
-              "type": "Consumable",
-              "vendorPriceInCopper": 0,
-              "verdict": "vendor"
-            },
-            {
               "count": 1,
               "icon": 133871,
               "id": 279950,
@@ -374,7 +306,7 @@
               "name": "Reagent Bot",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 2,
+              "slot": 1,
               "subType": "Other",
               "type": "Consumable",
               "vendorPriceInCopper": 0,
@@ -390,7 +322,7 @@
               "name": "Warsong Gulch Mark of Honor",
               "quality": 2,
               "requiredLevel": 0,
-              "slot": 3,
+              "slot": 2,
               "subType": "Other",
               "type": "Consumable",
               "vendorPriceInCopper": 0,
@@ -407,7 +339,7 @@
               "name": "Linen Bandage",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 4,
+              "slot": 3,
               "subType": "Bandages",
               "type": "Consumable",
               "vendorPriceInCopper": 10,
@@ -424,61 +356,27 @@
               "name": "Haunch of Meat",
               "quality": 1,
               "requiredLevel": 5,
+              "slot": 4,
+              "subType": "Food & Drink",
+              "type": "Consumable",
+              "vendorPriceInCopper": 6,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 135637,
+              "id": 3184,
+              "isBound": true,
+              "itemLevel": 20,
+              "link": "|cnIQ2:|Hitem:3184::::::::19:1488:::1:12744::::::|h[Hook Dagger of Shadow Protection]|h|r",
+              "marketValueInCopper": 1646,
+              "name": "Hook Dagger of Shadow Protection",
+              "quality": 2,
+              "requiredLevel": 15,
               "slot": 5,
-              "subType": "Food & Drink",
-              "type": "Consumable",
-              "vendorPriceInCopper": 6,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 132815,
-              "id": 1179,
-              "isBound": false,
-              "itemLevel": 15,
-              "link": "|cnIQ1:|Hitem:1179::::::::19:1488:::::::::|h[Ice Cold Milk]|h|r",
-              "marketValueInCopper": 34,
-              "name": "Ice Cold Milk",
-              "quality": 1,
-              "requiredLevel": 5,
-              "slot": 6,
-              "subType": "Food & Drink",
-              "type": "Consumable",
-              "vendorPriceInCopper": 6,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 133995,
-              "id": 414,
-              "isBound": false,
-              "itemLevel": 15,
-              "link": "|cnIQ1:|Hitem:414::::::::19:1488:::::::::|h[Dalaran Sharp]|h|r",
-              "marketValueInCopper": 7,
-              "name": "Dalaran Sharp",
-              "quality": 1,
-              "requiredLevel": 5,
-              "slot": 7,
-              "subType": "Food & Drink",
-              "type": "Consumable",
-              "vendorPriceInCopper": 6,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 133974,
-              "id": 2681,
-              "isBound": false,
-              "itemLevel": 10,
-              "link": "|cnIQ1:|Hitem:2681::::::::19:1488:::::::::|h[Roasted Boar Meat]|h|r",
-              "marketValueInCopper": 20,
-              "name": "Roasted Boar Meat",
-              "quality": 1,
-              "requiredLevel": 1,
-              "slot": 8,
-              "subType": "Food & Drink",
-              "type": "Consumable",
-              "vendorPriceInCopper": 6,
+              "subType": "Daggers",
+              "type": "Weapon",
+              "vendorPriceInCopper": 1394,
               "verdict": "vendor"
             },
             {
@@ -492,7 +390,7 @@
               "name": "Arclight Spanner",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 9,
+              "slot": 6,
               "subType": "Miscellaneous",
               "type": "Weapon",
               "vendorPriceInCopper": 144,
@@ -509,7 +407,7 @@
               "name": "Blacksmith Hammer",
               "quality": 1,
               "requiredLevel": 1,
-              "slot": 10,
+              "slot": 7,
               "subType": "Miscellaneous",
               "type": "Weapon",
               "vendorPriceInCopper": 3,
@@ -526,71 +424,10 @@
               "name": "Fishing Pole",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 11,
+              "slot": 8,
               "subType": "Fishing Pole",
               "type": "Weapon",
               "vendorPriceInCopper": 4,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 132492,
-              "id": 832,
-              "isBound": false,
-              "itemLevel": 15,
-              "link": "|cnIQ2:|Hitem:832::::::::19:1488:::::::::|h[Silver Defias Belt]|h|r",
-              "marketValueInCopper": 1184,
-              "name": "Silver Defias Belt",
-              "quality": 2,
-              "requiredLevel": 10,
-              "slot": 12,
-              "subType": "Mail",
-              "type": "Armor",
-              "vendorPriceInCopper": 203,
-              "verdict": "vendor"
-            }
-          ],
-          "name": "Black Silk Pack",
-          "quality": 1,
-          "slots": 12
-        },
-        {
-          "freeSlots": 0,
-          "id": 5765,
-          "index": 2,
-          "items": [
-            {
-              "count": 1,
-              "icon": 134341,
-              "id": 723,
-              "isBound": false,
-              "itemLevel": 12,
-              "link": "|cnIQ1:|Hitem:723::::::::19:1488:::::::::|h[Goretusk Liver]|h|r",
-              "marketValueInCopper": 248,
-              "name": "Goretusk Liver",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 1,
-              "subType": "Cooking",
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 15,
-              "verdict": "vendor"
-            },
-            {
-              "count": 2,
-              "icon": 134342,
-              "id": 3172,
-              "isBound": false,
-              "itemLevel": 10,
-              "link": "|cnIQ1:|Hitem:3172::::::::19:1488:::::::::|h[Boar Intestines]|h|r",
-              "marketValueInCopper": 19,
-              "name": "Boar Intestines",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 2,
-              "subType": "Cooking",
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 18,
               "verdict": "vendor"
             },
             {
@@ -604,7 +441,7 @@
               "name": "Chunk of Boar Meat",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 3,
+              "slot": 9,
               "subType": "Cooking",
               "type": "Trade Goods",
               "vendorPriceInCopper": 3,
@@ -621,7 +458,7 @@
               "name": "Copper Bar",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 4,
+              "slot": 10,
               "subType": "Metal & Stone",
               "type": "Trade Goods",
               "vendorPriceInCopper": 10,
@@ -638,7 +475,7 @@
               "name": "Copper Ore",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 5,
+              "slot": 11,
               "subType": "Metal & Stone",
               "type": "Trade Goods",
               "vendorPriceInCopper": 5,
@@ -655,12 +492,22 @@
               "name": "Rough Stone",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 6,
+              "slot": 12,
               "subType": "Metal & Stone",
               "type": "Trade Goods",
               "vendorPriceInCopper": 2,
               "verdict": "vendor"
-            },
+            }
+          ],
+          "name": "Black Silk Pack",
+          "quality": 1,
+          "slots": 12
+        },
+        {
+          "freeSlots": 0,
+          "id": 5765,
+          "index": 2,
+          "items": [
             {
               "count": 20,
               "icon": 132911,
@@ -672,7 +519,7 @@
               "name": "Wool Cloth",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 7,
+              "slot": 1,
               "subType": "Cloth",
               "type": "Trade Goods",
               "vendorPriceInCopper": 33,
@@ -689,7 +536,7 @@
               "name": "Wool Cloth",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 8,
+              "slot": 2,
               "subType": "Cloth",
               "type": "Trade Goods",
               "vendorPriceInCopper": 33,
@@ -706,7 +553,7 @@
               "name": "Linen Cloth",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 9,
+              "slot": 3,
               "subType": "Cloth",
               "type": "Trade Goods",
               "vendorPriceInCopper": 13,
@@ -723,7 +570,7 @@
               "name": "Linen Cloth",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 10,
+              "slot": 4,
               "subType": "Cloth",
               "type": "Trade Goods",
               "vendorPriceInCopper": 13,
@@ -740,7 +587,7 @@
               "name": "Heavy Blasting Powder",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 11,
+              "slot": 5,
               "subType": "Parts",
               "type": "Trade Goods",
               "vendorPriceInCopper": 150,
@@ -757,22 +604,12 @@
               "name": "Handful of Copper Bolts",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 12,
+              "slot": 6,
               "subType": "Parts",
               "type": "Trade Goods",
               "vendorPriceInCopper": 12,
               "verdict": "vendor"
-            }
-          ],
-          "name": "Black Silk Pack",
-          "quality": 1,
-          "slots": 12
-        },
-        {
-          "freeSlots": 1,
-          "id": 5765,
-          "index": 3,
-          "items": [
+            },
             {
               "count": 4,
               "icon": 133848,
@@ -784,27 +621,10 @@
               "name": "Rough Blasting Powder",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 1,
+              "slot": 7,
               "subType": "Parts",
               "type": "Trade Goods",
               "vendorPriceInCopper": 4,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 4548890,
-              "id": 255007,
-              "isBound": false,
-              "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:255007::::::::19:1488:::::::::|h[Golem Isospring]|h|r",
-              "marketValueInCopper": 101,
-              "name": "Golem Isospring",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 2,
-              "subType": "Parts",
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 22,
               "verdict": "vendor"
             },
             {
@@ -818,7 +638,7 @@
               "name": "Flask of Oil",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 3,
+              "slot": 8,
               "subType": "Parts",
               "type": "Trade Goods",
               "vendorPriceInCopper": 25,
@@ -835,7 +655,7 @@
               "name": "Okra",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 4,
+              "slot": 9,
               "subType": "Quest",
               "type": "Quest",
               "vendorPriceInCopper": 6,
@@ -851,7 +671,7 @@
               "name": "Ceramic Jar",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 5,
+              "slot": 10,
               "subType": "Quest",
               "type": "Quest",
               "vendorPriceInCopper": 0,
@@ -867,7 +687,7 @@
               "name": "Strange Smelling Powder",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 6,
+              "slot": 11,
               "subType": "Quest",
               "type": "Quest",
               "vendorPriceInCopper": 0,
@@ -884,12 +704,22 @@
               "name": "Hops",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 7,
+              "slot": 12,
               "subType": "Quest",
               "type": "Quest",
               "vendorPriceInCopper": 8,
               "verdict": "vendor"
-            },
+            }
+          ],
+          "name": "Black Silk Pack",
+          "quality": 1,
+          "slots": 12
+        },
+        {
+          "freeSlots": 8,
+          "id": 5765,
+          "index": 3,
+          "items": [
             {
               "count": 200,
               "icon": 132384,
@@ -901,7 +731,7 @@
               "name": "Crafted Light Shot",
               "quality": 1,
               "requiredLevel": 5,
-              "slot": 8,
+              "slot": 1,
               "subType": "Bullet",
               "type": "Projectile",
               "vendorPriceInCopper": 0,
@@ -918,7 +748,7 @@
               "name": "Crafted Light Shot",
               "quality": 1,
               "requiredLevel": 5,
-              "slot": 9,
+              "slot": 2,
               "subType": "Bullet",
               "type": "Projectile",
               "vendorPriceInCopper": 0,
@@ -935,7 +765,7 @@
               "name": "Crafted Light Shot",
               "quality": 1,
               "requiredLevel": 5,
-              "slot": 10,
+              "slot": 3,
               "subType": "Bullet",
               "type": "Projectile",
               "vendorPriceInCopper": 0,
@@ -952,7 +782,7 @@
               "name": "Crafted Light Shot",
               "quality": 1,
               "requiredLevel": 5,
-              "slot": 11,
+              "slot": 4,
               "subType": "Bullet",
               "type": "Projectile",
               "vendorPriceInCopper": 0,
@@ -964,28 +794,10 @@
           "slots": 12
         },
         {
-          "freeSlots": 11,
+          "freeSlots": 12,
           "id": 5765,
           "index": 4,
-          "items": [
-            {
-              "count": 1,
-              "icon": 135637,
-              "id": 3184,
-              "isBound": true,
-              "itemLevel": 20,
-              "link": "|cnIQ2:|Hitem:3184::::::::19:1488:::1:12744::::::|h[Hook Dagger of Shadow Protection]|h|r",
-              "marketValueInCopper": 1646,
-              "name": "Hook Dagger of Shadow Protection",
-              "quality": 2,
-              "requiredLevel": 15,
-              "slot": 6,
-              "subType": "Daggers",
-              "type": "Weapon",
-              "vendorPriceInCopper": 1394,
-              "verdict": "vendor"
-            }
-          ],
+          "items": {},
           "name": "Black Silk Pack",
           "quality": 1,
           "slots": 12
@@ -1745,7 +1557,7 @@
         "name": "Plow Cushion",
         "race": "Dwarf",
         "realm": "Forever",
-        "restedXp": 2896,
+        "restedXp": 2912,
         "sex": "Male",
         "xp": 4720,
         "xpMax": 21300
@@ -1754,10 +1566,10 @@
         "subZone": "Ironforge",
         "zone": "Ironforge"
       },
-      "money": 20642,
+      "money": 21943,
       "played": {
-        "levelSeconds": 4007,
-        "totalSeconds": 129430
+        "levelSeconds": 4322,
+        "totalSeconds": 129745
       },
       "quests": [
         {
@@ -2275,7 +2087,7 @@
           "objectives": [
             {
               "isFinished": false,
-              "text": "1/8 Golem Isospring"
+              "text": "0/8 Golem Isospring"
             },
             {
               "isFinished": false,
@@ -2433,8 +2245,8 @@
           "value": 600
         }
       ],
-      "savedAt": "2026-12-07 20:38:45",
-      "savedAtEpoch": 1796693925,
+      "savedAt": "2026-12-07 20:45:38",
+      "savedAtEpoch": 1796694338,
       "sectionErrors": {},
       "skills": [
         {
@@ -3083,6 +2895,6 @@
       ]
     }
   },
-  "generatedAt": "2026-12-08T01:38:49+00:00",
+  "generatedAt": "2026-12-08T01:45:39+00:00",
   "player": "matt"
 }
