@@ -13,7 +13,7 @@
               "isBound": false,
               "itemLevel": 4,
               "link": "|cnIQ1:|Hitem:2901::::::::19:1488::14:::::::|h[Mining Pick]|h|r",
-              "marketValueInCopper": 59,
+              "marketValueInCopper": 58,
               "name": "Mining Pick",
               "quality": 1,
               "requiredLevel": 1,
@@ -46,7 +46,7 @@
               "isBound": false,
               "itemLevel": 5,
               "link": "|cnIQ1:|Hitem:4471::::::::19:1488:::::::::|h[Flint and Tinder]|h|r",
-              "marketValueInCopper": 124,
+              "marketValueInCopper": 123,
               "name": "Flint and Tinder",
               "quality": 1,
               "requiredLevel": 0,
@@ -79,7 +79,7 @@
               "isBound": false,
               "itemLevel": 10,
               "link": "|cnIQ1:|Hitem:2673::::::::19:1488:::::::::|h[Coyote Meat]|h|r",
-              "marketValueInCopper": 668,
+              "marketValueInCopper": 666,
               "name": "Coyote Meat",
               "quality": 1,
               "requiredLevel": 0,
@@ -245,7 +245,7 @@
               "isBound": false,
               "itemLevel": 5,
               "link": "|cnIQ1:|Hitem:4470::::::::19:1488:::::::::|h[Simple Wood]|h|r",
-              "marketValueInCopper": 86,
+              "marketValueInCopper": 85,
               "name": "Simple Wood",
               "quality": 1,
               "requiredLevel": 0,
@@ -262,7 +262,7 @@
               "isBound": false,
               "itemLevel": 1,
               "link": "|cnIQ1:|Hitem:255007::::::::19:1488:::::::::|h[Golem Isospring]|h|r",
-              "marketValueInCopper": 101,
+              "marketValueInCopper": 100,
               "name": "Golem Isospring",
               "quality": 1,
               "requiredLevel": 0,
@@ -279,7 +279,7 @@
               "isBound": false,
               "itemLevel": 1,
               "link": "|cnIQ0:|Hitem:255154::::::::19:1488:::::::::|h[Ruined Gyrostabilizer]|h|r",
-              "marketValueInCopper": 92,
+              "marketValueInCopper": 93,
               "name": "Ruined Gyrostabilizer",
               "quality": 0,
               "requiredLevel": 0,
@@ -313,7 +313,7 @@
               "isBound": false,
               "itemLevel": 1,
               "link": "|cnIQ1:|Hitem:248683::::::::19:1488:::::::::|h[Waylaid Crate: Apprentice Ore]|h|r",
-              "marketValueInCopper": 792,
+              "marketValueInCopper": 798,
               "name": "Waylaid Crate: Apprentice Ore",
               "quality": 1,
               "requiredLevel": 10,
@@ -355,7 +355,7 @@
               "isBound": false,
               "itemLevel": 4,
               "link": "|cnIQ1:|Hitem:279950::::::::19:1488:::::::::|h[Reagent Bot]|h|r",
-              "marketValueInCopper": 292,
+              "marketValueInCopper": 287,
               "name": "Reagent Bot",
               "quality": 1,
               "requiredLevel": 0,
@@ -439,7 +439,7 @@
               "isBound": false,
               "itemLevel": 10,
               "link": "|cnIQ1:|Hitem:211785::::::::19:1488:::::::::|h[Scroll: CWAL]|h|r",
-              "marketValueInCopper": 98,
+              "marketValueInCopper": 96,
               "name": "Scroll: CWAL",
               "quality": 1,
               "requiredLevel": 1,
@@ -456,7 +456,7 @@
               "isBound": true,
               "itemLevel": 20,
               "link": "|cnIQ2:|Hitem:3184::::::::19:1488:::1:12744::::::|h[Hook Dagger of Shadow Protection]|h|r",
-              "marketValueInCopper": 1646,
+              "marketValueInCopper": 1643,
               "name": "Hook Dagger of Shadow Protection",
               "quality": 2,
               "requiredLevel": 15,
@@ -473,7 +473,7 @@
               "isBound": false,
               "itemLevel": 16,
               "link": "|cnIQ2:|Hitem:15210::::::::19:1488:::1:12719::::::|h[Raider Shortsword of the Whale]|h|r",
-              "marketValueInCopper": 1102,
+              "marketValueInCopper": 1106,
               "name": "Raider Shortsword of the Whale",
               "quality": 2,
               "requiredLevel": 11,
@@ -506,7 +506,7 @@
               "isBound": false,
               "itemLevel": 10,
               "link": "|cnIQ1:|Hitem:6219::::::::19:1488::::::::Player-6935-0305653F:|h[Arclight Spanner]|h|r",
-              "marketValueInCopper": 717,
+              "marketValueInCopper": 743,
               "name": "Arclight Spanner",
               "quality": 1,
               "requiredLevel": 0,
@@ -523,7 +523,7 @@
               "isBound": false,
               "itemLevel": 1,
               "link": "|cnIQ1:|Hitem:5956::::::::19:1488::14:::::::|h[Blacksmith Hammer]|h|r",
-              "marketValueInCopper": 229,
+              "marketValueInCopper": 235,
               "name": "Blacksmith Hammer",
               "quality": 1,
               "requiredLevel": 1,
@@ -540,7 +540,7 @@
               "isBound": false,
               "itemLevel": 1,
               "link": "|cnIQ1:|Hitem:6256::::::::19:1488::14:::::::|h[Fishing Pole]|h|r",
-              "marketValueInCopper": 283,
+              "marketValueInCopper": 276,
               "name": "Fishing Pole",
               "quality": 1,
               "requiredLevel": 0,
@@ -583,7 +583,7 @@
               "isBound": false,
               "itemLevel": 9,
               "link": "|cnIQ1:|Hitem:2963::::::::19:1488:::::::::|h[Burnt Leather Boots]|h|r",
-              "marketValueInCopper": 2500,
+              "marketValueInCopper": 2516,
               "name": "Burnt Leather Boots",
               "quality": 1,
               "requiredLevel": 4,
@@ -594,20 +594,20 @@
               "verdict": "auction"
             },
             {
-              "count": 4,
-              "icon": 133970,
-              "id": 769,
+              "count": 1,
+              "icon": 135500,
+              "id": 3036,
               "isBound": false,
-              "itemLevel": 5,
-              "link": "|cnIQ1:|Hitem:769::::::::19:1488:::::::::|h[Chunk of Boar Meat]|h|r",
-              "marketValueInCopper": 48,
-              "name": "Chunk of Boar Meat",
-              "quality": 1,
-              "requiredLevel": 0,
+              "itemLevel": 15,
+              "link": "|cnIQ2:|Hitem:3036::::::::19:1488:::::::::|h[Heavy Shortbow]|h|r",
+              "marketValueInCopper": 816,
+              "name": "Heavy Shortbow",
+              "quality": 2,
+              "requiredLevel": 10,
               "slot": 3,
-              "subType": "Cooking",
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 3,
+              "subType": "Bows",
+              "type": "Weapon",
+              "vendorPriceInCopper": 515,
               "verdict": "vendor"
             },
             {
@@ -645,7 +645,7 @@
               "verdict": "auction"
             },
             {
-              "count": 19,
+              "count": 20,
               "icon": 135232,
               "id": 2835,
               "isBound": false,
@@ -780,7 +780,7 @@
               "isBound": false,
               "itemLevel": 10,
               "link": "|cnIQ1:|Hitem:4361::::::::19:1488:::::::::|h[Copper Tube]|h|r",
-              "marketValueInCopper": 214,
+              "marketValueInCopper": 213,
               "name": "Copper Tube",
               "quality": 1,
               "requiredLevel": 0,
@@ -848,7 +848,7 @@
               "isBound": false,
               "itemLevel": 25,
               "link": "|cnIQ1:|Hitem:933::::::::19:1488:::::::::|h[Large Rucksack]|h|r",
-              "marketValueInCopper": 3500,
+              "marketValueInCopper": 3491,
               "name": "Large Rucksack",
               "quality": 1,
               "requiredLevel": 0,
@@ -959,7 +959,7 @@
               "verdict": "vendor"
             },
             {
-              "count": 12,
+              "count": 14,
               "icon": 134566,
               "id": 2770,
               "isBound": false,
@@ -986,7 +986,7 @@
           "index": 4,
           "items": [
             {
-              "count": 6,
+              "count": 8,
               "icon": 135232,
               "id": 2835,
               "isBound": false,
@@ -1003,38 +1003,38 @@
               "verdict": "vendor"
             },
             {
-              "count": 1,
-              "icon": 133725,
-              "id": 3299,
+              "count": 10,
+              "icon": 132889,
+              "id": 2589,
               "isBound": false,
-              "itemLevel": 1,
-              "link": "|cnIQ0:|Hitem:3299::::::::19:1488:::::::::|h[Fractured Canine]|h|r",
-              "marketValueInCopper": 56,
-              "name": "Fractured Canine",
-              "quality": 0,
+              "itemLevel": 5,
+              "link": "|cnIQ1:|Hitem:2589::::::::19:1488:::::::::|h[Linen Cloth]|h|r",
+              "marketValueInCopper": 28,
+              "name": "Linen Cloth",
+              "quality": 1,
               "requiredLevel": 0,
-              "slot": 3,
-              "subType": "Junk",
-              "type": "Miscellaneous",
-              "vendorPriceInCopper": 48,
+              "slot": 2,
+              "subType": "Cloth",
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 13,
               "verdict": "vendor"
             },
             {
-              "count": 1,
-              "icon": 134294,
-              "id": 3399,
+              "count": 4,
+              "icon": 135242,
+              "id": 2775,
               "isBound": false,
-              "itemLevel": 1,
-              "link": "|cnIQ0:|Hitem:3399::::::::19:1488:::::::::|h[Vulture Talon]|h|r",
-              "marketValueInCopper": 174,
-              "name": "Vulture Talon",
-              "quality": 0,
+              "itemLevel": 10,
+              "link": "|cnIQ2:|Hitem:2775::::::::19:1488:::::::::|h[Silver Ore]|h|r",
+              "marketValueInCopper": 877,
+              "name": "Silver Ore",
+              "quality": 2,
               "requiredLevel": 0,
-              "slot": 4,
-              "subType": "Junk",
-              "type": "Miscellaneous",
-              "vendorPriceInCopper": 81,
-              "verdict": "vendor"
+              "slot": 3,
+              "subType": "Metal & Stone",
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 75,
+              "verdict": "auction"
             },
             {
               "count": 1,
@@ -1094,7 +1094,7 @@
               "isBound": false,
               "itemLevel": 14,
               "link": "|cnIQ0:|Hitem:3374::::::::19:1488:::::::::|h[Calico Belt]|h|r",
-              "marketValueInCopper": 203,
+              "marketValueInCopper": 201,
               "name": "Calico Belt",
               "quality": 0,
               "requiredLevel": 9,
@@ -1111,7 +1111,7 @@
               "isBound": false,
               "itemLevel": 9,
               "link": "|cnIQ0:|Hitem:3373::::::::19:1488:::::::::|h[Patchwork Bracers]|h|r",
-              "marketValueInCopper": 118,
+              "marketValueInCopper": 120,
               "name": "Patchwork Bracers",
               "quality": 0,
               "requiredLevel": 4,
@@ -1144,7 +1144,7 @@
               "isBound": false,
               "itemLevel": 15,
               "link": "|cnIQ0:|Hitem:2214::::::::19:1488:::::::::|h[Wooden Buckler]|h|r",
-              "marketValueInCopper": 322,
+              "marketValueInCopper": 328,
               "name": "Wooden Buckler",
               "quality": 0,
               "requiredLevel": 10,
@@ -1161,7 +1161,7 @@
               "isBound": false,
               "itemLevel": 14,
               "link": "|cnIQ0:|Hitem:2763::::::::19:1488:::::::::|h[Fisherman Knife]|h|r",
-              "marketValueInCopper": 311,
+              "marketValueInCopper": 310,
               "name": "Fisherman Knife",
               "quality": 0,
               "requiredLevel": 9,
@@ -1924,7 +1924,7 @@
           "isBound": true,
           "itemLevel": 1,
           "link": "|cnIQ1:|Hitem:49::::::::19:1488::75:::::::|h[Footpad's Shirt]|h|r",
-          "marketValueInCopper": 11439,
+          "marketValueInCopper": 11878,
           "name": "Footpad's Shirt",
           "quality": 1,
           "requiredLevel": 0,
@@ -1943,7 +1943,7 @@
           "isBound": true,
           "itemLevel": 20,
           "link": "|cnIQ2:|Hitem:15018::::::::19:1488::1:1:12743:1:28:5254:::::|h[Lupine Vest of Nature Protection]|h|r",
-          "marketValueInCopper": 1594,
+          "marketValueInCopper": 1589,
           "name": "Lupine Vest of Nature Protection",
           "quality": 2,
           "requiredLevel": 15,
@@ -1998,7 +1998,7 @@
           "isBound": true,
           "itemLevel": 22,
           "link": "|cnIQ2:|Hitem:6582::::::::19:1488:::1:12741::::::|h[Scouting Boots of Fire Protection]|h|r",
-          "marketValueInCopper": 1330,
+          "marketValueInCopper": 1326,
           "name": "Scouting Boots of Fire Protection",
           "quality": 2,
           "requiredLevel": 17,
@@ -2010,7 +2010,7 @@
         },
         {
           "count": 1,
-          "durability": 20,
+          "durability": 19,
           "durabilityMax": 20,
           "icon": 132607,
           "id": 1844,
@@ -2036,7 +2036,7 @@
           "isBound": true,
           "itemLevel": 22,
           "link": "|cnIQ2:|Hitem:15115::::::::19:1488::1:1:12719:1:28:5237:::::|h[Rigid Gloves of the Whale]|h|r",
-          "marketValueInCopper": 1846,
+          "marketValueInCopper": 1839,
           "name": "Rigid Gloves of the Whale",
           "quality": 2,
           "requiredLevel": 17,
@@ -2064,14 +2064,14 @@
         },
         {
           "count": 1,
-          "durability": 61,
+          "durability": 60,
           "durabilityMax": 65,
           "icon": 135662,
           "id": 2046,
           "isBound": true,
           "itemLevel": 24,
           "link": "|cnIQ2:|Hitem:2046::::::::19:1488:::::::::|h[Bluegill Kukri]|h|r",
-          "marketValueInCopper": 3605,
+          "marketValueInCopper": 3611,
           "name": "Bluegill Kukri",
           "quality": 2,
           "requiredLevel": 19,
@@ -2090,7 +2090,7 @@
           "isBound": true,
           "itemLevel": 19,
           "link": "|cnIQ2:|Hitem:899::::::::19:1488:::::::::|h[Venom Web Fang]|h|r",
-          "marketValueInCopper": 2515,
+          "marketValueInCopper": 2526,
           "name": "Venom Web Fang",
           "quality": 2,
           "requiredLevel": 14,
@@ -2129,149 +2129,21 @@
         "name": "Plow Cushion",
         "race": "Dwarf",
         "realm": "Forever",
-        "restedXp": 850,
+        "restedXp": 212,
         "sex": "Male",
-        "xp": 12608,
+        "xp": 13246,
         "xpMax": 21300
       },
       "location": {
         "subZone": "Gold Coast Quarry",
         "zone": "Westfall"
       },
-      "money": 15660,
+      "money": 15731,
       "played": {
-        "levelSeconds": 5183,
-        "totalSeconds": 130606
+        "levelSeconds": 8255,
+        "totalSeconds": 133678
       },
       "quests": [
-        {
-          "id": 0,
-          "isComplete": false,
-          "isHeader": true,
-          "level": 0,
-          "objectives": {},
-          "title": "Blackfathom Deeps"
-        },
-        {
-          "id": 971,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 23,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "0/1 Lorgalis Manuscript"
-            }
-          ],
-          "title": "Knowledge in the Deeps",
-          "zone": "Blackfathom Deeps"
-        },
-        {
-          "id": 0,
-          "isComplete": false,
-          "isHeader": true,
-          "level": 0,
-          "objectives": {},
-          "title": "Dun Morogh"
-        },
-        {
-          "id": 98321,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 7,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "0/8 Flintfire's Shipment"
-            }
-          ],
-          "title": "Flintfire's Shipment",
-          "zone": "Dun Morogh"
-        },
-        {
-          "id": 313,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 7,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "0/8 Wendigo Mane"
-            }
-          ],
-          "title": "The Grizzled Den",
-          "zone": "Dun Morogh"
-        },
-        {
-          "id": 98326,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 9,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "0/1 Sack of Fish"
-            }
-          ],
-          "title": "Frosthowl",
-          "zone": "Dun Morogh"
-        },
-        {
-          "id": 315,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 9,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "0/6 Shimmerweed"
-            }
-          ],
-          "title": "The Perfect Stout",
-          "zone": "Dun Morogh"
-        },
-        {
-          "id": 95041,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 10,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "0/7 Gnomeregan Archival Data"
-            }
-          ],
-          "title": "Data Hoarders",
-          "zone": "Dun Morogh"
-        },
-        {
-          "id": 314,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 12,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "0/1 Fang of Vagash"
-            }
-          ],
-          "title": "Protecting the Herd",
-          "zone": "Dun Morogh"
-        },
-        {
-          "id": 312,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 12,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "0/1 MacGrann's Dried Meats"
-            }
-          ],
-          "title": "Tundra MacGrann's Stolen Stash",
-          "zone": "Dun Morogh"
-        },
         {
           "id": 0,
           "isComplete": false,
@@ -2293,51 +2165,6 @@
           ],
           "title": "The Darkmoon Faire",
           "zone": "Ironforge"
-        },
-        {
-          "id": 0,
-          "isComplete": false,
-          "isHeader": true,
-          "level": 0,
-          "objectives": {},
-          "title": "Loch Modan"
-        },
-        {
-          "id": 86667,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 10,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "0/1 Jar of Snow"
-            }
-          ],
-          "title": "Snowbound",
-          "zone": "Loch Modan"
-        },
-        {
-          "id": 302,
-          "isComplete": true,
-          "isHeader": false,
-          "level": 15,
-          "objectives": {},
-          "title": "Powder to Ironband",
-          "zone": "Loch Modan"
-        },
-        {
-          "id": 161,
-          "isComplete": true,
-          "isHeader": false,
-          "level": 18,
-          "objectives": [
-            {
-              "isFinished": true,
-              "text": "Chief Engineer Hinderweir wants you to take the strange smelling powder to Ashlan Stonesmirk, the explosives expert in Dun Modr."
-            }
-          ],
-          "title": "A Dark Threat Looms",
-          "zone": "Loch Modan"
         },
         {
           "id": 0,
@@ -2521,28 +2348,6 @@
           "isHeader": true,
           "level": 0,
           "objectives": {},
-          "title": "Warsong Gulch"
-        },
-        {
-          "id": 8372,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 19,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "1/3 Warsong Gulch Mark of Honor"
-            }
-          ],
-          "title": "Fight for Warsong Gulch",
-          "zone": "Warsong Gulch"
-        },
-        {
-          "id": 0,
-          "isComplete": false,
-          "isHeader": true,
-          "level": 0,
-          "objectives": {},
           "title": "Westfall"
         },
         {
@@ -2650,6 +2455,201 @@
           "isHeader": true,
           "level": 0,
           "objectives": {},
+          "title": "Blackfathom Deeps"
+        },
+        {
+          "id": 971,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 23,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/1 Lorgalis Manuscript"
+            }
+          ],
+          "title": "Knowledge in the Deeps",
+          "zone": "Blackfathom Deeps"
+        },
+        {
+          "id": 0,
+          "isComplete": false,
+          "isHeader": true,
+          "level": 0,
+          "objectives": {},
+          "title": "Dun Morogh"
+        },
+        {
+          "id": 98321,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 7,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/8 Flintfire's Shipment"
+            }
+          ],
+          "title": "Flintfire's Shipment",
+          "zone": "Dun Morogh"
+        },
+        {
+          "id": 313,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 7,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/8 Wendigo Mane"
+            }
+          ],
+          "title": "The Grizzled Den",
+          "zone": "Dun Morogh"
+        },
+        {
+          "id": 98326,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 9,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/1 Sack of Fish"
+            }
+          ],
+          "title": "Frosthowl",
+          "zone": "Dun Morogh"
+        },
+        {
+          "id": 315,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 9,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/6 Shimmerweed"
+            }
+          ],
+          "title": "The Perfect Stout",
+          "zone": "Dun Morogh"
+        },
+        {
+          "id": 95041,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 10,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/7 Gnomeregan Archival Data"
+            }
+          ],
+          "title": "Data Hoarders",
+          "zone": "Dun Morogh"
+        },
+        {
+          "id": 314,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 12,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/1 Fang of Vagash"
+            }
+          ],
+          "title": "Protecting the Herd",
+          "zone": "Dun Morogh"
+        },
+        {
+          "id": 312,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 12,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/1 MacGrann's Dried Meats"
+            }
+          ],
+          "title": "Tundra MacGrann's Stolen Stash",
+          "zone": "Dun Morogh"
+        },
+        {
+          "id": 0,
+          "isComplete": false,
+          "isHeader": true,
+          "level": 0,
+          "objectives": {},
+          "title": "Loch Modan"
+        },
+        {
+          "id": 86667,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 10,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/1 Jar of Snow"
+            }
+          ],
+          "title": "Snowbound",
+          "zone": "Loch Modan"
+        },
+        {
+          "id": 302,
+          "isComplete": true,
+          "isHeader": false,
+          "level": 15,
+          "objectives": {},
+          "title": "Powder to Ironband",
+          "zone": "Loch Modan"
+        },
+        {
+          "id": 161,
+          "isComplete": true,
+          "isHeader": false,
+          "level": 18,
+          "objectives": [
+            {
+              "isFinished": true,
+              "text": "Chief Engineer Hinderweir wants you to take the strange smelling powder to Ashlan Stonesmirk, the explosives expert in Dun Modr."
+            }
+          ],
+          "title": "A Dark Threat Looms",
+          "zone": "Loch Modan"
+        },
+        {
+          "id": 0,
+          "isComplete": false,
+          "isHeader": true,
+          "level": 0,
+          "objectives": {},
+          "title": "Warsong Gulch"
+        },
+        {
+          "id": 8372,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 19,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "1/3 Warsong Gulch Mark of Honor"
+            }
+          ],
+          "title": "Fight for Warsong Gulch",
+          "zone": "Warsong Gulch"
+        },
+        {
+          "id": 0,
+          "isComplete": false,
+          "isHeader": true,
+          "level": 0,
+          "objectives": {},
           "title": "Rogue"
         },
         {
@@ -2729,8 +2729,8 @@
           "value": 600
         }
       ],
-      "savedAt": "2026-12-07 21:44:18",
-      "savedAtEpoch": 1796697858,
+      "savedAt": "2026-12-07 21:47:53",
+      "savedAtEpoch": 1796698073,
       "sectionErrors": {},
       "skills": [
         {
@@ -2870,7 +2870,7 @@
           "modifier": 0,
           "name": "Mining",
           "parentSkillLineID": 186,
-          "rank": 74,
+          "rank": 77,
           "rankCost": 0,
           "skillID": 2946,
           "skillLineCategoryID": 11,
@@ -2888,7 +2888,7 @@
           "modifier": 0,
           "name": "Mining",
           "parentSkillLineID": 0,
-          "rank": 74,
+          "rank": 77,
           "rankCost": 0,
           "skillID": 186,
           "skillLineCategoryID": 11,
@@ -3379,6 +3379,6 @@
       ]
     }
   },
-  "generatedAt": "2026-12-08T02:44:21+00:00",
+  "generatedAt": "2026-12-08T02:48:33+00:00",
   "player": "matt"
 }
