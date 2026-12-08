@@ -13,7 +13,7 @@
               "isBound": false,
               "itemLevel": 4,
               "link": "|cnIQ1:|Hitem:2901::::::::19:1488::14:::::::|h[Mining Pick]|h|r",
-              "marketValueInCopper": 67,
+              "marketValueInCopper": 59,
               "name": "Mining Pick",
               "quality": 1,
               "requiredLevel": 1,
@@ -46,7 +46,7 @@
               "isBound": false,
               "itemLevel": 5,
               "link": "|cnIQ1:|Hitem:4471::::::::19:1488:::::::::|h[Flint and Tinder]|h|r",
-              "marketValueInCopper": 141,
+              "marketValueInCopper": 124,
               "name": "Flint and Tinder",
               "quality": 1,
               "requiredLevel": 0,
@@ -143,7 +143,7 @@
               "isBound": false,
               "itemLevel": 10,
               "link": "|cnIQ1:|Hitem:729::::::::19:1488:::::::::|h[Stringy Vulture Meat]|h|r",
-              "marketValueInCopper": 143,
+              "marketValueInCopper": 133,
               "name": "Stringy Vulture Meat",
               "quality": 1,
               "requiredLevel": 0,
@@ -176,7 +176,7 @@
               "isBound": true,
               "itemLevel": 19,
               "link": "|cnIQ2:|Hitem:899::::::::19:1488:::::::::|h[Venom Web Fang]|h|r",
-              "marketValueInCopper": 2291,
+              "marketValueInCopper": 2515,
               "name": "Venom Web Fang",
               "quality": 2,
               "requiredLevel": 14,
@@ -193,7 +193,7 @@
               "isBound": false,
               "itemLevel": 13,
               "link": "|cnIQ1:|Hitem:858::::::::19:1488:::::::::|h[Lesser Healing Potion]|h|r",
-              "marketValueInCopper": 32,
+              "marketValueInCopper": 31,
               "name": "Lesser Healing Potion",
               "quality": 1,
               "requiredLevel": 3,
@@ -210,7 +210,7 @@
               "isBound": false,
               "itemLevel": 13,
               "link": "|cnIQ1:|Hitem:858::::::::19:1488:::::::::|h[Lesser Healing Potion]|h|r",
-              "marketValueInCopper": 32,
+              "marketValueInCopper": 31,
               "name": "Lesser Healing Potion",
               "quality": 1,
               "requiredLevel": 3,
@@ -227,7 +227,7 @@
               "isBound": false,
               "itemLevel": 13,
               "link": "|cnIQ1:|Hitem:858::::::::19:1488:::::::::|h[Lesser Healing Potion]|h|r",
-              "marketValueInCopper": 32,
+              "marketValueInCopper": 31,
               "name": "Lesser Healing Potion",
               "quality": 1,
               "requiredLevel": 3,
@@ -244,7 +244,7 @@
               "isBound": false,
               "itemLevel": 5,
               "link": "|cnIQ1:|Hitem:4470::::::::19:1488:::::::::|h[Simple Wood]|h|r",
-              "marketValueInCopper": 88,
+              "marketValueInCopper": 86,
               "name": "Simple Wood",
               "quality": 1,
               "requiredLevel": 0,
@@ -261,7 +261,7 @@
               "isBound": false,
               "itemLevel": 5,
               "link": "|cnIQ1:|Hitem:6889::::::::19:1488:::::::::|h[Small Egg]|h|r",
-              "marketValueInCopper": 196,
+              "marketValueInCopper": 197,
               "name": "Small Egg",
               "quality": 1,
               "requiredLevel": 0,
@@ -278,7 +278,7 @@
               "isBound": false,
               "itemLevel": 25,
               "link": "|cnIQ1:|Hitem:6308::::::::19:1488:::::::::|h[Raw Bristle Whisker Catfish]|h|r",
-              "marketValueInCopper": 30,
+              "marketValueInCopper": 26,
               "name": "Raw Bristle Whisker Catfish",
               "quality": 1,
               "requiredLevel": 15,
@@ -311,7 +311,7 @@
               "isBound": false,
               "itemLevel": 1,
               "link": "|cnIQ1:|Hitem:248683::::::::19:1488:::::::::|h[Waylaid Crate: Apprentice Ore]|h|r",
-              "marketValueInCopper": 740,
+              "marketValueInCopper": 792,
               "name": "Waylaid Crate: Apprentice Ore",
               "quality": 1,
               "requiredLevel": 10,
@@ -353,7 +353,7 @@
               "isBound": false,
               "itemLevel": 4,
               "link": "|cnIQ1:|Hitem:279981::::::::19:1488:::::::::|h[Basic Campfire Kit]|h|r",
-              "marketValueInCopper": 136,
+              "marketValueInCopper": 116,
               "name": "Basic Campfire Kit",
               "quality": 1,
               "requiredLevel": 0,
@@ -370,7 +370,7 @@
               "isBound": false,
               "itemLevel": 4,
               "link": "|cnIQ1:|Hitem:279950::::::::19:1488:::::::::|h[Reagent Bot]|h|r",
-              "marketValueInCopper": 261,
+              "marketValueInCopper": 292,
               "name": "Reagent Bot",
               "quality": 1,
               "requiredLevel": 0,
@@ -420,7 +420,7 @@
               "isBound": false,
               "itemLevel": 15,
               "link": "|cnIQ1:|Hitem:2287::::::::19:1488:::::::::|h[Haunch of Meat]|h|r",
-              "marketValueInCopper": 17,
+              "marketValueInCopper": 16,
               "name": "Haunch of Meat",
               "quality": 1,
               "requiredLevel": 5,
@@ -437,7 +437,7 @@
               "isBound": false,
               "itemLevel": 15,
               "link": "|cnIQ1:|Hitem:1179::::::::19:1488:::::::::|h[Ice Cold Milk]|h|r",
-              "marketValueInCopper": 31,
+              "marketValueInCopper": 34,
               "name": "Ice Cold Milk",
               "quality": 1,
               "requiredLevel": 5,
@@ -471,7 +471,7 @@
               "isBound": false,
               "itemLevel": 10,
               "link": "|cnIQ1:|Hitem:2681::::::::19:1488:::::::::|h[Roasted Boar Meat]|h|r",
-              "marketValueInCopper": 22,
+              "marketValueInCopper": 20,
               "name": "Roasted Boar Meat",
               "quality": 1,
               "requiredLevel": 1,
@@ -483,19 +483,19 @@
             },
             {
               "count": 1,
-              "icon": 135321,
-              "id": 2078,
-              "isBound": true,
-              "itemLevel": 18,
-              "link": "|cnIQ2:|Hitem:2078::::::::19:1488:::1:12719::::::|h[Northern Shortsword of the Whale]|h|r",
-              "marketValueInCopper": 1240,
-              "name": "Northern Shortsword of the Whale",
-              "quality": 2,
-              "requiredLevel": 13,
+              "icon": 134520,
+              "id": 6219,
+              "isBound": false,
+              "itemLevel": 10,
+              "link": "|cnIQ1:|Hitem:6219::::::::19:1488::::::::Player-6935-0305653F:|h[Arclight Spanner]|h|r",
+              "marketValueInCopper": 717,
+              "name": "Arclight Spanner",
+              "quality": 1,
+              "requiredLevel": 0,
               "slot": 11,
-              "subType": "One-Handed Swords",
+              "subType": "Miscellaneous",
               "type": "Weapon",
-              "vendorPriceInCopper": 1070,
+              "vendorPriceInCopper": 144,
               "verdict": "vendor"
             },
             {
@@ -505,7 +505,7 @@
               "isBound": false,
               "itemLevel": 1,
               "link": "|cnIQ1:|Hitem:5956::::::::19:1488::14:::::::|h[Blacksmith Hammer]|h|r",
-              "marketValueInCopper": 107,
+              "marketValueInCopper": 229,
               "name": "Blacksmith Hammer",
               "quality": 1,
               "requiredLevel": 1,
@@ -532,7 +532,7 @@
               "isBound": false,
               "itemLevel": 1,
               "link": "|cnIQ1:|Hitem:6256::::::::19:1488::14:::::::|h[Fishing Pole]|h|r",
-              "marketValueInCopper": 250,
+              "marketValueInCopper": 283,
               "name": "Fishing Pole",
               "quality": 1,
               "requiredLevel": 0,
@@ -549,7 +549,7 @@
               "isBound": false,
               "itemLevel": 15,
               "link": "|cnIQ2:|Hitem:832::::::::19:1488:::::::::|h[Silver Defias Belt]|h|r",
-              "marketValueInCopper": 1071,
+              "marketValueInCopper": 1184,
               "name": "Silver Defias Belt",
               "quality": 2,
               "requiredLevel": 10,
@@ -566,7 +566,7 @@
               "isBound": false,
               "itemLevel": 12,
               "link": "|cnIQ1:|Hitem:723::::::::19:1488:::::::::|h[Goretusk Liver]|h|r",
-              "marketValueInCopper": 222,
+              "marketValueInCopper": 248,
               "name": "Goretusk Liver",
               "quality": 1,
               "requiredLevel": 0,
@@ -600,7 +600,7 @@
               "isBound": false,
               "itemLevel": 5,
               "link": "|cnIQ1:|Hitem:769::::::::19:1488:::::::::|h[Chunk of Boar Meat]|h|r",
-              "marketValueInCopper": 49,
+              "marketValueInCopper": 48,
               "name": "Chunk of Boar Meat",
               "quality": 1,
               "requiredLevel": 0,
@@ -617,7 +617,7 @@
               "isBound": false,
               "itemLevel": 10,
               "link": "|cnIQ1:|Hitem:2840::::::::19:1488:::::::::|h[Copper Bar]|h|r",
-              "marketValueInCopper": 128,
+              "marketValueInCopper": 126,
               "name": "Copper Bar",
               "quality": 1,
               "requiredLevel": 0,
@@ -634,7 +634,7 @@
               "isBound": false,
               "itemLevel": 10,
               "link": "|cnIQ1:|Hitem:2770::::::::19:1488:::::::::|h[Copper Ore]|h|r",
-              "marketValueInCopper": 120,
+              "marketValueInCopper": 119,
               "name": "Copper Ore",
               "quality": 1,
               "requiredLevel": 0,
@@ -668,7 +668,7 @@
               "isBound": false,
               "itemLevel": 15,
               "link": "|cnIQ1:|Hitem:2592::::::::19:1488:::::::::|h[Wool Cloth]|h|r",
-              "marketValueInCopper": 148,
+              "marketValueInCopper": 147,
               "name": "Wool Cloth",
               "quality": 1,
               "requiredLevel": 0,
@@ -685,7 +685,7 @@
               "isBound": false,
               "itemLevel": 15,
               "link": "|cnIQ1:|Hitem:2592::::::::19:1488:::::::::|h[Wool Cloth]|h|r",
-              "marketValueInCopper": 148,
+              "marketValueInCopper": 147,
               "name": "Wool Cloth",
               "quality": 1,
               "requiredLevel": 0,
@@ -746,7 +746,7 @@
               "isBound": false,
               "itemLevel": 25,
               "link": "|cnIQ1:|Hitem:4377::::::::19:1488:::::::::|h[Heavy Blasting Powder]|h|r",
-              "marketValueInCopper": 477,
+              "marketValueInCopper": 475,
               "name": "Heavy Blasting Powder",
               "quality": 1,
               "requiredLevel": 0,
@@ -763,7 +763,7 @@
               "isBound": false,
               "itemLevel": 8,
               "link": "|cnIQ1:|Hitem:4359::::::::19:1488:::::::::|h[Handful of Copper Bolts]|h|r",
-              "marketValueInCopper": 192,
+              "marketValueInCopper": 202,
               "name": "Handful of Copper Bolts",
               "quality": 1,
               "requiredLevel": 0,
@@ -780,7 +780,7 @@
               "isBound": false,
               "itemLevel": 5,
               "link": "|cnIQ1:|Hitem:4357::::::::19:1488:::::::::|h[Rough Blasting Powder]|h|r",
-              "marketValueInCopper": 18,
+              "marketValueInCopper": 16,
               "name": "Rough Blasting Powder",
               "quality": 1,
               "requiredLevel": 0,
@@ -797,7 +797,7 @@
               "isBound": false,
               "itemLevel": 1,
               "link": "|cnIQ1:|Hitem:255007::::::::19:1488:::::::::|h[Golem Isospring]|h|r",
-              "marketValueInCopper": 107,
+              "marketValueInCopper": 101,
               "name": "Golem Isospring",
               "quality": 1,
               "requiredLevel": 0,
@@ -814,7 +814,7 @@
               "isBound": false,
               "itemLevel": 1,
               "link": "|cnIQ1:|Hitem:814::::::::19:1488:::::::::|h[Flask of Oil]|h|r",
-              "marketValueInCopper": 27,
+              "marketValueInCopper": 26,
               "name": "Flask of Oil",
               "quality": 1,
               "requiredLevel": 0,
@@ -831,7 +831,7 @@
               "isBound": false,
               "itemLevel": 9,
               "link": "|cnIQ1:|Hitem:732::::::::19:1488:::::::::|h[Okra]|h|r",
-              "marketValueInCopper": 12,
+              "marketValueInCopper": 17,
               "name": "Okra",
               "quality": 1,
               "requiredLevel": 0,
@@ -880,7 +880,7 @@
               "isBound": false,
               "itemLevel": 1,
               "link": "|cnIQ1:|Hitem:1274::::::::19:1488:::::::::|h[Hops]|h|r",
-              "marketValueInCopper": 13,
+              "marketValueInCopper": 14,
               "name": "Hops",
               "quality": 1,
               "requiredLevel": 0,
@@ -897,7 +897,7 @@
               "isBound": false,
               "itemLevel": 1,
               "link": "|cnIQ1:|Hitem:17056::::::::19:1488:::::::::|h[Light Feather]|h|r",
-              "marketValueInCopper": 484,
+              "marketValueInCopper": 601,
               "name": "Light Feather",
               "quality": 1,
               "requiredLevel": 0,
@@ -991,6 +991,546 @@
           "slots": 12
         }
       ],
+      "completedQuests": [
+        {
+          "id": 9,
+          "title": "The Killing Fields"
+        },
+        {
+          "id": 12,
+          "title": "The People's Militia"
+        },
+        {
+          "id": 13,
+          "title": "The People's Militia"
+        },
+        {
+          "id": 36,
+          "title": "Westfall Stew"
+        },
+        {
+          "id": 40,
+          "title": "A Fishy Peril"
+        },
+        {
+          "id": 64,
+          "title": "The Forgotten Heirloom"
+        },
+        {
+          "id": 65,
+          "title": "The Defias Brotherhood"
+        },
+        {
+          "id": 89,
+          "title": "The Everstill Bridge"
+        },
+        {
+          "id": 109,
+          "title": "Report to Gryan Stoutmantle"
+        },
+        {
+          "id": 118,
+          "title": "The Price of Shoes"
+        },
+        {
+          "id": 119,
+          "title": "Return to Verner"
+        },
+        {
+          "id": 120,
+          "title": "Messenger to Stormwind"
+        },
+        {
+          "id": 121,
+          "title": "Messenger to Stormwind"
+        },
+        {
+          "id": 125,
+          "title": "The Lost Tools"
+        },
+        {
+          "id": 127,
+          "title": "Selling Fish"
+        },
+        {
+          "id": 129,
+          "title": "A Free Lunch"
+        },
+        {
+          "id": 130,
+          "title": "Visit the Herbalist"
+        },
+        {
+          "id": 131,
+          "title": "Delivering Daffodils"
+        },
+        {
+          "id": 132,
+          "title": "The Defias Brotherhood"
+        },
+        {
+          "id": 151,
+          "title": "Poor Old Blanchy"
+        },
+        {
+          "id": 153,
+          "title": "Red Leather Bandanas"
+        },
+        {
+          "id": 170,
+          "title": "A New Threat"
+        },
+        {
+          "id": 179,
+          "title": "Dwarven Outfitters"
+        },
+        {
+          "id": 182,
+          "title": "The Troll Cave"
+        },
+        {
+          "id": 183,
+          "title": "The Boar Hunter"
+        },
+        {
+          "id": 199,
+          "title": "A Dark Threat Looms"
+        },
+        {
+          "id": 218,
+          "title": "The Stolen Journal"
+        },
+        {
+          "id": 233,
+          "title": "Coldridge Valley Mail Delivery"
+        },
+        {
+          "id": 234,
+          "title": "Coldridge Valley Mail Delivery"
+        },
+        {
+          "id": 244,
+          "title": "Encroaching Gnolls"
+        },
+        {
+          "id": 246,
+          "title": "Assessing the Threat"
+        },
+        {
+          "id": 250,
+          "title": "A Dark Threat Looms"
+        },
+        {
+          "id": 257,
+          "title": "A Hunter's Boast"
+        },
+        {
+          "id": 258,
+          "title": "A Hunter's Challenge"
+        },
+        {
+          "id": 282,
+          "title": "Senir's Observations"
+        },
+        {
+          "id": 287,
+          "title": "Frostmane Hold"
+        },
+        {
+          "id": 291,
+          "title": "The Reports"
+        },
+        {
+          "id": 297,
+          "title": "Gathering Idols"
+        },
+        {
+          "id": 298,
+          "title": "Excavation Progress Report"
+        },
+        {
+          "id": 301,
+          "title": "Report to Ironforge"
+        },
+        {
+          "id": 307,
+          "title": "Filthy Paws"
+        },
+        {
+          "id": 310,
+          "title": "Bitter Rivals"
+        },
+        {
+          "id": 311,
+          "title": "Return to Marleth"
+        },
+        {
+          "id": 317,
+          "title": "Stocking Jetsteam"
+        },
+        {
+          "id": 318,
+          "title": "Evershine"
+        },
+        {
+          "id": 319,
+          "title": "A Favor for Evershine"
+        },
+        {
+          "id": 320,
+          "title": "Return to Bellowfiz"
+        },
+        {
+          "id": 353,
+          "title": "Stormpike's Delivery"
+        },
+        {
+          "id": 385,
+          "title": "Crocolisk Hunting"
+        },
+        {
+          "id": 400,
+          "title": "Tools for Steelgrill"
+        },
+        {
+          "id": 412,
+          "title": "Operation Recombobulation"
+        },
+        {
+          "id": 416,
+          "title": "Rat Catching"
+        },
+        {
+          "id": 420,
+          "title": "Senir's Observations"
+        },
+        {
+          "id": 432,
+          "title": "Those Blasted Troggs!"
+        },
+        {
+          "id": 433,
+          "title": "The Public Servant"
+        },
+        {
+          "id": 436,
+          "title": "Ironband's Excavation"
+        },
+        {
+          "id": 1338,
+          "title": "Stormpike's Order"
+        },
+        {
+          "id": 1339,
+          "title": "Mountaineer Stormpike's Task"
+        },
+        {
+          "id": 2038,
+          "title": "Bingles' Missing Supplies"
+        },
+        {
+          "id": 2039,
+          "title": "Find Bingles"
+        },
+        {
+          "id": 2041,
+          "title": "Speak with Shoni"
+        },
+        {
+          "id": 2160,
+          "title": "Supplies to Tannok"
+        },
+        {
+          "id": 2218,
+          "title": "Road to Salvation"
+        },
+        {
+          "id": 2299,
+          "title": "To Hulfdan!"
+        },
+        {
+          "id": 3109,
+          "title": "Encrypted Rune"
+        },
+        {
+          "id": 3364,
+          "title": "Scalding Mornbrew Delivery"
+        },
+        {
+          "id": 3365,
+          "title": "Bring Back the Mug"
+        },
+        {
+          "id": 3741,
+          "title": "Hilary's Necklace"
+        },
+        {
+          "id": 5541,
+          "title": "Ammo for Rumbleshot"
+        },
+        {
+          "id": 6387,
+          "title": "Honor Students"
+        },
+        {
+          "id": 6661,
+          "title": "Deeprun Rat Roundup"
+        },
+        {
+          "id": 6662,
+          "title": "Me Brother, Nipsy"
+        },
+        {
+          "id": 86758,
+          "title": "Twisting the Knife"
+        },
+        {
+          "id": 92742,
+          "title": "Testing the Wells"
+        },
+        {
+          "id": 92744,
+          "title": "Murloc Gills"
+        },
+        {
+          "id": 92909,
+          "title": "Harvesting the Harvesters"
+        },
+        {
+          "id": 92910,
+          "title": "Harvesting the Harvesters"
+        },
+        {
+          "id": 95213,
+          "title": "Stolen Blasting Powder"
+        },
+        {
+          "id": 95214,
+          "title": "Stolen Blasting Powder"
+        },
+        {
+          "id": 95998,
+          "title": "The Great Outdoors"
+        },
+        {
+          "id": 96046,
+          "title": "Camping 101: Mining"
+        },
+        {
+          "id": 96058,
+          "title": "Camping 101: Engineering"
+        },
+        {
+          "id": 96101,
+          "title": "The Great Outdoors"
+        },
+        {
+          "id": 96390,
+          "title": "Nip 'Em in the Bud"
+        },
+        {
+          "id": 96391,
+          "title": "Underground Map"
+        },
+        {
+          "id": 96392,
+          "title": "Farsen's Watch"
+        },
+        {
+          "id": 96393,
+          "title": "Old Ironforge Incursion"
+        },
+        {
+          "id": 96395,
+          "title": "An Ancient Grudge"
+        },
+        {
+          "id": 96403,
+          "title": "Important Heirlooms"
+        },
+        {
+          "id": 96408,
+          "title": "A Visitor to Dun Morogh"
+        },
+        {
+          "id": 96604,
+          "title": "The Great Outdoors"
+        },
+        {
+          "id": 96605,
+          "title": "The Great Outdoors"
+        },
+        {
+          "id": 96606,
+          "title": "The Great Outdoors"
+        },
+        {
+          "id": 96607,
+          "title": "The Great Outdoors"
+        },
+        {
+          "id": 96608,
+          "title": "The Great Outdoors"
+        },
+        {
+          "id": 96626,
+          "title": "Camping 101: Cooking"
+        },
+        {
+          "id": 96627,
+          "title": "The Adventurer"
+        },
+        {
+          "id": 96628,
+          "title": "The Adventurer"
+        },
+        {
+          "id": 96629,
+          "title": "Camping 101: Cooking"
+        },
+        {
+          "id": 96630,
+          "title": "The Adventurer"
+        },
+        {
+          "id": 96634,
+          "title": "Camping 101: Cooking"
+        },
+        {
+          "id": 96638,
+          "title": "The Adventurer"
+        },
+        {
+          "id": 96646,
+          "title": "Camping 101: Cooking"
+        },
+        {
+          "id": 96652,
+          "title": "The Adventurer"
+        },
+        {
+          "id": 96655,
+          "title": "Camping 101: Cooking"
+        },
+        {
+          "id": 96656,
+          "title": "The Adventurer"
+        },
+        {
+          "id": 96658,
+          "title": "Camping 101: Cooking"
+        },
+        {
+          "id": 96659,
+          "title": "The Adventurer"
+        },
+        {
+          "id": 96661,
+          "title": "Camping 101: Cooking"
+        },
+        {
+          "id": 97894,
+          "title": "Business in Auberdine"
+        },
+        {
+          "id": 97902,
+          "title": "Camping 101: Engineering"
+        },
+        {
+          "id": 97907,
+          "title": "Camping 101: Mining"
+        },
+        {
+          "id": 97918,
+          "title": "Camping 101: Engineering"
+        },
+        {
+          "id": 97923,
+          "title": "Camping 101: Mining"
+        },
+        {
+          "id": 97930,
+          "title": "Camping 101: Engineering"
+        },
+        {
+          "id": 97935,
+          "title": "Camping 101: Mining"
+        },
+        {
+          "id": 97941,
+          "title": "Camping 101: Engineering"
+        },
+        {
+          "id": 97948,
+          "title": "Camping 101: Mining"
+        },
+        {
+          "id": 97954,
+          "title": "Camping 101: Engineering"
+        },
+        {
+          "id": 97959,
+          "title": "Camping 101: Mining"
+        },
+        {
+          "id": 97970,
+          "title": "Camping 101: Mining"
+        },
+        {
+          "id": 98285,
+          "title": "Camping 101: Engineering"
+        },
+        {
+          "id": 98287,
+          "title": "Camping 101: Engineering"
+        },
+        {
+          "id": 98289
+        },
+        {
+          "id": 98319,
+          "title": "Secure the Mountain"
+        },
+        {
+          "id": 98322,
+          "title": "Secure the Mountain"
+        },
+        {
+          "id": 98323,
+          "title": "Secure the Mountain"
+        },
+        {
+          "id": 98386,
+          "title": "Alther's Mill"
+        },
+        {
+          "id": 98407,
+          "title": "Show of Force"
+        },
+        {
+          "id": 98423,
+          "title": "The Treaty of Understanding"
+        },
+        {
+          "id": 99158,
+          "title": "Dawn in the Mountains"
+        },
+        {
+          "id": 99159,
+          "title": "Finding Warmth"
+        },
+        {
+          "id": 99160,
+          "title": "Rime's Wrath"
+        },
+        {
+          "id": 99162,
+          "title": "Treacherous Cold"
+        },
+        {
+          "id": 99582
+        }
+      ],
       "equipment": [
         {
           "count": 1,
@@ -999,7 +1539,7 @@
           "isBound": true,
           "itemLevel": 1,
           "link": "|cnIQ1:|Hitem:49::::::::19:1488::75:::::::|h[Footpad's Shirt]|h|r",
-          "marketValueInCopper": 13490,
+          "marketValueInCopper": 11439,
           "name": "Footpad's Shirt",
           "quality": 1,
           "requiredLevel": 0,
@@ -1018,7 +1558,7 @@
           "isBound": true,
           "itemLevel": 20,
           "link": "|cnIQ2:|Hitem:15018::::::::19:1488::1:1:12743:1:28:5254:::::|h[Lupine Vest of Nature Protection]|h|r",
-          "marketValueInCopper": 1662,
+          "marketValueInCopper": 1594,
           "name": "Lupine Vest of Nature Protection",
           "quality": 2,
           "requiredLevel": 15,
@@ -1037,7 +1577,7 @@
           "isBound": true,
           "itemLevel": 17,
           "link": "|cnIQ1:|Hitem:1843::::::::19:1488::14:::::::|h[Tanned Leather Belt]|h|r",
-          "marketValueInCopper": 2129,
+          "marketValueInCopper": 1904,
           "name": "Tanned Leather Belt",
           "quality": 1,
           "requiredLevel": 12,
@@ -1074,7 +1614,7 @@
           "isBound": true,
           "itemLevel": 22,
           "link": "|cnIQ2:|Hitem:6582::::::::19:1488:::1:12741::::::|h[Scouting Boots of Fire Protection]|h|r",
-          "marketValueInCopper": 1337,
+          "marketValueInCopper": 1330,
           "name": "Scouting Boots of Fire Protection",
           "quality": 2,
           "requiredLevel": 17,
@@ -1093,7 +1633,7 @@
           "isBound": true,
           "itemLevel": 17,
           "link": "|cnIQ1:|Hitem:1844::::::::19:1488::14:::::::|h[Tanned Leather Bracers]|h|r",
-          "marketValueInCopper": 1168,
+          "marketValueInCopper": 1171,
           "name": "Tanned Leather Bracers",
           "quality": 1,
           "requiredLevel": 12,
@@ -1112,7 +1652,7 @@
           "isBound": true,
           "itemLevel": 22,
           "link": "|cnIQ2:|Hitem:15115::::::::19:1488::1:1:12719:1:28:5237:::::|h[Rigid Gloves of the Whale]|h|r",
-          "marketValueInCopper": 2038,
+          "marketValueInCopper": 1846,
           "name": "Rigid Gloves of the Whale",
           "quality": 2,
           "requiredLevel": 17,
@@ -1140,21 +1680,21 @@
         },
         {
           "count": 1,
-          "durability": 25,
-          "durabilityMax": 25,
-          "icon": 134520,
-          "id": 6219,
+          "durability": 55,
+          "durabilityMax": 55,
+          "icon": 135321,
+          "id": 2078,
           "isBound": true,
-          "itemLevel": 10,
-          "link": "|cnIQ1:|Hitem:6219::::::::19:1488::::::::Player-6935-0305653F:|h[Arclight Spanner]|h|r",
-          "marketValueInCopper": 865,
-          "name": "Arclight Spanner",
-          "quality": 1,
-          "requiredLevel": 0,
+          "itemLevel": 18,
+          "link": "|cnIQ2:|Hitem:2078::::::::19:1488:::1:12719::::::|h[Northern Shortsword of the Whale]|h|r",
+          "marketValueInCopper": 1211,
+          "name": "Northern Shortsword of the Whale",
+          "quality": 2,
+          "requiredLevel": 13,
           "slot": "Main Hand",
-          "subType": "Miscellaneous",
+          "subType": "One-Handed Swords",
           "type": "Weapon",
-          "vendorPriceInCopper": 144,
+          "vendorPriceInCopper": 1070,
           "verdict": "vendor"
         },
         {
@@ -1166,7 +1706,7 @@
           "isBound": true,
           "itemLevel": 20,
           "link": "|cnIQ2:|Hitem:3184::::::::19:1488:::1:12744::::::|h[Hook Dagger of Shadow Protection]|h|r",
-          "marketValueInCopper": 1615,
+          "marketValueInCopper": 1646,
           "name": "Hook Dagger of Shadow Protection",
           "quality": 2,
           "requiredLevel": 15,
@@ -1185,7 +1725,7 @@
           "isBound": true,
           "itemLevel": 19,
           "link": "|cnIQ2:|Hitem:3040::::::::19:1488:::::::::|h[Hunter's Muzzle Loader]|h|r",
-          "marketValueInCopper": 982,
+          "marketValueInCopper": 1027,
           "name": "Hunter's Muzzle Loader",
           "quality": 2,
           "requiredLevel": 14,
@@ -1205,7 +1745,7 @@
         "name": "Plow Cushion",
         "race": "Dwarf",
         "realm": "Forever",
-        "restedXp": 18,
+        "restedXp": 2882,
         "sex": "Male",
         "xp": 4720,
         "xpMax": 21300
@@ -1216,285 +1756,623 @@
       },
       "money": 19441,
       "played": {
-        "levelSeconds": 2625,
-        "totalSeconds": 128048
+        "levelSeconds": 3838,
+        "totalSeconds": 129261
       },
       "quests": [
         {
+          "id": 0,
           "isComplete": false,
           "isHeader": true,
           "level": 0,
+          "objectives": {},
           "title": "Blackfathom Deeps"
         },
         {
+          "id": 971,
           "isComplete": false,
           "isHeader": false,
           "level": 23,
-          "title": "Knowledge in the Deeps"
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/1 Lorgalis Manuscript"
+            }
+          ],
+          "title": "Knowledge in the Deeps",
+          "zone": "Blackfathom Deeps"
         },
         {
+          "id": 0,
           "isComplete": false,
           "isHeader": true,
           "level": 0,
+          "objectives": {},
           "title": "Dun Morogh"
         },
         {
+          "id": 98321,
           "isComplete": false,
           "isHeader": false,
           "level": 7,
-          "title": "Flintfire's Shipment"
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/8 Flintfire's Shipment"
+            }
+          ],
+          "title": "Flintfire's Shipment",
+          "zone": "Dun Morogh"
         },
         {
+          "id": 313,
           "isComplete": false,
           "isHeader": false,
           "level": 7,
-          "title": "The Grizzled Den"
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/8 Wendigo Mane"
+            }
+          ],
+          "title": "The Grizzled Den",
+          "zone": "Dun Morogh"
         },
         {
+          "id": 98326,
           "isComplete": false,
           "isHeader": false,
           "level": 9,
-          "title": "Frosthowl"
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/1 Sack of Fish"
+            }
+          ],
+          "title": "Frosthowl",
+          "zone": "Dun Morogh"
         },
         {
+          "id": 315,
           "isComplete": false,
           "isHeader": false,
           "level": 9,
-          "title": "The Perfect Stout"
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/6 Shimmerweed"
+            }
+          ],
+          "title": "The Perfect Stout",
+          "zone": "Dun Morogh"
         },
         {
+          "id": 95041,
           "isComplete": false,
           "isHeader": false,
           "level": 10,
-          "title": "Data Hoarders"
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/7 Gnomeregan Archival Data"
+            }
+          ],
+          "title": "Data Hoarders",
+          "zone": "Dun Morogh"
         },
         {
+          "id": 314,
           "isComplete": false,
           "isHeader": false,
           "level": 12,
-          "title": "Protecting the Herd"
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/1 Fang of Vagash"
+            }
+          ],
+          "title": "Protecting the Herd",
+          "zone": "Dun Morogh"
         },
         {
+          "id": 312,
           "isComplete": false,
           "isHeader": false,
           "level": 12,
-          "title": "Tundra MacGrann's Stolen Stash"
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/1 MacGrann's Dried Meats"
+            }
+          ],
+          "title": "Tundra MacGrann's Stolen Stash",
+          "zone": "Dun Morogh"
         },
         {
+          "id": 0,
           "isComplete": false,
           "isHeader": true,
           "level": 0,
+          "objectives": {},
           "title": "Ironforge"
         },
         {
+          "id": 7905,
           "isComplete": true,
           "isHeader": false,
           "level": 60,
-          "title": "The Darkmoon Faire"
+          "objectives": [
+            {
+              "isFinished": true,
+              "text": "Deliver the Free Ticket Voucher to Gelvas Grimgate, located inside the Darkmoon Faire carnival."
+            }
+          ],
+          "title": "The Darkmoon Faire",
+          "zone": "Ironforge"
         },
         {
+          "id": 0,
           "isComplete": false,
           "isHeader": true,
           "level": 0,
+          "objectives": {},
           "title": "Loch Modan"
         },
         {
+          "id": 86667,
           "isComplete": false,
           "isHeader": false,
           "level": 10,
-          "title": "Snowbound"
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/1 Jar of Snow"
+            }
+          ],
+          "title": "Snowbound",
+          "zone": "Loch Modan"
         },
         {
+          "id": 302,
           "isComplete": true,
           "isHeader": false,
           "level": 15,
-          "title": "Powder to Ironband"
+          "objectives": {},
+          "title": "Powder to Ironband",
+          "zone": "Loch Modan"
         },
         {
+          "id": 161,
           "isComplete": true,
           "isHeader": false,
           "level": 18,
-          "title": "A Dark Threat Looms"
+          "objectives": [
+            {
+              "isFinished": true,
+              "text": "Chief Engineer Hinderweir wants you to take the strange smelling powder to Ashlan Stonesmirk, the explosives expert in Dun Modr."
+            }
+          ],
+          "title": "A Dark Threat Looms",
+          "zone": "Loch Modan"
         },
         {
+          "id": 0,
           "isComplete": false,
           "isHeader": true,
           "level": 0,
+          "objectives": {},
           "title": "Redridge Mountains"
         },
         {
+          "id": 143,
           "isComplete": true,
           "isHeader": false,
           "level": 14,
-          "title": "Messenger to Westfall"
+          "objectives": [
+            {
+              "isFinished": true,
+              "text": "Magistrate Solomon wants you to take his written plea to Gryan Stoutmantle in Westfall."
+            }
+          ],
+          "title": "Messenger to Westfall",
+          "zone": "Redridge Mountains"
         },
         {
+          "id": 116,
           "isComplete": false,
           "isHeader": false,
           "level": 15,
-          "title": "Dry Times"
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/1 Keg of Thunderbrew"
+            },
+            {
+              "isFinished": false,
+              "text": "0/1 Cask of Merlot"
+            },
+            {
+              "isFinished": false,
+              "text": "0/1 Bottle of Moonshine"
+            },
+            {
+              "isFinished": false,
+              "text": "0/1 Skin of Sweet Rum"
+            }
+          ],
+          "title": "Dry Times",
+          "zone": "Redridge Mountains"
         },
         {
+          "id": 122,
           "isComplete": false,
           "isHeader": false,
           "level": 18,
-          "title": "Underbelly Scales"
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/6 Underbelly Whelp Scale"
+            }
+          ],
+          "title": "Underbelly Scales",
+          "zone": "Redridge Mountains"
         },
         {
+          "id": 124,
           "isComplete": false,
           "isHeader": false,
           "level": 20,
-          "title": "A Baying of Gnolls"
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/10 Redridge Brute slain"
+            },
+            {
+              "isFinished": false,
+              "text": "0/8 Redridge Mystic slain"
+            }
+          ],
+          "title": "A Baying of Gnolls",
+          "zone": "Redridge Mountains"
         },
         {
+          "id": 98387,
           "isComplete": false,
           "isHeader": false,
           "level": 21,
-          "title": "Blackrock Blockade"
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/8 Stolen Weapon"
+            },
+            {
+              "isFinished": false,
+              "text": "0/10 Blackrock Supplies"
+            }
+          ],
+          "title": "Blackrock Blockade",
+          "zone": "Redridge Mountains"
         },
         {
+          "id": 20,
           "isComplete": false,
           "isHeader": false,
           "level": 21,
-          "title": "Blackrock Menace"
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/10 Battleworn Axe"
+            }
+          ],
+          "title": "Blackrock Menace",
+          "zone": "Redridge Mountains"
         },
         {
+          "id": 91,
           "isComplete": false,
           "isHeader": false,
           "level": 23,
-          "title": "Solomon's Law"
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/10 Shadowhide Pendant"
+            }
+          ],
+          "title": "Solomon's Law",
+          "zone": "Redridge Mountains"
         },
         {
+          "id": 0,
           "isComplete": false,
           "isHeader": true,
           "level": 0,
+          "objectives": {},
           "title": "Stormwind City"
         },
         {
+          "id": 333,
           "isComplete": true,
           "isHeader": false,
           "level": 2,
-          "title": "Harlan Needs a Resupply"
+          "objectives": [
+            {
+              "isFinished": true,
+              "text": "Go to the Canal Tailor Shop and bring Rema Schneider the Cloth Request from Harlan Bagley."
+            }
+          ],
+          "title": "Harlan Needs a Resupply",
+          "zone": "Stormwind City"
         },
         {
+          "id": 0,
           "isComplete": false,
           "isHeader": true,
           "level": 0,
+          "objectives": {},
           "title": "The Deadmines"
         },
         {
+          "id": 168,
           "isComplete": false,
           "isHeader": false,
           "level": 18,
-          "title": "Collecting Memories"
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/4 Miners' Union Card"
+            }
+          ],
+          "title": "Collecting Memories",
+          "zone": "The Deadmines"
         },
         {
+          "id": 167,
           "isComplete": false,
           "isHeader": false,
           "level": 20,
-          "title": "Oh Brother..."
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/1 Thistlenettle's Badge"
+            }
+          ],
+          "title": "Oh Brother...",
+          "zone": "The Deadmines"
         },
         {
+          "id": 2040,
           "isComplete": false,
           "isHeader": false,
           "level": 20,
-          "title": "Underground Assault"
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/1 Gnoam Sprecklesprocket"
+            }
+          ],
+          "title": "Underground Assault",
+          "zone": "The Deadmines"
         },
         {
+          "id": 0,
           "isComplete": false,
           "isHeader": true,
           "level": 0,
+          "objectives": {},
           "title": "The Hall of Thanes"
         },
         {
+          "id": 96394,
           "isComplete": true,
           "isHeader": false,
           "level": 15,
-          "title": "The Restless Dead"
+          "objectives": [
+            {
+              "isFinished": true,
+              "text": "15/15 Enraged Apparition slain"
+            },
+            {
+              "isFinished": true,
+              "text": "10/10 Tormented Soul slain"
+            }
+          ],
+          "title": "The Restless Dead",
+          "zone": "The Hall of Thanes"
         },
         {
+          "id": 0,
           "isComplete": false,
           "isHeader": true,
           "level": 0,
+          "objectives": {},
           "title": "Warsong Gulch"
         },
         {
+          "id": 8372,
           "isComplete": false,
           "isHeader": false,
           "level": 19,
-          "title": "Fight for Warsong Gulch"
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "1/3 Warsong Gulch Mark of Honor"
+            }
+          ],
+          "title": "Fight for Warsong Gulch",
+          "zone": "Warsong Gulch"
         },
         {
+          "id": 0,
           "isComplete": false,
           "isHeader": true,
           "level": 0,
+          "objectives": {},
           "title": "Westfall"
         },
         {
+          "id": 38,
           "isComplete": false,
           "isHeader": false,
           "level": 13,
-          "title": "Westfall Stew"
+          "objectives": [
+            {
+              "isFinished": true,
+              "text": "3/3 Stringy Vulture Meat"
+            },
+            {
+              "isFinished": false,
+              "text": "0/3 Murloc Eye"
+            },
+            {
+              "isFinished": true,
+              "text": "3/3 Goretusk Snout"
+            },
+            {
+              "isFinished": false,
+              "text": "2/3 Okra"
+            }
+          ],
+          "title": "Westfall Stew",
+          "zone": "Westfall"
         },
         {
+          "id": 102,
           "isComplete": true,
           "isHeader": false,
           "level": 14,
-          "title": "Patrolling Westfall"
+          "objectives": [
+            {
+              "isFinished": true,
+              "text": "8/8 Gnoll Paw"
+            }
+          ],
+          "title": "Patrolling Westfall",
+          "zone": "Westfall"
         },
         {
+          "id": 92745,
           "isComplete": false,
           "isHeader": false,
           "level": 14,
-          "title": "The State of the Mines"
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "3/4 Kobold Digger slain"
+            },
+            {
+              "isFinished": false,
+              "text": "0/6 Riverpaw Miner slain"
+            }
+          ],
+          "title": "The State of the Mines",
+          "zone": "Westfall"
         },
         {
+          "id": 92911,
           "isComplete": false,
           "isHeader": false,
           "level": 15,
-          "title": "Harvesting the Harvesters"
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "1/8 Golem Isospring"
+            },
+            {
+              "isFinished": false,
+              "text": "0/4 Copper Modulator"
+            },
+            {
+              "isFinished": false,
+              "text": "0/1 Crude Scope"
+            }
+          ],
+          "title": "Harvesting the Harvesters",
+          "zone": "Westfall"
         },
         {
+          "id": 117,
           "isComplete": false,
           "isHeader": false,
           "level": 15,
-          "title": "Thunderbrew"
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "2/5 Hops"
+            }
+          ],
+          "title": "Thunderbrew",
+          "zone": "Westfall"
         },
         {
+          "id": 136,
           "isComplete": true,
           "isHeader": false,
           "level": 16,
-          "title": "Captain Sander's Hidden Treasure"
+          "objectives": {},
+          "title": "Captain Sander's Hidden Treasure",
+          "zone": "Westfall"
         },
         {
+          "id": 14,
           "isComplete": false,
           "isHeader": false,
           "level": 17,
-          "title": "The People's Militia"
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "6/15 Defias Highwayman slain"
+            },
+            {
+              "isFinished": false,
+              "text": "2/5 Defias Pathstalker slain"
+            },
+            {
+              "isFinished": false,
+              "text": "0/5 Defias Knuckleduster slain"
+            }
+          ],
+          "title": "The People's Militia",
+          "zone": "Westfall"
         },
         {
+          "id": 135,
           "isComplete": true,
           "isHeader": false,
           "level": 18,
-          "title": "The Defias Brotherhood"
+          "objectives": [
+            {
+              "isFinished": true,
+              "text": "Take Wiley's Note to Mathias Shaw in Stormwind."
+            }
+          ],
+          "title": "The Defias Brotherhood",
+          "zone": "Westfall"
         },
         {
+          "id": 0,
           "isComplete": false,
           "isHeader": true,
           "level": 0,
+          "objectives": {},
           "title": "Rogue"
         },
         {
+          "id": 2238,
           "isComplete": true,
           "isHeader": false,
           "level": 10,
-          "title": "Simple Subterfugin'"
+          "objectives": {},
+          "title": "Simple Subterfugin'",
+          "zone": "Rogue"
         },
         {
+          "id": 2298,
           "isComplete": true,
           "isHeader": false,
           "level": 16,
-          "title": "Kingly Shakedown"
+          "objectives": {},
+          "title": "Kingly Shakedown",
+          "zone": "Rogue"
         }
       ],
       "reputations": [
@@ -1555,8 +2433,8 @@
           "value": 600
         }
       ],
-      "savedAt": "2026-12-06 23:00:36",
-      "savedAtEpoch": 1796616036,
+      "savedAt": "2026-12-07 20:32:17",
+      "savedAtEpoch": 1796693537,
       "sectionErrors": {},
       "skills": [
         {
@@ -2141,10 +3019,10 @@
         "armor": 424,
         "attackPower": 102,
         "blockChance": 0,
-        "critChance": 7.185199737548828,
+        "critChance": 7.145199775695801,
         "dodgeChance": 12.25040054321289,
         "health": null,
-        "healthMax": 961,
+        "healthMax": 976,
         "intellect": 22,
         "parryChance": 4.880000114440918,
         "power": null,
@@ -2161,8 +3039,8 @@
           "Shadow": 2
         },
         "spellCritChance": 1,
-        "spirit": 32,
-        "stamina": 48,
+        "spirit": 33,
+        "stamina": 49,
         "strength": 37
       },
       "talents": [
@@ -2205,6 +3083,6 @@
       ]
     }
   },
-  "generatedAt": "2026-12-07T04:00:44+00:00",
+  "generatedAt": "2026-12-08T01:32:19+00:00",
   "player": "matt"
 }
