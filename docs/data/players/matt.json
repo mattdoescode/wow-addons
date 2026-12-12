@@ -2188,7 +2188,7 @@
         "name": "Plow Cushion",
         "race": "Dwarf",
         "realm": "Forever",
-        "restedXp": 188,
+        "restedXp": 196,
         "sex": "Male",
         "xp": 6690,
         "xpMax": 25200
@@ -2199,8 +2199,8 @@
       },
       "money": 46996,
       "played": {
-        "levelSeconds": 5107,
-        "totalSeconds": 158150
+        "levelSeconds": 5146,
+        "totalSeconds": 158189
       },
       "quests": [
         {
@@ -2927,8 +2927,8 @@
           "value": 2000
         }
       ],
-      "savedAt": "2026-12-11 23:09:32",
-      "savedAtEpoch": 1797048572,
+      "savedAt": "2026-12-11 23:12:23",
+      "savedAtEpoch": 1797048743,
       "sectionErrors": {},
       "skills": [
         {
@@ -3577,6 +3577,6 @@
       ]
     }
   },
-  "generatedAt": "2026-12-12T04:09:34+00:00",
+  "generatedAt": "2026-12-12T04:12:24+00:00",
   "player": "matt"
 }
