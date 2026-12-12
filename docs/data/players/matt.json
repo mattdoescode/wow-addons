@@ -1902,10 +1902,94 @@
       },
       "money": 27358,
       "played": {
-        "levelSeconds": 8775,
-        "totalSeconds": 161818
+        "levelSeconds": 8864,
+        "totalSeconds": 161907
       },
       "quests": [
+        {
+          "id": 0,
+          "isComplete": false,
+          "isHeader": true,
+          "level": 0,
+          "objectives": {},
+          "title": "Ironforge"
+        },
+        {
+          "id": 7905,
+          "isComplete": true,
+          "isHeader": false,
+          "level": 60,
+          "objectives": [
+            {
+              "isFinished": true,
+              "text": "Deliver the Free Ticket Voucher to Gelvas Grimgate, located inside the Darkmoon Faire carnival."
+            }
+          ],
+          "title": "The Darkmoon Faire",
+          "zone": "Ironforge"
+        },
+        {
+          "id": 0,
+          "isComplete": false,
+          "isHeader": true,
+          "level": 0,
+          "objectives": {},
+          "title": "Westfall"
+        },
+        {
+          "id": 92911,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 15,
+          "objectives": [
+            {
+              "isFinished": true,
+              "text": "8/8 Golem Isospring"
+            },
+            {
+              "isFinished": false,
+              "text": "1/4 Copper Modulator"
+            },
+            {
+              "isFinished": false,
+              "text": "0/1 Crude Scope"
+            }
+          ],
+          "title": "Harvesting the Harvesters",
+          "zone": "Westfall"
+        },
+        {
+          "id": 136,
+          "isComplete": true,
+          "isHeader": false,
+          "level": 16,
+          "objectives": {},
+          "title": "Captain Sander's Hidden Treasure",
+          "zone": "Westfall"
+        },
+        {
+          "id": 142,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 18,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/1 A Mysterious Message"
+            }
+          ],
+          "title": "The Defias Brotherhood",
+          "zone": "Westfall"
+        },
+        {
+          "id": 79008,
+          "isComplete": true,
+          "isHeader": false,
+          "level": 22,
+          "objectives": {},
+          "title": "... and that note you found",
+          "zone": "Westfall"
+        },
         {
           "id": 0,
           "isComplete": false,
@@ -2112,28 +2196,6 @@
           "isHeader": true,
           "level": 0,
           "objectives": {},
-          "title": "Ironforge"
-        },
-        {
-          "id": 7905,
-          "isComplete": true,
-          "isHeader": false,
-          "level": 60,
-          "objectives": [
-            {
-              "isFinished": true,
-              "text": "Deliver the Free Ticket Voucher to Gelvas Grimgate, located inside the Darkmoon Faire carnival."
-            }
-          ],
-          "title": "The Darkmoon Faire",
-          "zone": "Ironforge"
-        },
-        {
-          "id": 0,
-          "isComplete": false,
-          "isHeader": true,
-          "level": 0,
-          "objectives": {},
           "title": "Loch Modan"
         },
         {
@@ -2319,68 +2381,6 @@
           "isHeader": true,
           "level": 0,
           "objectives": {},
-          "title": "Westfall"
-        },
-        {
-          "id": 92911,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 15,
-          "objectives": [
-            {
-              "isFinished": true,
-              "text": "8/8 Golem Isospring"
-            },
-            {
-              "isFinished": false,
-              "text": "1/4 Copper Modulator"
-            },
-            {
-              "isFinished": false,
-              "text": "0/1 Crude Scope"
-            }
-          ],
-          "title": "Harvesting the Harvesters",
-          "zone": "Westfall"
-        },
-        {
-          "id": 136,
-          "isComplete": true,
-          "isHeader": false,
-          "level": 16,
-          "objectives": {},
-          "title": "Captain Sander's Hidden Treasure",
-          "zone": "Westfall"
-        },
-        {
-          "id": 142,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 18,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "0/1 A Mysterious Message"
-            }
-          ],
-          "title": "The Defias Brotherhood",
-          "zone": "Westfall"
-        },
-        {
-          "id": 79008,
-          "isComplete": true,
-          "isHeader": false,
-          "level": 22,
-          "objectives": {},
-          "title": "... and that note you found",
-          "zone": "Westfall"
-        },
-        {
-          "id": 0,
-          "isComplete": false,
-          "isHeader": true,
-          "level": 0,
-          "objectives": {},
           "title": "Wetlands"
         },
         {
@@ -2521,8 +2521,8 @@
           "value": 2000
         }
       ],
-      "savedAt": "2026-12-12 16:59:31",
-      "savedAtEpoch": 1797112771,
+      "savedAt": "2026-12-12 17:01:23",
+      "savedAtEpoch": 1797112883,
       "sectionErrors": {},
       "skills": [
         {
@@ -3171,6 +3171,6 @@
       ]
     }
   },
-  "generatedAt": "2026-12-12T21:59:32+00:00",
+  "generatedAt": "2026-12-12T22:01:26+00:00",
   "player": "matt"
 }
