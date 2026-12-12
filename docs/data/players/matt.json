@@ -3,7 +3,7 @@
     "Forever-Plow Cushion": {
       "bags": [
         {
-          "freeSlots": 1,
+          "freeSlots": 0,
           "index": 0,
           "items": [
             {
@@ -151,6 +151,23 @@
               "subType": "Food & Drink",
               "type": "Consumable",
               "vendorPriceInCopper": 100,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 132949,
+              "id": 9780,
+              "isBound": false,
+              "itemLevel": 20,
+              "link": "|cnIQ2:|Hitem:9780::::::::21:1488::1:1:12742:1:28:5240:::::|h[Bandit Gloves of Frost Protection]|h|r",
+              "marketValueInCopper": 905,
+              "name": "Bandit Gloves of Frost Protection",
+              "quality": 2,
+              "requiredLevel": 15,
+              "slot": 10,
+              "subType": "Leather",
+              "type": "Armor",
+              "vendorPriceInCopper": 369,
               "verdict": "vendor"
             },
             {
@@ -415,18 +432,19 @@
             },
             {
               "count": 1,
-              "icon": 135325,
-              "id": 5191,
-              "isBound": true,
-              "itemLevel": 24,
-              "link": "|cnIQ3:|Hitem:5191::::::::21:1488::1::1:28:5240:::::|h[Cruel Barb]|h|r",
-              "name": "Cruel Barb",
-              "quality": 3,
-              "requiredLevel": 19,
+              "icon": 134939,
+              "id": 728,
+              "isBound": false,
+              "itemLevel": 15,
+              "link": "|cnIQ1:|Hitem:728::::::::21:1488::11:::::::|h[Recipe: Westfall Stew]|h|r",
+              "marketValueInCopper": 230,
+              "name": "Recipe: Westfall Stew",
+              "quality": 1,
+              "requiredLevel": 0,
               "slot": 6,
-              "subType": "One-Handed Swords",
-              "type": "Weapon",
-              "vendorPriceInCopper": 2883,
+              "subType": "Cooking",
+              "type": "Recipe",
+              "vendorPriceInCopper": 50,
               "verdict": "vendor"
             },
             {
@@ -958,7 +976,7 @@
           "slots": 12
         },
         {
-          "freeSlots": 7,
+          "freeSlots": 1,
           "id": 5765,
           "index": 4,
           "items": [
@@ -1028,6 +1046,23 @@
               "verdict": "vendor"
             },
             {
+              "count": 1,
+              "icon": 134298,
+              "id": 899,
+              "isBound": true,
+              "itemLevel": 19,
+              "link": "|cnIQ2:|Hitem:899::::::::21:1488:::::::::|h[Venom Web Fang]|h|r",
+              "marketValueInCopper": 3265,
+              "name": "Venom Web Fang",
+              "quality": 2,
+              "requiredLevel": 14,
+              "slot": 5,
+              "subType": "Daggers",
+              "type": "Weapon",
+              "vendorPriceInCopper": 1248,
+              "verdict": "vendor"
+            },
+            {
               "count": 183,
               "icon": 132384,
               "id": 8067,
@@ -1039,6 +1074,91 @@
               "quality": 1,
               "requiredLevel": 5,
               "slot": 6,
+              "subType": "Bullet",
+              "type": "Projectile",
+              "vendorPriceInCopper": 0,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 135662,
+              "id": 2046,
+              "isBound": true,
+              "itemLevel": 24,
+              "link": "|cnIQ2:|Hitem:2046::::::::21:1488:::::::::|h[Bluegill Kukri]|h|r",
+              "marketValueInCopper": 4589,
+              "name": "Bluegill Kukri",
+              "quality": 2,
+              "requiredLevel": 19,
+              "slot": 7,
+              "subType": "One-Handed Swords",
+              "type": "Weapon",
+              "vendorPriceInCopper": 2461,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 132543,
+              "id": 2963,
+              "isBound": false,
+              "itemLevel": 9,
+              "link": "|cnIQ1:|Hitem:2963::::::::21:1488:::::::::|h[Burnt Leather Boots]|h|r",
+              "marketValueInCopper": 2107,
+              "name": "Burnt Leather Boots",
+              "quality": 1,
+              "requiredLevel": 4,
+              "slot": 8,
+              "subType": "Leather",
+              "type": "Armor",
+              "vendorPriceInCopper": 41,
+              "verdict": "auction"
+            },
+            {
+              "count": 1,
+              "icon": 135500,
+              "id": 3036,
+              "isBound": false,
+              "itemLevel": 15,
+              "link": "|cnIQ2:|Hitem:3036::::::::21:1488:::::::::|h[Heavy Shortbow]|h|r",
+              "marketValueInCopper": 720,
+              "name": "Heavy Shortbow",
+              "quality": 2,
+              "requiredLevel": 10,
+              "slot": 9,
+              "subType": "Bows",
+              "type": "Weapon",
+              "vendorPriceInCopper": 515,
+              "verdict": "vendor"
+            },
+            {
+              "count": 200,
+              "icon": 132384,
+              "id": 8067,
+              "isBound": false,
+              "itemLevel": 10,
+              "link": "|cnIQ1:|Hitem:8067::::::::21:1488:::::::::|h[Crafted Light Shot]|h|r",
+              "marketValueInCopper": 1,
+              "name": "Crafted Light Shot",
+              "quality": 1,
+              "requiredLevel": 5,
+              "slot": 10,
+              "subType": "Bullet",
+              "type": "Projectile",
+              "vendorPriceInCopper": 0,
+              "verdict": "vendor"
+            },
+            {
+              "count": 155,
+              "icon": 132384,
+              "id": 8067,
+              "isBound": false,
+              "itemLevel": 10,
+              "link": "|cnIQ1:|Hitem:8067::::::::21:1488:::::::::|h[Crafted Light Shot]|h|r",
+              "marketValueInCopper": 1,
+              "name": "Crafted Light Shot",
+              "quality": 1,
+              "requiredLevel": 5,
+              "slot": 11,
               "subType": "Bullet",
               "type": "Projectile",
               "vendorPriceInCopper": 0,
@@ -1064,32 +1184,32 @@
             "index": 5,
             "items": [
               {
+                "count": 4,
+                "icon": 134118,
+                "id": 818,
+                "isBound": false,
+                "itemLevel": 15,
+                "link": "|cnIQ2:|Hitem:818::::::::21:1488:::::::::|h[Tigerseye]|h|r",
+                "marketValueInCopper": 151,
+                "name": "Tigerseye",
+                "quality": 2,
+                "requiredLevel": 0,
+                "slot": 1,
+                "subType": "Other",
+                "type": "Trade Goods",
+                "vendorPriceInCopper": 100,
+                "verdict": "vendor"
+              },
+              {
                 "count": 2,
                 "icon": 236994,
                 "id": 248702,
                 "isBound": false,
                 "itemLevel": 1,
-                "link": "|cnIQ2:|Hitem:248702::::::::20:1488:::::::::|h[Waylaid Crate: Apprentice Fabrics]|h|r",
-                "marketValueInCopper": 6646,
+                "link": "|cnIQ2:|Hitem:248702::::::::21:1488:::::::::|h[Waylaid Crate: Apprentice Fabrics]|h|r",
+                "marketValueInCopper": 6744,
                 "name": "Waylaid Crate: Apprentice Fabrics",
                 "quality": 2,
-                "requiredLevel": 10,
-                "slot": 1,
-                "subType": "Other",
-                "type": "Consumable",
-                "vendorPriceInCopper": 0,
-                "verdict": "auction"
-              },
-              {
-                "count": 1,
-                "icon": 236994,
-                "id": 248683,
-                "isBound": false,
-                "itemLevel": 1,
-                "link": "|cnIQ1:|Hitem:248683::::::::20:1488:::::::::|h[Waylaid Crate: Apprentice Ore]|h|r",
-                "marketValueInCopper": 1246,
-                "name": "Waylaid Crate: Apprentice Ore",
-                "quality": 1,
                 "requiredLevel": 10,
                 "slot": 2,
                 "subType": "Other",
@@ -1103,8 +1223,8 @@
                 "id": 1210,
                 "isBound": false,
                 "itemLevel": 20,
-                "link": "|cnIQ2:|Hitem:1210::::::::20:1488:::::::::|h[Shadowgem]|h|r",
-                "marketValueInCopper": 411,
+                "link": "|cnIQ2:|Hitem:1210::::::::21:1488:::::::::|h[Shadowgem]|h|r",
+                "marketValueInCopper": 417,
                 "name": "Shadowgem",
                 "quality": 2,
                 "requiredLevel": 0,
@@ -1115,21 +1235,38 @@
                 "verdict": "vendor"
               },
               {
-                "count": 4,
-                "icon": 134118,
-                "id": 818,
+                "count": 1,
+                "icon": 236994,
+                "id": 248683,
                 "isBound": false,
-                "itemLevel": 15,
-                "link": "|cnIQ2:|Hitem:818::::::::20:1488:::::::::|h[Tigerseye]|h|r",
-                "marketValueInCopper": 148,
-                "name": "Tigerseye",
-                "quality": 2,
-                "requiredLevel": 0,
+                "itemLevel": 1,
+                "link": "|cnIQ1:|Hitem:248683::::::::21:1488:::::::::|h[Waylaid Crate: Apprentice Ore]|h|r",
+                "marketValueInCopper": 1262,
+                "name": "Waylaid Crate: Apprentice Ore",
+                "quality": 1,
+                "requiredLevel": 10,
                 "slot": 4,
                 "subType": "Other",
-                "type": "Trade Goods",
-                "vendorPriceInCopper": 100,
-                "verdict": "vendor"
+                "type": "Consumable",
+                "vendorPriceInCopper": 0,
+                "verdict": "auction"
+              },
+              {
+                "count": 1,
+                "icon": 236994,
+                "id": 248703,
+                "isBound": false,
+                "itemLevel": 1,
+                "link": "|cnIQ2:|Hitem:248703::::::::21:1488:::::::::|h[Waylaid Crate: Apprentice Ingots]|h|r",
+                "marketValueInCopper": 4197,
+                "name": "Waylaid Crate: Apprentice Ingots",
+                "quality": 2,
+                "requiredLevel": 10,
+                "slot": 5,
+                "subType": "Other",
+                "type": "Consumable",
+                "vendorPriceInCopper": 0,
+                "verdict": "auction"
               },
               {
                 "count": 1,
@@ -1137,32 +1274,15 @@
                 "id": 774,
                 "isBound": false,
                 "itemLevel": 7,
-                "link": "|cnIQ2:|Hitem:774::::::::20:1488:::::::::|h[Malachite]|h|r",
-                "marketValueInCopper": 86,
+                "link": "|cnIQ2:|Hitem:774::::::::21:1488:::::::::|h[Malachite]|h|r",
+                "marketValueInCopper": 87,
                 "name": "Malachite",
                 "quality": 2,
                 "requiredLevel": 0,
-                "slot": 5,
+                "slot": 6,
                 "subType": "Other",
                 "type": "Trade Goods",
                 "vendorPriceInCopper": 15,
-                "verdict": "vendor"
-              },
-              {
-                "count": 3,
-                "icon": 134190,
-                "id": 765,
-                "isBound": false,
-                "itemLevel": 5,
-                "link": "|cnIQ1:|Hitem:765::::::::20:1488:::::::::|h[Silverleaf]|h|r",
-                "marketValueInCopper": 34,
-                "name": "Silverleaf",
-                "quality": 1,
-                "requiredLevel": 0,
-                "slot": 6,
-                "subType": "Herb",
-                "type": "Trade Goods",
-                "vendorPriceInCopper": 10,
                 "verdict": "vendor"
               }
             ],
@@ -1171,51 +1291,16 @@
             "slots": 6
           },
           {
-            "freeSlots": 46,
+            "freeSlots": 48,
             "id": 242709,
             "index": 6,
-            "items": [
-              {
-                "count": 200,
-                "icon": 132384,
-                "id": 8067,
-                "isBound": false,
-                "itemLevel": 10,
-                "link": "|cnIQ1:|Hitem:8067::::::::20:1488:::::::::|h[Crafted Light Shot]|h|r",
-                "marketValueInCopper": 1,
-                "name": "Crafted Light Shot",
-                "quality": 1,
-                "requiredLevel": 5,
-                "slot": 46,
-                "subType": "Bullet",
-                "type": "Projectile",
-                "vendorPriceInCopper": 0,
-                "verdict": "vendor"
-              },
-              {
-                "count": 155,
-                "icon": 132384,
-                "id": 8067,
-                "isBound": false,
-                "itemLevel": 10,
-                "link": "|cnIQ1:|Hitem:8067::::::::20:1488:::::::::|h[Crafted Light Shot]|h|r",
-                "marketValueInCopper": 1,
-                "name": "Crafted Light Shot",
-                "quality": 1,
-                "requiredLevel": 5,
-                "slot": 47,
-                "subType": "Bullet",
-                "type": "Projectile",
-                "vendorPriceInCopper": 0,
-                "verdict": "vendor"
-              }
-            ],
+            "items": {},
             "name": "Character Bank Tab Bag (DNT)",
             "quality": 1,
             "slots": 48
           }
         ],
-        "savedAt": "2026-12-10 21:16:51"
+        "savedAt": "2026-12-11 23:04:40"
       },
       "completedQuests": [
         {
@@ -2059,40 +2144,20 @@
         },
         {
           "count": 1,
-          "durability": 31,
-          "durabilityMax": 65,
-          "icon": 135662,
-          "id": 2046,
+          "durability": 75,
+          "durabilityMax": 75,
+          "icon": 135325,
+          "id": 5191,
           "isBound": true,
           "itemLevel": 24,
-          "link": "|cnIQ2:|Hitem:2046::::::::21:1488:::::::::|h[Bluegill Kukri]|h|r",
-          "marketValueInCopper": 4589,
-          "name": "Bluegill Kukri",
-          "quality": 2,
+          "link": "|cnIQ3:|Hitem:5191::::::::21:1488::1::1:28:5240:::::|h[Cruel Barb]|h|r",
+          "name": "Cruel Barb",
+          "quality": 3,
           "requiredLevel": 19,
           "slot": "Main Hand",
           "subType": "One-Handed Swords",
           "type": "Weapon",
-          "vendorPriceInCopper": 2461,
-          "verdict": "vendor"
-        },
-        {
-          "count": 1,
-          "durability": 5,
-          "durabilityMax": 40,
-          "icon": 134298,
-          "id": 899,
-          "isBound": true,
-          "itemLevel": 19,
-          "link": "|cnIQ2:|Hitem:899::::::::21:1488:::::::::|h[Venom Web Fang]|h|r",
-          "marketValueInCopper": 3265,
-          "name": "Venom Web Fang",
-          "quality": 2,
-          "requiredLevel": 14,
-          "slot": "Off Hand",
-          "subType": "Daggers",
-          "type": "Weapon",
-          "vendorPriceInCopper": 1248,
+          "vendorPriceInCopper": 2883,
           "verdict": "vendor"
         },
         {
@@ -2123,7 +2188,7 @@
         "name": "Plow Cushion",
         "race": "Dwarf",
         "realm": "Forever",
-        "restedXp": 154,
+        "restedXp": 186,
         "sex": "Male",
         "xp": 6690,
         "xpMax": 25200
@@ -2132,10 +2197,10 @@
         "subZone": "Ironforge",
         "zone": "Ironforge"
       },
-      "money": 46444,
+      "money": 46996,
       "played": {
-        "levelSeconds": 4133,
-        "totalSeconds": 157176
+        "levelSeconds": 4343,
+        "totalSeconds": 157386
       },
       "quests": [
         {
@@ -2862,8 +2927,8 @@
           "value": 2000
         }
       ],
-      "savedAt": "2026-12-11 22:56:09",
-      "savedAtEpoch": 1797047769,
+      "savedAt": "2026-12-11 23:08:53",
+      "savedAtEpoch": 1797048533,
       "sectionErrors": {},
       "skills": [
         {
@@ -3446,7 +3511,7 @@
       "stats": {
         "agility": 61,
         "armor": 531,
-        "attackPower": 152,
+        "attackPower": 160,
         "blockChance": 0,
         "critChance": 7.094299793243408,
         "dodgeChance": 16.0685977935791,
@@ -3457,7 +3522,7 @@
         "power": null,
         "powerMax": 100,
         "powerType": "ENERGY",
-        "rangedAttackPower": 147,
+        "rangedAttackPower": 159,
         "rangedCritChance": 4.094300270080566,
         "resistances": {
           "Arcane": 5,
@@ -3470,7 +3535,7 @@
         "spellCritChance": 0,
         "spirit": 36,
         "stamina": 59,
-        "strength": 45
+        "strength": 41
       },
       "talents": [
         {
@@ -3512,6 +3577,6 @@
       ]
     }
   },
-  "generatedAt": "2026-12-12T03:56:13+00:00",
+  "generatedAt": "2026-12-12T04:08:54+00:00",
   "player": "matt"
 }
