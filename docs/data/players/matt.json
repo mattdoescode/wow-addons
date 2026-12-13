@@ -3,7 +3,7 @@
     "Forever-Plow Cushion": {
       "bags": [
         {
-          "freeSlots": 0,
+          "freeSlots": 3,
           "index": 0,
           "items": [
             {
@@ -13,7 +13,7 @@
               "isBound": false,
               "itemLevel": 4,
               "link": "|cnIQ1:|Hitem:2901::::::::23:1488::14:::::::|h[Mining Pick]|h|r",
-              "marketValueInCopper": 81,
+              "marketValueInCopper": 88,
               "name": "Mining Pick",
               "quality": 1,
               "requiredLevel": 1,
@@ -40,7 +40,7 @@
               "verdict": "vendor"
             },
             {
-              "count": 10,
+              "count": 12,
               "icon": 134310,
               "id": 17057,
               "isBound": false,
@@ -143,7 +143,7 @@
               "isBound": false,
               "itemLevel": 15,
               "link": "|cnIQ1:|Hitem:733::::::::23:1488:::::::::|h[Westfall Stew]|h|r",
-              "marketValueInCopper": 351,
+              "marketValueInCopper": 355,
               "name": "Westfall Stew",
               "quality": 1,
               "requiredLevel": 5,
@@ -151,23 +151,6 @@
               "subType": "Food & Drink",
               "type": "Consumable",
               "vendorPriceInCopper": 100,
-              "verdict": "vendor"
-            },
-            {
-              "count": 9,
-              "icon": 134304,
-              "id": 1468,
-              "isBound": false,
-              "itemLevel": 16,
-              "link": "|cnIQ1:|Hitem:1468::::::::23:1488:::::::::|h[Murloc Fin]|h|r",
-              "marketValueInCopper": 75,
-              "name": "Murloc Fin",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 10,
-              "subType": "Cooking",
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 28,
               "verdict": "vendor"
             },
             {
@@ -189,45 +172,12 @@
             },
             {
               "count": 1,
-              "icon": 134432,
-              "id": 5524,
-              "isBound": false,
-              "itemLevel": 20,
-              "link": "|cnIQ1:|Hitem:5524::::::::23:1488:::::::::|h[Thick-shelled Clam]|h|r",
-              "name": "Thick-shelled Clam",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 12,
-              "subType": "Other",
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 21,
-              "verdict": "unknown"
-            },
-            {
-              "count": 1,
-              "icon": 132495,
-              "id": 1746,
-              "isBound": false,
-              "itemLevel": 25,
-              "link": "|cnIQ0:|Hitem:1746::::::::23:1488:::::::::|h[Linked Chain Belt]|h|r",
-              "marketValueInCopper": 443,
-              "name": "Linked Chain Belt",
-              "quality": 0,
-              "requiredLevel": 20,
-              "slot": 13,
-              "subType": "Mail",
-              "type": "Armor",
-              "vendorPriceInCopper": 332,
-              "verdict": "vendor"
-            },
-            {
-              "count": 2,
               "icon": 134830,
               "id": 858,
               "isBound": false,
               "itemLevel": 13,
               "link": "|cnIQ1:|Hitem:858::::::::23:1488:::::::::|h[Lesser Healing Potion]|h|r",
-              "marketValueInCopper": 36,
+              "marketValueInCopper": 35,
               "name": "Lesser Healing Potion",
               "quality": 1,
               "requiredLevel": 3,
@@ -244,7 +194,7 @@
               "isBound": false,
               "itemLevel": 20,
               "link": "|cnIQ1:|Hitem:6372::::::::23:1488:::::::::|h[Swim Speed Potion]|h|r",
-              "marketValueInCopper": 507,
+              "marketValueInCopper": 512,
               "name": "Swim Speed Potion",
               "quality": 1,
               "requiredLevel": 10,
@@ -261,7 +211,7 @@
               "isBound": false,
               "itemLevel": 1,
               "link": "|cnIQ1:|Hitem:255007::::::::23:1488:::::::::|h[Golem Isospring]|h|r",
-              "marketValueInCopper": 115,
+              "marketValueInCopper": 125,
               "name": "Golem Isospring",
               "quality": 1,
               "requiredLevel": 0,
@@ -294,7 +244,7 @@
               "isBound": false,
               "itemLevel": 10,
               "link": "|cnIQ1:|Hitem:211787::::::::23:1488:::::::::|h[Scroll: LOWER PING WHOMEVER]|h|r",
-              "marketValueInCopper": 48,
+              "marketValueInCopper": 47,
               "name": "Scroll: LOWER PING WHOMEVER",
               "quality": 1,
               "requiredLevel": 1,
@@ -327,7 +277,7 @@
               "isBound": false,
               "itemLevel": 13,
               "link": "|cnIQ1:|Hitem:4363::::::::23:1488:::::::::|h[Copper Modulator]|h|r",
-              "marketValueInCopper": 616,
+              "marketValueInCopper": 645,
               "name": "Copper Modulator",
               "quality": 1,
               "requiredLevel": 0,
@@ -341,7 +291,7 @@
           "slots": 20
         },
         {
-          "freeSlots": 0,
+          "freeSlots": 1,
           "id": 5765,
           "index": 1,
           "items": [
@@ -352,7 +302,7 @@
               "isBound": false,
               "itemLevel": 4,
               "link": "|cnIQ1:|Hitem:279950::::::::23:1488:::::::::|h[Reagent Bot]|h|r",
-              "marketValueInCopper": 397,
+              "marketValueInCopper": 495,
               "name": "Reagent Bot",
               "quality": 1,
               "requiredLevel": 0,
@@ -380,50 +330,16 @@
             },
             {
               "count": 1,
-              "icon": 133970,
-              "id": 3770,
-              "isBound": false,
-              "itemLevel": 25,
-              "link": "|cnIQ1:|Hitem:3770::::::::23:1488:::::::::|h[Mutton Chop]|h|r",
-              "marketValueInCopper": 29,
-              "name": "Mutton Chop",
-              "quality": 1,
-              "requiredLevel": 15,
-              "slot": 3,
-              "subType": "Food & Drink",
-              "type": "Consumable",
-              "vendorPriceInCopper": 25,
-              "verdict": "vendor"
-            },
-            {
-              "count": 2,
-              "icon": 132796,
-              "id": 1205,
-              "isBound": false,
-              "itemLevel": 25,
-              "link": "|cnIQ1:|Hitem:1205::::::::23:1488:::::::::|h[Melon Juice]|h|r",
-              "marketValueInCopper": 102,
-              "name": "Melon Juice",
-              "quality": 1,
-              "requiredLevel": 15,
-              "slot": 4,
-              "subType": "Food & Drink",
-              "type": "Consumable",
-              "vendorPriceInCopper": 25,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
               "icon": 134938,
               "id": 954,
               "isBound": false,
               "itemLevel": 20,
               "link": "|cnIQ1:|Hitem:954::::::::23:1488:::::::::|h[Scroll of Strength]|h|r",
-              "marketValueInCopper": 530,
+              "marketValueInCopper": 484,
               "name": "Scroll of Strength",
               "quality": 1,
               "requiredLevel": 10,
-              "slot": 5,
+              "slot": 4,
               "subType": "Scrolls",
               "type": "Consumable",
               "vendorPriceInCopper": 50,
@@ -440,7 +356,7 @@
               "name": "Scroll: CWAL",
               "quality": 1,
               "requiredLevel": 1,
-              "slot": 6,
+              "slot": 5,
               "subType": "Scrolls",
               "type": "Consumable",
               "vendorPriceInCopper": 15,
@@ -457,27 +373,10 @@
               "name": "Scroll: CWAL",
               "quality": 1,
               "requiredLevel": 1,
-              "slot": 7,
+              "slot": 6,
               "subType": "Scrolls",
               "type": "Consumable",
               "vendorPriceInCopper": 15,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 132405,
-              "id": 790,
-              "isBound": false,
-              "itemLevel": 23,
-              "link": "|cnIQ2:|Hitem:790::::::::23:1488:::1:12724::::::|h[Forester's Axe of the Falcon]|h|r",
-              "marketValueInCopper": 2097,
-              "name": "Forester's Axe of the Falcon",
-              "quality": 2,
-              "requiredLevel": 18,
-              "slot": 8,
-              "subType": "One-Handed Axes",
-              "type": "Weapon",
-              "vendorPriceInCopper": 2020,
               "verdict": "vendor"
             },
             {
@@ -487,11 +386,11 @@
               "isBound": false,
               "itemLevel": 10,
               "link": "|cnIQ1:|Hitem:6219::::::::23:1488::::::::Player-6935-0305653F:|h[Arclight Spanner]|h|r",
-              "marketValueInCopper": 504,
+              "marketValueInCopper": 524,
               "name": "Arclight Spanner",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 9,
+              "slot": 7,
               "subType": "Miscellaneous",
               "type": "Weapon",
               "vendorPriceInCopper": 144,
@@ -504,11 +403,11 @@
               "isBound": false,
               "itemLevel": 1,
               "link": "|cnIQ1:|Hitem:5956::::::::23:1488::14:::::::|h[Blacksmith Hammer]|h|r",
-              "marketValueInCopper": 163,
+              "marketValueInCopper": 198,
               "name": "Blacksmith Hammer",
               "quality": 1,
               "requiredLevel": 1,
-              "slot": 10,
+              "slot": 8,
               "subType": "Miscellaneous",
               "type": "Weapon",
               "vendorPriceInCopper": 3,
@@ -521,11 +420,11 @@
               "isBound": false,
               "itemLevel": 1,
               "link": "|cnIQ1:|Hitem:6256::::::::23:1488::14:::::::|h[Fishing Pole]|h|r",
-              "marketValueInCopper": 125,
+              "marketValueInCopper": 114,
               "name": "Fishing Pole",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 11,
+              "slot": 9,
               "subType": "Fishing Pole",
               "type": "Weapon",
               "vendorPriceInCopper": 4,
@@ -538,195 +437,15 @@
               "isBound": false,
               "itemLevel": 24,
               "link": "|cnIQ2:|Hitem:3202::::::::23:1488:::::::::|h[Forest Leather Bracers]|h|r",
-              "marketValueInCopper": 3506,
+              "marketValueInCopper": 3468,
               "name": "Forest Leather Bracers",
               "quality": 2,
               "requiredLevel": 19,
-              "slot": 12,
+              "slot": 10,
               "subType": "Leather",
               "type": "Armor",
               "vendorPriceInCopper": 584,
               "verdict": "auction"
-            }
-          ],
-          "name": "Black Silk Pack",
-          "quality": 1,
-          "slots": 12
-        },
-        {
-          "freeSlots": 0,
-          "id": 5765,
-          "index": 2,
-          "items": [
-            {
-              "count": 1,
-              "icon": 133758,
-              "id": 4706,
-              "isBound": false,
-              "itemLevel": 24,
-              "link": "|cnIQ2:|Hitem:4706::::::::23:1488:::::::::|h[Lambent Scale Cloak]|h|r",
-              "marketValueInCopper": 795,
-              "name": "Lambent Scale Cloak",
-              "quality": 2,
-              "requiredLevel": 19,
-              "slot": 1,
-              "subType": "Cloth",
-              "type": "Armor",
-              "vendorPriceInCopper": 687,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 134122,
-              "id": 5498,
-              "isBound": false,
-              "itemLevel": 15,
-              "link": "|cnIQ2:|Hitem:5498::::::::23:1488:::::::::|h[Small Lustrous Pearl]|h|r",
-              "marketValueInCopper": 254,
-              "name": "Small Lustrous Pearl",
-              "quality": 2,
-              "requiredLevel": 0,
-              "slot": 2,
-              "subType": "Other",
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 200,
-              "verdict": "vendor"
-            },
-            {
-              "count": 5,
-              "icon": 134118,
-              "id": 818,
-              "isBound": false,
-              "itemLevel": 15,
-              "link": "|cnIQ2:|Hitem:818::::::::23:1488:::::::::|h[Tigerseye]|h|r",
-              "marketValueInCopper": 149,
-              "name": "Tigerseye",
-              "quality": 2,
-              "requiredLevel": 0,
-              "slot": 3,
-              "subType": "Other",
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 100,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 133436,
-              "id": 785,
-              "isBound": false,
-              "itemLevel": 10,
-              "link": "|cnIQ1:|Hitem:785::::::::23:1488:::::::::|h[Mageroyal]|h|r",
-              "marketValueInCopper": 100,
-              "name": "Mageroyal",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 4,
-              "subType": "Herb",
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 20,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 134187,
-              "id": 2449,
-              "isBound": false,
-              "itemLevel": 5,
-              "link": "|cnIQ1:|Hitem:2449::::::::23:1488:::::::::|h[Earthroot]|h|r",
-              "marketValueInCopper": 86,
-              "name": "Earthroot",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 5,
-              "subType": "Herb",
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 20,
-              "verdict": "vendor"
-            },
-            {
-              "count": 2,
-              "icon": 133916,
-              "id": 6308,
-              "isBound": false,
-              "itemLevel": 25,
-              "link": "|cnIQ1:|Hitem:6308::::::::23:1488:::::::::|h[Raw Bristle Whisker Catfish]|h|r",
-              "marketValueInCopper": 24,
-              "name": "Raw Bristle Whisker Catfish",
-              "quality": 1,
-              "requiredLevel": 15,
-              "slot": 6,
-              "subType": "Cooking",
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 2,
-              "verdict": "vendor"
-            },
-            {
-              "count": 7,
-              "icon": 134007,
-              "id": 5504,
-              "isBound": false,
-              "itemLevel": 23,
-              "link": "|cnIQ1:|Hitem:5504::::::::23:1488:::::::::|h[Tangy Clam Meat]|h|r",
-              "marketValueInCopper": 76,
-              "name": "Tangy Clam Meat",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 7,
-              "subType": "Cooking",
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 22,
-              "verdict": "vendor"
-            },
-            {
-              "count": 5,
-              "icon": 133970,
-              "id": 3667,
-              "isBound": false,
-              "itemLevel": 23,
-              "link": "|cnIQ1:|Hitem:3667::::::::23:1488:::::::::|h[Tender Crocolisk Meat]|h|r",
-              "marketValueInCopper": 123,
-              "name": "Tender Crocolisk Meat",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 8,
-              "subType": "Cooking",
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 25,
-              "verdict": "vendor"
-            },
-            {
-              "count": 11,
-              "icon": 133884,
-              "id": 730,
-              "isBound": false,
-              "itemLevel": 11,
-              "link": "|cnIQ1:|Hitem:730::::::::23:1488:::::::::|h[Murloc Eye]|h|r",
-              "marketValueInCopper": 59,
-              "name": "Murloc Eye",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 9,
-              "subType": "Cooking",
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 16,
-              "verdict": "vendor"
-            },
-            {
-              "count": 8,
-              "icon": 134304,
-              "id": 5784,
-              "isBound": false,
-              "itemLevel": 15,
-              "link": "|cnIQ1:|Hitem:5784::::::::23:1488:::::::::|h[Slimy Murloc Scale]|h|r",
-              "marketValueInCopper": 79,
-              "name": "Slimy Murloc Scale",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 10,
-              "subType": "Leather",
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 75,
-              "verdict": "vendor"
             },
             {
               "count": 1,
@@ -745,13 +464,13 @@
               "verdict": "vendor"
             },
             {
-              "count": 1,
-              "icon": 134299,
-              "id": 3618,
+              "count": 2,
+              "icon": 134304,
+              "id": 3397,
               "isBound": true,
               "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:3618::::::::23:1488:::::::::|h[Gobbler's Head]|h|r",
-              "name": "Gobbler's Head",
+              "link": "|cnIQ1:|Hitem:3397::::::::23:1488:::::::::|h[Young Crocolisk Skin]|h|r",
+              "name": "Young Crocolisk Skin",
               "quality": 1,
               "requiredLevel": 0,
               "slot": 12,
@@ -766,26 +485,10 @@
           "slots": 12
         },
         {
-          "freeSlots": 5,
+          "freeSlots": 10,
           "id": 5765,
-          "index": 3,
+          "index": 2,
           "items": [
-            {
-              "count": 1,
-              "icon": 134304,
-              "id": 3397,
-              "isBound": true,
-              "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:3397::::::::23:1488:::::::::|h[Young Crocolisk Skin]|h|r",
-              "name": "Young Crocolisk Skin",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 1,
-              "subType": "Quest",
-              "type": "Quest",
-              "vendorPriceInCopper": 0,
-              "verdict": "vendor"
-            },
             {
               "count": 1,
               "icon": 134437,
@@ -796,7 +499,7 @@
               "name": "Disarming Colloid",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 2,
+              "slot": 1,
               "subType": "Quest",
               "type": "Quest",
               "vendorPriceInCopper": 0,
@@ -813,77 +516,10 @@
               "name": "Hops",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 3,
+              "slot": 2,
               "subType": "Quest",
               "type": "Quest",
               "vendorPriceInCopper": 8,
-              "verdict": "vendor"
-            },
-            {
-              "count": 2,
-              "icon": 133718,
-              "id": 3670,
-              "isBound": false,
-              "itemLevel": 1,
-              "link": "|cnIQ0:|Hitem:3670::::::::23:1488:::::::::|h[Large Slimy Bone]|h|r",
-              "marketValueInCopper": 166,
-              "name": "Large Slimy Bone",
-              "quality": 0,
-              "requiredLevel": 0,
-              "slot": 4,
-              "subType": "Junk",
-              "type": "Miscellaneous",
-              "vendorPriceInCopper": 70,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 132794,
-              "id": 814,
-              "isBound": false,
-              "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:814::::::::23:1488:::::::::|h[Flask of Oil]|h|r",
-              "marketValueInCopper": 36,
-              "name": "Flask of Oil",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 5,
-              "subType": "Parts",
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 25,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 133624,
-              "id": 3349,
-              "isBound": true,
-              "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:3349::::::::23:1488:::::::::|h[Sida's Bag]|h|r",
-              "name": "Sida's Bag",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 6,
-              "subType": "Quest",
-              "type": "Quest",
-              "vendorPriceInCopper": 0,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 132535,
-              "id": 3674,
-              "isBound": false,
-              "itemLevel": 1,
-              "link": "|cnIQ0:|Hitem:3674::::::::23:1488:::::::::|h[Decomposed Boot]|h|r",
-              "marketValueInCopper": 183,
-              "name": "Decomposed Boot",
-              "quality": 0,
-              "requiredLevel": 0,
-              "slot": 7,
-              "subType": "Junk",
-              "type": "Miscellaneous",
-              "vendorPriceInCopper": 95,
               "verdict": "vendor"
             }
           ],
@@ -892,62 +528,19 @@
           "slots": 12
         },
         {
-          "freeSlots": 9,
+          "freeSlots": 12,
+          "id": 5765,
+          "index": 3,
+          "items": {},
+          "name": "Black Silk Pack",
+          "quality": 1,
+          "slots": 12
+        },
+        {
+          "freeSlots": 12,
           "id": 5765,
           "index": 4,
-          "items": [
-            {
-              "count": 5,
-              "icon": 133725,
-              "id": 770,
-              "isBound": false,
-              "itemLevel": 1,
-              "link": "|cnIQ0:|Hitem:770::::::::23:1488:::::::::|h[Pointy Crocolisk Tooth]|h|r",
-              "marketValueInCopper": 325,
-              "name": "Pointy Crocolisk Tooth",
-              "quality": 0,
-              "requiredLevel": 0,
-              "slot": 10,
-              "subType": "Junk",
-              "type": "Miscellaneous",
-              "vendorPriceInCopper": 316,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 132539,
-              "id": 1772,
-              "isBound": false,
-              "itemLevel": 23,
-              "link": "|cnIQ0:|Hitem:1772::::::::23:1488:::::::::|h[Brocade Shoes]|h|r",
-              "marketValueInCopper": 455,
-              "name": "Brocade Shoes",
-              "quality": 0,
-              "requiredLevel": 18,
-              "slot": 11,
-              "subType": "Cloth",
-              "type": "Armor",
-              "vendorPriceInCopper": 247,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 134955,
-              "id": 2219,
-              "isBound": false,
-              "itemLevel": 22,
-              "link": "|cnIQ0:|Hitem:2219::::::::23:1488:::::::::|h[Small Round Shield]|h|r",
-              "marketValueInCopper": 662,
-              "name": "Small Round Shield",
-              "quality": 0,
-              "requiredLevel": 17,
-              "slot": 12,
-              "subType": "Shields",
-              "type": "Armor",
-              "vendorPriceInCopper": 457,
-              "verdict": "vendor"
-            }
-          ],
+          "items": {},
           "name": "Black Silk Pack",
           "quality": 1,
           "slots": 12
@@ -1295,6 +888,10 @@
           "title": "A Hunter's Challenge"
         },
         {
+          "id": 279,
+          "title": "Claws from the Deep"
+        },
+        {
           "id": 282,
           "title": "Senir's Observations"
         },
@@ -1401,6 +998,14 @@
         {
           "id": 436,
           "title": "Ironband's Excavation"
+        },
+        {
+          "id": 463,
+          "title": "The Greenwarden"
+        },
+        {
+          "id": 470,
+          "title": "Digging Through the Ooze"
         },
         {
           "id": 947,
@@ -1860,7 +1465,7 @@
           "isBound": true,
           "itemLevel": 22,
           "link": "|cnIQ1:|Hitem:10405::::::::23:1488::1::1:28:5240:::::|h[Bandit Shoulders]|h|r",
-          "marketValueInCopper": 3545,
+          "marketValueInCopper": 3655,
           "name": "Bandit Shoulders",
           "quality": 1,
           "requiredLevel": 17,
@@ -1895,7 +1500,7 @@
           "isBound": true,
           "itemLevel": 20,
           "link": "|cnIQ2:|Hitem:2317::::::::23:1488::::::::Player-6935-0335C0C4:|h[Dark Leather Tunic]|h|r",
-          "marketValueInCopper": 2828,
+          "marketValueInCopper": 3009,
           "name": "Dark Leather Tunic",
           "quality": 2,
           "requiredLevel": 15,
@@ -1914,7 +1519,7 @@
           "isBound": true,
           "itemLevel": 25,
           "link": "|cnIQ2:|Hitem:4249::::::::23:1488::::::::Player-6935-054C7A49:|h[Dark Leather Belt]|h|r",
-          "marketValueInCopper": 871,
+          "marketValueInCopper": 876,
           "name": "Dark Leather Belt",
           "quality": 2,
           "requiredLevel": 20,
@@ -1933,7 +1538,7 @@
           "isBound": true,
           "itemLevel": 23,
           "link": "|cnIQ2:|Hitem:5961::::::::23:1488::::::::Player-6935-05C82C01:|h[Dark Leather Pants]|h|r",
-          "marketValueInCopper": 1516,
+          "marketValueInCopper": 1513,
           "name": "Dark Leather Pants",
           "quality": 2,
           "requiredLevel": 18,
@@ -1952,7 +1557,7 @@
           "isBound": true,
           "itemLevel": 22,
           "link": "|cnIQ2:|Hitem:6582::::::::23:1488:::1:12741::::::|h[Scouting Boots of Fire Protection]|h|r",
-          "marketValueInCopper": 1174,
+          "marketValueInCopper": 1186,
           "name": "Scouting Boots of Fire Protection",
           "quality": 2,
           "requiredLevel": 17,
@@ -1971,7 +1576,7 @@
           "isBound": true,
           "itemLevel": 24,
           "link": "|cnIQ2:|Hitem:3202::::::::23:1488:::::::::|h[Forest Leather Bracers]|h|r",
-          "marketValueInCopper": 3506,
+          "marketValueInCopper": 3468,
           "name": "Forest Leather Bracers",
           "quality": 2,
           "requiredLevel": 19,
@@ -1990,7 +1595,7 @@
           "isBound": true,
           "itemLevel": 27,
           "link": "|cnIQ3:|Hitem:4253::::::::23:1488::::::::Player-6935-0067180E:|h[Toughened Leather Gloves]|h|r",
-          "marketValueInCopper": 9042,
+          "marketValueInCopper": 8993,
           "name": "Toughened Leather Gloves",
           "quality": 3,
           "requiredLevel": 22,
@@ -2002,24 +1607,24 @@
         },
         {
           "count": 1,
-          "icon": 133754,
-          "id": 6585,
+          "icon": 133758,
+          "id": 4706,
           "isBound": true,
-          "itemLevel": 20,
-          "link": "|cnIQ2:|Hitem:6585::::::::23:1488::1:1:12743:1:28:5240:::::|h[Scouting Cloak of Nature Protection]|h|r",
-          "marketValueInCopper": 576,
-          "name": "Scouting Cloak of Nature Protection",
+          "itemLevel": 24,
+          "link": "|cnIQ2:|Hitem:4706::::::::23:1488:::::::::|h[Lambent Scale Cloak]|h|r",
+          "marketValueInCopper": 790,
+          "name": "Lambent Scale Cloak",
           "quality": 2,
-          "requiredLevel": 15,
+          "requiredLevel": 19,
           "slot": "Back",
           "subType": "Cloth",
           "type": "Armor",
-          "vendorPriceInCopper": 558,
+          "vendorPriceInCopper": 687,
           "verdict": "vendor"
         },
         {
           "count": 1,
-          "durability": 42,
+          "durability": 41,
           "durabilityMax": 75,
           "icon": 135325,
           "id": 5191,
@@ -2044,7 +1649,7 @@
           "isBound": true,
           "itemLevel": 27,
           "link": "|cnIQ2:|Hitem:5752::::::::23:1488:::::::::|h[Wyvern Tailspike]|h|r",
-          "marketValueInCopper": 9182,
+          "marketValueInCopper": 8867,
           "name": "Wyvern Tailspike",
           "quality": 2,
           "requiredLevel": 22,
@@ -2056,7 +1661,7 @@
         },
         {
           "count": 1,
-          "durability": 84,
+          "durability": 80,
           "durabilityMax": 240,
           "icon": 134427,
           "id": 285292,
@@ -2082,19 +1687,19 @@
         "name": "Plow Cushion",
         "race": "Dwarf",
         "realm": "Forever",
-        "restedXp": 0,
+        "restedXp": 2,
         "sex": "Male",
-        "xp": 3630,
+        "xp": 10393,
         "xpMax": 29400
       },
       "location": {
-        "subZone": "",
-        "zone": "Wetlands"
+        "subZone": "Auberdine",
+        "zone": "Darkshore"
       },
-      "money": 67761,
+      "money": 81733,
       "played": {
-        "levelSeconds": 4077,
-        "totalSeconds": 170793
+        "levelSeconds": 952,
+        "totalSeconds": 174540
       },
       "quests": [
         {
@@ -2267,37 +1872,6 @@
           "isHeader": true,
           "level": 0,
           "objectives": {},
-          "title": "Gnomeregan"
-        },
-        {
-          "id": 2923,
-          "isComplete": true,
-          "isHeader": false,
-          "level": 26,
-          "objectives": {},
-          "title": "Tinkmaster Overspark",
-          "zone": "Gnomeregan"
-        },
-        {
-          "id": 2928,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 30,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "0/24 Robo-mechanical Guts"
-            }
-          ],
-          "title": "Gyrodrillmatic Excavationators",
-          "zone": "Gnomeregan"
-        },
-        {
-          "id": 0,
-          "isComplete": false,
-          "isHeader": true,
-          "level": 0,
-          "objectives": {},
           "title": "Ironforge"
         },
         {
@@ -2313,6 +1887,23 @@
           ],
           "title": "The Darkmoon Faire",
           "zone": "Ironforge"
+        },
+        {
+          "id": 0,
+          "isComplete": false,
+          "isHeader": true,
+          "level": 0,
+          "objectives": {},
+          "title": "Gnomeregan"
+        },
+        {
+          "id": 2923,
+          "isComplete": true,
+          "isHeader": false,
+          "level": 26,
+          "objectives": {},
+          "title": "Tinkmaster Overspark",
+          "zone": "Gnomeregan"
         },
         {
           "id": 0,
@@ -2577,12 +2168,21 @@
           "title": "Wetlands"
         },
         {
-          "id": 463,
-          "isComplete": true,
+          "id": 276,
+          "isComplete": false,
           "isHeader": false,
           "level": 21,
-          "objectives": {},
-          "title": "The Greenwarden",
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/15 Mosshide Gnoll slain"
+            },
+            {
+              "isFinished": false,
+              "text": "0/10 Mosshide Mongrel slain"
+            }
+          ],
+          "title": "Tramping Paws",
           "zone": "Wetlands"
         },
         {
@@ -2597,24 +2197,6 @@
             }
           ],
           "title": "Alchemical Hazards",
-          "zone": "Wetlands"
-        },
-        {
-          "id": 279,
-          "isComplete": true,
-          "isHeader": false,
-          "level": 22,
-          "objectives": [
-            {
-              "isFinished": true,
-              "text": "12/12 Bluegill Murloc slain"
-            },
-            {
-              "isFinished": true,
-              "text": "1/1 Gobbler's Head"
-            }
-          ],
-          "title": "Claws from the Deep",
           "zone": "Wetlands"
         },
         {
@@ -2643,24 +2225,28 @@
           "objectives": [
             {
               "isFinished": false,
-              "text": "1/6 Young Crocolisk Skin"
+              "text": "2/6 Young Crocolisk Skin"
             }
           ],
           "title": "Young Crocolisk Skins",
           "zone": "Wetlands"
         },
         {
-          "id": 470,
+          "id": 305,
           "isComplete": true,
           "isHeader": false,
           "level": 24,
-          "objectives": [
-            {
-              "isFinished": true,
-              "text": "1/1 Sida's Bag"
-            }
-          ],
-          "title": "Digging Through the Ooze",
+          "objectives": {},
+          "title": "In Search of the Excavation Team",
+          "zone": "Wetlands"
+        },
+        {
+          "id": 281,
+          "isComplete": true,
+          "isHeader": false,
+          "level": 25,
+          "objectives": {},
+          "title": "Reclaiming Goods",
           "zone": "Wetlands"
         },
         {
@@ -2675,6 +2261,46 @@
             }
           ],
           "title": "The Third Fleet",
+          "zone": "Wetlands"
+        },
+        {
+          "id": 98221,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 28,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/1 Attack Plan: Menethil Harbor destroyed"
+            },
+            {
+              "isFinished": false,
+              "text": "0/1 Attack Plan: Thelsamar destroyed"
+            },
+            {
+              "isFinished": false,
+              "text": "0/1 Attack Plan: Southshore destroyed"
+            },
+            {
+              "isFinished": false,
+              "text": "0/1 Attack Plan: Ironforge destroyed"
+            }
+          ],
+          "title": "From the Ashes",
+          "zone": "Wetlands"
+        },
+        {
+          "id": 464,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 28,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/8 Dragonmaw War Banner"
+            }
+          ],
+          "title": "War Banners",
           "zone": "Wetlands"
         },
         {
@@ -2748,7 +2374,7 @@
           "min": 3000,
           "name": "Alliance",
           "standingLabel": "Friendly",
-          "value": 4698
+          "value": 4761
         },
         {
           "isHeader": false,
@@ -2756,7 +2382,7 @@
           "min": 3000,
           "name": "Darnassus",
           "standingLabel": "Friendly",
-          "value": 5406
+          "value": 5468
         },
         {
           "isHeader": false,
@@ -2764,7 +2390,7 @@
           "min": 3000,
           "name": "Gnomeregan Exiles",
           "standingLabel": "Friendly",
-          "value": 7696
+          "value": 7758
         },
         {
           "isHeader": false,
@@ -2772,7 +2398,7 @@
           "min": 9000,
           "name": "Ironforge",
           "standingLabel": "Honored",
-          "value": 9546
+          "value": 9721
         },
         {
           "isHeader": false,
@@ -2780,13 +2406,21 @@
           "min": 3000,
           "name": "Stormwind",
           "standingLabel": "Friendly",
-          "value": 7022
+          "value": 7160
         },
         {
           "isHeader": true,
           "max": 3000,
           "min": 0,
           "name": "Steamwheedle Cartel",
+          "standingLabel": "Neutral",
+          "value": 500
+        },
+        {
+          "isHeader": false,
+          "max": 3000,
+          "min": 0,
+          "name": "Booty Bay",
           "standingLabel": "Neutral",
           "value": 500
         },
@@ -2815,8 +2449,8 @@
           "value": 2000
         }
       ],
-      "savedAt": "2026-12-12 22:08:33",
-      "savedAtEpoch": 1797131313,
+      "savedAt": "2026-12-13 02:10:33",
+      "savedAtEpoch": 1797145833,
       "sectionErrors": {},
       "skills": [
         {
@@ -3190,7 +2824,7 @@
           "modifier": 0,
           "name": "Daggers",
           "parentSkillLineID": 0,
-          "rank": 110,
+          "rank": 111,
           "rankCost": 0,
           "skillID": 173,
           "skillLineCategoryID": 6,
@@ -3208,7 +2842,7 @@
           "modifier": 0,
           "name": "Defense",
           "parentSkillLineID": 0,
-          "rank": 108,
+          "rank": 109,
           "rankCost": 0,
           "skillID": 95,
           "skillLineCategoryID": 6,
@@ -3244,7 +2878,7 @@
           "modifier": 0,
           "name": "Swords",
           "parentSkillLineID": 0,
-          "rank": 112,
+          "rank": 113,
           "rankCost": 0,
           "skillID": 43,
           "skillLineCategoryID": 6,
@@ -3262,7 +2896,7 @@
           "modifier": 0,
           "name": "Thrown",
           "parentSkillLineID": 0,
-          "rank": 100,
+          "rank": 101,
           "rankCost": 0,
           "skillID": 176,
           "skillLineCategoryID": 6,
@@ -3397,33 +3031,33 @@
         }
       ],
       "stats": {
-        "agility": 41,
-        "armor": 140,
-        "attackPower": 101,
+        "agility": 79,
+        "armor": 638,
+        "attackPower": 173,
         "blockChance": 0,
-        "critChance": 4.197299957275391,
-        "dodgeChance": 10.35050010681152,
+        "critChance": 8.238699913024902,
+        "dodgeChance": 18.38950157165527,
         "health": null,
-        "healthMax": 355,
-        "intellect": 5,
-        "parryChance": 4.720000267028809,
+        "healthMax": 925,
+        "intellect": 23,
+        "parryChance": 4.760000228881836,
         "power": null,
         "powerMax": 100,
         "powerType": "ENERGY",
-        "rangedAttackPower": 103,
-        "rangedCritChance": 3.717299938201904,
+        "rangedAttackPower": 179,
+        "rangedCritChance": 7.758699893951416,
         "resistances": {
           "Arcane": 0,
-          "Fire": 1,
+          "Fire": 3,
           "Frost": 0,
           "Holy": 0,
           "Nature": 0,
           "Shadow": 0
         },
         "spellCritChance": 0,
-        "spirit": 7,
-        "stamina": 24,
-        "strength": 16
+        "spirit": 30,
+        "stamina": 62,
+        "strength": 50
       },
       "talents": [
         {
@@ -3471,6 +3105,6 @@
       ]
     }
   },
-  "generatedAt": "2026-12-13T03:09:11+00:00",
+  "generatedAt": "2026-12-13T07:10:43+00:00",
   "player": "matt"
 }
