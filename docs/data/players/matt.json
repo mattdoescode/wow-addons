@@ -3,7 +3,7 @@
     "Forever-Plow Cushion": {
       "bags": [
         {
-          "freeSlots": 0,
+          "freeSlots": 1,
           "index": 0,
           "items": [
             {
@@ -170,7 +170,7 @@
               "verdict": "vendor"
             },
             {
-              "count": 10,
+              "count": 9,
               "icon": 133685,
               "id": 1251,
               "isBound": false,
@@ -187,7 +187,7 @@
               "verdict": "vendor"
             },
             {
-              "count": 1,
+              "count": 3,
               "icon": 132179,
               "id": 5134,
               "isBound": false,
@@ -204,7 +204,7 @@
               "verdict": "vendor"
             },
             {
-              "count": 7,
+              "count": 8,
               "icon": 134566,
               "id": 2770,
               "isBound": false,
@@ -219,22 +219,6 @@
               "type": "Trade Goods",
               "vendorPriceInCopper": 5,
               "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 134432,
-              "id": 5524,
-              "isBound": false,
-              "itemLevel": 20,
-              "link": "|cnIQ1:|Hitem:5524::::::::24:1488::1::1:28:5237:::::|h[Thick-shelled Clam]|h|r",
-              "name": "Thick-shelled Clam",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 14,
-              "subType": "Other",
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 21,
-              "verdict": "unknown"
             },
             {
               "count": 3,
@@ -430,6 +414,23 @@
             },
             {
               "count": 1,
+              "icon": 133974,
+              "id": 2287,
+              "isBound": false,
+              "itemLevel": 15,
+              "link": "|cnIQ1:|Hitem:2287::::::::24:1488:::::::::|h[Haunch of Meat]|h|r",
+              "marketValueInCopper": 16,
+              "name": "Haunch of Meat",
+              "quality": 1,
+              "requiredLevel": 5,
+              "slot": 6,
+              "subType": "Food & Drink",
+              "type": "Consumable",
+              "vendorPriceInCopper": 6,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
               "icon": 134938,
               "id": 954,
               "isBound": false,
@@ -439,7 +440,7 @@
               "name": "Scroll of Strength",
               "quality": 1,
               "requiredLevel": 10,
-              "slot": 6,
+              "slot": 7,
               "subType": "Scrolls",
               "type": "Consumable",
               "vendorPriceInCopper": 50,
@@ -456,7 +457,7 @@
               "name": "Scroll: CWAL",
               "quality": 1,
               "requiredLevel": 1,
-              "slot": 7,
+              "slot": 8,
               "subType": "Scrolls",
               "type": "Consumable",
               "vendorPriceInCopper": 15,
@@ -473,7 +474,7 @@
               "name": "Scroll: CWAL",
               "quality": 1,
               "requiredLevel": 1,
-              "slot": 8,
+              "slot": 9,
               "subType": "Scrolls",
               "type": "Consumable",
               "vendorPriceInCopper": 15,
@@ -489,10 +490,27 @@
               "name": "Cruel Barb",
               "quality": 3,
               "requiredLevel": 19,
-              "slot": 9,
+              "slot": 10,
               "subType": "One-Handed Swords",
               "type": "Weapon",
               "vendorPriceInCopper": 2883,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 135321,
+              "id": 2078,
+              "isBound": false,
+              "itemLevel": 18,
+              "link": "|cnIQ2:|Hitem:2078::::::::24:1488:::1:12725::::::|h[Northern Shortsword of the Boar]|h|r",
+              "marketValueInCopper": 1154,
+              "name": "Northern Shortsword of the Boar",
+              "quality": 2,
+              "requiredLevel": 13,
+              "slot": 11,
+              "subType": "One-Handed Swords",
+              "type": "Weapon",
+              "vendorPriceInCopper": 1070,
               "verdict": "vendor"
             },
             {
@@ -506,12 +524,22 @@
               "name": "Arclight Spanner",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 10,
+              "slot": 12,
               "subType": "Miscellaneous",
               "type": "Weapon",
               "vendorPriceInCopper": 144,
               "verdict": "vendor"
-            },
+            }
+          ],
+          "name": "Black Silk Pack",
+          "quality": 1,
+          "slots": 12
+        },
+        {
+          "freeSlots": 0,
+          "id": 5765,
+          "index": 2,
+          "items": [
             {
               "count": 1,
               "icon": 133057,
@@ -523,7 +551,7 @@
               "name": "Blacksmith Hammer",
               "quality": 1,
               "requiredLevel": 1,
-              "slot": 11,
+              "slot": 1,
               "subType": "Miscellaneous",
               "type": "Weapon",
               "vendorPriceInCopper": 3,
@@ -540,22 +568,12 @@
               "name": "Fishing Pole",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 12,
+              "slot": 2,
               "subType": "Fishing Pole",
               "type": "Weapon",
               "vendorPriceInCopper": 4,
               "verdict": "vendor"
-            }
-          ],
-          "name": "Black Silk Pack",
-          "quality": 1,
-          "slots": 12
-        },
-        {
-          "freeSlots": 0,
-          "id": 5765,
-          "index": 2,
-          "items": [
+            },
             {
               "count": 1,
               "icon": 132611,
@@ -567,7 +585,7 @@
               "name": "Robust Bracers of Spirit",
               "quality": 2,
               "requiredLevel": 20,
-              "slot": 1,
+              "slot": 3,
               "subType": "Leather",
               "type": "Armor",
               "vendorPriceInCopper": 701,
@@ -584,7 +602,7 @@
               "name": "Forest Leather Bracers",
               "quality": 2,
               "requiredLevel": 19,
-              "slot": 2,
+              "slot": 4,
               "subType": "Leather",
               "type": "Armor",
               "vendorPriceInCopper": 584,
@@ -601,7 +619,7 @@
               "name": "Ceremonial Leather Bracers",
               "quality": 1,
               "requiredLevel": 8,
-              "slot": 3,
+              "slot": 5,
               "subType": "Leather",
               "type": "Armor",
               "vendorPriceInCopper": 70,
@@ -618,7 +636,7 @@
               "name": "Wrangler's Boots of Magic",
               "quality": 2,
               "requiredLevel": 20,
-              "slot": 4,
+              "slot": 6,
               "subType": "Leather",
               "type": "Armor",
               "vendorPriceInCopper": 1059,
@@ -635,10 +653,27 @@
               "name": "Pagan Shoes of Fire Protection",
               "quality": 2,
               "requiredLevel": 17,
-              "slot": 5,
+              "slot": 7,
               "subType": "Cloth",
               "type": "Armor",
               "vendorPriceInCopper": 570,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 133758,
+              "id": 4706,
+              "isBound": true,
+              "itemLevel": 24,
+              "link": "|cnIQ2:|Hitem:4706::::::::24:1488:::::::::|h[Lambent Scale Cloak]|h|r",
+              "marketValueInCopper": 809,
+              "name": "Lambent Scale Cloak",
+              "quality": 2,
+              "requiredLevel": 19,
+              "slot": 8,
+              "subType": "Cloth",
+              "type": "Armor",
+              "vendorPriceInCopper": 687,
               "verdict": "vendor"
             },
             {
@@ -652,7 +687,7 @@
               "name": "Iridescent Pearl",
               "quality": 2,
               "requiredLevel": 0,
-              "slot": 6,
+              "slot": 9,
               "subType": "Other",
               "type": "Trade Goods",
               "vendorPriceInCopper": 750,
@@ -669,14 +704,14 @@
               "name": "Moss Agate",
               "quality": 2,
               "requiredLevel": 0,
-              "slot": 7,
+              "slot": 10,
               "subType": "Other",
               "type": "Trade Goods",
               "vendorPriceInCopper": 400,
               "verdict": "vendor"
             },
             {
-              "count": 2,
+              "count": 3,
               "icon": 134074,
               "id": 1210,
               "isBound": false,
@@ -686,7 +721,7 @@
               "name": "Shadowgem",
               "quality": 2,
               "requiredLevel": 0,
-              "slot": 8,
+              "slot": 11,
               "subType": "Other",
               "type": "Trade Goods",
               "vendorPriceInCopper": 250,
@@ -703,61 +738,10 @@
               "name": "Small Lustrous Pearl",
               "quality": 2,
               "requiredLevel": 0,
-              "slot": 9,
+              "slot": 12,
               "subType": "Other",
               "type": "Trade Goods",
               "vendorPriceInCopper": 200,
-              "verdict": "vendor"
-            },
-            {
-              "count": 8,
-              "icon": 134007,
-              "id": 5504,
-              "isBound": false,
-              "itemLevel": 23,
-              "link": "|cnIQ1:|Hitem:5504::::::::24:1488:::::::::|h[Tangy Clam Meat]|h|r",
-              "marketValueInCopper": 78,
-              "name": "Tangy Clam Meat",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 10,
-              "subType": "Cooking",
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 22,
-              "verdict": "vendor"
-            },
-            {
-              "count": 2,
-              "icon": 134304,
-              "id": 1468,
-              "isBound": false,
-              "itemLevel": 16,
-              "link": "|cnIQ1:|Hitem:1468::::::::24:1488:::::::::|h[Murloc Fin]|h|r",
-              "marketValueInCopper": 64,
-              "name": "Murloc Fin",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 11,
-              "subType": "Cooking",
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 28,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 133708,
-              "id": 2675,
-              "isBound": false,
-              "itemLevel": 13,
-              "link": "|cnIQ1:|Hitem:2675::::::::24:1488:::::::::|h[Crawler Claw]|h|r",
-              "marketValueInCopper": 103,
-              "name": "Crawler Claw",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 12,
-              "subType": "Cooking",
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 11,
               "verdict": "vendor"
             }
           ],
@@ -771,24 +755,7 @@
           "index": 3,
           "items": [
             {
-              "count": 2,
-              "icon": 134007,
-              "id": 2674,
-              "isBound": false,
-              "itemLevel": 13,
-              "link": "|cnIQ1:|Hitem:2674::::::::24:1488:::::::::|h[Crawler Meat]|h|r",
-              "marketValueInCopper": 158,
-              "name": "Crawler Meat",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 1,
-              "subType": "Cooking",
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 12,
-              "verdict": "vendor"
-            },
-            {
-              "count": 4,
+              "count": 10,
               "icon": 134579,
               "id": 2771,
               "isBound": false,
@@ -798,14 +765,14 @@
               "name": "Tin Ore",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 2,
+              "slot": 1,
               "subType": "Metal & Stone",
               "type": "Trade Goods",
               "vendorPriceInCopper": 25,
-              "verdict": "vendor"
+              "verdict": "auction"
             },
             {
-              "count": 2,
+              "count": 5,
               "icon": 135235,
               "id": 2836,
               "isBound": false,
@@ -815,31 +782,14 @@
               "name": "Coarse Stone",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 3,
+              "slot": 2,
               "subType": "Metal & Stone",
               "type": "Trade Goods",
               "vendorPriceInCopper": 15,
               "verdict": "vendor"
             },
             {
-              "count": 7,
-              "icon": 135232,
-              "id": 2835,
-              "isBound": false,
-              "itemLevel": 5,
-              "link": "|cnIQ1:|Hitem:2835::::::::24:1488:::::::::|h[Rough Stone]|h|r",
-              "marketValueInCopper": 8,
-              "name": "Rough Stone",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 4,
-              "subType": "Metal & Stone",
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 2,
-              "verdict": "vendor"
-            },
-            {
-              "count": 13,
+              "count": 14,
               "icon": 132911,
               "id": 2592,
               "isBound": false,
@@ -849,7 +799,7 @@
               "name": "Wool Cloth",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 5,
+              "slot": 3,
               "subType": "Cloth",
               "type": "Trade Goods",
               "vendorPriceInCopper": 33,
@@ -865,7 +815,7 @@
               "name": "Kearnen's Journal",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 6,
+              "slot": 4,
               "subType": "Book",
               "type": "Recipe",
               "vendorPriceInCopper": 0,
@@ -873,18 +823,50 @@
             },
             {
               "count": 1,
-              "icon": 133770,
-              "id": 7004,
+              "icon": 133437,
+              "id": 12355,
               "isBound": true,
-              "itemLevel": 26,
-              "link": "|cnIQ2:|Hitem:7004::::::::24:1488::11:::::::|h[Prelacy Cape]|h|r",
-              "name": "Prelacy Cape",
-              "quality": 2,
+              "itemLevel": 1,
+              "link": "|cnIQ1:|Hitem:12355::::::::24:1488:::::::::|h[Talisman of Corruption]|h|r",
+              "name": "Talisman of Corruption",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 5,
+              "subType": "Quest",
+              "type": "Quest",
+              "vendorPriceInCopper": 0,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 133944,
+              "id": 12343,
+              "isBound": true,
+              "itemLevel": 1,
+              "link": "|cnIQ1:|Hitem:12343::::::::24:1488:::::::::|h[Blackwood Nut Sample]|h|r",
+              "name": "Blackwood Nut Sample",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 6,
+              "subType": "Quest",
+              "type": "Quest",
+              "vendorPriceInCopper": 0,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 134059,
+              "id": 12342,
+              "isBound": true,
+              "itemLevel": 1,
+              "link": "|cnIQ1:|Hitem:12342::::::::24:1488:::::::::|h[Blackwood Grain Sample]|h|r",
+              "name": "Blackwood Grain Sample",
+              "quality": 1,
               "requiredLevel": 0,
               "slot": 7,
-              "subType": "Cloth",
-              "type": "Armor",
-              "vendorPriceInCopper": 920,
+              "subType": "Quest",
+              "type": "Quest",
+              "vendorPriceInCopper": 0,
               "verdict": "vendor"
             },
             {
@@ -974,27 +956,10 @@
           "slots": 12
         },
         {
-          "freeSlots": 3,
+          "freeSlots": 2,
           "id": 5765,
           "index": 4,
           "items": [
-            {
-              "count": 7,
-              "icon": 134310,
-              "id": 17057,
-              "isBound": false,
-              "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:17057::::::::24:1488:::::::::|h[Shiny Fish Scales]|h|r",
-              "marketValueInCopper": 10,
-              "name": "Shiny Fish Scales",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 1,
-              "subType": "Reagent",
-              "type": "Miscellaneous",
-              "vendorPriceInCopper": 7,
-              "verdict": "vendor"
-            },
             {
               "count": 2,
               "icon": 134186,
@@ -1006,7 +971,7 @@
               "name": "Seaweed",
               "quality": 0,
               "requiredLevel": 0,
-              "slot": 5,
+              "slot": 3,
               "subType": "Junk",
               "type": "Miscellaneous",
               "vendorPriceInCopper": 203,
@@ -1023,7 +988,7 @@
               "name": "Brocade Cloak",
               "quality": 0,
               "requiredLevel": 19,
-              "slot": 6,
+              "slot": 4,
               "subType": "Cloth",
               "type": "Armor",
               "vendorPriceInCopper": 281,
@@ -1040,7 +1005,7 @@
               "name": "Brocade Cloak",
               "quality": 0,
               "requiredLevel": 19,
-              "slot": 7,
+              "slot": 5,
               "subType": "Cloth",
               "type": "Armor",
               "vendorPriceInCopper": 281,
@@ -1057,7 +1022,7 @@
               "name": "Cross-stitched Gloves",
               "quality": 0,
               "requiredLevel": 21,
-              "slot": 8,
+              "slot": 6,
               "subType": "Cloth",
               "type": "Armor",
               "vendorPriceInCopper": 247,
@@ -1074,10 +1039,44 @@
               "name": "Brocade Bracers",
               "quality": 0,
               "requiredLevel": 17,
-              "slot": 9,
+              "slot": 7,
               "subType": "Cloth",
               "type": "Armor",
               "vendorPriceInCopper": 152,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 135274,
+              "id": 1817,
+              "isBound": false,
+              "itemLevel": 19,
+              "link": "|cnIQ0:|Hitem:1817::::::::24:1488:::::::::|h[Stock Shortsword]|h|r",
+              "marketValueInCopper": 540,
+              "name": "Stock Shortsword",
+              "quality": 0,
+              "requiredLevel": 14,
+              "slot": 8,
+              "subType": "One-Handed Swords",
+              "type": "Weapon",
+              "vendorPriceInCopper": 501,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 135612,
+              "id": 2778,
+              "isBound": false,
+              "itemLevel": 13,
+              "link": "|cnIQ0:|Hitem:2778::::::::24:1488:::::::::|h[Cheap Blunderbuss]|h|r",
+              "marketValueInCopper": 158,
+              "name": "Cheap Blunderbuss",
+              "quality": 0,
+              "requiredLevel": 8,
+              "slot": 9,
+              "subType": "Guns",
+              "type": "Weapon",
+              "vendorPriceInCopper": 147,
               "verdict": "vendor"
             },
             {
@@ -2069,7 +2068,7 @@
         },
         {
           "count": 1,
-          "durability": 31,
+          "durability": 27,
           "durabilityMax": 45,
           "icon": 135058,
           "id": 10405,
@@ -2104,7 +2103,7 @@
         },
         {
           "count": 1,
-          "durability": 44,
+          "durability": 43,
           "durabilityMax": 70,
           "icon": 132718,
           "id": 2317,
@@ -2180,7 +2179,7 @@
         },
         {
           "count": 1,
-          "durability": 18,
+          "durability": 17,
           "durabilityMax": 25,
           "icon": 132605,
           "id": 3202,
@@ -2199,7 +2198,7 @@
         },
         {
           "count": 1,
-          "durability": 26,
+          "durability": 25,
           "durabilityMax": 35,
           "icon": 132958,
           "id": 4253,
@@ -2218,19 +2217,18 @@
         },
         {
           "count": 1,
-          "icon": 133758,
-          "id": 4706,
+          "icon": 133770,
+          "id": 7004,
           "isBound": true,
-          "itemLevel": 24,
-          "link": "|cnIQ2:|Hitem:4706::::::::24:1488:::::::::|h[Lambent Scale Cloak]|h|r",
-          "marketValueInCopper": 809,
-          "name": "Lambent Scale Cloak",
+          "itemLevel": 26,
+          "link": "|cnIQ2:|Hitem:7004::::::::24:1488::11:::::::|h[Prelacy Cape]|h|r",
+          "name": "Prelacy Cape",
           "quality": 2,
-          "requiredLevel": 19,
+          "requiredLevel": 0,
           "slot": "Back",
           "subType": "Cloth",
           "type": "Armor",
-          "vendorPriceInCopper": 687,
+          "vendorPriceInCopper": 920,
           "verdict": "vendor"
         },
         {
@@ -2272,7 +2270,7 @@
         },
         {
           "count": 1,
-          "durability": 168,
+          "durability": 152,
           "durabilityMax": 240,
           "icon": 134427,
           "id": 285292,
@@ -2298,66 +2296,21 @@
         "name": "Plow Cushion",
         "race": "Dwarf",
         "realm": "Forever",
-        "restedXp": 3928,
+        "restedXp": 3196,
         "sex": "Male",
-        "xp": 2360,
+        "xp": 3092,
         "xpMax": 31700
       },
       "location": {
         "subZone": "",
         "zone": "Darkshore"
       },
-      "money": 88968,
+      "money": 89489,
       "played": {
-        "levelSeconds": 186,
-        "totalSeconds": 188870
+        "levelSeconds": 455,
+        "totalSeconds": 189139
       },
       "quests": [
-        {
-          "id": 0,
-          "isComplete": false,
-          "isHeader": true,
-          "level": 0,
-          "objectives": {},
-          "title": "Ashenvale"
-        },
-        {
-          "id": 990,
-          "isComplete": true,
-          "isHeader": false,
-          "level": 19,
-          "objectives": {},
-          "title": "Trek to Ashenvale",
-          "zone": "Ashenvale"
-        },
-        {
-          "id": 1010,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 20,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "0/5 Bathran's Hair"
-            }
-          ],
-          "title": "Bathran's Hair",
-          "zone": "Ashenvale"
-        },
-        {
-          "id": 1007,
-          "isComplete": true,
-          "isHeader": false,
-          "level": 20,
-          "objectives": [
-            {
-              "isFinished": true,
-              "text": "1/1 Ancient Statuette"
-            }
-          ],
-          "title": "The Ancient Statuette",
-          "zone": "Ashenvale"
-        },
         {
           "id": 0,
           "isComplete": false,
@@ -2450,13 +2403,13 @@
         },
         {
           "id": 2139,
-          "isComplete": false,
+          "isComplete": true,
           "isHeader": false,
           "level": 18,
           "objectives": [
             {
-              "isFinished": false,
-              "text": "0/1 Den Mother slain"
+              "isFinished": true,
+              "text": "1/1 Den Mother slain"
             }
           ],
           "title": "Tharnariun's Hope",
@@ -2464,13 +2417,13 @@
         },
         {
           "id": 4763,
-          "isComplete": false,
+          "isComplete": true,
           "isHeader": false,
           "level": 18,
           "objectives": [
             {
-              "isFinished": false,
-              "text": "0/1 Talisman of Corruption"
+              "isFinished": true,
+              "text": "1/1 Talisman of Corruption"
             }
           ],
           "title": "The Blackwood Corrupted",
@@ -2526,6 +2479,51 @@
           "objectives": {},
           "title": "The Absent Minded Prospector",
           "zone": "Darkshore"
+        },
+        {
+          "id": 0,
+          "isComplete": false,
+          "isHeader": true,
+          "level": 0,
+          "objectives": {},
+          "title": "Ashenvale"
+        },
+        {
+          "id": 990,
+          "isComplete": true,
+          "isHeader": false,
+          "level": 19,
+          "objectives": {},
+          "title": "Trek to Ashenvale",
+          "zone": "Ashenvale"
+        },
+        {
+          "id": 1010,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 20,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/5 Bathran's Hair"
+            }
+          ],
+          "title": "Bathran's Hair",
+          "zone": "Ashenvale"
+        },
+        {
+          "id": 1007,
+          "isComplete": true,
+          "isHeader": false,
+          "level": 20,
+          "objectives": [
+            {
+              "isFinished": true,
+              "text": "1/1 Ancient Statuette"
+            }
+          ],
+          "title": "The Ancient Statuette",
+          "zone": "Ashenvale"
         },
         {
           "id": 0,
@@ -3034,8 +3032,8 @@
           "value": 2000
         }
       ],
-      "savedAt": "2026-12-15 18:01:11",
-      "savedAtEpoch": 1797375671,
+      "savedAt": "2026-12-15 18:21:16",
+      "savedAtEpoch": 1797376876,
       "sectionErrors": {},
       "skills": [
         {
@@ -3175,7 +3173,7 @@
           "modifier": 0,
           "name": "Mining",
           "parentSkillLineID": 186,
-          "rank": 92,
+          "rank": 94,
           "rankCost": 0,
           "skillID": 2946,
           "skillLineCategoryID": 11,
@@ -3193,7 +3191,7 @@
           "modifier": 0,
           "name": "Mining",
           "parentSkillLineID": 0,
-          "rank": 92,
+          "rank": 94,
           "rankCost": 0,
           "skillID": 186,
           "skillLineCategoryID": 11,
@@ -3427,7 +3425,7 @@
           "modifier": 0,
           "name": "Defense",
           "parentSkillLineID": 0,
-          "rank": 112,
+          "rank": 114,
           "rankCost": 0,
           "skillID": 95,
           "skillLineCategoryID": 6,
@@ -3463,7 +3461,7 @@
           "modifier": 0,
           "name": "Swords",
           "parentSkillLineID": 0,
-          "rank": 115,
+          "rank": 117,
           "rankCost": 0,
           "skillID": 43,
           "skillLineCategoryID": 6,
@@ -3481,7 +3479,7 @@
           "modifier": 0,
           "name": "Thrown",
           "parentSkillLineID": 0,
-          "rank": 107,
+          "rank": 110,
           "rankCost": 0,
           "skillID": 176,
           "skillLineCategoryID": 6,
@@ -3499,7 +3497,7 @@
           "modifier": 0,
           "name": "Unarmed",
           "parentSkillLineID": 0,
-          "rank": 83,
+          "rank": 84,
           "rankCost": 0,
           "skillID": 162,
           "skillLineCategoryID": 6,
@@ -3617,20 +3615,20 @@
       ],
       "stats": {
         "agility": 88,
-        "armor": 656,
-        "attackPower": 218,
+        "armor": 657,
+        "attackPower": 213,
         "blockChance": 0,
-        "critChance": 8.688000679016113,
-        "dodgeChance": 20.45599937438965,
+        "critChance": 8.768000602722168,
+        "dodgeChance": 20.5359992980957,
         "health": null,
         "healthMax": 1176,
         "intellect": 26,
-        "parryChance": 4.680000305175781,
+        "parryChance": 4.760000228881836,
         "power": null,
         "powerMax": 100,
         "powerType": "ENERGY",
         "rangedAttackPower": 186,
-        "rangedCritChance": 8.368000030517578,
+        "rangedCritChance": 8.48799991607666,
         "resistances": {
           "Arcane": 0,
           "Fire": 3,
@@ -3640,9 +3638,9 @@
           "Shadow": 0
         },
         "spellCritChance": 0,
-        "spirit": 33,
+        "spirit": 34,
         "stamina": 57,
-        "strength": 56
+        "strength": 51
       },
       "talents": [
         {
@@ -3690,6 +3688,6 @@
       ]
     }
   },
-  "generatedAt": "2026-12-15T23:01:13+00:00",
+  "generatedAt": "2026-12-15T23:21:18+00:00",
   "player": "matt"
 }
