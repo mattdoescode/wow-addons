@@ -1920,66 +1920,21 @@
         "name": "Plow Cushion",
         "race": "Dwarf",
         "realm": "Forever",
-        "restedXp": 16,
+        "restedXp": 24,
         "sex": "Male",
         "xp": 12381,
         "xpMax": 31700
       },
       "location": {
-        "subZone": "Mist's Edge",
-        "zone": "Darkshore"
+        "subZone": "The Canals",
+        "zone": "Stormwind City"
       },
       "money": 108396,
       "played": {
-        "levelSeconds": 3994,
-        "totalSeconds": 192678
+        "levelSeconds": 4512,
+        "totalSeconds": 193196
       },
       "quests": [
-        {
-          "id": 0,
-          "isComplete": false,
-          "isHeader": true,
-          "level": 0,
-          "objectives": {},
-          "title": "Ashenvale"
-        },
-        {
-          "id": 990,
-          "isComplete": true,
-          "isHeader": false,
-          "level": 19,
-          "objectives": {},
-          "title": "Trek to Ashenvale",
-          "zone": "Ashenvale"
-        },
-        {
-          "id": 1010,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 20,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "0/5 Bathran's Hair"
-            }
-          ],
-          "title": "Bathran's Hair",
-          "zone": "Ashenvale"
-        },
-        {
-          "id": 1007,
-          "isComplete": true,
-          "isHeader": false,
-          "level": 20,
-          "objectives": [
-            {
-              "isFinished": true,
-              "text": "1/1 Ancient Statuette"
-            }
-          ],
-          "title": "The Ancient Statuette",
-          "zone": "Ashenvale"
-        },
         {
           "id": 0,
           "isComplete": false,
@@ -2269,50 +2224,6 @@
           "isHeader": true,
           "level": 0,
           "objectives": {},
-          "title": "The Stockade"
-        },
-        {
-          "id": 387,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 26,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "0/10 Defias Prisoner slain"
-            },
-            {
-              "isFinished": false,
-              "text": "0/8 Defias Convict slain"
-            },
-            {
-              "isFinished": false,
-              "text": "0/8 Defias Insurgent slain"
-            }
-          ],
-          "title": "Quell the Uprising",
-          "zone": "The Stockade"
-        },
-        {
-          "id": 391,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 29,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "0/1 Head of Bazil Thredd"
-            }
-          ],
-          "title": "The Stockade Riots",
-          "zone": "The Stockade"
-        },
-        {
-          "id": 0,
-          "isComplete": false,
-          "isHeader": true,
-          "level": 0,
-          "objectives": {},
           "title": "Westfall"
         },
         {
@@ -2510,6 +2421,95 @@
           "isHeader": true,
           "level": 0,
           "objectives": {},
+          "title": "Ashenvale"
+        },
+        {
+          "id": 990,
+          "isComplete": true,
+          "isHeader": false,
+          "level": 19,
+          "objectives": {},
+          "title": "Trek to Ashenvale",
+          "zone": "Ashenvale"
+        },
+        {
+          "id": 1010,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 20,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/5 Bathran's Hair"
+            }
+          ],
+          "title": "Bathran's Hair",
+          "zone": "Ashenvale"
+        },
+        {
+          "id": 1007,
+          "isComplete": true,
+          "isHeader": false,
+          "level": 20,
+          "objectives": [
+            {
+              "isFinished": true,
+              "text": "1/1 Ancient Statuette"
+            }
+          ],
+          "title": "The Ancient Statuette",
+          "zone": "Ashenvale"
+        },
+        {
+          "id": 0,
+          "isComplete": false,
+          "isHeader": true,
+          "level": 0,
+          "objectives": {},
+          "title": "The Stockade"
+        },
+        {
+          "id": 387,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 26,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/10 Defias Prisoner slain"
+            },
+            {
+              "isFinished": false,
+              "text": "0/8 Defias Convict slain"
+            },
+            {
+              "isFinished": false,
+              "text": "0/8 Defias Insurgent slain"
+            }
+          ],
+          "title": "Quell the Uprising",
+          "zone": "The Stockade"
+        },
+        {
+          "id": 391,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 29,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/1 Head of Bazil Thredd"
+            }
+          ],
+          "title": "The Stockade Riots",
+          "zone": "The Stockade"
+        },
+        {
+          "id": 0,
+          "isComplete": false,
+          "isHeader": true,
+          "level": 0,
+          "objectives": {},
           "title": "Rogue"
         },
         {
@@ -2628,8 +2628,8 @@
           "value": 2000
         }
       ],
-      "savedAt": "2026-12-15 19:08:47",
-      "savedAtEpoch": 1797379727,
+      "savedAt": "2026-12-15 19:12:18",
+      "savedAtEpoch": 1797379938,
       "sectionErrors": {},
       "skills": [
         {
@@ -3284,6 +3284,6 @@
       ]
     }
   },
-  "generatedAt": "2026-12-16T00:08:47+00:00",
+  "generatedAt": "2026-12-16T00:12:22+00:00",
   "player": "matt"
 }
