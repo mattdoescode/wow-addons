@@ -3,7 +3,7 @@
     "Forever-Plow Cushion": {
       "bags": [
         {
-          "freeSlots": 2,
+          "freeSlots": 3,
           "index": 0,
           "items": [
             {
@@ -37,6 +37,23 @@
               "subType": "Junk",
               "type": "Miscellaneous",
               "vendorPriceInCopper": 0,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 135009,
+              "id": 49,
+              "isBound": false,
+              "itemLevel": 1,
+              "link": "|cnIQ1:|Hitem:49::::::::24:1488::75:::::::|h[Footpad's Shirt]|h|r",
+              "marketValueInCopper": 13114,
+              "name": "Footpad's Shirt",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 3,
+              "subType": "Miscellaneous",
+              "type": "Armor",
+              "vendorPriceInCopper": 1,
               "verdict": "vendor"
             },
             {
@@ -187,23 +204,6 @@
               "verdict": "vendor"
             },
             {
-              "count": 5,
-              "icon": 133723,
-              "id": 5135,
-              "isBound": false,
-              "itemLevel": 1,
-              "link": "|cnIQ0:|Hitem:5135::::::::24:1488:::::::::|h[Thin Black Claw]|h|r",
-              "marketValueInCopper": 295,
-              "name": "Thin Black Claw",
-              "quality": 0,
-              "requiredLevel": 0,
-              "slot": 13,
-              "subType": "Junk",
-              "type": "Miscellaneous",
-              "vendorPriceInCopper": 142,
-              "verdict": "vendor"
-            },
-            {
               "count": 1,
               "icon": 236994,
               "id": 248682,
@@ -255,23 +255,6 @@
             },
             {
               "count": 1,
-              "icon": 237446,
-              "id": 211787,
-              "isBound": false,
-              "itemLevel": 10,
-              "link": "|cnIQ1:|Hitem:211787::::::::24:1488:::::::::|h[Scroll: LOWER PING WHOMEVER]|h|r",
-              "marketValueInCopper": 53,
-              "name": "Scroll: LOWER PING WHOMEVER",
-              "quality": 1,
-              "requiredLevel": 1,
-              "slot": 18,
-              "subType": "Scrolls",
-              "type": "Consumable",
-              "vendorPriceInCopper": 15,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
               "icon": 134230,
               "id": 5424,
               "isBound": true,
@@ -307,7 +290,7 @@
           "slots": 20
         },
         {
-          "freeSlots": 0,
+          "freeSlots": 1,
           "id": 5765,
           "index": 1,
           "items": [
@@ -380,57 +363,6 @@
             },
             {
               "count": 1,
-              "icon": 237446,
-              "id": 211784,
-              "isBound": false,
-              "itemLevel": 20,
-              "link": "|cnIQ1:|Hitem:211784::::::::24:1488:::::::::|h[Scroll: WUBBA WUBBA]|h|r",
-              "marketValueInCopper": 796,
-              "name": "Scroll: WUBBA WUBBA",
-              "quality": 1,
-              "requiredLevel": 1,
-              "slot": 5,
-              "subType": "Scrolls",
-              "type": "Consumable",
-              "vendorPriceInCopper": 15,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 237446,
-              "id": 211785,
-              "isBound": false,
-              "itemLevel": 10,
-              "link": "|cnIQ1:|Hitem:211785::::::::24:1488:::::::::|h[Scroll: CWAL]|h|r",
-              "marketValueInCopper": 89,
-              "name": "Scroll: CWAL",
-              "quality": 1,
-              "requiredLevel": 1,
-              "slot": 6,
-              "subType": "Scrolls",
-              "type": "Consumable",
-              "vendorPriceInCopper": 15,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 237446,
-              "id": 211785,
-              "isBound": false,
-              "itemLevel": 10,
-              "link": "|cnIQ1:|Hitem:211785::::::::24:1488:::::::::|h[Scroll: CWAL]|h|r",
-              "marketValueInCopper": 89,
-              "name": "Scroll: CWAL",
-              "quality": 1,
-              "requiredLevel": 1,
-              "slot": 7,
-              "subType": "Scrolls",
-              "type": "Consumable",
-              "vendorPriceInCopper": 15,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
               "icon": 134520,
               "id": 6219,
               "isBound": false,
@@ -440,7 +372,7 @@
               "name": "Arclight Spanner",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 8,
+              "slot": 5,
               "subType": "Miscellaneous",
               "type": "Weapon",
               "vendorPriceInCopper": 144,
@@ -457,7 +389,7 @@
               "name": "Blacksmith Hammer",
               "quality": 1,
               "requiredLevel": 1,
-              "slot": 9,
+              "slot": 6,
               "subType": "Miscellaneous",
               "type": "Weapon",
               "vendorPriceInCopper": 3,
@@ -474,71 +406,10 @@
               "name": "Fishing Pole",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 10,
+              "slot": 7,
               "subType": "Fishing Pole",
               "type": "Weapon",
               "vendorPriceInCopper": 4,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 132611,
-              "id": 15122,
-              "isBound": false,
-              "itemLevel": 25,
-              "link": "|cnIQ2:|Hitem:15122::::::::24:1488::1:1:12730:1:28:5237:::::|h[Robust Bracers of Spirit]|h|r",
-              "marketValueInCopper": 1415,
-              "name": "Robust Bracers of Spirit",
-              "quality": 2,
-              "requiredLevel": 20,
-              "slot": 11,
-              "subType": "Leather",
-              "type": "Armor",
-              "vendorPriceInCopper": 701,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 132605,
-              "id": 3202,
-              "isBound": false,
-              "itemLevel": 24,
-              "link": "|cnIQ2:|Hitem:3202::::::::24:1488:::::::::|h[Forest Leather Bracers]|h|r",
-              "marketValueInCopper": 3279,
-              "name": "Forest Leather Bracers",
-              "quality": 2,
-              "requiredLevel": 19,
-              "slot": 12,
-              "subType": "Leather",
-              "type": "Armor",
-              "vendorPriceInCopper": 584,
-              "verdict": "auction"
-            }
-          ],
-          "name": "Black Silk Pack",
-          "quality": 1,
-          "slots": 12
-        },
-        {
-          "freeSlots": 0,
-          "id": 5765,
-          "index": 2,
-          "items": [
-            {
-              "count": 1,
-              "icon": 132539,
-              "id": 15330,
-              "isBound": false,
-              "itemLevel": 25,
-              "link": "|cnIQ2:|Hitem:15330::::::::24:1488::1:1:12734:1:28:5237:::::|h[Wrangler's Boots of Magic]|h|r",
-              "marketValueInCopper": 5363,
-              "name": "Wrangler's Boots of Magic",
-              "quality": 2,
-              "requiredLevel": 20,
-              "slot": 1,
-              "subType": "Leather",
-              "type": "Armor",
-              "vendorPriceInCopper": 1059,
               "verdict": "vendor"
             },
             {
@@ -551,45 +422,11 @@
               "name": "Enchanted Moonstalker Cloak",
               "quality": 2,
               "requiredLevel": 0,
-              "slot": 2,
+              "slot": 8,
               "subType": "Cloth",
               "type": "Armor",
               "vendorPriceInCopper": 0,
               "verdict": "vendor"
-            },
-            {
-              "count": 16,
-              "icon": 134579,
-              "id": 2771,
-              "isBound": false,
-              "itemLevel": 20,
-              "link": "|cnIQ1:|Hitem:2771::::::::24:1488:::::::::|h[Tin Ore]|h|r",
-              "marketValueInCopper": 180,
-              "name": "Tin Ore",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 3,
-              "subType": "Metal & Stone",
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 25,
-              "verdict": "auction"
-            },
-            {
-              "count": 16,
-              "icon": 132911,
-              "id": 2592,
-              "isBound": false,
-              "itemLevel": 15,
-              "link": "|cnIQ1:|Hitem:2592::::::::24:1488:::::::::|h[Wool Cloth]|h|r",
-              "marketValueInCopper": 157,
-              "name": "Wool Cloth",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 4,
-              "subType": "Cloth",
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 33,
-              "verdict": "auction"
             },
             {
               "count": 1,
@@ -601,7 +438,7 @@
               "name": "Kearnen's Journal",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 5,
+              "slot": 9,
               "subType": "Book",
               "type": "Recipe",
               "vendorPriceInCopper": 0,
@@ -617,23 +454,7 @@
               "name": "Twilight Pendant",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 6,
-              "subType": "Quest",
-              "type": "Quest",
-              "vendorPriceInCopper": 0,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 134327,
-              "id": 5359,
-              "isBound": true,
-              "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:5359::::::::24:1488:::::::::|h[Lorgalis Manuscript]|h|r",
-              "name": "Lorgalis Manuscript",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 7,
+              "slot": 10,
               "subType": "Quest",
               "type": "Quest",
               "vendorPriceInCopper": 0,
@@ -649,12 +470,22 @@
               "name": "Letter to Delgren",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 8,
+              "slot": 12,
               "subType": "Quest",
               "type": "Quest",
               "vendorPriceInCopper": 0,
               "verdict": "vendor"
-            },
+            }
+          ],
+          "name": "Black Silk Pack",
+          "quality": 1,
+          "slots": 12
+        },
+        {
+          "freeSlots": 9,
+          "id": 5765,
+          "index": 2,
+          "items": [
             {
               "count": 2,
               "icon": 134304,
@@ -665,7 +496,7 @@
               "name": "Young Crocolisk Skin",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 9,
+              "slot": 1,
               "subType": "Quest",
               "type": "Quest",
               "vendorPriceInCopper": 0,
@@ -681,27 +512,10 @@
               "name": "Disarming Colloid",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 10,
+              "slot": 2,
               "subType": "Quest",
               "type": "Quest",
               "vendorPriceInCopper": 0,
-              "verdict": "vendor"
-            },
-            {
-              "count": 2,
-              "icon": 134188,
-              "id": 1274,
-              "isBound": false,
-              "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:1274::::::::24:1488:::::::::|h[Hops]|h|r",
-              "marketValueInCopper": 11,
-              "name": "Hops",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 11,
-              "subType": "Quest",
-              "type": "Quest",
-              "vendorPriceInCopper": 8,
               "verdict": "vendor"
             },
             {
@@ -714,7 +528,7 @@
               "name": "Sealed Apprentice Crate",
               "quality": 1,
               "requiredLevel": 1,
-              "slot": 12,
+              "slot": 3,
               "subType": "Junk",
               "type": "Miscellaneous",
               "vendorPriceInCopper": 0,
@@ -1236,6 +1050,10 @@
         {
           "id": 966,
           "title": "The Tower of Althalaxx"
+        },
+        {
+          "id": 971,
+          "title": "Knowledge in the Deeps"
         },
         {
           "id": 984,
@@ -1841,6 +1659,22 @@
         },
         {
           "count": 1,
+          "icon": 133350,
+          "id": 6743,
+          "isBound": true,
+          "itemLevel": 25,
+          "link": "|cnIQ2:|Hitem:6743::::::::24:1488::11:::::::|h[Sustaining Ring]|h|r",
+          "name": "Sustaining Ring",
+          "quality": 2,
+          "requiredLevel": 0,
+          "slot": "Finger 1",
+          "subType": "Miscellaneous",
+          "type": "Armor",
+          "vendorPriceInCopper": 1086,
+          "verdict": "vendor"
+        },
+        {
+          "count": 1,
           "icon": 133770,
           "id": 7004,
           "isBound": true,
@@ -1920,19 +1754,19 @@
         "name": "Plow Cushion",
         "race": "Dwarf",
         "realm": "Forever",
-        "restedXp": 24,
+        "restedXp": 62,
         "sex": "Male",
-        "xp": 12381,
+        "xp": 18931,
         "xpMax": 31700
       },
       "location": {
-        "subZone": "The Canals",
-        "zone": "Stormwind City"
+        "subZone": "The Forlorn Cavern",
+        "zone": "Ironforge"
       },
-      "money": 108396,
+      "money": 110486,
       "played": {
-        "levelSeconds": 4512,
-        "totalSeconds": 193196
+        "levelSeconds": 4723,
+        "totalSeconds": 193407
       },
       "quests": [
         {
@@ -1941,21 +1775,52 @@
           "isHeader": true,
           "level": 0,
           "objectives": {},
-          "title": "Blackfathom Deeps"
+          "title": "Ashenvale"
         },
         {
-          "id": 971,
+          "id": 990,
           "isComplete": true,
           "isHeader": false,
-          "level": 23,
+          "level": 19,
+          "objectives": {},
+          "title": "Trek to Ashenvale",
+          "zone": "Ashenvale"
+        },
+        {
+          "id": 1010,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 20,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/5 Bathran's Hair"
+            }
+          ],
+          "title": "Bathran's Hair",
+          "zone": "Ashenvale"
+        },
+        {
+          "id": 1007,
+          "isComplete": true,
+          "isHeader": false,
+          "level": 20,
           "objectives": [
             {
               "isFinished": true,
-              "text": "1/1 Lorgalis Manuscript"
+              "text": "1/1 Ancient Statuette"
             }
           ],
-          "title": "Knowledge in the Deeps",
-          "zone": "Blackfathom Deeps"
+          "title": "The Ancient Statuette",
+          "zone": "Ashenvale"
+        },
+        {
+          "id": 0,
+          "isComplete": false,
+          "isHeader": true,
+          "level": 0,
+          "objectives": {},
+          "title": "Blackfathom Deeps"
         },
         {
           "id": 1199,
@@ -2224,6 +2089,50 @@
           "isHeader": true,
           "level": 0,
           "objectives": {},
+          "title": "The Stockade"
+        },
+        {
+          "id": 387,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 26,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/10 Defias Prisoner slain"
+            },
+            {
+              "isFinished": false,
+              "text": "0/8 Defias Convict slain"
+            },
+            {
+              "isFinished": false,
+              "text": "0/8 Defias Insurgent slain"
+            }
+          ],
+          "title": "Quell the Uprising",
+          "zone": "The Stockade"
+        },
+        {
+          "id": 391,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 29,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/1 Head of Bazil Thredd"
+            }
+          ],
+          "title": "The Stockade Riots",
+          "zone": "The Stockade"
+        },
+        {
+          "id": 0,
+          "isComplete": false,
+          "isHeader": true,
+          "level": 0,
+          "objectives": {},
           "title": "Westfall"
         },
         {
@@ -2421,95 +2330,6 @@
           "isHeader": true,
           "level": 0,
           "objectives": {},
-          "title": "Ashenvale"
-        },
-        {
-          "id": 990,
-          "isComplete": true,
-          "isHeader": false,
-          "level": 19,
-          "objectives": {},
-          "title": "Trek to Ashenvale",
-          "zone": "Ashenvale"
-        },
-        {
-          "id": 1010,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 20,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "0/5 Bathran's Hair"
-            }
-          ],
-          "title": "Bathran's Hair",
-          "zone": "Ashenvale"
-        },
-        {
-          "id": 1007,
-          "isComplete": true,
-          "isHeader": false,
-          "level": 20,
-          "objectives": [
-            {
-              "isFinished": true,
-              "text": "1/1 Ancient Statuette"
-            }
-          ],
-          "title": "The Ancient Statuette",
-          "zone": "Ashenvale"
-        },
-        {
-          "id": 0,
-          "isComplete": false,
-          "isHeader": true,
-          "level": 0,
-          "objectives": {},
-          "title": "The Stockade"
-        },
-        {
-          "id": 387,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 26,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "0/10 Defias Prisoner slain"
-            },
-            {
-              "isFinished": false,
-              "text": "0/8 Defias Convict slain"
-            },
-            {
-              "isFinished": false,
-              "text": "0/8 Defias Insurgent slain"
-            }
-          ],
-          "title": "Quell the Uprising",
-          "zone": "The Stockade"
-        },
-        {
-          "id": 391,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 29,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "0/1 Head of Bazil Thredd"
-            }
-          ],
-          "title": "The Stockade Riots",
-          "zone": "The Stockade"
-        },
-        {
-          "id": 0,
-          "isComplete": false,
-          "isHeader": true,
-          "level": 0,
-          "objectives": {},
           "title": "Rogue"
         },
         {
@@ -2552,6 +2372,23 @@
           ],
           "title": "Klaven's Tower",
           "zone": "Rogue"
+        },
+        {
+          "id": 0,
+          "isComplete": false,
+          "isHeader": true,
+          "level": 0,
+          "objectives": {},
+          "title": "Seasonal"
+        },
+        {
+          "id": 7023,
+          "isComplete": true,
+          "isHeader": false,
+          "level": 60,
+          "objectives": {},
+          "title": "Greatfather Winter is Here!",
+          "zone": "Seasonal"
         }
       ],
       "reputations": [
@@ -2561,7 +2398,7 @@
           "min": 3000,
           "name": "Alliance",
           "standingLabel": "Friendly",
-          "value": 4973
+          "value": 4986
         },
         {
           "isHeader": false,
@@ -2569,7 +2406,7 @@
           "min": 3000,
           "name": "Darnassus",
           "standingLabel": "Friendly",
-          "value": 6318
+          "value": 6331
         },
         {
           "isHeader": false,
@@ -2577,7 +2414,7 @@
           "min": 3000,
           "name": "Gnomeregan Exiles",
           "standingLabel": "Friendly",
-          "value": 7971
+          "value": 7983
         },
         {
           "isHeader": false,
@@ -2585,7 +2422,7 @@
           "min": 9000,
           "name": "Ironforge",
           "standingLabel": "Honored",
-          "value": 9933
+          "value": 9983
         },
         {
           "isHeader": false,
@@ -2593,7 +2430,7 @@
           "min": 3000,
           "name": "Stormwind",
           "standingLabel": "Friendly",
-          "value": 7372
+          "value": 7385
         },
         {
           "isHeader": true,
@@ -2628,8 +2465,8 @@
           "value": 2000
         }
       ],
-      "savedAt": "2026-12-15 19:12:18",
-      "savedAtEpoch": 1797379938,
+      "savedAt": "2026-12-15 19:27:40",
+      "savedAtEpoch": 1797380860,
       "sectionErrors": {},
       "skills": [
         {
@@ -3217,7 +3054,7 @@
         "critChance": 8.848000526428223,
         "dodgeChance": 20.69599914550781,
         "health": null,
-        "healthMax": 1041,
+        "healthMax": 1401,
         "intellect": 26,
         "parryChance": 4.920000076293945,
         "power": null,
@@ -3235,7 +3072,7 @@
         },
         "spellCritChance": 0,
         "spirit": 34,
-        "stamina": 68,
+        "stamina": 72,
         "strength": 51
       },
       "talents": [
@@ -3284,6 +3121,6 @@
       ]
     }
   },
-  "generatedAt": "2026-12-16T00:12:22+00:00",
+  "generatedAt": "2026-12-16T00:28:53+00:00",
   "player": "matt"
 }
