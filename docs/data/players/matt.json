@@ -1887,19 +1887,557 @@
         "name": "Plow Cushion",
         "race": "Dwarf",
         "realm": "Forever",
-        "restedXp": 2164,
+        "restedXp": 2180,
         "sex": "Male",
         "xp": 28888,
         "xpMax": 36400
+      },
+      "lastTrainerVisit": {
+        "savedAt": "2026-12-19 17:57:04",
+        "services": [
+          {
+            "costInCopper": 7000,
+            "levelRequired": 26,
+            "name": "Expose Armor",
+            "rank": "available",
+            "status": 132354
+          },
+          {
+            "costInCopper": 4300,
+            "levelRequired": 20,
+            "name": "Crippling Poison",
+            "rank": "unavailable",
+            "status": 132274
+          },
+          {
+            "costInCopper": 6000,
+            "levelRequired": 24,
+            "name": "Mind-numbing Poison",
+            "rank": "unavailable",
+            "status": 136066
+          },
+          {
+            "costInCopper": 8000,
+            "levelRequired": 28,
+            "name": "Backstab",
+            "rank": "unavailable",
+            "status": 132090
+          },
+          {
+            "costInCopper": 8000,
+            "levelRequired": 28,
+            "name": "Feint",
+            "rank": "unavailable",
+            "status": 132294
+          },
+          {
+            "costInCopper": 8000,
+            "levelRequired": 28,
+            "name": "Instant Poison II",
+            "rank": "unavailable",
+            "status": 132273
+          },
+          {
+            "costInCopper": 8000,
+            "levelRequired": 28,
+            "name": "Rupture",
+            "rank": "unavailable",
+            "status": 132302
+          },
+          {
+            "costInCopper": 8000,
+            "levelRequired": 28,
+            "name": "Sap",
+            "rank": "unavailable",
+            "status": 132310
+          },
+          {
+            "costInCopper": 9000,
+            "levelRequired": 30,
+            "name": "Deadly Poison",
+            "rank": "unavailable",
+            "status": 132290
+          },
+          {
+            "costInCopper": 9000,
+            "levelRequired": 30,
+            "name": "Disarm Trap",
+            "rank": "unavailable",
+            "status": 136162
+          },
+          {
+            "costInCopper": 9000,
+            "levelRequired": 30,
+            "name": "Garrote",
+            "rank": "unavailable",
+            "status": 132297
+          },
+          {
+            "costInCopper": 9000,
+            "levelRequired": 30,
+            "name": "Kidney Shot",
+            "rank": "unavailable",
+            "status": 132298
+          },
+          {
+            "costInCopper": 9000,
+            "levelRequired": 30,
+            "name": "Sinister Strike",
+            "rank": "unavailable",
+            "status": 136189
+          },
+          {
+            "costInCopper": 13000,
+            "levelRequired": 32,
+            "name": "Eviscerate",
+            "rank": "unavailable",
+            "status": 132292
+          },
+          {
+            "costInCopper": 13000,
+            "levelRequired": 32,
+            "name": "Gouge",
+            "rank": "unavailable",
+            "status": 132155
+          },
+          {
+            "costInCopper": 13000,
+            "levelRequired": 32,
+            "name": "Wound Poison",
+            "rank": "unavailable",
+            "status": 134197
+          },
+          {
+            "costInCopper": 14000,
+            "levelRequired": 34,
+            "name": "Ambush",
+            "rank": "unavailable",
+            "status": 132282
+          },
+          {
+            "costInCopper": 14000,
+            "levelRequired": 34,
+            "name": "Blind",
+            "rank": "unavailable",
+            "status": 136175
+          },
+          {
+            "costInCopper": 14000,
+            "levelRequired": 34,
+            "name": "Blinding Powder",
+            "rank": "unavailable",
+            "status": 133588
+          },
+          {
+            "costInCopper": 14000,
+            "levelRequired": 34,
+            "name": "Sprint",
+            "rank": "unavailable",
+            "status": 132307
+          },
+          {
+            "costInCopper": 15000,
+            "levelRequired": 36,
+            "name": "Backstab",
+            "rank": "unavailable",
+            "status": 132090
+          },
+          {
+            "costInCopper": 15000,
+            "levelRequired": 36,
+            "name": "Expose Armor",
+            "rank": "unavailable",
+            "status": 132354
+          },
+          {
+            "costInCopper": 15000,
+            "levelRequired": 36,
+            "name": "Instant Poison III",
+            "rank": "unavailable",
+            "status": 132273
+          },
+          {
+            "costInCopper": 15000,
+            "levelRequired": 36,
+            "name": "Rupture",
+            "rank": "unavailable",
+            "status": 132302
+          },
+          {
+            "costInCopper": 16000,
+            "levelRequired": 38,
+            "name": "Deadly Poison II",
+            "rank": "unavailable",
+            "status": 132290
+          },
+          {
+            "costInCopper": 16000,
+            "levelRequired": 38,
+            "name": "Garrote",
+            "rank": "unavailable",
+            "status": 132297
+          },
+          {
+            "costInCopper": 16000,
+            "levelRequired": 38,
+            "name": "Mind-numbing Poison II",
+            "rank": "unavailable",
+            "status": 136066
+          },
+          {
+            "costInCopper": 16000,
+            "levelRequired": 38,
+            "name": "Sinister Strike",
+            "rank": "unavailable",
+            "status": 136189
+          },
+          {
+            "costInCopper": 19000,
+            "levelRequired": 40,
+            "name": "Eviscerate",
+            "rank": "unavailable",
+            "status": 132292
+          },
+          {
+            "costInCopper": 19000,
+            "levelRequired": 40,
+            "name": "Feint",
+            "rank": "unavailable",
+            "status": 132294
+          },
+          {
+            "costInCopper": 19000,
+            "levelRequired": 40,
+            "name": "Safe Fall",
+            "rank": "unavailable",
+            "status": 132914
+          },
+          {
+            "costInCopper": 19000,
+            "levelRequired": 40,
+            "name": "Stealth",
+            "rank": "unavailable",
+            "status": 132320
+          },
+          {
+            "costInCopper": 19000,
+            "levelRequired": 40,
+            "name": "Wound Poison II",
+            "rank": "unavailable",
+            "status": 134197
+          },
+          {
+            "costInCopper": 22000,
+            "levelRequired": 42,
+            "name": "Ambush",
+            "rank": "unavailable",
+            "status": 132282
+          },
+          {
+            "costInCopper": 22000,
+            "levelRequired": 42,
+            "name": "Kick",
+            "rank": "unavailable",
+            "status": 132219
+          },
+          {
+            "costInCopper": 22000,
+            "levelRequired": 42,
+            "name": "Slice and Dice",
+            "rank": "unavailable",
+            "status": 132306
+          },
+          {
+            "costInCopper": 22000,
+            "levelRequired": 42,
+            "name": "Vanish",
+            "rank": "unavailable",
+            "status": 132331
+          },
+          {
+            "costInCopper": 23000,
+            "levelRequired": 44,
+            "name": "Backstab",
+            "rank": "unavailable",
+            "status": 132090
+          },
+          {
+            "costInCopper": 23000,
+            "levelRequired": 44,
+            "name": "Instant Poison IV",
+            "rank": "unavailable",
+            "status": 132273
+          },
+          {
+            "costInCopper": 23000,
+            "levelRequired": 44,
+            "name": "Rupture",
+            "rank": "unavailable",
+            "status": 132302
+          },
+          {
+            "costInCopper": 23000,
+            "levelRequired": 44,
+            "name": "Shank",
+            "rank": "unavailable",
+            "status": 132323
+          },
+          {
+            "costInCopper": 25000,
+            "levelRequired": 46,
+            "name": "Deadly Poison III",
+            "rank": "unavailable",
+            "status": 132290
+          },
+          {
+            "costInCopper": 25000,
+            "levelRequired": 46,
+            "name": "Expose Armor",
+            "rank": "unavailable",
+            "status": 132354
+          },
+          {
+            "costInCopper": 25000,
+            "levelRequired": 46,
+            "name": "Garrote",
+            "rank": "unavailable",
+            "status": 132297
+          },
+          {
+            "costInCopper": 25000,
+            "levelRequired": 46,
+            "name": "Gouge",
+            "rank": "unavailable",
+            "status": 132155
+          },
+          {
+            "costInCopper": 25000,
+            "levelRequired": 46,
+            "name": "Sinister Strike",
+            "rank": "unavailable",
+            "status": 136189
+          },
+          {
+            "costInCopper": 43000,
+            "levelRequired": 48,
+            "name": "Death Mark",
+            "rank": "unavailable",
+            "status": 132094
+          },
+          {
+            "costInCopper": 43000,
+            "levelRequired": 48,
+            "name": "Eviscerate",
+            "rank": "unavailable",
+            "status": 132292
+          },
+          {
+            "costInCopper": 43000,
+            "levelRequired": 48,
+            "name": "Sap",
+            "rank": "unavailable",
+            "status": 132310
+          },
+          {
+            "costInCopper": 43000,
+            "levelRequired": 48,
+            "name": "Wound Poison III",
+            "rank": "unavailable",
+            "status": 134197
+          },
+          {
+            "costInCopper": 44000,
+            "levelRequired": 50,
+            "name": "Ambush",
+            "rank": "unavailable",
+            "status": 132282
+          },
+          {
+            "costInCopper": 44000,
+            "levelRequired": 50,
+            "name": "Crippling Poison II",
+            "rank": "unavailable",
+            "status": 132274
+          },
+          {
+            "costInCopper": 44000,
+            "levelRequired": 50,
+            "name": "Kidney Shot",
+            "rank": "unavailable",
+            "status": 132298
+          },
+          {
+            "costInCopper": 44000,
+            "levelRequired": 50,
+            "name": "Mutilate",
+            "rank": "unavailable",
+            "status": 236270
+          },
+          {
+            "costInCopper": 45000,
+            "levelRequired": 52,
+            "name": "Backstab",
+            "rank": "unavailable",
+            "status": 132090
+          },
+          {
+            "costInCopper": 45000,
+            "levelRequired": 52,
+            "name": "Feint",
+            "rank": "unavailable",
+            "status": 132294
+          },
+          {
+            "costInCopper": 45000,
+            "levelRequired": 52,
+            "name": "Instant Poison V",
+            "rank": "unavailable",
+            "status": 132273
+          },
+          {
+            "costInCopper": 45000,
+            "levelRequired": 52,
+            "name": "Mind-numbing Poison III",
+            "rank": "unavailable",
+            "status": 136066
+          },
+          {
+            "costInCopper": 45000,
+            "levelRequired": 52,
+            "name": "Rupture",
+            "rank": "unavailable",
+            "status": 132302
+          },
+          {
+            "costInCopper": 46000,
+            "levelRequired": 54,
+            "name": "Deadly Poison IV",
+            "rank": "unavailable",
+            "status": 132290
+          },
+          {
+            "costInCopper": 46000,
+            "levelRequired": 54,
+            "name": "Garrote",
+            "rank": "unavailable",
+            "status": 132297
+          },
+          {
+            "costInCopper": 46000,
+            "levelRequired": 54,
+            "name": "Sinister Strike",
+            "rank": "unavailable",
+            "status": 136189
+          },
+          {
+            "costInCopper": 48000,
+            "levelRequired": 56,
+            "name": "Death Mark",
+            "rank": "unavailable",
+            "status": 132094
+          },
+          {
+            "costInCopper": 48000,
+            "levelRequired": 56,
+            "name": "Eviscerate",
+            "rank": "unavailable",
+            "status": 132292
+          },
+          {
+            "costInCopper": 48000,
+            "levelRequired": 56,
+            "name": "Expose Armor",
+            "rank": "unavailable",
+            "status": 132354
+          },
+          {
+            "costInCopper": 48000,
+            "levelRequired": 56,
+            "name": "Wound Poison IV",
+            "rank": "unavailable",
+            "status": 134197
+          },
+          {
+            "costInCopper": 50000,
+            "levelRequired": 58,
+            "name": "Ambush",
+            "rank": "unavailable",
+            "status": 132282
+          },
+          {
+            "costInCopper": 50000,
+            "levelRequired": 58,
+            "name": "Kick",
+            "rank": "unavailable",
+            "status": 132219
+          },
+          {
+            "costInCopper": 50000,
+            "levelRequired": 58,
+            "name": "Sprint",
+            "rank": "unavailable",
+            "status": 132307
+          },
+          {
+            "costInCopper": 51000,
+            "levelRequired": 60,
+            "name": "Backstab",
+            "rank": "unavailable",
+            "status": 132090
+          },
+          {
+            "costInCopper": 51000,
+            "levelRequired": 60,
+            "name": "Death Mark",
+            "rank": "unavailable",
+            "status": 132094
+          },
+          {
+            "costInCopper": 51000,
+            "levelRequired": 60,
+            "name": "Gouge",
+            "rank": "unavailable",
+            "status": 132155
+          },
+          {
+            "costInCopper": 51000,
+            "levelRequired": 60,
+            "name": "Instant Poison VI",
+            "rank": "unavailable",
+            "status": 132273
+          },
+          {
+            "costInCopper": 51000,
+            "levelRequired": 60,
+            "name": "Mutilate",
+            "rank": "unavailable",
+            "status": 236270
+          },
+          {
+            "costInCopper": 51000,
+            "levelRequired": 60,
+            "name": "Rupture",
+            "rank": "unavailable",
+            "status": 132302
+          },
+          {
+            "costInCopper": 51000,
+            "levelRequired": 60,
+            "name": "Stealth",
+            "rank": "unavailable",
+            "status": 132320
+          }
+        ],
+        "trainerName": "Fenthwick"
       },
       "location": {
         "subZone": "The Forlorn Cavern",
         "zone": "Ironforge"
       },
-      "money": 196924,
+      "money": 178524,
       "played": {
-        "levelSeconds": 14626,
-        "totalSeconds": 226658
+        "levelSeconds": 14756,
+        "totalSeconds": 226788
       },
       "quests": [
         {
@@ -2530,8 +3068,8 @@
           "value": 2000
         }
       ],
-      "savedAt": "2026-12-19 17:53:06",
-      "savedAtEpoch": 1797720786,
+      "savedAt": "2026-12-19 17:57:16",
+      "savedAtEpoch": 1797721036,
       "sectionErrors": {},
       "skills": [
         {
@@ -3242,6 +3780,14 @@
         {
           "isKnown": true,
           "isPassive": false,
+          "name": "Feint",
+          "rank": "Rank 1",
+          "spellId": 1966,
+          "tab": "Combat"
+        },
+        {
+          "isKnown": true,
+          "isPassive": false,
           "name": "Gouge",
           "rank": "Rank 2",
           "spellId": 1777,
@@ -3278,6 +3824,13 @@
           "rank": "Rank 1",
           "spellId": 2983,
           "tab": "Combat"
+        },
+        {
+          "isKnown": true,
+          "isPassive": false,
+          "name": "Distract",
+          "spellId": 1725,
+          "tab": "Subtlety"
         },
         {
           "isKnown": true,
@@ -3330,8 +3883,8 @@
           "isKnown": true,
           "isPassive": false,
           "name": "Ambush",
-          "rank": "Rank 1",
-          "spellId": 8676,
+          "rank": "Rank 2",
+          "spellId": 8724,
           "tab": "Assassination"
         },
         {
@@ -3352,9 +3905,25 @@
         {
           "isKnown": true,
           "isPassive": false,
+          "name": "Expose Armor",
+          "rank": "Rank 1",
+          "spellId": 8647,
+          "tab": "Assassination"
+        },
+        {
+          "isKnown": true,
+          "isPassive": false,
           "name": "Garrote",
           "rank": "Rank 2",
           "spellId": 8631,
+          "tab": "Assassination"
+        },
+        {
+          "isKnown": true,
+          "isPassive": false,
+          "name": "Rupture",
+          "rank": "Rank 1",
+          "spellId": 1943,
           "tab": "Assassination"
         },
         {
@@ -3447,6 +4016,6 @@
       ]
     }
   },
-  "generatedAt": "2026-12-19T22:53:10+00:00",
+  "generatedAt": "2026-12-19T22:57:20+00:00",
   "player": "matt"
 }
