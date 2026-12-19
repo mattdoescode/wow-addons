@@ -3,7 +3,7 @@
     {
       "folder": "InventoryReporter",
       "title": "Inventory Reporter",
-      "summary": "Saves every character's bags, bank, gear, stats, talents, skills, reputation, quests and gold so they can be shown on your own character website.",
+      "summary": "Saves every character's bags, bank, gear, stats, talents, spellbook, skills, reputation, quests and gold so they can be shown on your own character website.",
       "version": "2.0",
       "interface": "16001",
       "screenshot": "img/inventory-reporter.png",
@@ -33,12 +33,28 @@
           "description": "List everything in your bags worth putting on the AH, best first, with totals"
         },
         {
+          "command": "/sol tags",
+          "description": "Tag every bag slot QUEST, EQUIP, USE, KEEP, AH, SELL or JUNK (or tick \"Sell tags\" beside your backpack)"
+        },
+        {
           "command": "/sol drop",
-          "description": "Show your 3 least valuable stacks (quest items skipped) so you know what to drop when bags are full"
+          "description": "Show your 3 cheapest stacks to destroy for bag space (never quest items, tools, useful consumables or upgrades)"
+        },
+        {
+          "command": "/sol keep [item]",
+          "description": "Always keep an item (shift-click it); /sol sell [item] never keeps it, /sol auto [item] lets the addon decide again"
         },
         {
           "command": "/sol scan",
-          "description": "Scan the whole auction house for prices (AH must be open; only needed without TSM or Auctionator)"
+          "description": "Scan the whole auction house for prices and vendor flips (AH must be open)"
+        },
+        {
+          "command": "/sol flips",
+          "description": "List auctions you can buy and sell straight to a vendor at a profit, best first"
+        },
+        {
+          "command": "/sol flipmin 1",
+          "description": "Only count a vendor flip when one auction makes at least this many silver"
         },
         {
           "command": "/sol status",

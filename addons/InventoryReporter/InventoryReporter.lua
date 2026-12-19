@@ -288,6 +288,89 @@ local function collectTalents()
   return talentTabs
 end
 
+local function readModernSpellbookItem(slotIndex, spellbookTabName)
+  local itemInfo = C_SpellBook.GetSpellBookItemInfo(slotIndex, Enum.SpellBookSpellBank.Player)
+  if not itemInfo or not itemInfo.name then return nil end
+  local spellItemTypes = Enum.SpellBookItemType or {}
+  local isSpell = itemInfo.itemType == spellItemTypes.Spell
+  local isFutureSpell = itemInfo.itemType == spellItemTypes.FutureSpell
+  if not isSpell and not isFutureSpell then return nil end
+  return {
+    name = itemInfo.name,
+    rank = itemInfo.subName ~= "" and itemInfo.subName or nil,
+    spellId = itemInfo.spellID or itemInfo.actionID,
+    isPassive = itemInfo.isPassive and true or false,
+    isKnown = isSpell,
+    tab = spellbookTabName,
+  }
+end
+
+local function collectModernSpellbook()
+  local spells = {}
+  for skillLineIndex = 1, C_SpellBook.GetNumSpellBookSkillLines() do
+    local skillLine = C_SpellBook.GetSpellBookSkillLineInfo(skillLineIndex)
+    local firstSlot = (skillLine and skillLine.itemIndexOffset or 0) + 1
+    local lastSlot = (skillLine and skillLine.itemIndexOffset or 0) + (skillLine and skillLine.numSpellBookItems or 0)
+    for slotIndex = firstSlot, lastSlot do
+      local spell = readModernSpellbookItem(slotIndex, skillLine.name)
+      if spell then table.insert(spells, spell) end
+    end
+  end
+  return spells
+end
+
+local function collectLegacySpellbook()
+  requireGlobalApis("spellbook", { "GetNumSpellTabs", "GetSpellTabInfo", "GetSpellBookItemName", "GetSpellBookItemInfo" })
+  local spells = {}
+  for tabIndex = 1, GetNumSpellTabs() do
+    local tabName, _, slotOffset, slotCount = GetSpellTabInfo(tabIndex)
+    for slotIndex = slotOffset + 1, slotOffset + slotCount do
+      local spellName, rankText = GetSpellBookItemName(slotIndex, "spell")
+      local slotType, spellId = GetSpellBookItemInfo(slotIndex, "spell")
+      if spellName and (slotType == "SPELL" or slotType == "FUTURESPELL") then
+        table.insert(spells, { name = spellName, rank = rankText ~= "" and rankText or nil, spellId = spellId, isKnown = slotType == "SPELL", tab = tabName })
+      end
+    end
+  end
+  return spells
+end
+
+local function collectSpellbook()
+  if C_SpellBook and C_SpellBook.GetNumSpellBookSkillLines and C_SpellBook.GetSpellBookItemInfo and Enum and Enum.SpellBookSpellBank then
+    return collectModernSpellbook()
+  end
+  return collectLegacySpellbook()
+end
+
+local lastTrainerVisit
+
+local function collectTrainerServices()
+  requireGlobalApis("trainer", { "GetNumTrainerServices", "GetTrainerServiceInfo" })
+  local services = {}
+  for serviceIndex = 1, GetNumTrainerServices() do
+    local serviceName, rankText, category = GetTrainerServiceInfo(serviceIndex)
+    if serviceName and category ~= "header" then
+      table.insert(services, {
+        name = serviceName,
+        rank = rankText ~= "" and rankText or nil,
+        status = category,
+        levelRequired = GetTrainerServiceLevelReq and GetTrainerServiceLevelReq(serviceIndex) or nil,
+        costInCopper = GetTrainerServiceCost and (GetTrainerServiceCost(serviceIndex)) or nil,
+      })
+    end
+  end
+  return {
+    trainerName = UnitName("npc"),
+    savedAt = date("%Y-%m-%d %H:%M:%S"),
+    services = services,
+  }
+end
+
+local function rememberTrainerVisit()
+  local didSucceed, trainerVisit = pcall(collectTrainerServices)
+  if didSucceed and #trainerVisit.services > 0 then lastTrainerVisit = trainerVisit end
+end
+
 local function collectModernSkills()
   local skills = {}
   for skillIndex = 1, C_SkillInfo.GetNumSkillLines() do
@@ -493,6 +576,8 @@ local function takeSnapshot()
   runSection(snapshot, "location", collectLocation)
   runSection(snapshot, "stats", collectStats)
   runSection(snapshot, "talents", collectTalents)
+  runSection(snapshot, "spellbook", collectSpellbook)
+  snapshot.lastTrainerVisit = lastTrainerVisit or previousSnapshot.lastTrainerVisit
   runSection(snapshot, "skills", collectSkills)
   runSection(snapshot, "reputations", collectReputations)
   runSection(snapshot, "quests", collectQuests)
@@ -572,6 +657,14 @@ local EVENT_HANDLERS = {
     if not isWaitingForItemData then return end
     scheduleSnapshot()
   end,
+  TRAINER_SHOW = function()
+    rememberTrainerVisit()
+    scheduleSnapshot()
+  end,
+  TRAINER_UPDATE = function()
+    rememberTrainerVisit()
+    scheduleSnapshot()
+  end,
   PLAYER_LOGOUT = takeSnapshot,
 }
 
@@ -579,6 +672,7 @@ local SNAPSHOT_EVENTS = {
   "PLAYER_ENTERING_WORLD", "BAG_UPDATE_DELAYED", "PLAYER_EQUIPMENT_CHANGED", "PLAYER_MONEY", "SKILL_LINES_CHANGED",
   "UPDATE_INVENTORY_DURABILITY", "ZONE_CHANGED_NEW_AREA", "PLAYER_LEVEL_UP", "PLAYER_XP_UPDATE", "UPDATE_FACTION",
   "QUEST_LOG_UPDATE", "CHARACTER_POINTS_CHANGED", "PLAYERBANKSLOTS_CHANGED", "PLAYER_GUILD_UPDATE",
+  "SPELLS_CHANGED", "LEARNED_SPELL_IN_TAB",
 }
 for _, eventName in ipairs(SNAPSHOT_EVENTS) do
   EVENT_HANDLERS[eventName] = EVENT_HANDLERS[eventName] or scheduleSnapshot
@@ -600,7 +694,7 @@ end)
 SLASH_INVENTORYREPORTER1 = "/invreport"
 local HELP_LINES = {
   "/invreport: save a snapshot and reload the UI so your character site updates now.",
-  "Saves bags (with bag names), bank (open it once), gear, stats, talents, skills, reputation, quests, gold and time played for every character you log in.",
+  "Saves bags (with bag names), bank (open it once), gear, stats, talents, spellbook, what your last trainer offered, skills, reputation, quests, gold and time played for every character you log in.",
   "WoW writes the file on logout, /reload or exit. The \"Update Site\" macro runs /invreport for you.",
 }
 

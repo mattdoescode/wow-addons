@@ -4,6 +4,7 @@ const tabDefinitions = [
   ["gear", "Gear"],
   ["stats", "Stats"],
   ["talents", "Talents"],
+  ["abilities", "Abilities"],
   ["skills", "Professions / Skills"],
   ["reputation", "Reputation"],
   ["quests", "Quests"],
@@ -218,6 +219,38 @@ function renderTalents() {
   tabContent.innerHTML = `<h2 class="section-title">Talents</h2><div class="data-list">${talents.map((tree) => `<article class="data-row"><div class="data-row-main"><div class="data-row-title">${escapeHtml(tree.name ?? "Talent tree")}</div><div class="data-row-detail">${escapeHtml(tree.pointsSpent ?? 0)} points spent</div><div class="data-row-detail">${getArray(tree.talents).map((talent) => `${escapeHtml(talent.name)} ${escapeHtml(talent.rank ?? 0)}/${escapeHtml(talent.maxRank ?? "?")}`).join(" · ")}</div></div></article>`).join("")}</div>`;
 }
 
+function describeTrainerStatus(status) {
+  const labels = { available: "Can buy now", unavailable: "Not yet", used: "Already known" };
+  return labels[status] ?? status ?? "Unknown";
+}
+
+function renderTrainerVisit(trainerVisit) {
+  if (!trainerVisit) {
+    return `<p class="empty-state">Open any trainer in game and the next sync shows what it offers here.</p>`;
+  }
+  const services = getArray(trainerVisit.services);
+  const statusOrder = ["available", "unavailable", "used"];
+  const groups = statusOrder.map((status) => [status, services.filter((service) => service.status === status)]).filter(([, groupServices]) => groupServices.length);
+  const rows = groups.map(([status, groupServices]) => `<article class="data-row header-row"><div class="data-row-title">${escapeHtml(describeTrainerStatus(status))} (${groupServices.length})</div></article>${groupServices.map((service) => `<article class="data-row"><div class="data-row-main"><div class="data-row-title">${escapeHtml(service.name)}${service.rank ? ` <span class="muted">${escapeHtml(service.rank)}</span>` : ""}</div>${service.levelRequired ? `<div class="data-row-detail">Level ${escapeHtml(service.levelRequired)}</div>` : ""}</div><span>${service.costInCopper ? formatCopper(service.costInCopper) : ""}</span></article>`).join("")}`).join("");
+  return `<p class="data-row-detail">${escapeHtml(trainerVisit.trainerName ?? "Trainer")}, seen ${escapeHtml(trainerVisit.savedAt ?? "")}</p><div class="data-list">${rows}</div>`;
+}
+
+function renderSpellbook(spells) {
+  if (!spells.length) {
+    return `<p class="empty-state">No spellbook saved yet. Update Inventory Reporter, then /invreport in game.</p>`;
+  }
+  const tabNames = [...new Set(spells.map((spell) => spell.tab ?? "Spells"))];
+  return `<div class="data-list">${tabNames.map((tabName) => {
+    const tabSpells = spells.filter((spell) => (spell.tab ?? "Spells") === tabName);
+    return `<article class="data-row header-row"><div class="data-row-title">${escapeHtml(tabName)} (${tabSpells.length})</div></article>${tabSpells.map((spell) => `<article class="data-row"><div class="data-row-title">${escapeHtml(spell.name)}${spell.rank ? ` <span class="muted">${escapeHtml(spell.rank)}</span>` : ""}</div><span>${spell.isKnown === false ? "Not learned" : spell.isPassive ? "Passive" : ""}</span></article>`).join("")}`;
+  }).join("")}</div>`;
+}
+
+function renderAbilities() {
+  const character = getCharacter();
+  tabContent.innerHTML = `<h2 class="section-title">Last trainer visit</h2>${renderTrainerVisit(character.lastTrainerVisit)}<h2 class="section-title">Spellbook</h2>${renderSpellbook(getArray(character.spellbook))}`;
+}
+
 function renderSkills() {
   const skills = getArray(getCharacter().skills);
   if (!skills.length) {
@@ -286,7 +319,7 @@ function renderDebug() {
 }
 
 function renderTabContent() {
-  const renderers = { inventory: renderInventory, gear: renderGear, stats: renderStats, talents: renderTalents, skills: renderSkills, reputation: renderReputation, quests: renderQuests, debug: renderDebug };
+  const renderers = { inventory: renderInventory, gear: renderGear, stats: renderStats, talents: renderTalents, abilities: renderAbilities, skills: renderSkills, reputation: renderReputation, quests: renderQuests, debug: renderDebug };
   (renderers[pageState.activeTab] ?? renderInventory)();
   fillMissingItemIcons(tabContent);
   fillMissingQuestNames(tabContent);
