@@ -32,7 +32,8 @@ local TOOL_ITEM_IDS = {
   [5060] = true, [10498] = true, [6365] = true, [6366] = true, [6367] = true, [12225] = true,
 }
 
-local ARMOR_SUBCLASS_RANK = { [1] = 1, [2] = 2, [3] = 3, [4] = 4 }
+local CLOTH_ARMOR_SUBCLASS_ID = 1
+local PLATE_ARMOR_SUBCLASS_ID = 4
 local HEAVIEST_ARMOR_RANK_BY_CLASS = {
   MAGE = 1, PRIEST = 1, WARLOCK = 1, ROGUE = 2, DRUID = 2, HUNTER = 2, SHAMAN = 2, WARRIOR = 3, PALADIN = 3,
 }
@@ -49,6 +50,7 @@ local EQUIP_SLOTS_BY_INVENTORY_TYPE = {
 local ONE_HAND_SLOTS_DUAL_WIELD = { 16, 17 }
 local ONE_HAND_SLOTS_SINGLE = { 16 }
 
+-- Subclass IDs follow Enum.ItemWeaponSubclass and Enum.ItemArmorSubclass (warcraft.wiki.gg/wiki/ItemType).
 local WEAPON_SUBCLASSES_BY_CLASS = {
   ROGUE = { [2] = true, [3] = true, [4] = true, [7] = true, [13] = true, [15] = true, [16] = true, [18] = true },
   WARRIOR = { [0] = true, [1] = true, [2] = true, [3] = true, [4] = true, [5] = true, [6] = true, [7] = true, [8] = true, [10] = true, [13] = true, [15] = true, [16] = true, [18] = true },
@@ -225,14 +227,14 @@ SellOrList.JudgeItem = function(itemId, vendorPrice, isBound, listingCount)
 end
 
 local function canWearArmorSubclass(armorSubclassId)
-  local armorRank = ARMOR_SUBCLASS_RANK[armorSubclassId]
-  if not armorRank then return true end
+  local isBodyArmor = armorSubclassId and armorSubclassId >= CLOTH_ARMOR_SUBCLASS_ID and armorSubclassId <= PLATE_ARMOR_SUBCLASS_ID
+  if not isBodyArmor then return true end
   local _, playerClass = UnitClass("player")
   local heaviestRank = HEAVIEST_ARMOR_RANK_BY_CLASS[playerClass] or 1
   local isLevelForty = UnitLevel("player") >= 40
   if isLevelForty and MAIL_FROM_LEVEL_FORTY_CLASSES[playerClass] then heaviestRank = 3 end
   if isLevelForty and PLATE_FROM_LEVEL_FORTY_CLASSES[playerClass] then heaviestRank = 4 end
-  return armorRank <= heaviestRank
+  return armorSubclassId <= heaviestRank
 end
 
 local function lowestEquippedItemLevel(equipSlots)
