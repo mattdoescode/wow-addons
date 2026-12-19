@@ -423,7 +423,10 @@ local function mergeProfessionRecipes(previousRecipesByProfession)
 end
 
 local TRACKED_PROFESSION_SPELL_IDS = {
-  818, 2580, 2383, 2657, 3304, 2659, 2658, 3307, 3929, 3931, 3973, 3938, 3941, 3934, 3276, 3277, 3278,
+  basicCampfire = 818, findMinerals = 2580, findHerbs = 2383,
+  smeltCopper = 2657, smeltTin = 3304, smeltBronze = 2659, smeltSilver = 2658, smeltIron = 3307,
+  coarseBlastingPowder = 3929, coarseDynamite = 3931, silverContact = 3973, bronzeTube = 3938, smallBronzeBomb = 3941, flyingTigerGoggles = 3934,
+  heavyLinenBandage = 3276, woolBandage = 3277, heavyWoolBandage = 3278,
 }
 
 local function isSpellKnownById(spellId)
@@ -438,9 +441,10 @@ end
 
 local function collectProfessionSpells()
   local professionSpells = {}
-  for _, spellId in ipairs(TRACKED_PROFESSION_SPELL_IDS) do
+  for _, spellId in pairs(TRACKED_PROFESSION_SPELL_IDS) do
     table.insert(professionSpells, { spellId = spellId, name = readSpellName(spellId), isKnown = isSpellKnownById(spellId) == true })
   end
+  table.sort(professionSpells, function(first, second) return first.spellId < second.spellId end)
   return professionSpells
 end
 
@@ -450,8 +454,8 @@ local function collectLoadedAddons()
   local countAddons = (C_AddOns and C_AddOns.GetNumAddOns) or GetNumAddOns
   local addons = {}
   for addonIndex = 1, countAddons() do
-    local addonName, addonTitle = readAddonInfo(addonIndex)
-    table.insert(addons, { name = addonName, title = addonTitle, isLoaded = isAddonLoaded(addonIndex) == true })
+    local addonName = readAddonInfo(addonIndex)
+    table.insert(addons, { name = addonName, isLoaded = isAddonLoaded(addonIndex) == true })
   end
   return addons
 end

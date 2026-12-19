@@ -258,14 +258,9 @@ function describeRecipeDifficulty(recipe) {
   return SKILL_UP_CHANCE_BY_DIFFICULTY[recipe.difficulty] ?? "";
 }
 
-function renderProfessionSpells(professionSpells) {
-  if (!professionSpells.length) return `<p class="empty-state">Not saved yet. /invreport in game.</p>`;
-  return `<div class="data-list">${professionSpells.map((spell) => `<article class="data-row"><div class="data-row-title">${escapeHtml(spell.name ?? `Spell ${spell.spellId}`)}</div><span>${spell.isKnown ? "Known" : "Not known"}</span></article>`).join("")}</div>`;
-}
-
-function renderLoadedAddons(addons) {
-  if (!addons.length) return `<p class="empty-state">Not saved yet. /invreport in game.</p>`;
-  return `<div class="data-list">${addons.map((addon) => `<article class="data-row"><div class="data-row-title">${escapeHtml(addon.name ?? "Unknown addon")}</div><span>${addon.isLoaded ? "Loaded" : "Not loaded"}</span></article>`).join("")}</div>`;
+function renderStatusList(entries, describeName, describeStatus) {
+  if (!entries.length) return `<p class="empty-state">Not saved yet. /invreport in game.</p>`;
+  return `<div class="data-list">${entries.map((entry) => `<article class="data-row"><div class="data-row-title">${escapeHtml(describeName(entry))}</div><span>${describeStatus(entry)}</span></article>`).join("")}</div>`;
 }
 
 function renderProfessionRecipes(professionRecipes) {
@@ -291,7 +286,7 @@ function renderSkills() {
     tabContent.innerHTML = `<div class="empty-state">Profession and skill data is unavailable</div>`;
     return;
   }
-  tabContent.innerHTML = `<h2 class="section-title">Professions and skills</h2><div class="data-list">${skills.map((skill) => `<article class="data-row${skill.isHeader ? " header-row" : ""}"><div class="data-row-title">${escapeHtml(skill.name ?? "Unknown skill")}</div><span>${skill.isHeader ? "" : `${escapeHtml(skill.rank ?? 0)} / ${escapeHtml(skill.maxRank ?? "?")}`}</span></article>`).join("")}</div><h2 class="section-title">Profession spells</h2>${renderProfessionSpells(getArray(character.professionSpells))}<h2 class="section-title">Recipes you know</h2>${renderProfessionRecipes(character.professionRecipes)}<h2 class="section-title">Addons</h2>${renderLoadedAddons(getArray(character.addons))}`;
+  tabContent.innerHTML = `<h2 class="section-title">Professions and skills</h2><div class="data-list">${skills.map((skill) => `<article class="data-row${skill.isHeader ? " header-row" : ""}"><div class="data-row-title">${escapeHtml(skill.name ?? "Unknown skill")}</div><span>${skill.isHeader ? "" : `${escapeHtml(skill.rank ?? 0)} / ${escapeHtml(skill.maxRank ?? "?")}`}</span></article>`).join("")}</div><h2 class="section-title">Profession spells</h2>${renderStatusList(getArray(character.professionSpells), (spell) => spell.name ?? `Spell ${spell.spellId}`, (spell) => (spell.isKnown ? "Known" : "Not known"))}<h2 class="section-title">Recipes you know</h2>${renderProfessionRecipes(character.professionRecipes)}<h2 class="section-title">Addons</h2>${renderStatusList(getArray(character.addons), (addon) => addon.name ?? "Unknown addon", (addon) => (addon.isLoaded ? "Loaded" : "Not loaded"))}`;
 }
 
 function renderReputation() {
