@@ -1,6 +1,100 @@
 {
   "characters": {
     "Forever-Plow Cushion": {
+      "addons": [
+        {
+          "isLoaded": false,
+          "name": "Details"
+        },
+        {
+          "isLoaded": false,
+          "name": "Details_Compare2"
+        },
+        {
+          "isLoaded": false,
+          "name": "Details_EncounterDetails"
+        },
+        {
+          "isLoaded": false,
+          "name": "Details_RaidCheck"
+        },
+        {
+          "isLoaded": false,
+          "name": "Details_DataStorage"
+        },
+        {
+          "isLoaded": false,
+          "name": "Details_Streamer"
+        },
+        {
+          "isLoaded": false,
+          "name": "Details_TinyThreat"
+        },
+        {
+          "isLoaded": false,
+          "name": "Details_Vanguard"
+        },
+        {
+          "isLoaded": true,
+          "name": "ForeverCore"
+        },
+        {
+          "isLoaded": true,
+          "name": "Guidelime"
+        },
+        {
+          "isLoaded": true,
+          "name": "GuideLime_TUGs_Forever"
+        },
+        {
+          "isLoaded": true,
+          "name": "HotbarSetup"
+        },
+        {
+          "isLoaded": true,
+          "name": "InventoryReporter"
+        },
+        {
+          "isLoaded": true,
+          "name": "KeepMySettings"
+        },
+        {
+          "isLoaded": true,
+          "name": "MoveAny"
+        },
+        {
+          "isLoaded": true,
+          "name": "QuestCleanup"
+        },
+        {
+          "isLoaded": true,
+          "name": "Questie"
+        },
+        {
+          "isLoaded": true,
+          "name": "QuestieDB"
+        },
+        {
+          "isLoaded": true,
+          "name": "QuestieTrace"
+        },
+        {
+          "isLoaded": true,
+          "name": "SellOrList"
+        },
+        {
+          "isLoaded": true,
+          "name": "ShortestPathForever"
+        },
+        {
+          "isLoaded": true,
+          "name": "TradeSkillMaster"
+        },
+        {
+          "isLoaded": true,
+          "name": "TradeSkillMaster_AppHelper"
+        }
+      ],
       "bags": [
         {
           "freeSlots": 0,
@@ -764,7 +858,7 @@
           "slots": 12
         },
         {
-          "freeSlots": 7,
+          "freeSlots": 5,
           "id": 5765,
           "index": 3,
           "items": [
@@ -852,6 +946,40 @@
               "type": "Consumable",
               "vendorPriceInCopper": 20,
               "verdict": "vendor"
+            },
+            {
+              "count": 9,
+              "icon": 132905,
+              "id": 4306,
+              "isBound": false,
+              "itemLevel": 30,
+              "link": "|cnIQ1:|Hitem:4306::::::::26:1488:::::::::|h[Silk Cloth]|h|r",
+              "marketValueInCopper": 203,
+              "name": "Silk Cloth",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 7,
+              "subType": "Cloth",
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 150,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 236994,
+              "id": 248686,
+              "isBound": false,
+              "itemLevel": 1,
+              "link": "|cnIQ1:|Hitem:248686::::::::26:1488:::::::::|h[Waylaid Crate: Journeyman Herbs]|h|r",
+              "marketValueInCopper": 4116,
+              "name": "Waylaid Crate: Journeyman Herbs",
+              "quality": 1,
+              "requiredLevel": 10,
+              "slot": 8,
+              "subType": "Other",
+              "type": "Consumable",
+              "vendorPriceInCopper": 0,
+              "verdict": "auction"
             }
           ],
           "name": "Black Silk Pack",
@@ -859,7 +987,7 @@
           "slots": 12
         },
         {
-          "freeSlots": 11,
+          "freeSlots": 7,
           "id": 5765,
           "index": 4,
           "items": [
@@ -878,6 +1006,74 @@
               "subType": "Other",
               "type": "Trade Goods",
               "vendorPriceInCopper": 25,
+              "verdict": "vendor"
+            },
+            {
+              "count": 10,
+              "icon": 133588,
+              "id": 2880,
+              "isBound": false,
+              "itemLevel": 5,
+              "link": "|cnIQ1:|Hitem:2880::::::::26:1488:::::::::|h[Weak Flux]|h|r",
+              "marketValueInCopper": 165,
+              "name": "Weak Flux",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 4,
+              "subType": "Other",
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 25,
+              "verdict": "vendor"
+            },
+            {
+              "count": 20,
+              "icon": 132889,
+              "id": 2589,
+              "isBound": false,
+              "itemLevel": 5,
+              "link": "|cnIQ1:|Hitem:2589::::::::26:1488:::::::::|h[Linen Cloth]|h|r",
+              "marketValueInCopper": 27,
+              "name": "Linen Cloth",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 5,
+              "subType": "Cloth",
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 13,
+              "verdict": "vendor"
+            },
+            {
+              "count": 20,
+              "icon": 135242,
+              "id": 2775,
+              "isBound": false,
+              "itemLevel": 10,
+              "link": "|cnIQ2:|Hitem:2775::::::::26:1488:::::::::|h[Silver Ore]|h|r",
+              "marketValueInCopper": 1088,
+              "name": "Silver Ore",
+              "quality": 2,
+              "requiredLevel": 0,
+              "slot": 6,
+              "subType": "Metal & Stone",
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 75,
+              "verdict": "auction"
+            },
+            {
+              "count": 12,
+              "icon": 132889,
+              "id": 2589,
+              "isBound": false,
+              "itemLevel": 5,
+              "link": "|cnIQ1:|Hitem:2589::::::::26:1488:::::::::|h[Linen Cloth]|h|r",
+              "marketValueInCopper": 27,
+              "name": "Linen Cloth",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 7,
+              "subType": "Cloth",
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 13,
               "verdict": "vendor"
             }
           ],
@@ -2178,13 +2374,13 @@
         "name": "Plow Cushion",
         "race": "Dwarf",
         "realm": "Forever",
-        "restedXp": 2328,
+        "restedXp": 2362,
         "sex": "Male",
         "xp": 28888,
         "xpMax": 36400
       },
       "lastTrainerVisit": {
-        "savedAt": "2026-12-19 18:26:10",
+        "savedAt": "2026-12-19 18:42:12",
         "services": [
           {
             "costInCopper": 200,
@@ -2363,9 +2559,97 @@
       },
       "money": 68698,
       "played": {
-        "levelSeconds": 16204,
-        "totalSeconds": 228236
+        "levelSeconds": 17407,
+        "totalSeconds": 229439
       },
+      "professionRecipes": {},
+      "professionSpells": [
+        {
+          "isKnown": false,
+          "name": "Basic Campfire",
+          "spellId": 818
+        },
+        {
+          "isKnown": false,
+          "name": "Find Herbs",
+          "spellId": 2383
+        },
+        {
+          "isKnown": true,
+          "name": "Find Minerals",
+          "spellId": 2580
+        },
+        {
+          "isKnown": true,
+          "name": "Smelt Copper",
+          "spellId": 2657
+        },
+        {
+          "isKnown": true,
+          "name": "Smelt Silver",
+          "spellId": 2658
+        },
+        {
+          "isKnown": true,
+          "name": "Smelt Bronze",
+          "spellId": 2659
+        },
+        {
+          "isKnown": true,
+          "name": "Heavy Linen Bandage",
+          "spellId": 3276
+        },
+        {
+          "isKnown": false,
+          "name": "Wool Bandage",
+          "spellId": 3277
+        },
+        {
+          "isKnown": false,
+          "name": "Heavy Wool Bandage",
+          "spellId": 3278
+        },
+        {
+          "isKnown": true,
+          "name": "Smelt Tin",
+          "spellId": 3304
+        },
+        {
+          "isKnown": false,
+          "name": "Smelt Iron",
+          "spellId": 3307
+        },
+        {
+          "isKnown": true,
+          "name": "Coarse Blasting Powder",
+          "spellId": 3929
+        },
+        {
+          "isKnown": true,
+          "name": "Coarse Dynamite",
+          "spellId": 3931
+        },
+        {
+          "isKnown": false,
+          "name": "Flying Tiger Goggles",
+          "spellId": 3934
+        },
+        {
+          "isKnown": false,
+          "name": "Bronze Tube",
+          "spellId": 3938
+        },
+        {
+          "isKnown": false,
+          "name": "Small Bronze Bomb",
+          "spellId": 3941
+        },
+        {
+          "isKnown": false,
+          "name": "Silver Contact",
+          "spellId": 3973
+        }
+      ],
       "quests": [
         {
           "id": 0,
@@ -2898,8 +3182,8 @@
           "value": 2000
         }
       ],
-      "savedAt": "2026-12-19 18:35:55",
-      "savedAtEpoch": 1797723355,
+      "savedAt": "2026-12-19 18:45:34",
+      "savedAtEpoch": 1797723934,
       "sectionErrors": {},
       "skills": [
         {
@@ -3846,6 +4130,6 @@
       ]
     }
   },
-  "generatedAt": "2026-12-19T23:36:20+00:00",
+  "generatedAt": "2026-12-19T23:45:35+00:00",
   "player": "matt"
 }
