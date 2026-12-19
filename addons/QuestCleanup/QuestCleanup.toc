@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: Quest Cleanup
+## Notes: Abandons a planned list of low-value quests in one command. /questdrop for commands.
+## Version: 1.0
+## X-Website: https://mattdoescode.github.io/wow-addons/addons/
+## Category: Quests
+
+QuestCleanup.lua
