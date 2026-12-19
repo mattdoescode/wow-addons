@@ -3,7 +3,7 @@
     "Forever-Plow Cushion": {
       "bags": [
         {
-          "freeSlots": 3,
+          "freeSlots": 0,
           "index": 0,
           "items": [
             {
@@ -156,6 +156,23 @@
             },
             {
               "count": 20,
+              "icon": 135235,
+              "id": 2836,
+              "isBound": false,
+              "itemLevel": 15,
+              "link": "|cnIQ1:|Hitem:2836::::::::26:1488:::::::::|h[Coarse Stone]|h|r",
+              "marketValueInCopper": 145,
+              "name": "Coarse Stone",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 10,
+              "subType": "Metal & Stone",
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 15,
+              "verdict": "auction"
+            },
+            {
+              "count": 20,
               "icon": 133685,
               "id": 1251,
               "isBound": false,
@@ -272,6 +289,23 @@
               "verdict": "vendor"
             },
             {
+              "count": 20,
+              "icon": 135235,
+              "id": 2836,
+              "isBound": false,
+              "itemLevel": 15,
+              "link": "|cnIQ1:|Hitem:2836::::::::26:1488:::::::::|h[Coarse Stone]|h|r",
+              "marketValueInCopper": 145,
+              "name": "Coarse Stone",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 18,
+              "subType": "Metal & Stone",
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 15,
+              "verdict": "auction"
+            },
+            {
               "count": 11,
               "icon": 133950,
               "id": 4542,
@@ -287,15 +321,49 @@
               "type": "Consumable",
               "vendorPriceInCopper": 25,
               "verdict": "vendor"
+            },
+            {
+              "count": 20,
+              "icon": 135235,
+              "id": 2836,
+              "isBound": false,
+              "itemLevel": 15,
+              "link": "|cnIQ1:|Hitem:2836::::::::26:1488:::::::::|h[Coarse Stone]|h|r",
+              "marketValueInCopper": 145,
+              "name": "Coarse Stone",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 20,
+              "subType": "Metal & Stone",
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 15,
+              "verdict": "auction"
             }
           ],
           "slots": 20
         },
         {
-          "freeSlots": 1,
+          "freeSlots": 0,
           "id": 5765,
           "index": 1,
           "items": [
+            {
+              "count": 20,
+              "icon": 135235,
+              "id": 2836,
+              "isBound": false,
+              "itemLevel": 15,
+              "link": "|cnIQ1:|Hitem:2836::::::::26:1488:::::::::|h[Coarse Stone]|h|r",
+              "marketValueInCopper": 145,
+              "name": "Coarse Stone",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 1,
+              "subType": "Metal & Stone",
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 15,
+              "verdict": "auction"
+            },
             {
               "count": 10,
               "icon": 135248,
@@ -484,10 +552,44 @@
           "slots": 12
         },
         {
-          "freeSlots": 10,
+          "freeSlots": 2,
           "id": 5765,
           "index": 2,
           "items": [
+            {
+              "count": 8,
+              "icon": 133227,
+              "id": 2841,
+              "isBound": false,
+              "itemLevel": 20,
+              "link": "|cnIQ1:|Hitem:2841::::::::26:1488:::::::::|h[Bronze Bar]|h|r",
+              "marketValueInCopper": 222,
+              "name": "Bronze Bar",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 1,
+              "subType": "Metal & Stone",
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 50,
+              "verdict": "auction"
+            },
+            {
+              "count": 20,
+              "icon": 133227,
+              "id": 2841,
+              "isBound": false,
+              "itemLevel": 20,
+              "link": "|cnIQ1:|Hitem:2841::::::::26:1488:::::::::|h[Bronze Bar]|h|r",
+              "marketValueInCopper": 222,
+              "name": "Bronze Bar",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 2,
+              "subType": "Metal & Stone",
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 50,
+              "verdict": "auction"
+            },
             {
               "count": 2,
               "icon": 134304,
@@ -519,6 +621,108 @@
               "type": "Miscellaneous",
               "vendorPriceInCopper": 0,
               "verdict": "vendor"
+            },
+            {
+              "count": 20,
+              "icon": 133227,
+              "id": 2841,
+              "isBound": false,
+              "itemLevel": 20,
+              "link": "|cnIQ1:|Hitem:2841::::::::26:1488:::::::::|h[Bronze Bar]|h|r",
+              "marketValueInCopper": 222,
+              "name": "Bronze Bar",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 5,
+              "subType": "Metal & Stone",
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 50,
+              "verdict": "auction"
+            },
+            {
+              "count": 10,
+              "icon": 134387,
+              "id": 5140,
+              "isBound": false,
+              "itemLevel": 20,
+              "link": "|cnIQ1:|Hitem:5140::::::::26:1488:::::::::|h[Flash Powder]|h|r",
+              "marketValueInCopper": 108,
+              "name": "Flash Powder",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 6,
+              "subType": "Reagent",
+              "type": "Miscellaneous",
+              "vendorPriceInCopper": 6,
+              "verdict": "vendor"
+            },
+            {
+              "count": 5,
+              "icon": 132889,
+              "id": 2589,
+              "isBound": false,
+              "itemLevel": 5,
+              "link": "|cnIQ1:|Hitem:2589::::::::26:1488:::::::::|h[Linen Cloth]|h|r",
+              "marketValueInCopper": 27,
+              "name": "Linen Cloth",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 7,
+              "subType": "Cloth",
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 13,
+              "verdict": "vendor"
+            },
+            {
+              "count": 20,
+              "icon": 132889,
+              "id": 2589,
+              "isBound": false,
+              "itemLevel": 5,
+              "link": "|cnIQ1:|Hitem:2589::::::::26:1488:::::::::|h[Linen Cloth]|h|r",
+              "marketValueInCopper": 27,
+              "name": "Linen Cloth",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 8,
+              "subType": "Cloth",
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 13,
+              "verdict": "vendor"
+            },
+            {
+              "count": 15,
+              "icon": 134572,
+              "id": 2772,
+              "isBound": false,
+              "itemLevel": 30,
+              "link": "|cnIQ1:|Hitem:2772::::::::26:1488:::::::::|h[Iron Ore]|h|r",
+              "marketValueInCopper": 362,
+              "name": "Iron Ore",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 9,
+              "subType": "Metal & Stone",
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 150,
+              "verdict": "auction"
+            },
+            {
+              "count": 20,
+              "icon": 134572,
+              "id": 2772,
+              "isBound": false,
+              "itemLevel": 30,
+              "link": "|cnIQ1:|Hitem:2772::::::::26:1488:::::::::|h[Iron Ore]|h|r",
+              "marketValueInCopper": 362,
+              "name": "Iron Ore",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 10,
+              "subType": "Metal & Stone",
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 150,
+              "verdict": "auction"
             }
           ],
           "name": "Black Silk Pack",
@@ -553,110 +757,42 @@
             "slots": 32
           },
           {
-            "freeSlots": 0,
+            "freeSlots": 4,
             "id": 253664,
             "index": 5,
             "items": [
               {
-                "count": 4,
-                "icon": 134118,
-                "id": 818,
-                "isBound": false,
-                "itemLevel": 15,
-                "link": "|cnIQ2:|Hitem:818::::::::21:1488:::::::::|h[Tigerseye]|h|r",
-                "marketValueInCopper": 151,
-                "name": "Tigerseye",
-                "quality": 2,
-                "requiredLevel": 0,
-                "slot": 1,
-                "subType": "Other",
-                "type": "Trade Goods",
-                "vendorPriceInCopper": 100,
-                "verdict": "vendor"
-              },
-              {
-                "count": 2,
-                "icon": 236994,
-                "id": 248702,
-                "isBound": false,
-                "itemLevel": 1,
-                "link": "|cnIQ2:|Hitem:248702::::::::21:1488:::::::::|h[Waylaid Crate: Apprentice Fabrics]|h|r",
-                "marketValueInCopper": 6744,
-                "name": "Waylaid Crate: Apprentice Fabrics",
-                "quality": 2,
-                "requiredLevel": 10,
-                "slot": 2,
-                "subType": "Other",
-                "type": "Consumable",
-                "vendorPriceInCopper": 0,
-                "verdict": "auction"
-              },
-              {
-                "count": 2,
-                "icon": 134074,
-                "id": 1210,
-                "isBound": false,
-                "itemLevel": 20,
-                "link": "|cnIQ2:|Hitem:1210::::::::21:1488:::::::::|h[Shadowgem]|h|r",
-                "marketValueInCopper": 417,
-                "name": "Shadowgem",
-                "quality": 2,
-                "requiredLevel": 0,
-                "slot": 3,
-                "subType": "Other",
-                "type": "Trade Goods",
-                "vendorPriceInCopper": 250,
-                "verdict": "vendor"
-              },
-              {
                 "count": 1,
                 "icon": 236994,
-                "id": 248683,
+                "id": 248686,
                 "isBound": false,
                 "itemLevel": 1,
-                "link": "|cnIQ1:|Hitem:248683::::::::21:1488:::::::::|h[Waylaid Crate: Apprentice Ore]|h|r",
-                "marketValueInCopper": 1262,
-                "name": "Waylaid Crate: Apprentice Ore",
+                "link": "|cnIQ1:|Hitem:248686::::::::26:1488:::::::::|h[Waylaid Crate: Journeyman Herbs]|h|r",
+                "marketValueInCopper": 4116,
+                "name": "Waylaid Crate: Journeyman Herbs",
                 "quality": 1,
                 "requiredLevel": 10,
-                "slot": 4,
+                "slot": 1,
                 "subType": "Other",
                 "type": "Consumable",
                 "vendorPriceInCopper": 0,
                 "verdict": "auction"
               },
               {
-                "count": 1,
-                "icon": 236994,
-                "id": 248703,
+                "count": 3,
+                "icon": 132905,
+                "id": 4306,
                 "isBound": false,
-                "itemLevel": 1,
-                "link": "|cnIQ2:|Hitem:248703::::::::21:1488:::::::::|h[Waylaid Crate: Apprentice Ingots]|h|r",
-                "marketValueInCopper": 4197,
-                "name": "Waylaid Crate: Apprentice Ingots",
-                "quality": 2,
-                "requiredLevel": 10,
-                "slot": 5,
-                "subType": "Other",
-                "type": "Consumable",
-                "vendorPriceInCopper": 0,
-                "verdict": "auction"
-              },
-              {
-                "count": 1,
-                "icon": 134106,
-                "id": 774,
-                "isBound": false,
-                "itemLevel": 7,
-                "link": "|cnIQ2:|Hitem:774::::::::21:1488:::::::::|h[Malachite]|h|r",
-                "marketValueInCopper": 87,
-                "name": "Malachite",
-                "quality": 2,
+                "itemLevel": 30,
+                "link": "|cnIQ1:|Hitem:4306::::::::26:1488:::::::::|h[Silk Cloth]|h|r",
+                "marketValueInCopper": 203,
+                "name": "Silk Cloth",
+                "quality": 1,
                 "requiredLevel": 0,
-                "slot": 6,
-                "subType": "Other",
+                "slot": 2,
+                "subType": "Cloth",
                 "type": "Trade Goods",
-                "vendorPriceInCopper": 15,
+                "vendorPriceInCopper": 150,
                 "verdict": "vendor"
               }
             ],
@@ -674,7 +810,7 @@
             "slots": 48
           }
         ],
-        "savedAt": "2026-12-11 23:04:40"
+        "savedAt": "2026-12-19 18:05:22"
       },
       "completedQuests": [
         {
@@ -1904,557 +2040,95 @@
         "name": "Plow Cushion",
         "race": "Dwarf",
         "realm": "Forever",
-        "restedXp": 2206,
+        "restedXp": 2240,
         "sex": "Male",
         "xp": 28888,
         "xpMax": 36400
       },
       "lastTrainerVisit": {
-        "savedAt": "2026-12-19 17:57:04",
+        "savedAt": "2026-12-19 18:07:04",
         "services": [
           {
-            "costInCopper": 7000,
-            "levelRequired": 26,
-            "name": "Expose Armor",
-            "rank": "available",
-            "status": 132354
-          },
-          {
-            "costInCopper": 4300,
-            "levelRequired": 20,
-            "name": "Crippling Poison",
+            "costInCopper": 4500,
+            "levelRequired": 0,
+            "name": "Expert Mining",
             "rank": "unavailable",
-            "status": 132274
-          },
-          {
-            "costInCopper": 6000,
-            "levelRequired": 24,
-            "name": "Mind-numbing Poison",
-            "rank": "unavailable",
-            "status": 136066
-          },
-          {
-            "costInCopper": 8000,
-            "levelRequired": 28,
-            "name": "Backstab",
-            "rank": "unavailable",
-            "status": 132090
-          },
-          {
-            "costInCopper": 8000,
-            "levelRequired": 28,
-            "name": "Feint",
-            "rank": "unavailable",
-            "status": 132294
-          },
-          {
-            "costInCopper": 8000,
-            "levelRequired": 28,
-            "name": "Instant Poison II",
-            "rank": "unavailable",
-            "status": 132273
-          },
-          {
-            "costInCopper": 8000,
-            "levelRequired": 28,
-            "name": "Rupture",
-            "rank": "unavailable",
-            "status": 132302
-          },
-          {
-            "costInCopper": 8000,
-            "levelRequired": 28,
-            "name": "Sap",
-            "rank": "unavailable",
-            "status": 132310
-          },
-          {
-            "costInCopper": 9000,
-            "levelRequired": 30,
-            "name": "Deadly Poison",
-            "rank": "unavailable",
-            "status": 132290
-          },
-          {
-            "costInCopper": 9000,
-            "levelRequired": 30,
-            "name": "Disarm Trap",
-            "rank": "unavailable",
-            "status": 136162
-          },
-          {
-            "costInCopper": 9000,
-            "levelRequired": 30,
-            "name": "Garrote",
-            "rank": "unavailable",
-            "status": 132297
-          },
-          {
-            "costInCopper": 9000,
-            "levelRequired": 30,
-            "name": "Kidney Shot",
-            "rank": "unavailable",
-            "status": 132298
-          },
-          {
-            "costInCopper": 9000,
-            "levelRequired": 30,
-            "name": "Sinister Strike",
-            "rank": "unavailable",
-            "status": 136189
-          },
-          {
-            "costInCopper": 13000,
-            "levelRequired": 32,
-            "name": "Eviscerate",
-            "rank": "unavailable",
-            "status": 132292
-          },
-          {
-            "costInCopper": 13000,
-            "levelRequired": 32,
-            "name": "Gouge",
-            "rank": "unavailable",
-            "status": 132155
-          },
-          {
-            "costInCopper": 13000,
-            "levelRequired": 32,
-            "name": "Wound Poison",
-            "rank": "unavailable",
-            "status": 134197
-          },
-          {
-            "costInCopper": 14000,
-            "levelRequired": 34,
-            "name": "Ambush",
-            "rank": "unavailable",
-            "status": 132282
-          },
-          {
-            "costInCopper": 14000,
-            "levelRequired": 34,
-            "name": "Blind",
-            "rank": "unavailable",
-            "status": 136175
-          },
-          {
-            "costInCopper": 14000,
-            "levelRequired": 34,
-            "name": "Blinding Powder",
-            "rank": "unavailable",
-            "status": 133588
-          },
-          {
-            "costInCopper": 14000,
-            "levelRequired": 34,
-            "name": "Sprint",
-            "rank": "unavailable",
-            "status": 132307
-          },
-          {
-            "costInCopper": 15000,
-            "levelRequired": 36,
-            "name": "Backstab",
-            "rank": "unavailable",
-            "status": 132090
-          },
-          {
-            "costInCopper": 15000,
-            "levelRequired": 36,
-            "name": "Expose Armor",
-            "rank": "unavailable",
-            "status": 132354
-          },
-          {
-            "costInCopper": 15000,
-            "levelRequired": 36,
-            "name": "Instant Poison III",
-            "rank": "unavailable",
-            "status": 132273
-          },
-          {
-            "costInCopper": 15000,
-            "levelRequired": 36,
-            "name": "Rupture",
-            "rank": "unavailable",
-            "status": 132302
-          },
-          {
-            "costInCopper": 16000,
-            "levelRequired": 38,
-            "name": "Deadly Poison II",
-            "rank": "unavailable",
-            "status": 132290
-          },
-          {
-            "costInCopper": 16000,
-            "levelRequired": 38,
-            "name": "Garrote",
-            "rank": "unavailable",
-            "status": 132297
-          },
-          {
-            "costInCopper": 16000,
-            "levelRequired": 38,
-            "name": "Mind-numbing Poison II",
-            "rank": "unavailable",
-            "status": 136066
-          },
-          {
-            "costInCopper": 16000,
-            "levelRequired": 38,
-            "name": "Sinister Strike",
-            "rank": "unavailable",
-            "status": 136189
-          },
-          {
-            "costInCopper": 19000,
-            "levelRequired": 40,
-            "name": "Eviscerate",
-            "rank": "unavailable",
-            "status": 132292
-          },
-          {
-            "costInCopper": 19000,
-            "levelRequired": 40,
-            "name": "Feint",
-            "rank": "unavailable",
-            "status": 132294
-          },
-          {
-            "costInCopper": 19000,
-            "levelRequired": 40,
-            "name": "Safe Fall",
-            "rank": "unavailable",
-            "status": 132914
-          },
-          {
-            "costInCopper": 19000,
-            "levelRequired": 40,
-            "name": "Stealth",
-            "rank": "unavailable",
-            "status": 132320
-          },
-          {
-            "costInCopper": 19000,
-            "levelRequired": 40,
-            "name": "Wound Poison II",
-            "rank": "unavailable",
-            "status": 134197
-          },
-          {
-            "costInCopper": 22000,
-            "levelRequired": 42,
-            "name": "Ambush",
-            "rank": "unavailable",
-            "status": 132282
-          },
-          {
-            "costInCopper": 22000,
-            "levelRequired": 42,
-            "name": "Kick",
-            "rank": "unavailable",
-            "status": 132219
-          },
-          {
-            "costInCopper": 22000,
-            "levelRequired": 42,
-            "name": "Slice and Dice",
-            "rank": "unavailable",
-            "status": 132306
-          },
-          {
-            "costInCopper": 22000,
-            "levelRequired": 42,
-            "name": "Vanish",
-            "rank": "unavailable",
-            "status": 132331
-          },
-          {
-            "costInCopper": 23000,
-            "levelRequired": 44,
-            "name": "Backstab",
-            "rank": "unavailable",
-            "status": 132090
-          },
-          {
-            "costInCopper": 23000,
-            "levelRequired": 44,
-            "name": "Instant Poison IV",
-            "rank": "unavailable",
-            "status": 132273
-          },
-          {
-            "costInCopper": 23000,
-            "levelRequired": 44,
-            "name": "Rupture",
-            "rank": "unavailable",
-            "status": 132302
-          },
-          {
-            "costInCopper": 23000,
-            "levelRequired": 44,
-            "name": "Shank",
-            "rank": "unavailable",
-            "status": 132323
-          },
-          {
-            "costInCopper": 25000,
-            "levelRequired": 46,
-            "name": "Deadly Poison III",
-            "rank": "unavailable",
-            "status": 132290
-          },
-          {
-            "costInCopper": 25000,
-            "levelRequired": 46,
-            "name": "Expose Armor",
-            "rank": "unavailable",
-            "status": 132354
-          },
-          {
-            "costInCopper": 25000,
-            "levelRequired": 46,
-            "name": "Garrote",
-            "rank": "unavailable",
-            "status": 132297
-          },
-          {
-            "costInCopper": 25000,
-            "levelRequired": 46,
-            "name": "Gouge",
-            "rank": "unavailable",
-            "status": 132155
-          },
-          {
-            "costInCopper": 25000,
-            "levelRequired": 46,
-            "name": "Sinister Strike",
-            "rank": "unavailable",
-            "status": 136189
-          },
-          {
-            "costInCopper": 43000,
-            "levelRequired": 48,
-            "name": "Death Mark",
-            "rank": "unavailable",
-            "status": 132094
-          },
-          {
-            "costInCopper": 43000,
-            "levelRequired": 48,
-            "name": "Eviscerate",
-            "rank": "unavailable",
-            "status": 132292
-          },
-          {
-            "costInCopper": 43000,
-            "levelRequired": 48,
-            "name": "Sap",
-            "rank": "unavailable",
-            "status": 132310
-          },
-          {
-            "costInCopper": 43000,
-            "levelRequired": 48,
-            "name": "Wound Poison III",
-            "rank": "unavailable",
-            "status": 134197
-          },
-          {
-            "costInCopper": 44000,
-            "levelRequired": 50,
-            "name": "Ambush",
-            "rank": "unavailable",
-            "status": 132282
-          },
-          {
-            "costInCopper": 44000,
-            "levelRequired": 50,
-            "name": "Crippling Poison II",
-            "rank": "unavailable",
-            "status": 132274
-          },
-          {
-            "costInCopper": 44000,
-            "levelRequired": 50,
-            "name": "Kidney Shot",
-            "rank": "unavailable",
-            "status": 132298
-          },
-          {
-            "costInCopper": 44000,
-            "levelRequired": 50,
-            "name": "Mutilate",
-            "rank": "unavailable",
-            "status": 236270
+            "status": 136248
           },
           {
             "costInCopper": 45000,
-            "levelRequired": 52,
-            "name": "Backstab",
+            "levelRequired": 0,
+            "name": "Artisan Mining",
             "rank": "unavailable",
-            "status": 132090
+            "status": 136248
           },
           {
             "costInCopper": 45000,
-            "levelRequired": 52,
-            "name": "Feint",
+            "levelRequired": 0,
+            "name": "Azerothium Bar",
             "rank": "unavailable",
-            "status": 132294
+            "status": 612100
+          },
+          {
+            "costInCopper": 450,
+            "levelRequired": 0,
+            "name": "Iron Bar",
+            "rank": "unavailable",
+            "status": 133232
+          },
+          {
+            "costInCopper": 2250,
+            "levelRequired": 0,
+            "name": "Gold Bar",
+            "rank": "unavailable",
+            "status": 133217
+          },
+          {
+            "costInCopper": 2250,
+            "levelRequired": 0,
+            "name": "Steel Bar",
+            "rank": "unavailable",
+            "status": 133234
+          },
+          {
+            "costInCopper": 4500,
+            "levelRequired": 0,
+            "name": "Mithril Bar",
+            "rank": "unavailable",
+            "status": 133220
+          },
+          {
+            "costInCopper": 9000,
+            "levelRequired": 0,
+            "name": "Truesilver Bar",
+            "rank": "unavailable",
+            "status": 133222
+          },
+          {
+            "costInCopper": 18000,
+            "levelRequired": 0,
+            "name": "Thorium Bar",
+            "rank": "unavailable",
+            "status": 133221
           },
           {
             "costInCopper": 45000,
-            "levelRequired": 52,
-            "name": "Instant Poison V",
+            "levelRequired": 0,
+            "name": "Heavy Thorium Bar",
             "rank": "unavailable",
-            "status": 132273
-          },
-          {
-            "costInCopper": 45000,
-            "levelRequired": 52,
-            "name": "Mind-numbing Poison III",
-            "rank": "unavailable",
-            "status": 136066
-          },
-          {
-            "costInCopper": 45000,
-            "levelRequired": 52,
-            "name": "Rupture",
-            "rank": "unavailable",
-            "status": 132302
-          },
-          {
-            "costInCopper": 46000,
-            "levelRequired": 54,
-            "name": "Deadly Poison IV",
-            "rank": "unavailable",
-            "status": 132290
-          },
-          {
-            "costInCopper": 46000,
-            "levelRequired": 54,
-            "name": "Garrote",
-            "rank": "unavailable",
-            "status": 132297
-          },
-          {
-            "costInCopper": 46000,
-            "levelRequired": 54,
-            "name": "Sinister Strike",
-            "rank": "unavailable",
-            "status": 136189
-          },
-          {
-            "costInCopper": 48000,
-            "levelRequired": 56,
-            "name": "Death Mark",
-            "rank": "unavailable",
-            "status": 132094
-          },
-          {
-            "costInCopper": 48000,
-            "levelRequired": 56,
-            "name": "Eviscerate",
-            "rank": "unavailable",
-            "status": 132292
-          },
-          {
-            "costInCopper": 48000,
-            "levelRequired": 56,
-            "name": "Expose Armor",
-            "rank": "unavailable",
-            "status": 132354
-          },
-          {
-            "costInCopper": 48000,
-            "levelRequired": 56,
-            "name": "Wound Poison IV",
-            "rank": "unavailable",
-            "status": 134197
-          },
-          {
-            "costInCopper": 50000,
-            "levelRequired": 58,
-            "name": "Ambush",
-            "rank": "unavailable",
-            "status": 132282
-          },
-          {
-            "costInCopper": 50000,
-            "levelRequired": 58,
-            "name": "Kick",
-            "rank": "unavailable",
-            "status": 132219
-          },
-          {
-            "costInCopper": 50000,
-            "levelRequired": 58,
-            "name": "Sprint",
-            "rank": "unavailable",
-            "status": 132307
-          },
-          {
-            "costInCopper": 51000,
-            "levelRequired": 60,
-            "name": "Backstab",
-            "rank": "unavailable",
-            "status": 132090
-          },
-          {
-            "costInCopper": 51000,
-            "levelRequired": 60,
-            "name": "Death Mark",
-            "rank": "unavailable",
-            "status": 132094
-          },
-          {
-            "costInCopper": 51000,
-            "levelRequired": 60,
-            "name": "Gouge",
-            "rank": "unavailable",
-            "status": 132155
-          },
-          {
-            "costInCopper": 51000,
-            "levelRequired": 60,
-            "name": "Instant Poison VI",
-            "rank": "unavailable",
-            "status": 132273
-          },
-          {
-            "costInCopper": 51000,
-            "levelRequired": 60,
-            "name": "Mutilate",
-            "rank": "unavailable",
-            "status": 236270
-          },
-          {
-            "costInCopper": 51000,
-            "levelRequired": 60,
-            "name": "Rupture",
-            "rank": "unavailable",
-            "status": 132302
-          },
-          {
-            "costInCopper": 51000,
-            "levelRequired": 60,
-            "name": "Stealth",
-            "rank": "unavailable",
-            "status": 132320
+            "status": 348540
           }
         ],
-        "trainerName": "Fenthwick"
+        "trainerName": "Geofram Bouldertoe"
       },
       "location": {
         "subZone": "Ironforge",
         "zone": "Ironforge"
       },
-      "money": 177894,
+      "money": 102573,
       "played": {
-        "levelSeconds": 15007,
-        "totalSeconds": 227039
+        "levelSeconds": 15421,
+        "totalSeconds": 227453
       },
       "quests": [
         {
@@ -3085,8 +2759,8 @@
           "value": 2000
         }
       ],
-      "savedAt": "2026-12-19 18:04:10",
-      "savedAtEpoch": 1797721450,
+      "savedAt": "2026-12-19 18:13:09",
+      "savedAtEpoch": 1797721989,
       "sectionErrors": {},
       "skills": [
         {
@@ -4033,6 +3707,6 @@
       ]
     }
   },
-  "generatedAt": "2026-12-19T23:04:15+00:00",
+  "generatedAt": "2026-12-19T23:13:10+00:00",
   "player": "matt"
 }
