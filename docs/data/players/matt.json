@@ -657,20 +657,20 @@
               "verdict": "vendor"
             },
             {
-              "count": 5,
-              "icon": 132889,
-              "id": 2589,
+              "count": 2,
+              "icon": 133688,
+              "id": 2581,
               "isBound": false,
-              "itemLevel": 5,
-              "link": "|cnIQ1:|Hitem:2589::::::::26:1488:::::::::|h[Linen Cloth]|h|r",
-              "marketValueInCopper": 27,
-              "name": "Linen Cloth",
+              "itemLevel": 1,
+              "link": "|cnIQ1:|Hitem:2581::::::::26:1488:::::::::|h[Heavy Linen Bandage]|h|r",
+              "marketValueInCopper": 20,
+              "name": "Heavy Linen Bandage",
               "quality": 1,
               "requiredLevel": 0,
               "slot": 7,
-              "subType": "Cloth",
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 13,
+              "subType": "Bandages",
+              "type": "Consumable",
+              "vendorPriceInCopper": 20,
               "verdict": "vendor"
             },
             {
@@ -725,21 +725,21 @@
               "verdict": "auction"
             },
             {
-              "count": 17,
-              "icon": 132889,
-              "id": 2589,
+              "count": 20,
+              "icon": 133215,
+              "id": 2842,
               "isBound": false,
-              "itemLevel": 5,
-              "link": "|cnIQ1:|Hitem:2589::::::::26:1488:::::::::|h[Linen Cloth]|h|r",
-              "marketValueInCopper": 27,
-              "name": "Linen Cloth",
-              "quality": 1,
+              "itemLevel": 10,
+              "link": "|cnIQ2:|Hitem:2842::::::::26:1488:::::::::|h[Silver Bar]|h|r",
+              "marketValueInCopper": 840,
+              "name": "Silver Bar",
+              "quality": 2,
               "requiredLevel": 0,
               "slot": 11,
-              "subType": "Cloth",
+              "subType": "Metal & Stone",
               "type": "Trade Goods",
-              "vendorPriceInCopper": 13,
-              "verdict": "vendor"
+              "vendorPriceInCopper": 100,
+              "verdict": "auction"
             },
             {
               "count": 20,
@@ -764,25 +764,25 @@
           "slots": 12
         },
         {
-          "freeSlots": 8,
+          "freeSlots": 7,
           "id": 5765,
           "index": 3,
           "items": [
             {
-              "count": 17,
-              "icon": 132889,
-              "id": 2589,
+              "count": 10,
+              "icon": 133588,
+              "id": 2880,
               "isBound": false,
               "itemLevel": 5,
-              "link": "|cnIQ1:|Hitem:2589::::::::26:1488:::::::::|h[Linen Cloth]|h|r",
-              "marketValueInCopper": 27,
-              "name": "Linen Cloth",
+              "link": "|cnIQ1:|Hitem:2880::::::::26:1488:::::::::|h[Weak Flux]|h|r",
+              "marketValueInCopper": 165,
+              "name": "Weak Flux",
               "quality": 1,
               "requiredLevel": 0,
               "slot": 1,
-              "subType": "Cloth",
+              "subType": "Other",
               "type": "Trade Goods",
-              "vendorPriceInCopper": 13,
+              "vendorPriceInCopper": 25,
               "verdict": "vendor"
             },
             {
@@ -803,24 +803,7 @@
               "verdict": "vendor"
             },
             {
-              "count": 12,
-              "icon": 135242,
-              "id": 2775,
-              "isBound": false,
-              "itemLevel": 10,
-              "link": "|cnIQ2:|Hitem:2775::::::::26:1488:::::::::|h[Silver Ore]|h|r",
-              "marketValueInCopper": 1088,
-              "name": "Silver Ore",
-              "quality": 2,
-              "requiredLevel": 0,
-              "slot": 3,
-              "subType": "Metal & Stone",
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 75,
-              "verdict": "auction"
-            },
-            {
-              "count": 20,
+              "count": 4,
               "icon": 135242,
               "id": 2775,
               "isBound": false,
@@ -835,6 +818,40 @@
               "type": "Trade Goods",
               "vendorPriceInCopper": 75,
               "verdict": "auction"
+            },
+            {
+              "count": 20,
+              "icon": 133215,
+              "id": 2842,
+              "isBound": false,
+              "itemLevel": 10,
+              "link": "|cnIQ2:|Hitem:2842::::::::26:1488:::::::::|h[Silver Bar]|h|r",
+              "marketValueInCopper": 840,
+              "name": "Silver Bar",
+              "quality": 2,
+              "requiredLevel": 0,
+              "slot": 5,
+              "subType": "Metal & Stone",
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 100,
+              "verdict": "auction"
+            },
+            {
+              "count": 20,
+              "icon": 133688,
+              "id": 2581,
+              "isBound": false,
+              "itemLevel": 1,
+              "link": "|cnIQ1:|Hitem:2581::::::::26:1488:::::::::|h[Heavy Linen Bandage]|h|r",
+              "marketValueInCopper": 20,
+              "name": "Heavy Linen Bandage",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 6,
+              "subType": "Bandages",
+              "type": "Consumable",
+              "vendorPriceInCopper": 20,
+              "verdict": "vendor"
             }
           ],
           "name": "Black Silk Pack",
@@ -842,10 +859,28 @@
           "slots": 12
         },
         {
-          "freeSlots": 12,
+          "freeSlots": 11,
           "id": 5765,
           "index": 4,
-          "items": {},
+          "items": [
+            {
+              "count": 10,
+              "icon": 133588,
+              "id": 2880,
+              "isBound": false,
+              "itemLevel": 5,
+              "link": "|cnIQ1:|Hitem:2880::::::::26:1488:::::::::|h[Weak Flux]|h|r",
+              "marketValueInCopper": 165,
+              "name": "Weak Flux",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 3,
+              "subType": "Other",
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 25,
+              "verdict": "vendor"
+            }
+          ],
           "name": "Black Silk Pack",
           "quality": 1,
           "slots": 12
@@ -2143,95 +2178,193 @@
         "name": "Plow Cushion",
         "race": "Dwarf",
         "realm": "Forever",
-        "restedXp": 2254,
+        "restedXp": 2328,
         "sex": "Male",
         "xp": 28888,
         "xpMax": 36400
       },
       "lastTrainerVisit": {
-        "savedAt": "2026-12-19 18:07:04",
+        "savedAt": "2026-12-19 18:26:10",
         "services": [
           {
-            "costInCopper": 4500,
+            "costInCopper": 200,
             "levelRequired": 0,
-            "name": "Expert Mining",
-            "rank": "unavailable",
-            "status": 136248
+            "name": "Crude Scope",
+            "rank": "available",
+            "status": 134441
           },
           {
-            "costInCopper": 45000,
+            "costInCopper": 225,
             "levelRequired": 0,
-            "name": "Artisan Mining",
-            "rank": "unavailable",
-            "status": 136248
+            "name": "Copper Modulator",
+            "rank": "available",
+            "status": 132997
           },
           {
-            "costInCopper": 45000,
+            "costInCopper": 250,
             "levelRequired": 0,
-            "name": "Azerothium Bar",
+            "name": "Crafted Heavy Shot",
+            "rank": "available",
+            "status": 132384
+          },
+          {
+            "costInCopper": 300,
+            "levelRequired": 0,
+            "name": "Target Dummy",
             "rank": "unavailable",
-            "status": 612100
+            "status": 132766
+          },
+          {
+            "costInCopper": 300,
+            "levelRequired": 0,
+            "name": "Silver Contact",
+            "rank": "unavailable",
+            "status": 133218
+          },
+          {
+            "costInCopper": 300,
+            "levelRequired": 0,
+            "name": "Practice Lock",
+            "rank": "unavailable",
+            "status": 132594
+          },
+          {
+            "costInCopper": 400,
+            "levelRequired": 0,
+            "name": "Flying Tiger Goggles",
+            "rank": "unavailable",
+            "status": 133149
+          },
+          {
+            "costInCopper": 420,
+            "levelRequired": 0,
+            "name": "Deadly Blunderbuss",
+            "rank": "unavailable",
+            "status": 135616
           },
           {
             "costInCopper": 450,
             "levelRequired": 0,
-            "name": "Iron Bar",
+            "name": "Bronze Tube",
             "rank": "unavailable",
-            "status": 133232
+            "status": 133024
           },
           {
-            "costInCopper": 2250,
+            "costInCopper": 450,
             "levelRequired": 0,
-            "name": "Gold Bar",
+            "name": "Large Copper Bomb",
             "rank": "unavailable",
-            "status": 133217
+            "status": 133709
           },
           {
-            "costInCopper": 2250,
+            "costInCopper": 475,
             "levelRequired": 0,
-            "name": "Steel Bar",
+            "name": "Standard Scope",
             "rank": "unavailable",
-            "status": 133234
+            "status": 134441
           },
           {
-            "costInCopper": 4500,
+            "costInCopper": 500,
             "levelRequired": 0,
-            "name": "Mithril Bar",
+            "name": "Small Bronze Bomb",
             "rank": "unavailable",
-            "status": 133220
+            "status": 133717
           },
           {
-            "costInCopper": 9000,
+            "costInCopper": 300,
             "levelRequired": 0,
-            "name": "Truesilver Bar",
+            "name": "Crafted Solid Shot",
             "rank": "unavailable",
-            "status": 133222
+            "status": 132384
           },
           {
-            "costInCopper": 18000,
+            "costInCopper": 500,
             "levelRequired": 0,
-            "name": "Thorium Bar",
+            "name": "Heavy Blasting Powder",
             "rank": "unavailable",
-            "status": 133221
+            "status": 133853
           },
           {
-            "costInCopper": 45000,
+            "costInCopper": 500,
             "levelRequired": 0,
-            "name": "Heavy Thorium Bar",
+            "name": "Heavy Dynamite",
             "rank": "unavailable",
-            "status": 348540
+            "status": 133714
+          },
+          {
+            "costInCopper": 500,
+            "levelRequired": 0,
+            "name": "Whirring Bronze Gizmo",
+            "rank": "unavailable",
+            "status": 132996
+          },
+          {
+            "costInCopper": 550,
+            "levelRequired": 0,
+            "name": "Silver-plated Shotgun",
+            "rank": "unavailable",
+            "status": 135616
+          },
+          {
+            "costInCopper": 400,
+            "levelRequired": 0,
+            "name": "Ornate Spyglass",
+            "rank": "unavailable",
+            "status": 134440
+          },
+          {
+            "costInCopper": 600,
+            "levelRequired": 0,
+            "name": "Big Bronze Bomb",
+            "rank": "unavailable",
+            "status": 133713
+          },
+          {
+            "costInCopper": 600,
+            "levelRequired": 0,
+            "name": "Bronze Framework",
+            "rank": "unavailable",
+            "status": 133006
+          },
+          {
+            "costInCopper": 500,
+            "levelRequired": 0,
+            "name": "Aquadynamic Fish Attractor",
+            "rank": "unavailable",
+            "status": 133982
+          },
+          {
+            "costInCopper": 750,
+            "levelRequired": 0,
+            "name": "Explosive Sheep",
+            "rank": "unavailable",
+            "status": 136071
+          },
+          {
+            "costInCopper": 750,
+            "levelRequired": 0,
+            "name": "Green Tinted Goggles",
+            "rank": "unavailable",
+            "status": 133149
+          },
+          {
+            "costInCopper": 1000,
+            "levelRequired": 0,
+            "name": "Gold Power Core",
+            "rank": "unavailable",
+            "status": 132489
           }
         ],
-        "trainerName": "Geofram Bouldertoe"
+        "trainerName": "Trixie Quikswitch"
       },
       "location": {
-        "subZone": "The Great Forge",
+        "subZone": "Tinker Town",
         "zone": "Ironforge"
       },
-      "money": 72403,
+      "money": 68698,
       "played": {
-        "levelSeconds": 15960,
-        "totalSeconds": 227992
+        "levelSeconds": 16204,
+        "totalSeconds": 228236
       },
       "quests": [
         {
@@ -2765,8 +2898,8 @@
           "value": 2000
         }
       ],
-      "savedAt": "2026-12-19 18:16:36",
-      "savedAtEpoch": 1797722196,
+      "savedAt": "2026-12-19 18:35:55",
+      "savedAtEpoch": 1797723355,
       "sectionErrors": {},
       "skills": [
         {
@@ -2906,7 +3039,7 @@
           "modifier": 0,
           "name": "Mining",
           "parentSkillLineID": 186,
-          "rank": 98,
+          "rank": 121,
           "rankCost": 0,
           "skillID": 2946,
           "skillLineCategoryID": 11,
@@ -2924,7 +3057,7 @@
           "modifier": 0,
           "name": "Mining",
           "parentSkillLineID": 0,
-          "rank": 98,
+          "rank": 121,
           "rankCost": 0,
           "skillID": 186,
           "skillLineCategoryID": 11,
@@ -2991,12 +3124,12 @@
           "isAbandonable": false,
           "isCollapsed": false,
           "isHeader": false,
-          "maxRank": 75,
+          "maxRank": 150,
           "minLevel": 0,
           "modifier": 0,
           "name": "First Aid",
           "parentSkillLineID": 129,
-          "rank": 55,
+          "rank": 75,
           "rankCost": 0,
           "skillID": 2942,
           "skillLineCategoryID": 9,
@@ -3009,12 +3142,12 @@
           "isAbandonable": false,
           "isCollapsed": false,
           "isHeader": false,
-          "maxRank": 75,
+          "maxRank": 150,
           "minLevel": 0,
           "modifier": 0,
           "name": "First Aid",
           "parentSkillLineID": 0,
-          "rank": 55,
+          "rank": 75,
           "rankCost": 0,
           "skillID": 129,
           "skillLineCategoryID": 9,
@@ -3635,9 +3768,9 @@
       "stats": {
         "agility": 77,
         "armor": 654,
-        "attackPower": 178,
+        "attackPower": 318,
         "blockChance": 0,
-        "critChance": 6.959299564361572,
+        "critChance": 16.95929908752441,
         "dodgeChance": 17.07859992980957,
         "health": null,
         "healthMax": 1376,
@@ -3646,8 +3779,8 @@
         "power": null,
         "powerMax": 100,
         "powerType": "ENERGY",
-        "rangedAttackPower": 186,
-        "rangedCritChance": 6.839300155639648,
+        "rangedAttackPower": 326,
+        "rangedCritChance": 16.83929824829102,
         "resistances": {
           "Arcane": 0,
           "Fire": 3,
@@ -3656,7 +3789,7 @@
           "Nature": 0,
           "Shadow": 0
         },
-        "spellCritChance": 0,
+        "spellCritChance": 9.999999046325684,
         "spirit": 40,
         "stamina": 68,
         "strength": 43
@@ -3713,6 +3846,6 @@
       ]
     }
   },
-  "generatedAt": "2026-12-19T23:16:40+00:00",
+  "generatedAt": "2026-12-19T23:36:20+00:00",
   "player": "matt"
 }
