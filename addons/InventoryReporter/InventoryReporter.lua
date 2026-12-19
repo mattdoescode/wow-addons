@@ -374,17 +374,13 @@ end
 local RECIPE_DIFFICULTY_NAMES = { [0] = "orange", [1] = "yellow", [2] = "green", [3] = "gray" }
 local recipesByProfession = {}
 
-local function readRecipeIds()
-  if C_TradeSkillUI.GetAllRecipeIDs then return C_TradeSkillUI.GetAllRecipeIDs() end
-  return C_TradeSkillUI.GetFilteredRecipeIDs()
-end
-
 local function collectOpenProfession()
   local professionInfo = C_TradeSkillUI.GetBaseProfessionInfo()
-  local professionName = professionInfo and (professionInfo.parentProfessionName or professionInfo.professionName)
+  local professionName = professionInfo and professionInfo.professionName
   if not professionName or professionName == "" then return nil end
+  local recipeIds = C_TradeSkillUI.GetAllRecipeIDs and C_TradeSkillUI.GetAllRecipeIDs() or C_TradeSkillUI.GetFilteredRecipeIDs()
   local recipes = {}
-  for _, recipeId in ipairs(readRecipeIds() or {}) do
+  for _, recipeId in ipairs(recipeIds or {}) do
     local recipeInfo = C_TradeSkillUI.GetRecipeInfo(recipeId)
     if recipeInfo and recipeInfo.name then
       table.insert(recipes, {
@@ -400,6 +396,7 @@ local function collectOpenProfession()
   table.sort(recipes, function(first, second) return first.name < second.name end)
   return {
     professionName = professionName,
+    parentProfessionName = professionInfo.parentProfessionName,
     skillLevel = professionInfo.skillLevel,
     maxSkillLevel = professionInfo.maxSkillLevel,
     savedAt = date("%Y-%m-%d %H:%M:%S"),
@@ -423,6 +420,40 @@ local function mergeProfessionRecipes(previousRecipesByProfession)
     merged[professionName] = profession
   end
   return merged
+end
+
+local TRACKED_PROFESSION_SPELL_IDS = {
+  818, 2580, 2383, 2657, 3304, 2659, 2658, 3307, 3929, 3931, 3973, 3938, 3941, 3934, 3276, 3277, 3278,
+}
+
+local function isSpellKnownById(spellId)
+  if C_SpellBook and C_SpellBook.IsSpellKnown then return C_SpellBook.IsSpellKnown(spellId) end
+  return IsPlayerSpell(spellId)
+end
+
+local function readSpellName(spellId)
+  if C_Spell and C_Spell.GetSpellName then return C_Spell.GetSpellName(spellId) end
+  return (GetSpellInfo(spellId))
+end
+
+local function collectProfessionSpells()
+  local professionSpells = {}
+  for _, spellId in ipairs(TRACKED_PROFESSION_SPELL_IDS) do
+    table.insert(professionSpells, { spellId = spellId, name = readSpellName(spellId), isKnown = isSpellKnownById(spellId) == true })
+  end
+  return professionSpells
+end
+
+local function collectLoadedAddons()
+  local readAddonInfo = (C_AddOns and C_AddOns.GetAddOnInfo) or GetAddOnInfo
+  local isAddonLoaded = (C_AddOns and C_AddOns.IsAddOnLoaded) or IsAddOnLoaded
+  local countAddons = (C_AddOns and C_AddOns.GetNumAddOns) or GetNumAddOns
+  local addons = {}
+  for addonIndex = 1, countAddons() do
+    local addonName, addonTitle = readAddonInfo(addonIndex)
+    table.insert(addons, { name = addonName, title = addonTitle, isLoaded = isAddonLoaded(addonIndex) == true })
+  end
+  return addons
 end
 
 local function collectModernSkills()
@@ -633,6 +664,8 @@ local function takeSnapshot()
   runSection(snapshot, "spellbook", collectSpellbook)
   snapshot.lastTrainerVisit = lastTrainerVisit or previousSnapshot.lastTrainerVisit
   snapshot.professionRecipes = mergeProfessionRecipes(previousSnapshot.professionRecipes)
+  runSection(snapshot, "professionSpells", collectProfessionSpells)
+  runSection(snapshot, "addons", collectLoadedAddons)
   runSection(snapshot, "skills", collectSkills)
   runSection(snapshot, "reputations", collectReputations)
   runSection(snapshot, "quests", collectQuests)
@@ -756,7 +789,7 @@ end)
 SLASH_INVENTORYREPORTER1 = "/invreport"
 local HELP_LINES = {
   "/invreport: save a snapshot and reload the UI so your character site updates now.",
-  "Saves bags (with bag names), bank (open it once), gear, stats, talents, spellbook, what your last trainer offered, every recipe in each profession window you open, skills, reputation, quests, gold and time played for every character you log in.",
+  "Saves bags (with bag names), bank (open it once), gear, stats, talents, spellbook, what your last trainer offered, every recipe in each profession window you open, key profession spells (campfire, smelting, engineering, bandages), which addons loaded, skills, reputation, quests, gold and time played for every character you log in.",
   "WoW writes the file on logout, /reload or exit. The \"Update Site\" macro runs /invreport for you.",
 }
 

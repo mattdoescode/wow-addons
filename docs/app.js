@@ -251,10 +251,21 @@ function renderAbilities() {
   tabContent.innerHTML = `<h2 class="section-title">Last trainer visit</h2>${renderTrainerVisit(character.lastTrainerVisit)}<h2 class="section-title">Spellbook</h2>${renderSpellbook(getArray(character.spellbook))}`;
 }
 
+const SKILL_UP_CHANCE_BY_DIFFICULTY = { orange: "Orange, always a point", yellow: "Yellow, usually a point", green: "Green, rarely a point", gray: "Gray, no points" };
+
 function describeRecipeDifficulty(recipe) {
   if (!recipe.isLearned) return "Not learned";
-  const skillUpChanceByDifficulty = { orange: "Orange, always a point", yellow: "Yellow, usually a point", green: "Green, rarely a point", gray: "Gray, no points" };
-  return skillUpChanceByDifficulty[recipe.difficulty] ?? "";
+  return SKILL_UP_CHANCE_BY_DIFFICULTY[recipe.difficulty] ?? "";
+}
+
+function renderProfessionSpells(professionSpells) {
+  if (!professionSpells.length) return `<p class="empty-state">Not saved yet. /invreport in game.</p>`;
+  return `<div class="data-list">${professionSpells.map((spell) => `<article class="data-row"><div class="data-row-title">${escapeHtml(spell.name ?? `Spell ${spell.spellId}`)}</div><span>${spell.isKnown ? "Known" : "Not known"}</span></article>`).join("")}</div>`;
+}
+
+function renderLoadedAddons(addons) {
+  if (!addons.length) return `<p class="empty-state">Not saved yet. /invreport in game.</p>`;
+  return `<div class="data-list">${addons.map((addon) => `<article class="data-row"><div class="data-row-title">${escapeHtml(addon.name ?? "Unknown addon")}</div><span>${addon.isLoaded ? "Loaded" : "Not loaded"}</span></article>`).join("")}</div>`;
 }
 
 function renderProfessionRecipes(professionRecipes) {
@@ -266,7 +277,7 @@ function renderProfessionRecipes(professionRecipes) {
     const recipes = getArray(profession.recipes);
     const learnedRecipes = recipes.filter((recipe) => recipe.isLearned);
     const unlearnedRecipes = recipes.filter((recipe) => !recipe.isLearned);
-    const renderRecipe = (recipe) => `<article class="data-row"><div class="data-row-title">${escapeHtml(recipe.name)}${recipe.craftableCount ? ` <span class="muted">can make ${escapeHtml(recipe.craftableCount)}</span>` : ""}</div><span>${escapeHtml(describeRecipeDifficulty(recipe))}</span></article>`;
+    const renderRecipe = (recipe) => `<article class="data-row"><div class="data-row-title">${escapeHtml(recipe.name)}${recipe.craftableCount != null ? ` <span class="muted">can make ${escapeHtml(recipe.craftableCount)}</span>` : ""}</div><span>${escapeHtml(describeRecipeDifficulty(recipe))}</span></article>`;
     const skillText = profession.skillLevel != null ? `, skill ${escapeHtml(profession.skillLevel)} / ${escapeHtml(profession.maxSkillLevel ?? "?")}` : "";
     const unlearnedRows = unlearnedRecipes.length ? `<article class="data-row header-row"><div class="data-row-title">Not learned yet (${unlearnedRecipes.length})</div></article>${unlearnedRecipes.map(renderRecipe).join("")}` : "";
     return `<h3 class="section-title">${escapeHtml(profession.professionName)}</h3><p class="data-row-detail">Seen ${escapeHtml(profession.savedAt ?? "")}${skillText}</p><div class="data-list"><article class="data-row header-row"><div class="data-row-title">Known (${learnedRecipes.length})</div></article>${learnedRecipes.map(renderRecipe).join("")}${unlearnedRows}</div>`;
@@ -280,7 +291,7 @@ function renderSkills() {
     tabContent.innerHTML = `<div class="empty-state">Profession and skill data is unavailable</div>`;
     return;
   }
-  tabContent.innerHTML = `<h2 class="section-title">Professions and skills</h2><div class="data-list">${skills.map((skill) => `<article class="data-row${skill.isHeader ? " header-row" : ""}"><div class="data-row-title">${escapeHtml(skill.name ?? "Unknown skill")}</div><span>${skill.isHeader ? "" : `${escapeHtml(skill.rank ?? 0)} / ${escapeHtml(skill.maxRank ?? "?")}`}</span></article>`).join("")}</div><h2 class="section-title">Recipes you know</h2>${renderProfessionRecipes(character.professionRecipes)}`;
+  tabContent.innerHTML = `<h2 class="section-title">Professions and skills</h2><div class="data-list">${skills.map((skill) => `<article class="data-row${skill.isHeader ? " header-row" : ""}"><div class="data-row-title">${escapeHtml(skill.name ?? "Unknown skill")}</div><span>${skill.isHeader ? "" : `${escapeHtml(skill.rank ?? 0)} / ${escapeHtml(skill.maxRank ?? "?")}`}</span></article>`).join("")}</div><h2 class="section-title">Profession spells</h2>${renderProfessionSpells(getArray(character.professionSpells))}<h2 class="section-title">Recipes you know</h2>${renderProfessionRecipes(character.professionRecipes)}<h2 class="section-title">Addons</h2>${renderLoadedAddons(getArray(character.addons))}`;
 }
 
 function renderReputation() {
