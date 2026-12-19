@@ -3,7 +3,7 @@
     "Forever-Plow Cushion": {
       "bags": [
         {
-          "freeSlots": 5,
+          "freeSlots": 6,
           "index": 0,
           "items": [
             {
@@ -135,23 +135,6 @@
               "subType": "Reagent",
               "type": "Reagent",
               "vendorPriceInCopper": 0,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 134357,
-              "id": 11406,
-              "isBound": false,
-              "itemLevel": 1,
-              "link": "|cnIQ0:|Hitem:11406::::::::26:1488:::::::::|h[Rotting Bear Carcass]|h|r",
-              "marketValueInCopper": 248,
-              "name": "Rotting Bear Carcass",
-              "quality": 0,
-              "requiredLevel": 0,
-              "slot": 9,
-              "subType": "Junk",
-              "type": "Miscellaneous",
-              "vendorPriceInCopper": 168,
               "verdict": "vendor"
             },
             {
@@ -1909,19 +1892,19 @@
         "name": "Plow Cushion",
         "race": "Dwarf",
         "realm": "Forever",
-        "restedXp": 2014,
+        "restedXp": 2036,
         "sex": "Male",
         "xp": 26388,
         "xpMax": 36400
       },
       "location": {
-        "subZone": "",
+        "subZone": "Tradesmen's Terrace",
         "zone": "Darnassus"
       },
-      "money": 218730,
+      "money": 215459,
       "played": {
-        "levelSeconds": 11260,
-        "totalSeconds": 223292
+        "levelSeconds": 11733,
+        "totalSeconds": 223765
       },
       "quests": [
         {
@@ -2580,8 +2563,8 @@
           "value": 2000
         }
       ],
-      "savedAt": "2026-12-19 17:02:42",
-      "savedAtEpoch": 1797717762,
+      "savedAt": "2026-12-19 17:08:44",
+      "savedAtEpoch": 1797718124,
       "sectionErrors": {},
       "skills": [
         {
@@ -3169,7 +3152,7 @@
         "critChance": 6.959299564361572,
         "dodgeChance": 17.07859992980957,
         "health": null,
-        "healthMax": 1076,
+        "healthMax": 1376,
         "intellect": 27,
         "parryChance": 5.079999923706055,
         "power": null,
@@ -3242,6 +3225,6 @@
       ]
     }
   },
-  "generatedAt": "2026-12-19T22:02:43+00:00",
+  "generatedAt": "2026-12-19T22:08:44+00:00",
   "player": "matt"
 }
