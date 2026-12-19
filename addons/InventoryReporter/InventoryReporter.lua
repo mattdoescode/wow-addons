@@ -736,8 +736,7 @@ local function saveTrainerVisit()
 end
 
 local function announceLearnableServices()
-  rememberTrainerVisit()
-  scheduleSnapshot()
+  saveTrainerVisit()
   if not lastTrainerVisit then return end
   local learnableNames, totalCostInCopper = {}, 0
   for _, service in ipairs(lastTrainerVisit.services) do
