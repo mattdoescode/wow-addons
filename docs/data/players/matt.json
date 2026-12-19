@@ -1887,7 +1887,7 @@
         "name": "Plow Cushion",
         "race": "Dwarf",
         "realm": "Forever",
-        "restedXp": 2146,
+        "restedXp": 2156,
         "sex": "Male",
         "xp": 28888,
         "xpMax": 36400
@@ -1898,146 +1898,10 @@
       },
       "money": 196924,
       "played": {
-        "levelSeconds": 14222,
-        "totalSeconds": 226254
+        "levelSeconds": 14455,
+        "totalSeconds": 226487
       },
       "quests": [
-        {
-          "id": 0,
-          "isComplete": false,
-          "isHeader": true,
-          "level": 0,
-          "objectives": {},
-          "title": "Wetlands"
-        },
-        {
-          "id": 276,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 21,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "0/15 Mosshide Gnoll slain"
-            },
-            {
-              "isFinished": false,
-              "text": "0/10 Mosshide Mongrel slain"
-            }
-          ],
-          "title": "Tramping Paws",
-          "zone": "Wetlands"
-        },
-        {
-          "id": 98282,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 22,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "0/1 Unruptured Stalker Gland"
-            }
-          ],
-          "title": "Alchemical Hazards",
-          "zone": "Wetlands"
-        },
-        {
-          "id": 98197,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 22,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "0/6 Khaz Modan Timber"
-            },
-            {
-              "isFinished": false,
-              "text": "0/30 Khaz Modan Iron"
-            }
-          ],
-          "title": "Spoils of War",
-          "zone": "Wetlands"
-        },
-        {
-          "id": 484,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 22,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "2/6 Young Crocolisk Skin"
-            }
-          ],
-          "title": "Young Crocolisk Skins",
-          "zone": "Wetlands"
-        },
-        {
-          "id": 305,
-          "isComplete": true,
-          "isHeader": false,
-          "level": 24,
-          "objectives": {},
-          "title": "In Search of the Excavation Team",
-          "zone": "Wetlands"
-        },
-        {
-          "id": 943,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 24,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "0/1 Stone of Relu"
-            },
-            {
-              "isFinished": false,
-              "text": "0/1 Flagongut's Fossil"
-            }
-          ],
-          "title": "The Absent Minded Prospector",
-          "zone": "Wetlands"
-        },
-        {
-          "id": 281,
-          "isComplete": true,
-          "isHeader": false,
-          "level": 25,
-          "objectives": {},
-          "title": "Reclaiming Goods",
-          "zone": "Wetlands"
-        },
-        {
-          "id": 288,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 27,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "0/1 Flagon of Dwarven Honeymead"
-            }
-          ],
-          "title": "The Third Fleet",
-          "zone": "Wetlands"
-        },
-        {
-          "id": 464,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 28,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "0/8 Dragonmaw War Banner"
-            }
-          ],
-          "title": "War Banners",
-          "zone": "Wetlands"
-        },
         {
           "id": 0,
           "isComplete": false,
@@ -2378,6 +2242,142 @@
           "isHeader": true,
           "level": 0,
           "objectives": {},
+          "title": "Wetlands"
+        },
+        {
+          "id": 276,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 21,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/15 Mosshide Gnoll slain"
+            },
+            {
+              "isFinished": false,
+              "text": "0/10 Mosshide Mongrel slain"
+            }
+          ],
+          "title": "Tramping Paws",
+          "zone": "Wetlands"
+        },
+        {
+          "id": 98282,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 22,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/1 Unruptured Stalker Gland"
+            }
+          ],
+          "title": "Alchemical Hazards",
+          "zone": "Wetlands"
+        },
+        {
+          "id": 98197,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 22,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/6 Khaz Modan Timber"
+            },
+            {
+              "isFinished": false,
+              "text": "0/30 Khaz Modan Iron"
+            }
+          ],
+          "title": "Spoils of War",
+          "zone": "Wetlands"
+        },
+        {
+          "id": 484,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 22,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "2/6 Young Crocolisk Skin"
+            }
+          ],
+          "title": "Young Crocolisk Skins",
+          "zone": "Wetlands"
+        },
+        {
+          "id": 305,
+          "isComplete": true,
+          "isHeader": false,
+          "level": 24,
+          "objectives": {},
+          "title": "In Search of the Excavation Team",
+          "zone": "Wetlands"
+        },
+        {
+          "id": 943,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 24,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/1 Stone of Relu"
+            },
+            {
+              "isFinished": false,
+              "text": "0/1 Flagongut's Fossil"
+            }
+          ],
+          "title": "The Absent Minded Prospector",
+          "zone": "Wetlands"
+        },
+        {
+          "id": 281,
+          "isComplete": true,
+          "isHeader": false,
+          "level": 25,
+          "objectives": {},
+          "title": "Reclaiming Goods",
+          "zone": "Wetlands"
+        },
+        {
+          "id": 288,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 27,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/1 Flagon of Dwarven Honeymead"
+            }
+          ],
+          "title": "The Third Fleet",
+          "zone": "Wetlands"
+        },
+        {
+          "id": 464,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 28,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/8 Dragonmaw War Banner"
+            }
+          ],
+          "title": "War Banners",
+          "zone": "Wetlands"
+        },
+        {
+          "id": 0,
+          "isComplete": false,
+          "isHeader": true,
+          "level": 0,
+          "objectives": {},
           "title": "Rogue"
         },
         {
@@ -2530,8 +2530,8 @@
           "value": 2000
         }
       ],
-      "savedAt": "2026-12-19 17:48:05",
-      "savedAtEpoch": 1797720485,
+      "savedAt": "2026-12-19 17:50:56",
+      "savedAtEpoch": 1797720656,
       "sectionErrors": {},
       "skills": [
         {
@@ -3192,6 +3192,6 @@
       ]
     }
   },
-  "generatedAt": "2026-12-19T22:48:06+00:00",
+  "generatedAt": "2026-12-19T22:51:00+00:00",
   "player": "matt"
 }
