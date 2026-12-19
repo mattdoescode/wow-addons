@@ -368,7 +368,7 @@ end
 
 local function rememberTrainerVisit()
   local didSucceed, trainerVisit = pcall(collectTrainerServices)
-  if didSucceed and #trainerVisit.services > 0 then lastTrainerVisit = trainerVisit end
+  if didSucceed then lastTrainerVisit = trainerVisit end
 end
 
 local function collectModernSkills()
@@ -630,6 +630,11 @@ local function createUpdateSiteMacro()
   DEFAULT_CHAT_FRAME:AddMessage("|cff33ff99Inventory Reporter|r made an \"Update Site\" macro. Open /macro and drag it to your bars.")
 end
 
+local function saveTrainerVisit()
+  rememberTrainerVisit()
+  scheduleSnapshot()
+end
+
 local EVENT_HANDLERS = {
   ADDON_LOADED = function(loadedAddonName)
     if loadedAddonName ~= ADDON_NAME then return end
@@ -657,14 +662,8 @@ local EVENT_HANDLERS = {
     if not isWaitingForItemData then return end
     scheduleSnapshot()
   end,
-  TRAINER_SHOW = function()
-    rememberTrainerVisit()
-    scheduleSnapshot()
-  end,
-  TRAINER_UPDATE = function()
-    rememberTrainerVisit()
-    scheduleSnapshot()
-  end,
+  TRAINER_SHOW = saveTrainerVisit,
+  TRAINER_UPDATE = saveTrainerVisit,
   PLAYER_LOGOUT = takeSnapshot,
 }
 
