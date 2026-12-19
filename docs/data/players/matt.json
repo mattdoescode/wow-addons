@@ -3,7 +3,7 @@
     "Forever-Plow Cushion": {
       "bags": [
         {
-          "freeSlots": 0,
+          "freeSlots": 4,
           "index": 0,
           "items": [
             {
@@ -138,39 +138,6 @@
               "verdict": "vendor"
             },
             {
-              "count": 10,
-              "icon": 135248,
-              "id": 2862,
-              "isBound": false,
-              "itemLevel": 5,
-              "link": "|cnIQ1:|Hitem:2862::::::::26:1488:::::::::|h[Rough Sharpening Stone]|h|r",
-              "marketValueInCopper": 16,
-              "name": "Rough Sharpening Stone",
-              "quality": 1,
-              "requiredLevel": 1,
-              "slot": 9,
-              "subType": "Other",
-              "type": "Consumable",
-              "vendorPriceInCopper": 3,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 134715,
-              "id": 5251,
-              "isBound": true,
-              "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:5251::::::::26:1488::11:::::::|h[Phial of Scrying]|h|r",
-              "name": "Phial of Scrying",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 10,
-              "subType": "Quest",
-              "type": "Quest",
-              "vendorPriceInCopper": 0,
-              "verdict": "vendor"
-            },
-            {
               "count": 4,
               "icon": 133685,
               "id": 1251,
@@ -288,23 +255,6 @@
               "verdict": "vendor"
             },
             {
-              "count": 1,
-              "icon": 134327,
-              "id": 264073,
-              "isBound": false,
-              "itemLevel": 1,
-              "link": "|cnIQ3:|Hitem:264073::::::::26:1488:::::::::|h[Craftsman's Writ: Moonsteel Broadsword]|h|r",
-              "marketValueInCopper": 301,
-              "name": "Craftsman's Writ: Moonsteel Broadsword",
-              "quality": 3,
-              "requiredLevel": 20,
-              "slot": 18,
-              "subType": "Other",
-              "type": "Consumable",
-              "vendorPriceInCopper": 1,
-              "verdict": "vendor"
-            },
-            {
               "count": 11,
               "icon": 133950,
               "id": 4542,
@@ -319,23 +269,6 @@
               "subType": "Food & Drink",
               "type": "Consumable",
               "vendorPriceInCopper": 25,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 134327,
-              "id": 264073,
-              "isBound": false,
-              "itemLevel": 1,
-              "link": "|cnIQ3:|Hitem:264073::::::::26:1488:::::::::|h[Craftsman's Writ: Moonsteel Broadsword]|h|r",
-              "marketValueInCopper": 301,
-              "name": "Craftsman's Writ: Moonsteel Broadsword",
-              "quality": 3,
-              "requiredLevel": 20,
-              "slot": 20,
-              "subType": "Other",
-              "type": "Consumable",
-              "vendorPriceInCopper": 1,
               "verdict": "vendor"
             }
           ],
@@ -363,6 +296,23 @@
               "verdict": "vendor"
             },
             {
+              "count": 10,
+              "icon": 135248,
+              "id": 2862,
+              "isBound": false,
+              "itemLevel": 5,
+              "link": "|cnIQ1:|Hitem:2862::::::::26:1488:::::::::|h[Rough Sharpening Stone]|h|r",
+              "marketValueInCopper": 16,
+              "name": "Rough Sharpening Stone",
+              "quality": 1,
+              "requiredLevel": 1,
+              "slot": 2,
+              "subType": "Other",
+              "type": "Consumable",
+              "vendorPriceInCopper": 3,
+              "verdict": "vendor"
+            },
+            {
               "count": 1,
               "icon": 133871,
               "id": 279950,
@@ -373,7 +323,7 @@
               "name": "Reagent Bot",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 2,
+              "slot": 3,
               "subType": "Other",
               "type": "Consumable",
               "vendorPriceInCopper": 0,
@@ -389,7 +339,7 @@
               "name": "Warsong Gulch Mark of Honor",
               "quality": 2,
               "requiredLevel": 0,
-              "slot": 3,
+              "slot": 4,
               "subType": "Other",
               "type": "Consumable",
               "vendorPriceInCopper": 0,
@@ -397,36 +347,19 @@
             },
             {
               "count": 1,
-              "icon": 134327,
-              "id": 264073,
+              "icon": 134520,
+              "id": 6219,
               "isBound": false,
-              "itemLevel": 1,
-              "link": "|cnIQ3:|Hitem:264073::::::::26:1488:::::::::|h[Craftsman's Writ: Moonsteel Broadsword]|h|r",
-              "marketValueInCopper": 301,
-              "name": "Craftsman's Writ: Moonsteel Broadsword",
-              "quality": 3,
-              "requiredLevel": 20,
-              "slot": 4,
-              "subType": "Other",
-              "type": "Consumable",
-              "vendorPriceInCopper": 1,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 134327,
-              "id": 264073,
-              "isBound": false,
-              "itemLevel": 1,
-              "link": "|cnIQ3:|Hitem:264073::::::::26:1488:::::::::|h[Craftsman's Writ: Moonsteel Broadsword]|h|r",
-              "marketValueInCopper": 301,
-              "name": "Craftsman's Writ: Moonsteel Broadsword",
-              "quality": 3,
-              "requiredLevel": 20,
+              "itemLevel": 10,
+              "link": "|cnIQ1:|Hitem:6219::::::::26:1488::::::::Player-6935-0305653F:|h[Arclight Spanner]|h|r",
+              "marketValueInCopper": 644,
+              "name": "Arclight Spanner",
+              "quality": 1,
+              "requiredLevel": 0,
               "slot": 5,
-              "subType": "Other",
-              "type": "Consumable",
-              "vendorPriceInCopper": 1,
+              "subType": "Miscellaneous",
+              "type": "Weapon",
+              "vendorPriceInCopper": 144,
               "verdict": "vendor"
             },
             {
@@ -550,42 +483,10 @@
           "slots": 12
         },
         {
-          "freeSlots": 0,
+          "freeSlots": 10,
           "id": 5765,
           "index": 2,
           "items": [
-            {
-              "count": 1,
-              "icon": 134938,
-              "id": 5272,
-              "isBound": true,
-              "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:5272::::::::26:1488:::::::::|h[Insane Scribbles]|h|r",
-              "name": "Insane Scribbles",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 1,
-              "subType": "Quest",
-              "type": "Quest",
-              "vendorPriceInCopper": 0,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 134431,
-              "id": 4654,
-              "isBound": true,
-              "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:4654::::::::26:1488:::::::::|h[Mysterious Fossil]|h|r",
-              "name": "Mysterious Fossil",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 2,
-              "subType": "Quest",
-              "type": "Quest",
-              "vendorPriceInCopper": 0,
-              "verdict": "vendor"
-            },
             {
               "count": 2,
               "icon": 134304,
@@ -617,142 +518,6 @@
               "type": "Miscellaneous",
               "vendorPriceInCopper": 0,
               "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 134327,
-              "id": 264073,
-              "isBound": false,
-              "itemLevel": 1,
-              "link": "|cnIQ3:|Hitem:264073::::::::26:1488:::::::::|h[Craftsman's Writ: Moonsteel Broadsword]|h|r",
-              "marketValueInCopper": 301,
-              "name": "Craftsman's Writ: Moonsteel Broadsword",
-              "quality": 3,
-              "requiredLevel": 20,
-              "slot": 5,
-              "subType": "Other",
-              "type": "Consumable",
-              "vendorPriceInCopper": 1,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 134327,
-              "id": 264073,
-              "isBound": false,
-              "itemLevel": 1,
-              "link": "|cnIQ3:|Hitem:264073::::::::26:1488:::::::::|h[Craftsman's Writ: Moonsteel Broadsword]|h|r",
-              "marketValueInCopper": 301,
-              "name": "Craftsman's Writ: Moonsteel Broadsword",
-              "quality": 3,
-              "requiredLevel": 20,
-              "slot": 6,
-              "subType": "Other",
-              "type": "Consumable",
-              "vendorPriceInCopper": 1,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 134327,
-              "id": 264073,
-              "isBound": false,
-              "itemLevel": 1,
-              "link": "|cnIQ3:|Hitem:264073::::::::26:1488:::::::::|h[Craftsman's Writ: Moonsteel Broadsword]|h|r",
-              "marketValueInCopper": 301,
-              "name": "Craftsman's Writ: Moonsteel Broadsword",
-              "quality": 3,
-              "requiredLevel": 20,
-              "slot": 7,
-              "subType": "Other",
-              "type": "Consumable",
-              "vendorPriceInCopper": 1,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 134327,
-              "id": 264073,
-              "isBound": false,
-              "itemLevel": 1,
-              "link": "|cnIQ3:|Hitem:264073::::::::26:1488:::::::::|h[Craftsman's Writ: Moonsteel Broadsword]|h|r",
-              "marketValueInCopper": 301,
-              "name": "Craftsman's Writ: Moonsteel Broadsword",
-              "quality": 3,
-              "requiredLevel": 20,
-              "slot": 8,
-              "subType": "Other",
-              "type": "Consumable",
-              "vendorPriceInCopper": 1,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 134327,
-              "id": 264073,
-              "isBound": false,
-              "itemLevel": 1,
-              "link": "|cnIQ3:|Hitem:264073::::::::26:1488:::::::::|h[Craftsman's Writ: Moonsteel Broadsword]|h|r",
-              "marketValueInCopper": 301,
-              "name": "Craftsman's Writ: Moonsteel Broadsword",
-              "quality": 3,
-              "requiredLevel": 20,
-              "slot": 9,
-              "subType": "Other",
-              "type": "Consumable",
-              "vendorPriceInCopper": 1,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 134327,
-              "id": 264073,
-              "isBound": false,
-              "itemLevel": 1,
-              "link": "|cnIQ3:|Hitem:264073::::::::26:1488:::::::::|h[Craftsman's Writ: Moonsteel Broadsword]|h|r",
-              "marketValueInCopper": 301,
-              "name": "Craftsman's Writ: Moonsteel Broadsword",
-              "quality": 3,
-              "requiredLevel": 20,
-              "slot": 10,
-              "subType": "Other",
-              "type": "Consumable",
-              "vendorPriceInCopper": 1,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 134327,
-              "id": 264073,
-              "isBound": false,
-              "itemLevel": 1,
-              "link": "|cnIQ3:|Hitem:264073::::::::26:1488:::::::::|h[Craftsman's Writ: Moonsteel Broadsword]|h|r",
-              "marketValueInCopper": 301,
-              "name": "Craftsman's Writ: Moonsteel Broadsword",
-              "quality": 3,
-              "requiredLevel": 20,
-              "slot": 11,
-              "subType": "Other",
-              "type": "Consumable",
-              "vendorPriceInCopper": 1,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 134327,
-              "id": 264073,
-              "isBound": false,
-              "itemLevel": 1,
-              "link": "|cnIQ3:|Hitem:264073::::::::26:1488:::::::::|h[Craftsman's Writ: Moonsteel Broadsword]|h|r",
-              "marketValueInCopper": 301,
-              "name": "Craftsman's Writ: Moonsteel Broadsword",
-              "quality": 3,
-              "requiredLevel": 20,
-              "slot": 12,
-              "subType": "Other",
-              "type": "Consumable",
-              "vendorPriceInCopper": 1,
-              "verdict": "vendor"
             }
           ],
           "name": "Black Silk Pack",
@@ -760,55 +525,19 @@
           "slots": 12
         },
         {
-          "freeSlots": 11,
+          "freeSlots": 12,
           "id": 5765,
           "index": 3,
-          "items": [
-            {
-              "count": 1,
-              "icon": 134327,
-              "id": 264073,
-              "isBound": false,
-              "itemLevel": 1,
-              "link": "|cnIQ3:|Hitem:264073::::::::26:1488:::::::::|h[Craftsman's Writ: Moonsteel Broadsword]|h|r",
-              "marketValueInCopper": 301,
-              "name": "Craftsman's Writ: Moonsteel Broadsword",
-              "quality": 3,
-              "requiredLevel": 20,
-              "slot": 1,
-              "subType": "Other",
-              "type": "Consumable",
-              "vendorPriceInCopper": 1,
-              "verdict": "vendor"
-            }
-          ],
+          "items": {},
           "name": "Black Silk Pack",
           "quality": 1,
           "slots": 12
         },
         {
-          "freeSlots": 11,
+          "freeSlots": 12,
           "id": 5765,
           "index": 4,
-          "items": [
-            {
-              "count": 1,
-              "icon": 134520,
-              "id": 6219,
-              "isBound": false,
-              "itemLevel": 10,
-              "link": "|cnIQ1:|Hitem:6219::::::::26:1488::::::::Player-6935-0305653F:|h[Arclight Spanner]|h|r",
-              "marketValueInCopper": 644,
-              "name": "Arclight Spanner",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 12,
-              "subType": "Miscellaneous",
-              "type": "Weapon",
-              "vendorPriceInCopper": 144,
-              "verdict": "vendor"
-            }
-          ],
+          "items": {},
           "name": "Black Silk Pack",
           "quality": 1,
           "slots": 12
@@ -1312,6 +1041,10 @@
           "title": "The Absent Minded Prospector"
         },
         {
+          "id": 942,
+          "title": "The Absent Minded Prospector"
+        },
+        {
           "id": 944,
           "title": "The Master's Glaive"
         },
@@ -1629,6 +1362,10 @@
         {
           "id": 95214,
           "title": "Stolen Blasting Powder"
+        },
+        {
+          "id": 95737,
+          "title": "Seeking Caitlin"
         },
         {
           "id": 95998,
@@ -2166,19 +1903,19 @@
         "name": "Plow Cushion",
         "race": "Dwarf",
         "realm": "Forever",
-        "restedXp": 2060,
+        "restedXp": 2136,
         "sex": "Male",
-        "xp": 26388,
+        "xp": 28888,
         "xpMax": 36400
       },
       "location": {
-        "subZone": "Tradesmen's Terrace",
-        "zone": "Darnassus"
+        "subZone": "Menethil Harbor",
+        "zone": "Wetlands"
       },
-      "money": 215445,
+      "money": 212284,
       "played": {
-        "levelSeconds": 12095,
-        "totalSeconds": 224127
+        "levelSeconds": 12459,
+        "totalSeconds": 224491
       },
       "quests": [
         {
@@ -2313,34 +2050,6 @@
           "title": "Darkshore"
         },
         {
-          "id": 950,
-          "isComplete": true,
-          "isHeader": false,
-          "level": 17,
-          "objectives": [
-            {
-              "isFinished": true,
-              "text": "Bring Onu the recovered Insane Scribbles."
-            }
-          ],
-          "title": "Return to Onu",
-          "zone": "Darkshore"
-        },
-        {
-          "id": 942,
-          "isComplete": true,
-          "isHeader": false,
-          "level": 20,
-          "objectives": [
-            {
-              "isFinished": true,
-              "text": "Take the mysterious fossil to Archaeologist Flagongut in Menethil Harbor."
-            }
-          ],
-          "title": "The Absent Minded Prospector",
-          "zone": "Darkshore"
-        },
-        {
           "id": 970,
           "isComplete": false,
           "isHeader": false,
@@ -2363,12 +2072,17 @@
           "title": "Excavation Site: Wetlands"
         },
         {
-          "id": 95737,
-          "isComplete": true,
+          "id": 95647,
+          "isComplete": false,
           "isHeader": false,
           "level": 31,
-          "objectives": {},
-          "title": "Seeking Caitlin",
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/1 Learn what happened to Ardin Grassman"
+            }
+          ],
+          "title": "Lost in the Thicket Things",
           "zone": "Excavation Site: Wetlands"
         },
         {
@@ -2391,15 +2105,6 @@
             }
           ],
           "title": "Save Techbot's Brain!",
-          "zone": "Gnomeregan"
-        },
-        {
-          "id": 2927,
-          "isComplete": true,
-          "isHeader": false,
-          "level": 27,
-          "objectives": {},
-          "title": "The Day After",
           "zone": "Gnomeregan"
         },
         {
@@ -2459,20 +2164,6 @@
           "level": 0,
           "objectives": {},
           "title": "Stormwind City"
-        },
-        {
-          "id": 399,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 15,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "0/1 A Simple Compass"
-            }
-          ],
-          "title": "Humble Beginnings",
-          "zone": "Stormwind City"
         },
         {
           "id": 2746,
@@ -2643,6 +2334,24 @@
           "zone": "Wetlands"
         },
         {
+          "id": 943,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 24,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/1 Stone of Relu"
+            },
+            {
+              "isFinished": false,
+              "text": "0/1 Flagongut's Fossil"
+            }
+          ],
+          "title": "The Absent Minded Prospector",
+          "zone": "Wetlands"
+        },
+        {
           "id": 281,
           "isComplete": true,
           "isHeader": false,
@@ -2762,7 +2471,7 @@
           "min": 3000,
           "name": "Alliance",
           "standingLabel": "Friendly",
-          "value": 5511
+          "value": 5536
         },
         {
           "isHeader": false,
@@ -2770,7 +2479,7 @@
           "min": 3000,
           "name": "Darnassus",
           "standingLabel": "Friendly",
-          "value": 8237
+          "value": 8262
         },
         {
           "isHeader": false,
@@ -2778,7 +2487,7 @@
           "min": 3000,
           "name": "Gnomeregan Exiles",
           "standingLabel": "Friendly",
-          "value": 8677
+          "value": 8702
         },
         {
           "isHeader": false,
@@ -2786,7 +2495,7 @@
           "min": 9000,
           "name": "Ironforge",
           "standingLabel": "Honored",
-          "value": 10921
+          "value": 11021
         },
         {
           "isHeader": false,
@@ -2794,7 +2503,7 @@
           "min": 3000,
           "name": "Stormwind",
           "standingLabel": "Friendly",
-          "value": 8022
+          "value": 8047
         },
         {
           "isHeader": true,
@@ -2837,8 +2546,8 @@
           "value": 2000
         }
       ],
-      "savedAt": "2026-12-19 17:14:48",
-      "savedAtEpoch": 1797718488,
+      "savedAt": "2026-12-19 17:44:12",
+      "savedAtEpoch": 1797720252,
       "sectionErrors": {},
       "skills": [
         {
@@ -3499,6 +3208,6 @@
       ]
     }
   },
-  "generatedAt": "2026-12-19T22:14:50+00:00",
+  "generatedAt": "2026-12-19T22:44:16+00:00",
   "player": "matt"
 }
