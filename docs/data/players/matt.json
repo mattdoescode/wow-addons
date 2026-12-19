@@ -3,7 +3,7 @@
     "Forever-Plow Cushion": {
       "bags": [
         {
-          "freeSlots": 6,
+          "freeSlots": 0,
           "index": 0,
           "items": [
             {
@@ -138,6 +138,23 @@
               "verdict": "vendor"
             },
             {
+              "count": 10,
+              "icon": 135248,
+              "id": 2862,
+              "isBound": false,
+              "itemLevel": 5,
+              "link": "|cnIQ1:|Hitem:2862::::::::26:1488:::::::::|h[Rough Sharpening Stone]|h|r",
+              "marketValueInCopper": 16,
+              "name": "Rough Sharpening Stone",
+              "quality": 1,
+              "requiredLevel": 1,
+              "slot": 9,
+              "subType": "Other",
+              "type": "Consumable",
+              "vendorPriceInCopper": 3,
+              "verdict": "vendor"
+            },
+            {
               "count": 1,
               "icon": 134715,
               "id": 5251,
@@ -188,6 +205,40 @@
               "verdict": "vendor"
             },
             {
+              "count": 5,
+              "icon": 134832,
+              "id": 1710,
+              "isBound": false,
+              "itemLevel": 31,
+              "link": "|cnIQ1:|Hitem:1710::::::::26:1488:::::::::|h[Greater Healing Potion]|h|r",
+              "marketValueInCopper": 455,
+              "name": "Greater Healing Potion",
+              "quality": 1,
+              "requiredLevel": 21,
+              "slot": 13,
+              "subType": "Potions",
+              "type": "Consumable",
+              "vendorPriceInCopper": 125,
+              "verdict": "vendor"
+            },
+            {
+              "count": 5,
+              "icon": 134832,
+              "id": 1710,
+              "isBound": false,
+              "itemLevel": 31,
+              "link": "|cnIQ1:|Hitem:1710::::::::26:1488:::::::::|h[Greater Healing Potion]|h|r",
+              "marketValueInCopper": 455,
+              "name": "Greater Healing Potion",
+              "quality": 1,
+              "requiredLevel": 21,
+              "slot": 14,
+              "subType": "Potions",
+              "type": "Consumable",
+              "vendorPriceInCopper": 125,
+              "verdict": "vendor"
+            },
+            {
               "count": 1,
               "icon": 135138,
               "id": 5464,
@@ -201,6 +252,23 @@
               "subType": "Quest",
               "type": "Quest",
               "vendorPriceInCopper": 0,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 134939,
+              "id": 253978,
+              "isBound": false,
+              "itemLevel": 30,
+              "link": "|cnIQ3:|Hitem:253978::::::::26:1488::1::1:28:5250:::::|h[Pattern: Filigreed Silky Circlet]|h|r",
+              "marketValueInCopper": 1278,
+              "name": "Pattern: Filigreed Silky Circlet",
+              "quality": 3,
+              "requiredLevel": 1,
+              "slot": 16,
+              "subType": "Tailoring",
+              "type": "Recipe",
+              "vendorPriceInCopper": 250,
               "verdict": "vendor"
             },
             {
@@ -220,6 +288,23 @@
               "verdict": "vendor"
             },
             {
+              "count": 1,
+              "icon": 134327,
+              "id": 264073,
+              "isBound": false,
+              "itemLevel": 1,
+              "link": "|cnIQ3:|Hitem:264073::::::::26:1488:::::::::|h[Craftsman's Writ: Moonsteel Broadsword]|h|r",
+              "marketValueInCopper": 301,
+              "name": "Craftsman's Writ: Moonsteel Broadsword",
+              "quality": 3,
+              "requiredLevel": 20,
+              "slot": 18,
+              "subType": "Other",
+              "type": "Consumable",
+              "vendorPriceInCopper": 1,
+              "verdict": "vendor"
+            },
+            {
               "count": 11,
               "icon": 133950,
               "id": 4542,
@@ -234,6 +319,23 @@
               "subType": "Food & Drink",
               "type": "Consumable",
               "vendorPriceInCopper": 25,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 134327,
+              "id": 264073,
+              "isBound": false,
+              "itemLevel": 1,
+              "link": "|cnIQ3:|Hitem:264073::::::::26:1488:::::::::|h[Craftsman's Writ: Moonsteel Broadsword]|h|r",
+              "marketValueInCopper": 301,
+              "name": "Craftsman's Writ: Moonsteel Broadsword",
+              "quality": 3,
+              "requiredLevel": 20,
+              "slot": 20,
+              "subType": "Other",
+              "type": "Consumable",
+              "vendorPriceInCopper": 1,
               "verdict": "vendor"
             }
           ],
@@ -295,36 +397,36 @@
             },
             {
               "count": 1,
-              "icon": 441146,
-              "id": 279276,
+              "icon": 134327,
+              "id": 264073,
               "isBound": false,
               "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:279276::::::::26:1488:::::::::|h[Mathystral Amulet Fragment]|h|r",
-              "marketValueInCopper": 38,
-              "name": "Mathystral Amulet Fragment",
-              "quality": 1,
-              "requiredLevel": 0,
+              "link": "|cnIQ3:|Hitem:264073::::::::26:1488:::::::::|h[Craftsman's Writ: Moonsteel Broadsword]|h|r",
+              "marketValueInCopper": 301,
+              "name": "Craftsman's Writ: Moonsteel Broadsword",
+              "quality": 3,
+              "requiredLevel": 20,
               "slot": 4,
               "subType": "Other",
               "type": "Consumable",
-              "vendorPriceInCopper": 0,
+              "vendorPriceInCopper": 1,
               "verdict": "vendor"
             },
             {
               "count": 1,
-              "icon": 134520,
-              "id": 6219,
+              "icon": 134327,
+              "id": 264073,
               "isBound": false,
-              "itemLevel": 10,
-              "link": "|cnIQ1:|Hitem:6219::::::::26:1488::::::::Player-6935-0305653F:|h[Arclight Spanner]|h|r",
-              "marketValueInCopper": 644,
-              "name": "Arclight Spanner",
-              "quality": 1,
-              "requiredLevel": 0,
+              "itemLevel": 1,
+              "link": "|cnIQ3:|Hitem:264073::::::::26:1488:::::::::|h[Craftsman's Writ: Moonsteel Broadsword]|h|r",
+              "marketValueInCopper": 301,
+              "name": "Craftsman's Writ: Moonsteel Broadsword",
+              "quality": 3,
+              "requiredLevel": 20,
               "slot": 5,
-              "subType": "Miscellaneous",
-              "type": "Weapon",
-              "vendorPriceInCopper": 144,
+              "subType": "Other",
+              "type": "Consumable",
+              "vendorPriceInCopper": 1,
               "verdict": "vendor"
             },
             {
@@ -448,7 +550,7 @@
           "slots": 12
         },
         {
-          "freeSlots": 8,
+          "freeSlots": 0,
           "id": 5765,
           "index": 2,
           "items": [
@@ -515,6 +617,142 @@
               "type": "Miscellaneous",
               "vendorPriceInCopper": 0,
               "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 134327,
+              "id": 264073,
+              "isBound": false,
+              "itemLevel": 1,
+              "link": "|cnIQ3:|Hitem:264073::::::::26:1488:::::::::|h[Craftsman's Writ: Moonsteel Broadsword]|h|r",
+              "marketValueInCopper": 301,
+              "name": "Craftsman's Writ: Moonsteel Broadsword",
+              "quality": 3,
+              "requiredLevel": 20,
+              "slot": 5,
+              "subType": "Other",
+              "type": "Consumable",
+              "vendorPriceInCopper": 1,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 134327,
+              "id": 264073,
+              "isBound": false,
+              "itemLevel": 1,
+              "link": "|cnIQ3:|Hitem:264073::::::::26:1488:::::::::|h[Craftsman's Writ: Moonsteel Broadsword]|h|r",
+              "marketValueInCopper": 301,
+              "name": "Craftsman's Writ: Moonsteel Broadsword",
+              "quality": 3,
+              "requiredLevel": 20,
+              "slot": 6,
+              "subType": "Other",
+              "type": "Consumable",
+              "vendorPriceInCopper": 1,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 134327,
+              "id": 264073,
+              "isBound": false,
+              "itemLevel": 1,
+              "link": "|cnIQ3:|Hitem:264073::::::::26:1488:::::::::|h[Craftsman's Writ: Moonsteel Broadsword]|h|r",
+              "marketValueInCopper": 301,
+              "name": "Craftsman's Writ: Moonsteel Broadsword",
+              "quality": 3,
+              "requiredLevel": 20,
+              "slot": 7,
+              "subType": "Other",
+              "type": "Consumable",
+              "vendorPriceInCopper": 1,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 134327,
+              "id": 264073,
+              "isBound": false,
+              "itemLevel": 1,
+              "link": "|cnIQ3:|Hitem:264073::::::::26:1488:::::::::|h[Craftsman's Writ: Moonsteel Broadsword]|h|r",
+              "marketValueInCopper": 301,
+              "name": "Craftsman's Writ: Moonsteel Broadsword",
+              "quality": 3,
+              "requiredLevel": 20,
+              "slot": 8,
+              "subType": "Other",
+              "type": "Consumable",
+              "vendorPriceInCopper": 1,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 134327,
+              "id": 264073,
+              "isBound": false,
+              "itemLevel": 1,
+              "link": "|cnIQ3:|Hitem:264073::::::::26:1488:::::::::|h[Craftsman's Writ: Moonsteel Broadsword]|h|r",
+              "marketValueInCopper": 301,
+              "name": "Craftsman's Writ: Moonsteel Broadsword",
+              "quality": 3,
+              "requiredLevel": 20,
+              "slot": 9,
+              "subType": "Other",
+              "type": "Consumable",
+              "vendorPriceInCopper": 1,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 134327,
+              "id": 264073,
+              "isBound": false,
+              "itemLevel": 1,
+              "link": "|cnIQ3:|Hitem:264073::::::::26:1488:::::::::|h[Craftsman's Writ: Moonsteel Broadsword]|h|r",
+              "marketValueInCopper": 301,
+              "name": "Craftsman's Writ: Moonsteel Broadsword",
+              "quality": 3,
+              "requiredLevel": 20,
+              "slot": 10,
+              "subType": "Other",
+              "type": "Consumable",
+              "vendorPriceInCopper": 1,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 134327,
+              "id": 264073,
+              "isBound": false,
+              "itemLevel": 1,
+              "link": "|cnIQ3:|Hitem:264073::::::::26:1488:::::::::|h[Craftsman's Writ: Moonsteel Broadsword]|h|r",
+              "marketValueInCopper": 301,
+              "name": "Craftsman's Writ: Moonsteel Broadsword",
+              "quality": 3,
+              "requiredLevel": 20,
+              "slot": 11,
+              "subType": "Other",
+              "type": "Consumable",
+              "vendorPriceInCopper": 1,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 134327,
+              "id": 264073,
+              "isBound": false,
+              "itemLevel": 1,
+              "link": "|cnIQ3:|Hitem:264073::::::::26:1488:::::::::|h[Craftsman's Writ: Moonsteel Broadsword]|h|r",
+              "marketValueInCopper": 301,
+              "name": "Craftsman's Writ: Moonsteel Broadsword",
+              "quality": 3,
+              "requiredLevel": 20,
+              "slot": 12,
+              "subType": "Other",
+              "type": "Consumable",
+              "vendorPriceInCopper": 1,
+              "verdict": "vendor"
             }
           ],
           "name": "Black Silk Pack",
@@ -522,19 +760,55 @@
           "slots": 12
         },
         {
-          "freeSlots": 12,
+          "freeSlots": 11,
           "id": 5765,
           "index": 3,
-          "items": {},
+          "items": [
+            {
+              "count": 1,
+              "icon": 134327,
+              "id": 264073,
+              "isBound": false,
+              "itemLevel": 1,
+              "link": "|cnIQ3:|Hitem:264073::::::::26:1488:::::::::|h[Craftsman's Writ: Moonsteel Broadsword]|h|r",
+              "marketValueInCopper": 301,
+              "name": "Craftsman's Writ: Moonsteel Broadsword",
+              "quality": 3,
+              "requiredLevel": 20,
+              "slot": 1,
+              "subType": "Other",
+              "type": "Consumable",
+              "vendorPriceInCopper": 1,
+              "verdict": "vendor"
+            }
+          ],
           "name": "Black Silk Pack",
           "quality": 1,
           "slots": 12
         },
         {
-          "freeSlots": 12,
+          "freeSlots": 11,
           "id": 5765,
           "index": 4,
-          "items": {},
+          "items": [
+            {
+              "count": 1,
+              "icon": 134520,
+              "id": 6219,
+              "isBound": false,
+              "itemLevel": 10,
+              "link": "|cnIQ1:|Hitem:6219::::::::26:1488::::::::Player-6935-0305653F:|h[Arclight Spanner]|h|r",
+              "marketValueInCopper": 644,
+              "name": "Arclight Spanner",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 12,
+              "subType": "Miscellaneous",
+              "type": "Weapon",
+              "vendorPriceInCopper": 144,
+              "verdict": "vendor"
+            }
+          ],
           "name": "Black Silk Pack",
           "quality": 1,
           "slots": 12
@@ -1892,7 +2166,7 @@
         "name": "Plow Cushion",
         "race": "Dwarf",
         "realm": "Forever",
-        "restedXp": 2036,
+        "restedXp": 2060,
         "sex": "Male",
         "xp": 26388,
         "xpMax": 36400
@@ -1901,10 +2175,10 @@
         "subZone": "Tradesmen's Terrace",
         "zone": "Darnassus"
       },
-      "money": 215459,
+      "money": 215445,
       "played": {
-        "levelSeconds": 11733,
-        "totalSeconds": 223765
+        "levelSeconds": 12095,
+        "totalSeconds": 224127
       },
       "quests": [
         {
@@ -2563,8 +2837,8 @@
           "value": 2000
         }
       ],
-      "savedAt": "2026-12-19 17:08:44",
-      "savedAtEpoch": 1797718124,
+      "savedAt": "2026-12-19 17:14:48",
+      "savedAtEpoch": 1797718488,
       "sectionErrors": {},
       "skills": [
         {
@@ -3225,6 +3499,6 @@
       ]
     }
   },
-  "generatedAt": "2026-12-19T22:08:44+00:00",
+  "generatedAt": "2026-12-19T22:14:50+00:00",
   "player": "matt"
 }
