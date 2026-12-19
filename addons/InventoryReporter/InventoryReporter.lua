@@ -7,9 +7,10 @@ local EQUIPMENT_SLOT_NAMES = {
 local RESISTANCE_NAMES = { "Holy", "Fire", "Nature", "Frost", "Shadow", "Arcane" }
 local PRIMARY_STAT_NAMES = { "strength", "agility", "stamina", "intellect", "spirit" }
 local FIRST_BAG_INDEX = 0
-local LAST_BAG_INDEX = NUM_BAG_SLOTS or 4
+local INVENTORY_CONSTANTS = Constants and Constants.InventoryConstants or {}
+local LAST_BAG_INDEX = (NUM_BAG_SLOTS or 4) + (INVENTORY_CONSTANTS.NumReagentBagSlots or 0)
 local BANK_CONTAINER_INDEX = BANK_CONTAINER or -1
-local BANK_BAG_COUNT = NUM_BANKBAGSLOTS or 6
+local BANK_BAG_COUNT = INVENTORY_CONSTANTS.NumCharacterBankSlots or NUM_BANKBAGSLOTS or 6
 local SNAPSHOT_DELAY_SECONDS = 1
 
 local isBankOpen = false
