@@ -735,6 +735,25 @@ local function saveTrainerVisit()
   scheduleSnapshot()
 end
 
+local function announceLearnableServices()
+  rememberTrainerVisit()
+  scheduleSnapshot()
+  if not lastTrainerVisit then return end
+  local learnableNames, totalCostInCopper = {}, 0
+  for _, service in ipairs(lastTrainerVisit.services) do
+    if service.status == "available" then
+      table.insert(learnableNames, service.rank and (service.name .. " (" .. service.rank .. ")") or service.name)
+      totalCostInCopper = totalCostInCopper + (service.costInCopper or 0)
+    end
+  end
+  local chatPrefix = "|cff33ff99Inventory Reporter|r "
+  if #learnableNames == 0 then
+    DEFAULT_CHAT_FRAME:AddMessage(chatPrefix .. "nothing new to learn here; you already know everything your level and skill allow.")
+    return
+  end
+  DEFAULT_CHAT_FRAME:AddMessage(chatPrefix .. string.format("you can learn %d now for %s: %s", #learnableNames, (GetCoinTextureString and GetCoinTextureString(totalCostInCopper) or (totalCostInCopper .. "c")), table.concat(learnableNames, ", ")))
+end
+
 local function saveOpenProfession()
   rememberOpenProfession()
   scheduleSnapshot()
@@ -767,7 +786,7 @@ local EVENT_HANDLERS = {
     if not isWaitingForItemData then return end
     scheduleSnapshot()
   end,
-  TRAINER_SHOW = saveTrainerVisit,
+  TRAINER_SHOW = announceLearnableServices,
   TRAINER_UPDATE = saveTrainerVisit,
   TRADE_SKILL_SHOW = saveOpenProfession,
   TRADE_SKILL_LIST_UPDATE = saveOpenProfession,
