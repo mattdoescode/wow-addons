@@ -1887,7 +1887,7 @@
         "name": "Plow Cushion",
         "race": "Dwarf",
         "realm": "Forever",
-        "restedXp": 2156,
+        "restedXp": 2164,
         "sex": "Male",
         "xp": 28888,
         "xpMax": 36400
@@ -1898,8 +1898,8 @@
       },
       "money": 196924,
       "played": {
-        "levelSeconds": 14455,
-        "totalSeconds": 226487
+        "levelSeconds": 14626,
+        "totalSeconds": 226658
       },
       "quests": [
         {
@@ -2530,8 +2530,8 @@
           "value": 2000
         }
       ],
-      "savedAt": "2026-12-19 17:50:56",
-      "savedAtEpoch": 1797720656,
+      "savedAt": "2026-12-19 17:53:06",
+      "savedAtEpoch": 1797720786,
       "sectionErrors": {},
       "skills": [
         {
@@ -3111,6 +3111,261 @@
           "tempPoints": 0
         }
       ],
+      "spellbook": [
+        {
+          "isKnown": true,
+          "isPassive": false,
+          "name": "Attack",
+          "spellId": 6603,
+          "tab": "General"
+        },
+        {
+          "isKnown": true,
+          "isPassive": false,
+          "name": "Find Treasure",
+          "rank": "Racial",
+          "spellId": 2481,
+          "tab": "General"
+        },
+        {
+          "isKnown": true,
+          "isPassive": false,
+          "name": "Pick Lock",
+          "spellId": 1804,
+          "tab": "General"
+        },
+        {
+          "isKnown": true,
+          "isPassive": false,
+          "name": "Shoot Crossbow",
+          "spellId": 7919,
+          "tab": "General"
+        },
+        {
+          "isKnown": true,
+          "isPassive": false,
+          "name": "Shoot Gun",
+          "spellId": 7918,
+          "tab": "General"
+        },
+        {
+          "isKnown": true,
+          "isPassive": false,
+          "name": "Stoneform",
+          "rank": "Racial",
+          "spellId": 20594,
+          "tab": "General"
+        },
+        {
+          "isKnown": true,
+          "isPassive": false,
+          "name": "Throw",
+          "spellId": 2764,
+          "tab": "General"
+        },
+        {
+          "isKnown": true,
+          "isPassive": true,
+          "name": "Armor Proficiency",
+          "spellId": 1293712,
+          "tab": "General"
+        },
+        {
+          "isKnown": true,
+          "isPassive": true,
+          "name": "Artisan's Precision",
+          "rank": "Racial Passive",
+          "spellId": 1259719,
+          "tab": "General"
+        },
+        {
+          "isKnown": true,
+          "isPassive": true,
+          "name": "Big Game Hunter",
+          "rank": "Racial Passive",
+          "spellId": 1259721,
+          "tab": "General"
+        },
+        {
+          "isKnown": true,
+          "isPassive": true,
+          "name": "Composure",
+          "spellId": 1329265,
+          "tab": "General"
+        },
+        {
+          "isKnown": true,
+          "isPassive": true,
+          "name": "Dodge",
+          "rank": "Passive",
+          "spellId": 81,
+          "tab": "General"
+        },
+        {
+          "isKnown": true,
+          "isPassive": true,
+          "name": "Dual Wield",
+          "rank": "Passive",
+          "spellId": 674,
+          "tab": "General"
+        },
+        {
+          "isKnown": true,
+          "isPassive": true,
+          "name": "Languages",
+          "spellId": 1293657,
+          "tab": "General"
+        },
+        {
+          "isKnown": true,
+          "isPassive": true,
+          "name": "Parry",
+          "rank": "Passive",
+          "spellId": 3127,
+          "tab": "General"
+        },
+        {
+          "isKnown": true,
+          "isPassive": false,
+          "name": "Backstab",
+          "rank": "Rank 3",
+          "spellId": 2590,
+          "tab": "Combat"
+        },
+        {
+          "isKnown": true,
+          "isPassive": false,
+          "name": "Evasion",
+          "spellId": 5277,
+          "tab": "Combat"
+        },
+        {
+          "isKnown": true,
+          "isPassive": false,
+          "name": "Gouge",
+          "rank": "Rank 2",
+          "spellId": 1777,
+          "tab": "Combat"
+        },
+        {
+          "isKnown": true,
+          "isPassive": false,
+          "name": "Kick",
+          "rank": "Rank 2",
+          "spellId": 1767,
+          "tab": "Combat"
+        },
+        {
+          "isKnown": true,
+          "isPassive": false,
+          "name": "Shank",
+          "rank": "Rank 1",
+          "spellId": 1329283,
+          "tab": "Combat"
+        },
+        {
+          "isKnown": true,
+          "isPassive": false,
+          "name": "Sinister Strike",
+          "rank": "Rank 4",
+          "spellId": 1759,
+          "tab": "Combat"
+        },
+        {
+          "isKnown": true,
+          "isPassive": false,
+          "name": "Sprint",
+          "rank": "Rank 1",
+          "spellId": 2983,
+          "tab": "Combat"
+        },
+        {
+          "isKnown": true,
+          "isPassive": false,
+          "name": "Pick Pocket",
+          "spellId": 921,
+          "tab": "Subtlety"
+        },
+        {
+          "isKnown": true,
+          "isPassive": false,
+          "name": "Sap",
+          "rank": "Rank 1",
+          "spellId": 6770,
+          "tab": "Subtlety"
+        },
+        {
+          "isKnown": true,
+          "isPassive": false,
+          "name": "Stealth",
+          "rank": "Rank 2",
+          "spellId": 1785,
+          "tab": "Subtlety"
+        },
+        {
+          "isKnown": true,
+          "isPassive": false,
+          "name": "Vanish",
+          "rank": "Rank 1",
+          "spellId": 1856,
+          "tab": "Subtlety"
+        },
+        {
+          "isKnown": true,
+          "isPassive": true,
+          "name": "Detect Traps",
+          "rank": "Passive",
+          "spellId": 2836,
+          "tab": "Subtlety"
+        },
+        {
+          "isKnown": true,
+          "isPassive": true,
+          "name": "Poised",
+          "rank": "Passive",
+          "spellId": 1328825,
+          "tab": "Subtlety"
+        },
+        {
+          "isKnown": true,
+          "isPassive": false,
+          "name": "Ambush",
+          "rank": "Rank 1",
+          "spellId": 8676,
+          "tab": "Assassination"
+        },
+        {
+          "isKnown": true,
+          "isPassive": false,
+          "name": "Cheap Shot",
+          "spellId": 1833,
+          "tab": "Assassination"
+        },
+        {
+          "isKnown": true,
+          "isPassive": false,
+          "name": "Eviscerate",
+          "rank": "Rank 4",
+          "spellId": 6762,
+          "tab": "Assassination"
+        },
+        {
+          "isKnown": true,
+          "isPassive": false,
+          "name": "Garrote",
+          "rank": "Rank 2",
+          "spellId": 8631,
+          "tab": "Assassination"
+        },
+        {
+          "isKnown": true,
+          "isPassive": false,
+          "name": "Slice and Dice",
+          "rank": "Rank 1",
+          "spellId": 5171,
+          "tab": "Assassination"
+        }
+      ],
       "stats": {
         "agility": 77,
         "armor": 654,
@@ -3192,6 +3447,6 @@
       ]
     }
   },
-  "generatedAt": "2026-12-19T22:51:00+00:00",
+  "generatedAt": "2026-12-19T22:53:10+00:00",
   "player": "matt"
 }
