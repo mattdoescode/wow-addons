@@ -371,6 +371,60 @@ local function rememberTrainerVisit()
   if didSucceed then lastTrainerVisit = trainerVisit end
 end
 
+local RECIPE_DIFFICULTY_NAMES = { [0] = "orange", [1] = "yellow", [2] = "green", [3] = "gray" }
+local recipesByProfession = {}
+
+local function readRecipeIds()
+  if C_TradeSkillUI.GetAllRecipeIDs then return C_TradeSkillUI.GetAllRecipeIDs() end
+  return C_TradeSkillUI.GetFilteredRecipeIDs()
+end
+
+local function collectOpenProfession()
+  local professionInfo = C_TradeSkillUI.GetBaseProfessionInfo()
+  local professionName = professionInfo and (professionInfo.parentProfessionName or professionInfo.professionName)
+  if not professionName or professionName == "" then return nil end
+  local recipes = {}
+  for _, recipeId in ipairs(readRecipeIds() or {}) do
+    local recipeInfo = C_TradeSkillUI.GetRecipeInfo(recipeId)
+    if recipeInfo and recipeInfo.name then
+      table.insert(recipes, {
+        name = recipeInfo.name,
+        recipeId = recipeId,
+        isLearned = recipeInfo.learned ~= false,
+        difficulty = RECIPE_DIFFICULTY_NAMES[recipeInfo.relativeDifficulty],
+        craftableCount = recipeInfo.numAvailable,
+      })
+    end
+  end
+  if #recipes == 0 then return nil end
+  table.sort(recipes, function(first, second) return first.name < second.name end)
+  return {
+    professionName = professionName,
+    skillLevel = professionInfo.skillLevel,
+    maxSkillLevel = professionInfo.maxSkillLevel,
+    savedAt = date("%Y-%m-%d %H:%M:%S"),
+    recipes = recipes,
+  }
+end
+
+local function rememberOpenProfession()
+  if not (C_TradeSkillUI and C_TradeSkillUI.GetBaseProfessionInfo and C_TradeSkillUI.GetRecipeInfo) then return end
+  local didSucceed, profession = pcall(collectOpenProfession)
+  if not didSucceed or not profession then return end
+  recipesByProfession[profession.professionName] = profession
+end
+
+local function mergeProfessionRecipes(previousRecipesByProfession)
+  local merged = {}
+  for professionName, profession in pairs(type(previousRecipesByProfession) == "table" and previousRecipesByProfession or {}) do
+    merged[professionName] = profession
+  end
+  for professionName, profession in pairs(recipesByProfession) do
+    merged[professionName] = profession
+  end
+  return merged
+end
+
 local function collectModernSkills()
   local skills = {}
   for skillIndex = 1, C_SkillInfo.GetNumSkillLines() do
@@ -578,6 +632,7 @@ local function takeSnapshot()
   runSection(snapshot, "talents", collectTalents)
   runSection(snapshot, "spellbook", collectSpellbook)
   snapshot.lastTrainerVisit = lastTrainerVisit or previousSnapshot.lastTrainerVisit
+  snapshot.professionRecipes = mergeProfessionRecipes(previousSnapshot.professionRecipes)
   runSection(snapshot, "skills", collectSkills)
   runSection(snapshot, "reputations", collectReputations)
   runSection(snapshot, "quests", collectQuests)
@@ -635,6 +690,11 @@ local function saveTrainerVisit()
   scheduleSnapshot()
 end
 
+local function saveOpenProfession()
+  rememberOpenProfession()
+  scheduleSnapshot()
+end
+
 local EVENT_HANDLERS = {
   ADDON_LOADED = function(loadedAddonName)
     if loadedAddonName ~= ADDON_NAME then return end
@@ -664,6 +724,9 @@ local EVENT_HANDLERS = {
   end,
   TRAINER_SHOW = saveTrainerVisit,
   TRAINER_UPDATE = saveTrainerVisit,
+  TRADE_SKILL_SHOW = saveOpenProfession,
+  TRADE_SKILL_LIST_UPDATE = saveOpenProfession,
+  TRADE_SKILL_DATA_SOURCE_CHANGED = saveOpenProfession,
   PLAYER_LOGOUT = takeSnapshot,
 }
 
@@ -693,7 +756,7 @@ end)
 SLASH_INVENTORYREPORTER1 = "/invreport"
 local HELP_LINES = {
   "/invreport: save a snapshot and reload the UI so your character site updates now.",
-  "Saves bags (with bag names), bank (open it once), gear, stats, talents, spellbook, what your last trainer offered, skills, reputation, quests, gold and time played for every character you log in.",
+  "Saves bags (with bag names), bank (open it once), gear, stats, talents, spellbook, what your last trainer offered, every recipe in each profession window you open, skills, reputation, quests, gold and time played for every character you log in.",
   "WoW writes the file on logout, /reload or exit. The \"Update Site\" macro runs /invreport for you.",
 }
 
