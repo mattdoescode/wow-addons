@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: Hotbar Setup
+## Notes: Puts your rogue abilities on your action bars in a tested layout. /hotbar for commands.
+## Version: 1.0
+## X-Website: https://mattdoescode.github.io/wow-addons/addons/
+## Category: Action Bars
+
+HotbarSetup.lua

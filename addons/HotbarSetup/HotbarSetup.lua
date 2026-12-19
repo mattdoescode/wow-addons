@@ -1,0 +1,148 @@
+local NORMAL_BAR_FIRST_SLOT = 1
+local STEALTH_BAR_FIRST_SLOT = 73
+local LOWER_BAR_FIRST_SLOT = 61
+local SLOTS_PER_BAR = 12
+local HEARTHSTONE_ITEM_ID = 6948
+local BANDAGE_ITEM_IDS = { 14530, 14529, 8545, 8544, 6451, 6450, 3531, 3530, 2581, 1251 }
+local HEALING_POTION_ITEM_IDS = { 13446, 3928, 1710, 929, 858, 118 }
+local KEYS_IN_BAR_ORDER = { "1", "2", "3", "4", "5", "6", "7", "8", "9", "0", "-", "=" }
+local CHAT_PREFIX = "|cff33ff99Hotbar Setup|r "
+
+local function spell(spellName) return { spellName = spellName } end
+local function item(itemId, label) return { itemId = itemId, label = label } end
+local function firstCarried(itemIds, label) return { carriedItemIds = itemIds, label = label } end
+
+local ROGUE_LAYOUT = {
+  {
+    name = "Bar 1 (keys 1 to =)",
+    firstSlot = NORMAL_BAR_FIRST_SLOT,
+    entries = {
+      spell("Sinister Strike"), spell("Eviscerate"), spell("Slice and Dice"), spell("Kick"), spell("Gouge"), spell("Rupture"),
+      spell("Evasion"), spell("Sprint"), spell("Throw"), spell("Feint"), spell("Expose Armor"), spell("Stealth"),
+    },
+  },
+  {
+    name = "Bar 1 in Stealth (keys 1 to =)",
+    firstSlot = STEALTH_BAR_FIRST_SLOT,
+    entries = {
+      spell("Cheap Shot"), spell("Garrote"), spell("Sap"), spell("Pick Pocket"), spell("Distract"), spell("Sinister Strike"),
+      spell("Evasion"), spell("Sprint"), spell("Throw"), false, false, spell("Stealth"),
+    },
+  },
+  {
+    name = "Bar 2, bottom left (Shift + 1 to =)",
+    firstSlot = LOWER_BAR_FIRST_SLOT,
+    bindingPrefix = "MULTIACTIONBAR1BUTTON",
+    entries = {
+      spell("Vanish"), spell("Stoneform"), firstCarried(BANDAGE_ITEM_IDS, "Bandage"), firstCarried(HEALING_POTION_ITEM_IDS, "Healing Potion"),
+      spell("Shank"), spell("Pick Lock"), spell("Find Minerals"), item(HEARTHSTONE_ITEM_ID, "Hearthstone"),
+      false, false, false, false,
+    },
+  },
+}
+
+local function printMessage(text)
+  DEFAULT_CHAT_FRAME:AddMessage(CHAT_PREFIX .. text)
+end
+
+local function countCarried(itemId)
+  local readCount = (C_Item and C_Item.GetItemCount) or GetItemCount
+  return readCount and readCount(itemId) or 0
+end
+
+local function findCarriedItemId(itemIds)
+  for _, itemId in ipairs(itemIds) do
+    if countCarried(itemId) > 0 then return itemId end
+  end
+  return nil
+end
+
+local function pickUpSpell(spellName)
+  local pickup = (C_Spell and C_Spell.PickupSpell) or PickupSpell
+  pcall(pickup, spellName)
+end
+
+local function pickUpItem(itemId)
+  local pickup = (C_Item and C_Item.PickupItem) or PickupItem
+  pcall(pickup, itemId)
+end
+
+local function pickUpEntry(entry)
+  if entry.spellName then
+    pickUpSpell(entry.spellName)
+    return entry.spellName
+  end
+  local itemId = entry.itemId or findCarriedItemId(entry.carriedItemIds)
+  if itemId and countCarried(itemId) > 0 then pickUpItem(itemId) end
+  return entry.label
+end
+
+local function placeEntry(entry, slot, missingNames)
+  ClearCursor()
+  local entryName = pickUpEntry(entry)
+  if not GetCursorInfo() then
+    table.insert(missingNames, entryName)
+    return false
+  end
+  PlaceAction(slot)
+  ClearCursor()
+  return true
+end
+
+local function bindLowerBarKeys(bindingPrefix)
+  for buttonIndex, key in ipairs(KEYS_IN_BAR_ORDER) do
+    SetBinding("SHIFT-" .. key, bindingPrefix .. buttonIndex)
+  end
+  SaveBindings(GetCurrentBindingSet())
+end
+
+local function applyLayout()
+  if InCombatLockdown() then
+    printMessage("leave combat first.")
+    return
+  end
+  local _, classFile = UnitClass("player")
+  if classFile ~= "ROGUE" then
+    printMessage("only a rogue layout exists so far.")
+    return
+  end
+  local placedCount, missingNames = 0, {}
+  for _, bar in ipairs(ROGUE_LAYOUT) do
+    for entryIndex = 1, SLOTS_PER_BAR do
+      local entry = bar.entries[entryIndex]
+      if entry and placeEntry(entry, bar.firstSlot + entryIndex - 1, missingNames) then placedCount = placedCount + 1 end
+    end
+    if bar.bindingPrefix then bindLowerBarKeys(bar.bindingPrefix) end
+  end
+  printMessage(string.format("placed %d abilities and items. Shift + 1 to = now press the bottom left bar.", placedCount))
+  if #missingNames > 0 then
+    printMessage("not learned or not in your bags yet, slot left as it was: " .. table.concat(missingNames, ", "))
+  end
+  printMessage("If the bottom left bar is hidden, turn on Action Bar 2 in Options, Action Bars.")
+end
+
+local function printLayout()
+  for _, bar in ipairs(ROGUE_LAYOUT) do
+    local names = {}
+    for entryIndex = 1, SLOTS_PER_BAR do
+      local entry = bar.entries[entryIndex]
+      table.insert(names, KEYS_IN_BAR_ORDER[entryIndex] .. " " .. (entry and (entry.spellName or entry.label) or "empty"))
+    end
+    printMessage(bar.name .. ": " .. table.concat(names, ", "))
+  end
+end
+
+SLASH_HOTBARSETUP1 = "/hotbar"
+SlashCmdList.HOTBARSETUP = function(input)
+  local command = strtrim(input or ""):lower()
+  if command == "apply" then
+    applyLayout()
+    return
+  end
+  if command == "show" then
+    printLayout()
+    return
+  end
+  printMessage("/hotbar show: list the layout without changing anything")
+  printMessage("/hotbar apply: put it on your bars (replaces those slots, binds Shift + 1 to = to the bottom left bar)")
+end
