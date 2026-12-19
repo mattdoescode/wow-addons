@@ -13,7 +13,7 @@
               "isBound": false,
               "itemLevel": 4,
               "link": "|cnIQ1:|Hitem:2901::::::::26:1488::14:::::::|h[Mining Pick]|h|r",
-              "marketValueInCopper": 131,
+              "marketValueInCopper": 130,
               "name": "Mining Pick",
               "quality": 1,
               "requiredLevel": 1,
@@ -95,7 +95,7 @@
               "isBound": false,
               "itemLevel": 20,
               "link": "|cnIQ1:|Hitem:6372::::::::26:1488:::::::::|h[Swim Speed Potion]|h|r",
-              "marketValueInCopper": 519,
+              "marketValueInCopper": 516,
               "name": "Swim Speed Potion",
               "quality": 1,
               "requiredLevel": 10,
@@ -228,7 +228,7 @@
               "isBound": false,
               "itemLevel": 30,
               "link": "|cnIQ3:|Hitem:253978::::::::26:1488::1::1:28:5250:::::|h[Pattern: Filigreed Silky Circlet]|h|r",
-              "marketValueInCopper": 1278,
+              "marketValueInCopper": 1280,
               "name": "Pattern: Filigreed Silky Circlet",
               "quality": 3,
               "requiredLevel": 1,
@@ -275,26 +275,10 @@
           "slots": 20
         },
         {
-          "freeSlots": 0,
+          "freeSlots": 1,
           "id": 5765,
           "index": 1,
           "items": [
-            {
-              "count": 2,
-              "icon": 134712,
-              "id": 1970,
-              "isBound": true,
-              "itemLevel": 24,
-              "link": "|cnIQ1:|Hitem:1970::::::::26:1488:::::::::|h[Restoring Balm]|h|r",
-              "name": "Restoring Balm",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 1,
-              "subType": "Other",
-              "type": "Consumable",
-              "vendorPriceInCopper": 120,
-              "verdict": "vendor"
-            },
             {
               "count": 10,
               "icon": 135248,
@@ -319,7 +303,7 @@
               "isBound": false,
               "itemLevel": 4,
               "link": "|cnIQ1:|Hitem:279950::::::::26:1488:::::::::|h[Reagent Bot]|h|r",
-              "marketValueInCopper": 902,
+              "marketValueInCopper": 898,
               "name": "Reagent Bot",
               "quality": 1,
               "requiredLevel": 0,
@@ -352,7 +336,7 @@
               "isBound": false,
               "itemLevel": 10,
               "link": "|cnIQ1:|Hitem:6219::::::::26:1488::::::::Player-6935-0305653F:|h[Arclight Spanner]|h|r",
-              "marketValueInCopper": 644,
+              "marketValueInCopper": 634,
               "name": "Arclight Spanner",
               "quality": 1,
               "requiredLevel": 0,
@@ -386,7 +370,7 @@
               "isBound": false,
               "itemLevel": 1,
               "link": "|cnIQ1:|Hitem:6256::::::::26:1488::14:::::::|h[Fishing Pole]|h|r",
-              "marketValueInCopper": 262,
+              "marketValueInCopper": 260,
               "name": "Fishing Pole",
               "quality": 1,
               "requiredLevel": 0,
@@ -419,7 +403,7 @@
               "isBound": false,
               "itemLevel": 1,
               "link": "|cnIQ1:|Hitem:11407::::::::26:1488:::::::::|h[Torn Bear Pelt]|h|r",
-              "marketValueInCopper": 159,
+              "marketValueInCopper": 158,
               "name": "Torn Bear Pelt",
               "quality": 1,
               "requiredLevel": 0,
@@ -1650,7 +1634,7 @@
           "isBound": true,
           "itemLevel": 22,
           "link": "|cnIQ1:|Hitem:10405::::::::26:1488::1::1:28:5240:::::|h[Bandit Shoulders]|h|r",
-          "marketValueInCopper": 3086,
+          "marketValueInCopper": 3057,
           "name": "Bandit Shoulders",
           "quality": 1,
           "requiredLevel": 17,
@@ -1722,7 +1706,7 @@
           "isBound": true,
           "itemLevel": 26,
           "link": "|cnIQ2:|Hitem:14574::::::::26:1488::1::1:28:5237:::::|h[Bristlebark Britches]|h|r",
-          "marketValueInCopper": 4797,
+          "marketValueInCopper": 4793,
           "name": "Bristlebark Britches",
           "quality": 2,
           "requiredLevel": 21,
@@ -1741,7 +1725,7 @@
           "isBound": true,
           "itemLevel": 22,
           "link": "|cnIQ2:|Hitem:6582::::::::26:1488:::1:12741::::::|h[Scouting Boots of Fire Protection]|h|r",
-          "marketValueInCopper": 2292,
+          "marketValueInCopper": 2288,
           "name": "Scouting Boots of Fire Protection",
           "quality": 2,
           "requiredLevel": 17,
@@ -1760,7 +1744,7 @@
           "isBound": true,
           "itemLevel": 24,
           "link": "|cnIQ2:|Hitem:3202::::::::26:1488:::::::::|h[Forest Leather Bracers]|h|r",
-          "marketValueInCopper": 3000,
+          "marketValueInCopper": 3002,
           "name": "Forest Leather Bracers",
           "quality": 2,
           "requiredLevel": 19,
@@ -1779,7 +1763,7 @@
           "isBound": true,
           "itemLevel": 27,
           "link": "|cnIQ2:|Hitem:15334::::::::26:1488::1:1:12751:1:28:5237:::::|h[Wrangler's Gloves of the Bandit]|h|r",
-          "marketValueInCopper": 5077,
+          "marketValueInCopper": 5024,
           "name": "Wrangler's Gloves of the Bandit",
           "quality": 2,
           "requiredLevel": 22,
@@ -1812,7 +1796,7 @@
           "isBound": true,
           "itemLevel": 22,
           "link": "|cnIQ2:|Hitem:12006::::::::26:1488::1:1:12724::::::|h[Meadow Ring of the Falcon]|h|r",
-          "marketValueInCopper": 9363,
+          "marketValueInCopper": 9372,
           "name": "Meadow Ring of the Falcon",
           "quality": 2,
           "requiredLevel": 17,
@@ -1865,7 +1849,7 @@
           "isBound": true,
           "itemLevel": 27,
           "link": "|cnIQ2:|Hitem:5752::::::::26:1488:::::::::|h[Wyvern Tailspike]|h|r",
-          "marketValueInCopper": 5976,
+          "marketValueInCopper": 5966,
           "name": "Wyvern Tailspike",
           "quality": 2,
           "requiredLevel": 22,
@@ -1903,21 +1887,157 @@
         "name": "Plow Cushion",
         "race": "Dwarf",
         "realm": "Forever",
-        "restedXp": 2136,
+        "restedXp": 2146,
         "sex": "Male",
         "xp": 28888,
         "xpMax": 36400
       },
       "location": {
-        "subZone": "Menethil Harbor",
-        "zone": "Wetlands"
+        "subZone": "The Forlorn Cavern",
+        "zone": "Ironforge"
       },
-      "money": 212284,
+      "money": 196924,
       "played": {
-        "levelSeconds": 12459,
-        "totalSeconds": 224491
+        "levelSeconds": 14222,
+        "totalSeconds": 226254
       },
       "quests": [
+        {
+          "id": 0,
+          "isComplete": false,
+          "isHeader": true,
+          "level": 0,
+          "objectives": {},
+          "title": "Wetlands"
+        },
+        {
+          "id": 276,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 21,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/15 Mosshide Gnoll slain"
+            },
+            {
+              "isFinished": false,
+              "text": "0/10 Mosshide Mongrel slain"
+            }
+          ],
+          "title": "Tramping Paws",
+          "zone": "Wetlands"
+        },
+        {
+          "id": 98282,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 22,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/1 Unruptured Stalker Gland"
+            }
+          ],
+          "title": "Alchemical Hazards",
+          "zone": "Wetlands"
+        },
+        {
+          "id": 98197,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 22,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/6 Khaz Modan Timber"
+            },
+            {
+              "isFinished": false,
+              "text": "0/30 Khaz Modan Iron"
+            }
+          ],
+          "title": "Spoils of War",
+          "zone": "Wetlands"
+        },
+        {
+          "id": 484,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 22,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "2/6 Young Crocolisk Skin"
+            }
+          ],
+          "title": "Young Crocolisk Skins",
+          "zone": "Wetlands"
+        },
+        {
+          "id": 305,
+          "isComplete": true,
+          "isHeader": false,
+          "level": 24,
+          "objectives": {},
+          "title": "In Search of the Excavation Team",
+          "zone": "Wetlands"
+        },
+        {
+          "id": 943,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 24,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/1 Stone of Relu"
+            },
+            {
+              "isFinished": false,
+              "text": "0/1 Flagongut's Fossil"
+            }
+          ],
+          "title": "The Absent Minded Prospector",
+          "zone": "Wetlands"
+        },
+        {
+          "id": 281,
+          "isComplete": true,
+          "isHeader": false,
+          "level": 25,
+          "objectives": {},
+          "title": "Reclaiming Goods",
+          "zone": "Wetlands"
+        },
+        {
+          "id": 288,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 27,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/1 Flagon of Dwarven Honeymead"
+            }
+          ],
+          "title": "The Third Fleet",
+          "zone": "Wetlands"
+        },
+        {
+          "id": 464,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 28,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/8 Dragonmaw War Banner"
+            }
+          ],
+          "title": "War Banners",
+          "zone": "Wetlands"
+        },
         {
           "id": 0,
           "isComplete": false,
@@ -2258,142 +2378,6 @@
           "isHeader": true,
           "level": 0,
           "objectives": {},
-          "title": "Wetlands"
-        },
-        {
-          "id": 276,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 21,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "0/15 Mosshide Gnoll slain"
-            },
-            {
-              "isFinished": false,
-              "text": "0/10 Mosshide Mongrel slain"
-            }
-          ],
-          "title": "Tramping Paws",
-          "zone": "Wetlands"
-        },
-        {
-          "id": 98282,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 22,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "0/1 Unruptured Stalker Gland"
-            }
-          ],
-          "title": "Alchemical Hazards",
-          "zone": "Wetlands"
-        },
-        {
-          "id": 98197,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 22,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "0/6 Khaz Modan Timber"
-            },
-            {
-              "isFinished": false,
-              "text": "0/30 Khaz Modan Iron"
-            }
-          ],
-          "title": "Spoils of War",
-          "zone": "Wetlands"
-        },
-        {
-          "id": 484,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 22,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "2/6 Young Crocolisk Skin"
-            }
-          ],
-          "title": "Young Crocolisk Skins",
-          "zone": "Wetlands"
-        },
-        {
-          "id": 305,
-          "isComplete": true,
-          "isHeader": false,
-          "level": 24,
-          "objectives": {},
-          "title": "In Search of the Excavation Team",
-          "zone": "Wetlands"
-        },
-        {
-          "id": 943,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 24,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "0/1 Stone of Relu"
-            },
-            {
-              "isFinished": false,
-              "text": "0/1 Flagongut's Fossil"
-            }
-          ],
-          "title": "The Absent Minded Prospector",
-          "zone": "Wetlands"
-        },
-        {
-          "id": 281,
-          "isComplete": true,
-          "isHeader": false,
-          "level": 25,
-          "objectives": {},
-          "title": "Reclaiming Goods",
-          "zone": "Wetlands"
-        },
-        {
-          "id": 288,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 27,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "0/1 Flagon of Dwarven Honeymead"
-            }
-          ],
-          "title": "The Third Fleet",
-          "zone": "Wetlands"
-        },
-        {
-          "id": 464,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 28,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "0/8 Dragonmaw War Banner"
-            }
-          ],
-          "title": "War Banners",
-          "zone": "Wetlands"
-        },
-        {
-          "id": 0,
-          "isComplete": false,
-          "isHeader": true,
-          "level": 0,
-          "objectives": {},
           "title": "Rogue"
         },
         {
@@ -2546,8 +2530,8 @@
           "value": 2000
         }
       ],
-      "savedAt": "2026-12-19 17:44:12",
-      "savedAtEpoch": 1797720252,
+      "savedAt": "2026-12-19 17:48:05",
+      "savedAtEpoch": 1797720485,
       "sectionErrors": {},
       "skills": [
         {
@@ -3208,6 +3192,6 @@
       ]
     }
   },
-  "generatedAt": "2026-12-19T22:44:16+00:00",
+  "generatedAt": "2026-12-19T22:48:06+00:00",
   "player": "matt"
 }
