@@ -3,7 +3,7 @@
     "Forever-Plow Cushion": {
       "bags": [
         {
-          "freeSlots": 4,
+          "freeSlots": 3,
           "index": 0,
           "items": [
             {
@@ -138,7 +138,24 @@
               "verdict": "vendor"
             },
             {
-              "count": 4,
+              "count": 14,
+              "icon": 133685,
+              "id": 1251,
+              "isBound": false,
+              "itemLevel": 1,
+              "link": "|cnIQ1:|Hitem:1251::::::::26:1488:::::::::|h[Linen Bandage]|h|r",
+              "marketValueInCopper": 12,
+              "name": "Linen Bandage",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 9,
+              "subType": "Bandages",
+              "type": "Consumable",
+              "vendorPriceInCopper": 10,
+              "verdict": "vendor"
+            },
+            {
+              "count": 20,
               "icon": 133685,
               "id": 1251,
               "isBound": false,
@@ -1887,7 +1904,7 @@
         "name": "Plow Cushion",
         "race": "Dwarf",
         "realm": "Forever",
-        "restedXp": 2180,
+        "restedXp": 2206,
         "sex": "Male",
         "xp": 28888,
         "xpMax": 36400
@@ -2431,13 +2448,13 @@
         "trainerName": "Fenthwick"
       },
       "location": {
-        "subZone": "The Forlorn Cavern",
+        "subZone": "Ironforge",
         "zone": "Ironforge"
       },
-      "money": 178524,
+      "money": 177894,
       "played": {
-        "levelSeconds": 14756,
-        "totalSeconds": 226788
+        "levelSeconds": 15007,
+        "totalSeconds": 227039
       },
       "quests": [
         {
@@ -3068,8 +3085,8 @@
           "value": 2000
         }
       ],
-      "savedAt": "2026-12-19 17:57:16",
-      "savedAtEpoch": 1797721036,
+      "savedAt": "2026-12-19 18:04:10",
+      "savedAtEpoch": 1797721450,
       "sectionErrors": {},
       "skills": [
         {
@@ -3299,7 +3316,7 @@
           "modifier": 0,
           "name": "First Aid",
           "parentSkillLineID": 129,
-          "rank": 42,
+          "rank": 55,
           "rankCost": 0,
           "skillID": 2942,
           "skillLineCategoryID": 9,
@@ -3317,7 +3334,7 @@
           "modifier": 0,
           "name": "First Aid",
           "parentSkillLineID": 0,
-          "rank": 42,
+          "rank": 55,
           "rankCost": 0,
           "skillID": 129,
           "skillLineCategoryID": 9,
@@ -4016,6 +4033,6 @@
       ]
     }
   },
-  "generatedAt": "2026-12-19T22:57:20+00:00",
+  "generatedAt": "2026-12-19T23:04:15+00:00",
   "player": "matt"
 }
