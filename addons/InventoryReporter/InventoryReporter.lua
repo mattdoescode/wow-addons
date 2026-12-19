@@ -343,14 +343,13 @@ local function collectSpellbook()
 end
 
 local lastTrainerVisit
-local TRAINER_SERVICE_STATUSES = { available = true, unavailable = true, used = true, header = true }
 
 local function collectTrainerServices()
   requireGlobalApis("trainer", { "GetNumTrainerServices", "GetTrainerServiceInfo" })
   local services = {}
   for serviceIndex = 1, GetNumTrainerServices() do
     local serviceName, secondValue, thirdValue = GetTrainerServiceInfo(serviceIndex)
-    local isStatusSecond = TRAINER_SERVICE_STATUSES[secondValue] == true
+    local isStatusSecond = type(thirdValue) ~= "string"
     local status = isStatusSecond and secondValue or thirdValue
     local rankText = isStatusSecond and nil or secondValue
     if serviceName and status ~= "header" then
