@@ -552,7 +552,7 @@
           "slots": 12
         },
         {
-          "freeSlots": 2,
+          "freeSlots": 0,
           "id": 5765,
           "index": 2,
           "items": [
@@ -723,6 +723,40 @@
               "type": "Trade Goods",
               "vendorPriceInCopper": 150,
               "verdict": "auction"
+            },
+            {
+              "count": 17,
+              "icon": 132889,
+              "id": 2589,
+              "isBound": false,
+              "itemLevel": 5,
+              "link": "|cnIQ1:|Hitem:2589::::::::26:1488:::::::::|h[Linen Cloth]|h|r",
+              "marketValueInCopper": 27,
+              "name": "Linen Cloth",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 11,
+              "subType": "Cloth",
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 13,
+              "verdict": "vendor"
+            },
+            {
+              "count": 20,
+              "icon": 132889,
+              "id": 2589,
+              "isBound": false,
+              "itemLevel": 5,
+              "link": "|cnIQ1:|Hitem:2589::::::::26:1488:::::::::|h[Linen Cloth]|h|r",
+              "marketValueInCopper": 27,
+              "name": "Linen Cloth",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 12,
+              "subType": "Cloth",
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 13,
+              "verdict": "vendor"
             }
           ],
           "name": "Black Silk Pack",
@@ -730,10 +764,79 @@
           "slots": 12
         },
         {
-          "freeSlots": 12,
+          "freeSlots": 8,
           "id": 5765,
           "index": 3,
-          "items": {},
+          "items": [
+            {
+              "count": 17,
+              "icon": 132889,
+              "id": 2589,
+              "isBound": false,
+              "itemLevel": 5,
+              "link": "|cnIQ1:|Hitem:2589::::::::26:1488:::::::::|h[Linen Cloth]|h|r",
+              "marketValueInCopper": 27,
+              "name": "Linen Cloth",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 1,
+              "subType": "Cloth",
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 13,
+              "verdict": "vendor"
+            },
+            {
+              "count": 20,
+              "icon": 132889,
+              "id": 2589,
+              "isBound": false,
+              "itemLevel": 5,
+              "link": "|cnIQ1:|Hitem:2589::::::::26:1488:::::::::|h[Linen Cloth]|h|r",
+              "marketValueInCopper": 27,
+              "name": "Linen Cloth",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 2,
+              "subType": "Cloth",
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 13,
+              "verdict": "vendor"
+            },
+            {
+              "count": 12,
+              "icon": 135242,
+              "id": 2775,
+              "isBound": false,
+              "itemLevel": 10,
+              "link": "|cnIQ2:|Hitem:2775::::::::26:1488:::::::::|h[Silver Ore]|h|r",
+              "marketValueInCopper": 1088,
+              "name": "Silver Ore",
+              "quality": 2,
+              "requiredLevel": 0,
+              "slot": 3,
+              "subType": "Metal & Stone",
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 75,
+              "verdict": "auction"
+            },
+            {
+              "count": 20,
+              "icon": 135242,
+              "id": 2775,
+              "isBound": false,
+              "itemLevel": 10,
+              "link": "|cnIQ2:|Hitem:2775::::::::26:1488:::::::::|h[Silver Ore]|h|r",
+              "marketValueInCopper": 1088,
+              "name": "Silver Ore",
+              "quality": 2,
+              "requiredLevel": 0,
+              "slot": 4,
+              "subType": "Metal & Stone",
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 75,
+              "verdict": "auction"
+            }
+          ],
           "name": "Black Silk Pack",
           "quality": 1,
           "slots": 12
@@ -2040,7 +2143,7 @@
         "name": "Plow Cushion",
         "race": "Dwarf",
         "realm": "Forever",
-        "restedXp": 2240,
+        "restedXp": 2254,
         "sex": "Male",
         "xp": 28888,
         "xpMax": 36400
@@ -2122,13 +2225,13 @@
         "trainerName": "Geofram Bouldertoe"
       },
       "location": {
-        "subZone": "Ironforge",
+        "subZone": "The Great Forge",
         "zone": "Ironforge"
       },
-      "money": 102573,
+      "money": 72403,
       "played": {
-        "levelSeconds": 15421,
-        "totalSeconds": 227453
+        "levelSeconds": 15960,
+        "totalSeconds": 227992
       },
       "quests": [
         {
@@ -2173,29 +2276,6 @@
             }
           ],
           "title": "Bathran's Hair",
-          "zone": "Ashenvale"
-        },
-        {
-          "id": 1070,
-          "isComplete": true,
-          "isHeader": false,
-          "level": 21,
-          "objectives": {},
-          "title": "On Guard in Stonetalon",
-          "zone": "Ashenvale"
-        },
-        {
-          "id": 1134,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 21,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "0/12 Pridewing Venom Sac"
-            }
-          ],
-          "title": "Pridewings of Stonetalon",
           "zone": "Ashenvale"
         },
         {
@@ -2253,28 +2333,6 @@
           ],
           "title": "The Howling Vale",
           "zone": "Ashenvale"
-        },
-        {
-          "id": 0,
-          "isComplete": false,
-          "isHeader": true,
-          "level": 0,
-          "objectives": {},
-          "title": "Darkshore"
-        },
-        {
-          "id": 970,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 21,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "0/1 Glowing Soul Gem"
-            }
-          ],
-          "title": "The Tower of Althalaxx",
-          "zone": "Darkshore"
         },
         {
           "id": 0,
@@ -2376,32 +2434,6 @@
           "isHeader": true,
           "level": 0,
           "objectives": {},
-          "title": "Stormwind City"
-        },
-        {
-          "id": 2746,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 31,
-          "objectives": [
-            {
-              "isFinished": true,
-              "text": "3/3 Silk Cloth"
-            },
-            {
-              "isFinished": false,
-              "text": "0/2 Clara's Fresh Apple"
-            }
-          ],
-          "title": "Items of Some Consequence",
-          "zone": "Stormwind City"
-        },
-        {
-          "id": 0,
-          "isComplete": false,
-          "isHeader": true,
-          "level": 0,
-          "objectives": {},
           "title": "The Stockade"
         },
         {
@@ -2447,23 +2479,6 @@
           ],
           "title": "Fight for Warsong Gulch",
           "zone": "Warsong Gulch"
-        },
-        {
-          "id": 0,
-          "isComplete": false,
-          "isHeader": true,
-          "level": 0,
-          "objectives": {},
-          "title": "Westfall"
-        },
-        {
-          "id": 79008,
-          "isComplete": true,
-          "isHeader": false,
-          "level": 22,
-          "objectives": {},
-          "title": "... and that note you found",
-          "zone": "Westfall"
         },
         {
           "id": 0,
@@ -2610,15 +2625,6 @@
           "title": "Rogue"
         },
         {
-          "id": 2238,
-          "isComplete": true,
-          "isHeader": false,
-          "level": 10,
-          "objectives": {},
-          "title": "Simple Subterfugin'",
-          "zone": "Rogue"
-        },
-        {
           "id": 2282,
           "isComplete": false,
           "isHeader": false,
@@ -2759,8 +2765,8 @@
           "value": 2000
         }
       ],
-      "savedAt": "2026-12-19 18:13:09",
-      "savedAtEpoch": 1797721989,
+      "savedAt": "2026-12-19 18:16:36",
+      "savedAtEpoch": 1797722196,
       "sectionErrors": {},
       "skills": [
         {
@@ -3707,6 +3713,6 @@
       ]
     }
   },
-  "generatedAt": "2026-12-19T23:13:10+00:00",
+  "generatedAt": "2026-12-19T23:16:40+00:00",
   "player": "matt"
 }
