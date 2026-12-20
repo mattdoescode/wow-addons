@@ -419,7 +419,7 @@
                 "Main Hand",
                 "2 - 4 Damage",
                 "(1.5 damage per second)",
-                "Durability 15 / 20",
+                "Durability 10 / 20",
                 "\"Miners need a mining pick for digging.\"",
                 "Sell Price: 1|A:coin-copper:14:14:2:0|a",
                 "Sell or List"
@@ -444,6 +444,7 @@
                 "Soulbound",
                 "Unique",
                 "Use: Returns you to Astranaar.  Speak to an Innkeeper in a different place to change your home location. (1 Hr Cooldown)",
+                "Cooldown remaining: 46 Min 38 Sec",
                 "Sell or List"
               ],
               "type": "Miscellaneous",
@@ -677,7 +678,7 @@
               "verdict": "auction"
             },
             {
-              "count": 4,
+              "count": 3,
               "icon": 134832,
               "id": 1710,
               "isBound": false,
@@ -692,7 +693,7 @@
               "tooltipLines": [
                 "Use: Restores 569 to 731 health.",
                 "Requires Level 21",
-                "Sell Price: 5|A:coin-silver:14:14:2:0|a",
+                "Sell Price: 3|A:coin-silver:14:14:2:0|a 75|A:coin-copper:14:14:2:0|a",
                 "Sell or List"
               ],
               "type": "Consumable",
@@ -832,8 +833,7 @@
               "slot": 19,
               "subType": "Junk",
               "tooltipLines": [
-                "Locked",
-                "Requires Pick Lock (1)",
+                "<Right Click to Open>",
                 "Sell or List"
               ],
               "type": "Miscellaneous",
@@ -1001,10 +1001,10 @@
                 "Main Hand",
                 "7 - 14 Damage",
                 "(4.4 damage per second)",
-                "Durability 19 / 25",
+                "Durability 13 / 25",
                 "Requires Engineering (50)",
                 "|cff00ff00<Made by Plow Cushion>|r",
-                "Sell Price: 1|A:coin-silver:14:14:2:0|a 30|A:coin-copper:14:14:2:0|a",
+                "Sell Price: 1|A:coin-silver:14:14:2:0|a 15|A:coin-copper:14:14:2:0|a",
                 "Sell or List"
               ],
               "type": "Weapon",
@@ -1028,7 +1028,7 @@
                 "Main Hand",
                 "1 - 2 Damage",
                 "(0.7 damage per second)",
-                "Durability 12 / 16",
+                "Durability 8 / 16",
                 "Sell Price: 1|A:coin-copper:14:14:2:0|a",
                 "Sell or List"
               ],
@@ -1053,7 +1053,7 @@
                 "Two-Hand",
                 "2 - 4 Damage",
                 "(1.0 damage per second)",
-                "Durability 12 / 16",
+                "Durability 8 / 16",
                 "Sell Price: 1|A:coin-copper:14:14:2:0|a",
                 "Sell or List"
               ],
@@ -1084,6 +1084,52 @@
               "verdict": "vendor"
             },
             {
+              "count": 20,
+              "icon": 135235,
+              "id": 2836,
+              "isBound": false,
+              "itemLevel": 15,
+              "link": "|cnIQ1:|Hitem:2836::::::::26:1488:::::::::|h[Coarse Stone]|h|r",
+              "marketValueInCopper": 145,
+              "name": "Coarse Stone",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 10,
+              "subType": "Metal & Stone",
+              "tooltipLines": [
+                "Crafting Reagent",
+                "Sell Price: 3|A:coin-silver:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
+              ],
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 15,
+              "verdict": "auction"
+            },
+            {
+              "count": 20,
+              "icon": 133215,
+              "id": 2842,
+              "isBound": false,
+              "itemLevel": 10,
+              "link": "|cnIQ2:|Hitem:2842::::::::26:1488:::::::::|h[Silver Bar]|h|r",
+              "marketValueInCopper": 838,
+              "name": "Silver Bar",
+              "quality": 2,
+              "requiredLevel": 0,
+              "slot": 11,
+              "subType": "Metal & Stone",
+              "tooltipLines": [
+                "Crafting Reagent",
+                "Sell Price: 20|A:coin-silver:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.01g|r"
+              ],
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 100,
+              "verdict": "auction"
+            },
+            {
               "count": 18,
               "icon": 133215,
               "id": 2842,
@@ -1094,7 +1140,7 @@
               "name": "Silver Bar",
               "quality": 2,
               "requiredLevel": 0,
-              "slot": 10,
+              "slot": 12,
               "subType": "Metal & Stone",
               "tooltipLines": [
                 "Crafting Reagent",
@@ -1104,52 +1150,6 @@
               ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 100,
-              "verdict": "auction"
-            },
-            {
-              "count": 18,
-              "icon": 135242,
-              "id": 2775,
-              "isBound": false,
-              "itemLevel": 10,
-              "link": "|cnIQ2:|Hitem:2775::::::::26:1488:::::::::|h[Silver Ore]|h|r",
-              "marketValueInCopper": 1086,
-              "name": "Silver Ore",
-              "quality": 2,
-              "requiredLevel": 0,
-              "slot": 11,
-              "subType": "Metal & Stone",
-              "tooltipLines": [
-                "Crafting Reagent",
-                "Sell Price: 13|A:coin-silver:14:14:2:0|a 50|A:coin-copper:14:14:2:0|a",
-                "Sell or List",
-                "|cff999999Vendor 0.01g|r"
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 75,
-              "verdict": "auction"
-            },
-            {
-              "count": 20,
-              "icon": 133232,
-              "id": 3575,
-              "isBound": false,
-              "itemLevel": 30,
-              "link": "|cnIQ1:|Hitem:3575::::::::26:1488:::::::::|h[Iron Bar]|h|r",
-              "marketValueInCopper": 428,
-              "name": "Iron Bar",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 12,
-              "subType": "Metal & Stone",
-              "tooltipLines": [
-                "Crafting Reagent",
-                "Sell Price: 40|A:coin-silver:14:14:2:0|a",
-                "Sell or List",
-                "|cff999999Vendor 0.02g|r"
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 200,
               "verdict": "auction"
             }
           ],
@@ -1163,7 +1163,30 @@
           "index": 2,
           "items": [
             {
-              "count": 9,
+              "count": 18,
+              "icon": 135242,
+              "id": 2775,
+              "isBound": false,
+              "itemLevel": 10,
+              "link": "|cnIQ2:|Hitem:2775::::::::26:1488:::::::::|h[Silver Ore]|h|r",
+              "marketValueInCopper": 1086,
+              "name": "Silver Ore",
+              "quality": 2,
+              "requiredLevel": 0,
+              "slot": 1,
+              "subType": "Metal & Stone",
+              "tooltipLines": [
+                "Crafting Reagent",
+                "Sell Price: 13|A:coin-silver:14:14:2:0|a 50|A:coin-copper:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.01g|r"
+              ],
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 75,
+              "verdict": "auction"
+            },
+            {
+              "count": 10,
               "icon": 132905,
               "id": 4306,
               "isBound": false,
@@ -1173,11 +1196,11 @@
               "name": "Silk Cloth",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 1,
+              "slot": 2,
               "subType": "Cloth",
               "tooltipLines": [
                 "Crafting Reagent",
-                "Sell Price: 13|A:coin-silver:14:14:2:0|a 50|A:coin-copper:14:14:2:0|a",
+                "Sell Price: 15|A:coin-silver:14:14:2:0|a",
                 "Sell or List",
                 "|cff999999Vendor 0.01g|r"
               ],
@@ -1186,49 +1209,26 @@
               "verdict": "vendor"
             },
             {
-              "count": 20,
-              "icon": 132889,
-              "id": 2589,
+              "count": 2,
+              "icon": 132911,
+              "id": 2592,
               "isBound": false,
-              "itemLevel": 5,
-              "link": "|cnIQ1:|Hitem:2589::::::::26:1488:::::::::|h[Linen Cloth]|h|r",
-              "marketValueInCopper": 27,
-              "name": "Linen Cloth",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 2,
-              "subType": "Cloth",
-              "tooltipLines": [
-                "Crafting Reagent",
-                "Sell Price: 2|A:coin-silver:14:14:2:0|a 60|A:coin-copper:14:14:2:0|a",
-                "Sell or List",
-                "|cff999999Vendor 0.00g|r"
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 13,
-              "verdict": "vendor"
-            },
-            {
-              "count": 20,
-              "icon": 132889,
-              "id": 2589,
-              "isBound": false,
-              "itemLevel": 5,
-              "link": "|cnIQ1:|Hitem:2589::::::::26:1488:::::::::|h[Linen Cloth]|h|r",
-              "marketValueInCopper": 27,
-              "name": "Linen Cloth",
+              "itemLevel": 15,
+              "link": "|cnIQ1:|Hitem:2592::::::::26:1488:::::::::|h[Wool Cloth]|h|r",
+              "marketValueInCopper": 153,
+              "name": "Wool Cloth",
               "quality": 1,
               "requiredLevel": 0,
               "slot": 3,
               "subType": "Cloth",
               "tooltipLines": [
                 "Crafting Reagent",
-                "Sell Price: 2|A:coin-silver:14:14:2:0|a 60|A:coin-copper:14:14:2:0|a",
+                "Sell Price: 66|A:coin-copper:14:14:2:0|a",
                 "Sell or List",
                 "|cff999999Vendor 0.00g|r"
               ],
               "type": "Trade Goods",
-              "vendorPriceInCopper": 13,
+              "vendorPriceInCopper": 33,
               "verdict": "vendor"
             },
             {
@@ -1278,7 +1278,7 @@
               "verdict": "vendor"
             },
             {
-              "count": 12,
+              "count": 20,
               "icon": 132889,
               "id": 2589,
               "isBound": false,
@@ -1289,6 +1289,52 @@
               "quality": 1,
               "requiredLevel": 0,
               "slot": 6,
+              "subType": "Cloth",
+              "tooltipLines": [
+                "Crafting Reagent",
+                "Sell Price: 2|A:coin-silver:14:14:2:0|a 60|A:coin-copper:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
+              ],
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 13,
+              "verdict": "vendor"
+            },
+            {
+              "count": 20,
+              "icon": 132889,
+              "id": 2589,
+              "isBound": false,
+              "itemLevel": 5,
+              "link": "|cnIQ1:|Hitem:2589::::::::26:1488:::::::::|h[Linen Cloth]|h|r",
+              "marketValueInCopper": 27,
+              "name": "Linen Cloth",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 7,
+              "subType": "Cloth",
+              "tooltipLines": [
+                "Crafting Reagent",
+                "Sell Price: 2|A:coin-silver:14:14:2:0|a 60|A:coin-copper:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
+              ],
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 13,
+              "verdict": "vendor"
+            },
+            {
+              "count": 12,
+              "icon": 132889,
+              "id": 2589,
+              "isBound": false,
+              "itemLevel": 5,
+              "link": "|cnIQ1:|Hitem:2589::::::::26:1488:::::::::|h[Linen Cloth]|h|r",
+              "marketValueInCopper": 27,
+              "name": "Linen Cloth",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 8,
               "subType": "Cloth",
               "tooltipLines": [
                 "Crafting Reagent",
@@ -1311,7 +1357,7 @@
               "name": "Bronze Tube",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 7,
+              "slot": 9,
               "subType": "Parts",
               "tooltipLines": [
                 "Crafting Reagent",
@@ -1334,7 +1380,7 @@
               "name": "Bronze Tube",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 8,
+              "slot": 10,
               "subType": "Parts",
               "tooltipLines": [
                 "Crafting Reagent",
@@ -1345,52 +1391,6 @@
               "type": "Trade Goods",
               "vendorPriceInCopper": 200,
               "verdict": "auction"
-            },
-            {
-              "count": 20,
-              "icon": 133218,
-              "id": 4404,
-              "isBound": false,
-              "itemLevel": 18,
-              "link": "|cnIQ1:|Hitem:4404::::::::26:1488:::::::::|h[Silver Contact]|h|r",
-              "marketValueInCopper": 39,
-              "name": "Silver Contact",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 9,
-              "subType": "Parts",
-              "tooltipLines": [
-                "Crafting Reagent",
-                "Sell Price: 5|A:coin-silver:14:14:2:0|a",
-                "Sell or List",
-                "|cff999999Vendor 0.00g|r"
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 25,
-              "verdict": "vendor"
-            },
-            {
-              "count": 20,
-              "icon": 133218,
-              "id": 4404,
-              "isBound": false,
-              "itemLevel": 18,
-              "link": "|cnIQ1:|Hitem:4404::::::::26:1488:::::::::|h[Silver Contact]|h|r",
-              "marketValueInCopper": 39,
-              "name": "Silver Contact",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 10,
-              "subType": "Parts",
-              "tooltipLines": [
-                "Crafting Reagent",
-                "Sell Price: 5|A:coin-silver:14:14:2:0|a",
-                "Sell or List",
-                "|cff999999Vendor 0.00g|r"
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 25,
-              "verdict": "vendor"
             },
             {
               "count": 20,
@@ -1449,7 +1449,7 @@
           "index": 3,
           "items": [
             {
-              "count": 10,
+              "count": 20,
               "icon": 133218,
               "id": 4404,
               "isBound": false,
@@ -1460,6 +1460,52 @@
               "quality": 1,
               "requiredLevel": 0,
               "slot": 1,
+              "subType": "Parts",
+              "tooltipLines": [
+                "Crafting Reagent",
+                "Sell Price: 5|A:coin-silver:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
+              ],
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 25,
+              "verdict": "vendor"
+            },
+            {
+              "count": 20,
+              "icon": 133218,
+              "id": 4404,
+              "isBound": false,
+              "itemLevel": 18,
+              "link": "|cnIQ1:|Hitem:4404::::::::26:1488:::::::::|h[Silver Contact]|h|r",
+              "marketValueInCopper": 39,
+              "name": "Silver Contact",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 2,
+              "subType": "Parts",
+              "tooltipLines": [
+                "Crafting Reagent",
+                "Sell Price: 5|A:coin-silver:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
+              ],
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 25,
+              "verdict": "vendor"
+            },
+            {
+              "count": 10,
+              "icon": 133218,
+              "id": 4404,
+              "isBound": false,
+              "itemLevel": 18,
+              "link": "|cnIQ1:|Hitem:4404::::::::26:1488:::::::::|h[Silver Contact]|h|r",
+              "marketValueInCopper": 39,
+              "name": "Silver Contact",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 3,
               "subType": "Parts",
               "tooltipLines": [
                 "Crafting Reagent",
@@ -1482,7 +1528,7 @@
               "name": "Coarse Blasting Powder",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 2,
+              "slot": 4,
               "subType": "Parts",
               "tooltipLines": [
                 "Crafting Reagent",
@@ -1504,7 +1550,7 @@
               "name": "Kearnen's Journal",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 3,
+              "slot": 5,
               "subType": "Book",
               "tooltipLines": [
                 "Soulbound",
@@ -1512,27 +1558,6 @@
                 "<Right Click to Read>"
               ],
               "type": "Recipe",
-              "vendorPriceInCopper": 0,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 134245,
-              "id": 7923,
-              "isBound": true,
-              "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:7923::::::::26:1488:::::::::|h[Defias Tower Key]|h|r",
-              "name": "Defias Tower Key",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 4,
-              "subType": "Key",
-              "tooltipLines": [
-                "Quest Item",
-                "Unique",
-                "Sell or List"
-              ],
-              "type": "Key",
               "vendorPriceInCopper": 0,
               "verdict": "vendor"
             },
@@ -1546,7 +1571,7 @@
               "name": "Teronis' Journal",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 5,
+              "slot": 6,
               "subType": "Quest",
               "tooltipLines": [
                 "Quest Item",
@@ -1569,7 +1594,7 @@
               "name": "Ring of Zoram",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 6,
+              "slot": 7,
               "subType": "Quest",
               "tooltipLines": [
                 "Quest Item",
@@ -1589,7 +1614,7 @@
               "name": "Bathran's Hair",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 7,
+              "slot": 8,
               "subType": "Quest",
               "tooltipLines": [
                 "Quest Item",
@@ -1609,7 +1634,7 @@
               "name": "Young Crocolisk Skin",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 8,
+              "slot": 9,
               "subType": "Quest",
               "tooltipLines": [
                 "Quest Item",
@@ -1630,7 +1655,7 @@
               "name": "Flash Powder",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 9,
+              "slot": 10,
               "subType": "Reagent",
               "tooltipLines": [
                 "Sell Price: 60|A:coin-copper:14:14:2:0|a",
@@ -1651,7 +1676,7 @@
               "name": "Sealed Apprentice Crate",
               "quality": 1,
               "requiredLevel": 1,
-              "slot": 10,
+              "slot": 11,
               "subType": "Junk",
               "tooltipLines": [
                 "Soulbound",
@@ -1663,66 +1688,6 @@
             },
             {
               "count": 2,
-              "icon": 132911,
-              "id": 2592,
-              "isBound": false,
-              "itemLevel": 15,
-              "link": "|cnIQ1:|Hitem:2592::::::::26:1488:::::::::|h[Wool Cloth]|h|r",
-              "marketValueInCopper": 153,
-              "name": "Wool Cloth",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 11,
-              "subType": "Cloth",
-              "tooltipLines": [
-                "Crafting Reagent",
-                "Sell Price: 66|A:coin-copper:14:14:2:0|a",
-                "Sell or List",
-                "|cff999999Vendor 0.00g|r"
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 33,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 132492,
-              "id": 3378,
-              "isBound": false,
-              "itemLevel": 21,
-              "link": "|cnIQ0:|Hitem:3378::::::::26:1488:::::::::|h[Brocade Belt]|h|r",
-              "marketValueInCopper": 199,
-              "name": "Brocade Belt",
-              "quality": 0,
-              "requiredLevel": 16,
-              "slot": 12,
-              "subType": "Cloth",
-              "tooltipLines": [
-                "Waist",
-                "18 Armor",
-                "Durability 20 / 20",
-                "Requires Level 16",
-                "Sell Price: 1|A:coin-silver:14:14:2:0|a 32|A:coin-copper:14:14:2:0|a",
-                "|cff999999Rogue score 0, worn 10|r",
-                "Sell or List",
-                "|cff999999Vendor 0.01g|r"
-              ],
-              "type": "Armor",
-              "vendorPriceInCopper": 132,
-              "verdict": "vendor"
-            }
-          ],
-          "name": "Black Silk Pack",
-          "quality": 1,
-          "slots": 12
-        },
-        {
-          "freeSlots": 9,
-          "id": 5765,
-          "index": 4,
-          "items": [
-            {
-              "count": 2,
               "icon": 132917,
               "id": 17056,
               "isBound": false,
@@ -1732,7 +1697,7 @@
               "name": "Light Feather",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 1,
+              "slot": 12,
               "subType": "Reagent",
               "tooltipLines": [
                 "Crafting Reagent",
@@ -1742,6 +1707,59 @@
               ],
               "type": "Miscellaneous",
               "vendorPriceInCopper": 7,
+              "verdict": "vendor"
+            }
+          ],
+          "name": "Black Silk Pack",
+          "quality": 1,
+          "slots": 12
+        },
+        {
+          "freeSlots": 7,
+          "id": 5765,
+          "index": 4,
+          "items": [
+            {
+              "count": 1,
+              "icon": 134245,
+              "id": 7923,
+              "isBound": true,
+              "itemLevel": 1,
+              "link": "|cnIQ1:|Hitem:7923::::::::26:1488:::::::::|h[Defias Tower Key]|h|r",
+              "name": "Defias Tower Key",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 1,
+              "subType": "Key",
+              "tooltipLines": [
+                "Quest Item",
+                "Unique",
+                "Sell or List"
+              ],
+              "type": "Key",
+              "vendorPriceInCopper": 0,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 133725,
+              "id": 770,
+              "isBound": false,
+              "itemLevel": 1,
+              "link": "|cnIQ0:|Hitem:770::::::::26:1488:::::::::|h[Pointy Crocolisk Tooth]|h|r",
+              "marketValueInCopper": 316,
+              "name": "Pointy Crocolisk Tooth",
+              "quality": 0,
+              "requiredLevel": 0,
+              "slot": 9,
+              "subType": "Junk",
+              "tooltipLines": [
+                "Sell Price: 3|A:coin-silver:14:14:2:0|a 16|A:coin-copper:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.03g|r"
+              ],
+              "type": "Miscellaneous",
+              "vendorPriceInCopper": 316,
               "verdict": "vendor"
             },
             {
@@ -1755,7 +1773,7 @@
               "name": "Cracked Bill",
               "quality": 0,
               "requiredLevel": 0,
-              "slot": 2,
+              "slot": 10,
               "subType": "Junk",
               "tooltipLines": [
                 "Sell Price: 28|A:coin-copper:14:14:2:0|a",
@@ -1777,7 +1795,7 @@
               "name": "Ruffled Feather",
               "quality": 0,
               "requiredLevel": 0,
-              "slot": 3,
+              "slot": 11,
               "subType": "Junk",
               "tooltipLines": [
                 "Sell Price: 41|A:coin-copper:14:14:2:0|a",
@@ -1786,6 +1804,33 @@
               ],
               "type": "Miscellaneous",
               "vendorPriceInCopper": 41,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 132492,
+              "id": 3378,
+              "isBound": false,
+              "itemLevel": 21,
+              "link": "|cnIQ0:|Hitem:3378::::::::26:1488:::::::::|h[Brocade Belt]|h|r",
+              "marketValueInCopper": 199,
+              "name": "Brocade Belt",
+              "quality": 0,
+              "requiredLevel": 16,
+              "slot": 12,
+              "subType": "Cloth",
+              "tooltipLines": [
+                "Waist",
+                "18 Armor",
+                "Durability 15 / 20",
+                "Requires Level 16",
+                "Sell Price: 1|A:coin-silver:14:14:2:0|a 17|A:coin-copper:14:14:2:0|a",
+                "|cff999999Rogue score 0, worn 10|r",
+                "Sell or List",
+                "|cff999999Vendor 0.01g|r"
+              ],
+              "type": "Armor",
+              "vendorPriceInCopper": 132,
               "verdict": "vendor"
             }
           ],
@@ -1845,30 +1890,30 @@
               "verdict": "vendor"
             },
             {
-              "count": 10,
-              "icon": 134572,
-              "id": 2772,
+              "count": 1,
+              "icon": 133970,
+              "id": 3667,
               "isBound": false,
-              "itemLevel": 30,
-              "link": "|cnIQ1:|Hitem:2772::::::::26:1488:::::::::|h[Iron Ore]|h|r",
-              "marketValueInCopper": 362,
-              "name": "Iron Ore",
+              "itemLevel": 23,
+              "link": "|cnIQ1:|Hitem:3667::::::::26:1488:::::::::|h[Tender Crocolisk Meat]|h|r",
+              "marketValueInCopper": 104,
+              "name": "Tender Crocolisk Meat",
               "quality": 1,
               "requiredLevel": 0,
               "slot": 3,
-              "subType": "Metal & Stone",
+              "subType": "Cooking",
               "tooltipLines": [
                 "Crafting Reagent",
-                "Sell Price: 15|A:coin-silver:14:14:2:0|a",
+                "Sell Price: 25|A:coin-copper:14:14:2:0|a",
                 "Sell or List",
-                "|cff999999Vendor 0.01g|r"
+                "|cff999999Vendor 0.00g|r"
               ],
               "type": "Trade Goods",
-              "vendorPriceInCopper": 150,
-              "verdict": "auction"
+              "vendorPriceInCopper": 25,
+              "verdict": "vendor"
             },
             {
-              "count": 5,
+              "count": 20,
               "icon": 133232,
               "id": 3575,
               "isBound": false,
@@ -1882,6 +1927,29 @@
               "subType": "Metal & Stone",
               "tooltipLines": [
                 "Crafting Reagent",
+                "Sell Price: 40|A:coin-silver:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.02g|r"
+              ],
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 200,
+              "verdict": "auction"
+            },
+            {
+              "count": 5,
+              "icon": 133232,
+              "id": 3575,
+              "isBound": false,
+              "itemLevel": 30,
+              "link": "|cnIQ1:|Hitem:3575::::::::26:1488:::::::::|h[Iron Bar]|h|r",
+              "marketValueInCopper": 428,
+              "name": "Iron Bar",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 5,
+              "subType": "Metal & Stone",
+              "tooltipLines": [
+                "Crafting Reagent",
                 "Sell Price: 10|A:coin-silver:14:14:2:0|a",
                 "Sell or List",
                 "|cff999999Vendor 0.02g|r"
@@ -1891,49 +1959,26 @@
               "verdict": "vendor"
             },
             {
-              "count": 20,
-              "icon": 135235,
-              "id": 2836,
+              "count": 10,
+              "icon": 134572,
+              "id": 2772,
               "isBound": false,
-              "itemLevel": 15,
-              "link": "|cnIQ1:|Hitem:2836::::::::26:1488:::::::::|h[Coarse Stone]|h|r",
-              "marketValueInCopper": 145,
-              "name": "Coarse Stone",
+              "itemLevel": 30,
+              "link": "|cnIQ1:|Hitem:2772::::::::26:1488:::::::::|h[Iron Ore]|h|r",
+              "marketValueInCopper": 362,
+              "name": "Iron Ore",
               "quality": 1,
-              "requiredLevel": 0,
-              "slot": 5,
-              "subType": "Metal & Stone",
-              "tooltipLines": [
-                "Crafting Reagent",
-                "Sell Price: 3|A:coin-silver:14:14:2:0|a",
-                "Sell or List",
-                "|cff999999Vendor 0.00g|r"
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 15,
-              "verdict": "auction"
-            },
-            {
-              "count": 20,
-              "icon": 133215,
-              "id": 2842,
-              "isBound": false,
-              "itemLevel": 10,
-              "link": "|cnIQ2:|Hitem:2842::::::::26:1488:::::::::|h[Silver Bar]|h|r",
-              "marketValueInCopper": 838,
-              "name": "Silver Bar",
-              "quality": 2,
               "requiredLevel": 0,
               "slot": 6,
               "subType": "Metal & Stone",
               "tooltipLines": [
                 "Crafting Reagent",
-                "Sell Price: 20|A:coin-silver:14:14:2:0|a",
+                "Sell Price: 15|A:coin-silver:14:14:2:0|a",
                 "Sell or List",
                 "|cff999999Vendor 0.01g|r"
               ],
               "type": "Trade Goods",
-              "vendorPriceInCopper": 100,
+              "vendorPriceInCopper": 150,
               "verdict": "auction"
             }
           ],
@@ -2956,7 +3001,7 @@
       "equipment": [
         {
           "count": 1,
-          "durability": 26,
+          "durability": 10,
           "durabilityMax": 40,
           "icon": 133694,
           "id": 7997,
@@ -2974,7 +3019,7 @@
         },
         {
           "count": 1,
-          "durability": 28,
+          "durability": 13,
           "durabilityMax": 45,
           "icon": 135058,
           "id": 10405,
@@ -3009,7 +3054,7 @@
         },
         {
           "count": 1,
-          "durability": 61,
+          "durability": 29,
           "durabilityMax": 95,
           "icon": 132719,
           "id": 273805,
@@ -3027,7 +3072,7 @@
         },
         {
           "count": 1,
-          "durability": 20,
+          "durability": 10,
           "durabilityMax": 30,
           "icon": 132492,
           "id": 4249,
@@ -3046,7 +3091,7 @@
         },
         {
           "count": 1,
-          "durability": 38,
+          "durability": 16,
           "durabilityMax": 60,
           "icon": 134587,
           "id": 14574,
@@ -3065,7 +3110,7 @@
         },
         {
           "count": 1,
-          "durability": 23,
+          "durability": 12,
           "durabilityMax": 35,
           "icon": 132539,
           "id": 6582,
@@ -3084,7 +3129,7 @@
         },
         {
           "count": 1,
-          "durability": 15,
+          "durability": 7,
           "durabilityMax": 25,
           "icon": 132605,
           "id": 3202,
@@ -3103,7 +3148,7 @@
         },
         {
           "count": 1,
-          "durability": 19,
+          "durability": 9,
           "durabilityMax": 30,
           "icon": 132961,
           "id": 15334,
@@ -3171,7 +3216,7 @@
         },
         {
           "count": 1,
-          "durability": 50,
+          "durability": 21,
           "durabilityMax": 80,
           "icon": 135346,
           "id": 11121,
@@ -3189,7 +3234,7 @@
         },
         {
           "count": 1,
-          "durability": 31,
+          "durability": 14,
           "durabilityMax": 50,
           "icon": 135652,
           "id": 5752,
@@ -3208,7 +3253,7 @@
         },
         {
           "count": 1,
-          "durability": 151,
+          "durability": 67,
           "durabilityMax": 240,
           "icon": 134427,
           "id": 285292,
@@ -3234,9 +3279,9 @@
         "name": "Plow Cushion",
         "race": "Dwarf",
         "realm": "Forever",
-        "restedXp": 688,
+        "restedXp": 26,
         "sex": "Male",
-        "xp": 30832,
+        "xp": 31661,
         "xpMax": 36400
       },
       "lastTrainerVisit": {
@@ -3866,13 +3911,13 @@
         "trainerName": "Ormyr Flinteye"
       },
       "location": {
-        "subZone": "Menethil Harbor",
-        "zone": "Wetlands"
+        "subZone": "Wizard's Sanctum",
+        "zone": "Stormwind City"
       },
-      "money": 42412,
+      "money": 42208,
       "played": {
-        "levelSeconds": 23207,
-        "totalSeconds": 235239
+        "levelSeconds": 24296,
+        "totalSeconds": 236328
       },
       "professionRecipes": {
         "Cooking": {
@@ -6780,6 +6825,128 @@
           "isHeader": true,
           "level": 0,
           "objectives": {},
+          "title": "Arathi Basin"
+        },
+        {
+          "id": 8374,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 29,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/3 Arathi Basin Mark of Honor"
+            }
+          ],
+          "title": "Claiming Arathi Basin",
+          "zone": "Arathi Basin"
+        },
+        {
+          "id": 0,
+          "isComplete": false,
+          "isHeader": true,
+          "level": 0,
+          "objectives": {},
+          "title": "Ashenvale"
+        },
+        {
+          "id": 1010,
+          "isComplete": true,
+          "isHeader": false,
+          "level": 20,
+          "objectives": [
+            {
+              "isFinished": true,
+              "text": "5/5 Bathran's Hair"
+            }
+          ],
+          "title": "Bathran's Hair",
+          "zone": "Ashenvale"
+        },
+        {
+          "id": 1009,
+          "isComplete": true,
+          "isHeader": false,
+          "level": 25,
+          "objectives": [
+            {
+              "isFinished": true,
+              "text": "1/1 Ring of Zoram"
+            }
+          ],
+          "title": "Ruuzel",
+          "zone": "Ashenvale"
+        },
+        {
+          "id": 1026,
+          "isComplete": true,
+          "isHeader": false,
+          "level": 27,
+          "objectives": [
+            {
+              "isFinished": true,
+              "text": "1/1 Iron Shaft"
+            }
+          ],
+          "title": "Raene's Cleansing",
+          "zone": "Ashenvale"
+        },
+        {
+          "id": 1011,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 29,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/1 Bottle of Disease"
+            }
+          ],
+          "title": "Forsaken Diseases",
+          "zone": "Ashenvale"
+        },
+        {
+          "id": 1022,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 30,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/1 View the Tome of Mel'Thandris"
+            }
+          ],
+          "title": "The Howling Vale",
+          "zone": "Ashenvale"
+        },
+        {
+          "id": 0,
+          "isComplete": false,
+          "isHeader": true,
+          "level": 0,
+          "objectives": {},
+          "title": "Excavation Site: Wetlands"
+        },
+        {
+          "id": 95647,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 31,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/1 Learn what happened to Ardin Grassman"
+            }
+          ],
+          "title": "Lost in the Thicket Things",
+          "zone": "Excavation Site: Wetlands"
+        },
+        {
+          "id": 0,
+          "isComplete": false,
+          "isHeader": true,
+          "level": 0,
+          "objectives": {},
           "title": "Gnomeregan"
         },
         {
@@ -6845,6 +7012,86 @@
           ],
           "title": "You're Hired!",
           "zone": "Redridge Mountains"
+        },
+        {
+          "id": 0,
+          "isComplete": false,
+          "isHeader": true,
+          "level": 0,
+          "objectives": {},
+          "title": "The Stockade"
+        },
+        {
+          "id": 386,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 25,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/1 Head of Targorr"
+            }
+          ],
+          "title": "What Comes Around...",
+          "zone": "The Stockade"
+        },
+        {
+          "id": 387,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 26,
+          "objectives": [
+            {
+              "isFinished": true,
+              "text": "10/10 Defias Prisoner slain"
+            },
+            {
+              "isFinished": false,
+              "text": "7/8 Defias Convict slain"
+            },
+            {
+              "isFinished": true,
+              "text": "8/8 Defias Insurgent slain"
+            }
+          ],
+          "title": "Quell the Uprising",
+          "zone": "The Stockade"
+        },
+        {
+          "id": 388,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 26,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/10 Red Wool Bandana"
+            }
+          ],
+          "title": "The Color of Blood",
+          "zone": "The Stockade"
+        },
+        {
+          "id": 0,
+          "isComplete": false,
+          "isHeader": true,
+          "level": 0,
+          "objectives": {},
+          "title": "Warsong Gulch"
+        },
+        {
+          "id": 8399,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 29,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "1/3 Warsong Gulch Mark of Honor"
+            }
+          ],
+          "title": "Fight for Warsong Gulch",
+          "zone": "Warsong Gulch"
         },
         {
           "id": 0,
@@ -6983,192 +7230,67 @@
           "zone": "Wetlands"
         },
         {
-          "id": 0,
-          "isComplete": false,
-          "isHeader": true,
-          "level": 0,
-          "objectives": {},
-          "title": "Arathi Basin"
-        },
-        {
-          "id": 8374,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 29,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "0/3 Arathi Basin Mark of Honor"
-            }
-          ],
-          "title": "Claiming Arathi Basin",
-          "zone": "Arathi Basin"
-        },
-        {
-          "id": 0,
-          "isComplete": false,
-          "isHeader": true,
-          "level": 0,
-          "objectives": {},
-          "title": "Ashenvale"
-        },
-        {
-          "id": 1010,
-          "isComplete": true,
-          "isHeader": false,
-          "level": 20,
-          "objectives": [
-            {
-              "isFinished": true,
-              "text": "5/5 Bathran's Hair"
-            }
-          ],
-          "title": "Bathran's Hair",
-          "zone": "Ashenvale"
-        },
-        {
-          "id": 1009,
-          "isComplete": true,
-          "isHeader": false,
-          "level": 25,
-          "objectives": [
-            {
-              "isFinished": true,
-              "text": "1/1 Ring of Zoram"
-            }
-          ],
-          "title": "Ruuzel",
-          "zone": "Ashenvale"
-        },
-        {
-          "id": 1026,
-          "isComplete": true,
-          "isHeader": false,
-          "level": 27,
-          "objectives": [
-            {
-              "isFinished": true,
-              "text": "1/1 Iron Shaft"
-            }
-          ],
-          "title": "Raene's Cleansing",
-          "zone": "Ashenvale"
-        },
-        {
-          "id": 1011,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 29,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "0/1 Bottle of Disease"
-            }
-          ],
-          "title": "Forsaken Diseases",
-          "zone": "Ashenvale"
-        },
-        {
-          "id": 1022,
+          "id": 303,
           "isComplete": false,
           "isHeader": false,
           "level": 30,
           "objectives": [
             {
               "isFinished": false,
-              "text": "0/1 View the Tome of Mel'Thandris"
+              "text": "0/15 Dark Iron Dwarf slain"
+            },
+            {
+              "isFinished": false,
+              "text": "0/5 Dark Iron Tunneler slain"
+            },
+            {
+              "isFinished": false,
+              "text": "0/5 Dark Iron Saboteur slain"
+            },
+            {
+              "isFinished": false,
+              "text": "0/5 Dark Iron Demolitionist slain"
             }
           ],
-          "title": "The Howling Vale",
-          "zone": "Ashenvale"
+          "title": "The Dark Iron War",
+          "zone": "Wetlands"
         },
         {
-          "id": 0,
-          "isComplete": false,
-          "isHeader": true,
-          "level": 0,
-          "objectives": {},
-          "title": "Excavation Site: Wetlands"
-        },
-        {
-          "id": 95647,
+          "id": 88756,
           "isComplete": false,
           "isHeader": false,
           "level": 31,
           "objectives": [
             {
               "isFinished": false,
-              "text": "0/1 Learn what happened to Ardin Grassman"
+              "text": "0/3 Stolen Explosives"
             }
           ],
-          "title": "Lost in the Thicket Things",
-          "zone": "Excavation Site: Wetlands"
+          "title": "Bring Back a Bang",
+          "zone": "Wetlands"
         },
         {
-          "id": 0,
-          "isComplete": false,
-          "isHeader": true,
-          "level": 0,
+          "id": 631,
+          "isComplete": true,
+          "isHeader": false,
+          "level": 31,
           "objectives": {},
-          "title": "The Stockade"
+          "title": "The Thandol Span",
+          "zone": "Wetlands"
         },
         {
-          "id": 386,
+          "id": 304,
           "isComplete": false,
           "isHeader": false,
-          "level": 25,
+          "level": 34,
           "objectives": [
             {
               "isFinished": false,
-              "text": "0/1 Head of Targorr"
+              "text": "0/1 Ear of Balgaras"
             }
           ],
-          "title": "What Comes Around...",
-          "zone": "The Stockade"
-        },
-        {
-          "id": 387,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 26,
-          "objectives": [
-            {
-              "isFinished": true,
-              "text": "10/10 Defias Prisoner slain"
-            },
-            {
-              "isFinished": false,
-              "text": "7/8 Defias Convict slain"
-            },
-            {
-              "isFinished": true,
-              "text": "8/8 Defias Insurgent slain"
-            }
-          ],
-          "title": "Quell the Uprising",
-          "zone": "The Stockade"
-        },
-        {
-          "id": 0,
-          "isComplete": false,
-          "isHeader": true,
-          "level": 0,
-          "objectives": {},
-          "title": "Warsong Gulch"
-        },
-        {
-          "id": 8399,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 29,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "1/3 Warsong Gulch Mark of Honor"
-            }
-          ],
-          "title": "Fight for Warsong Gulch",
-          "zone": "Warsong Gulch"
+          "title": "A Grim Task",
+          "zone": "Wetlands"
         },
         {
           "id": 0,
@@ -7319,8 +7441,8 @@
           "value": 2000
         }
       ],
-      "savedAt": "2026-12-19 20:32:35",
-      "savedAtEpoch": 1797730355,
+      "savedAt": "2026-12-19 20:57:57",
+      "savedAtEpoch": 1797731877,
       "sectionErrors": {},
       "skills": [
         {
@@ -7622,7 +7744,7 @@
           "modifier": 0,
           "name": "Lockpicking",
           "parentSkillLineID": 0,
-          "rank": 1,
+          "rank": 2,
           "rankCost": 0,
           "skillID": 633,
           "skillLineCategoryID": 9,
@@ -7748,7 +7870,7 @@
           "modifier": 0,
           "name": "Swords",
           "parentSkillLineID": 0,
-          "rank": 129,
+          "rank": 130,
           "rankCost": 0,
           "skillID": 43,
           "skillLineCategoryID": 6,
@@ -8187,33 +8309,33 @@
         }
       ],
       "stats": {
-        "agility": 77,
-        "armor": 654,
-        "attackPower": 318,
+        "agility": 85,
+        "armor": 873,
+        "attackPower": 194,
         "blockChance": 0,
-        "critChance": 16.95929908752441,
-        "dodgeChance": 17.07859992980957,
+        "critChance": 7.726500034332275,
+        "dodgeChance": 18.53299903869629,
         "health": null,
-        "healthMax": 1076,
-        "intellect": 27,
+        "healthMax": 1496,
+        "intellect": 35,
         "parryChance": 5.079999923706055,
         "power": null,
         "powerMax": 100,
         "powerType": "ENERGY",
-        "rangedAttackPower": 326,
-        "rangedCritChance": 16.83929824829102,
+        "rangedAttackPower": 202,
+        "rangedCritChance": 7.566500663757324,
         "resistances": {
-          "Arcane": 0,
-          "Fire": 3,
-          "Frost": 0,
+          "Arcane": 7,
+          "Fire": 10,
+          "Frost": 7,
           "Holy": 0,
-          "Nature": 0,
-          "Shadow": 0
+          "Nature": 7,
+          "Shadow": 7
         },
-        "spellCritChance": 9.999999046325684,
-        "spirit": 40,
-        "stamina": 68,
-        "strength": 43
+        "spellCritChance": 0,
+        "spirit": 48,
+        "stamina": 76,
+        "strength": 51
       },
       "talents": [
         {
@@ -8267,6 +8389,6 @@
       ]
     }
   },
-  "generatedAt": "2026-12-20T01:32:39+00:00",
+  "generatedAt": "2026-12-20T01:57:59+00:00",
   "player": "matt"
 }
