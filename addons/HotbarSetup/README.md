@@ -2,6 +2,7 @@
 title: Hotbar Setup
 summary: One command puts every rogue ability you know on your action bars in a planned layout, including the stealth bar.
 command: /hotbar show | List the layout without changing anything
+command: /hotbar add Pick Lock | Put any spell you know in the first empty slot of the right-side bars
 command: /hotbar apply | Put it on your bars and bind Shift + 1 to = to the bottom left bar
 ---
 

@@ -132,9 +132,46 @@ local function printLayout()
   end
 end
 
+local RIGHT_BAR_FIRST_SLOT = 25
+local RIGHT_BARS_LAST_SLOT = 48
+
+local function findEmptyRightBarSlot()
+  for slot = RIGHT_BAR_FIRST_SLOT, RIGHT_BARS_LAST_SLOT do
+    if not GetActionInfo(slot) then return slot end
+  end
+  return nil
+end
+
+local function addToRightBar(spellName)
+  if InCombatLockdown() then
+    printMessage("leave combat first.")
+    return
+  end
+  local emptySlot = findEmptyRightBarSlot()
+  if not emptySlot then
+    printMessage("the right-side bars are full.")
+    return
+  end
+  ClearCursor()
+  pickUpSpell(spellName)
+  if not GetCursorInfo() then
+    printMessage("you don't know " .. spellName .. ".")
+    return
+  end
+  PlaceAction(emptySlot)
+  ClearCursor()
+  printMessage(spellName .. " is on your right-side bar.")
+end
+
 SLASH_HOTBARSETUP1 = "/hotbar"
 SlashCmdList.HOTBARSETUP = function(input)
-  local command = strtrim(input or ""):lower()
+  local trimmedInput = strtrim(input or "")
+  local command = trimmedInput:lower()
+  local spellToAdd = trimmedInput:match("^[Aa][Dd][Dd]%s+(.+)$")
+  if spellToAdd then
+    addToRightBar(spellToAdd)
+    return
+  end
   if command == "apply" then
     applyLayout()
     return
@@ -145,4 +182,5 @@ SlashCmdList.HOTBARSETUP = function(input)
   end
   printMessage("/hotbar show: list the layout without changing anything")
   printMessage("/hotbar apply: put it on your bars (replaces those slots, binds Shift + 1 to = to the bottom left bar)")
+  printMessage("/hotbar add <spell name>: put one spell in the first empty slot of your right-side bars")
 end

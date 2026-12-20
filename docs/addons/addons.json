@@ -13,6 +13,10 @@
           "description": "List the layout without changing anything"
         },
         {
+          "command": "/hotbar add Pick Lock",
+          "description": "Put any spell you know in the first empty slot of the right-side bars"
+        },
+        {
           "command": "/hotbar apply",
           "description": "Put it on your bars and bind Shift + 1 to = to the bottom left bar"
         }
@@ -39,6 +43,26 @@
       ],
       "downloadUrl": "https://github.com/mattdoescode/wow-addons/releases/latest/download/InventoryReporter.zip",
       "readmeUrl": "https://github.com/mattdoescode/wow-addons/blob/develop/addons/InventoryReporter/README.md"
+    },
+    {
+      "folder": "PlanChecklist",
+      "title": "Plan Checklist",
+      "summary": "A small on-screen list of your next plan steps. Each step checks itself (skill, recipe, bag contents, quest log, action bar) and disappears the moment it is done, so you never have to verify anything.",
+      "version": "1.0",
+      "interface": "16001",
+      "screenshot": "",
+      "commands": [
+        {
+          "command": "/plan",
+          "description": "Show or hide the list"
+        },
+        {
+          "command": "/plan reset",
+          "description": "Move the list back to the right side and clear steps you marked done by hand"
+        }
+      ],
+      "downloadUrl": "https://github.com/mattdoescode/wow-addons/releases/latest/download/PlanChecklist.zip",
+      "readmeUrl": "https://github.com/mattdoescode/wow-addons/blob/develop/addons/PlanChecklist/README.md"
     },
     {
       "folder": "QuestCleanup",
