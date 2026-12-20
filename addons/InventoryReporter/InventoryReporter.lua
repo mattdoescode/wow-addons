@@ -99,15 +99,24 @@ local function describeEquippedBag(bagIndex, container)
   container.quality = bagQuality
 end
 
+local scanningTooltip
+
 local function readTooltipLines(bagIndex, slotIndex)
-  if not (C_TooltipInfo and C_TooltipInfo.GetBagItem) then return nil end
-  local didSucceed, tooltipData = pcall(C_TooltipInfo.GetBagItem, bagIndex, slotIndex)
-  if not didSucceed or not tooltipData or not tooltipData.lines then return nil end
+  scanningTooltip = scanningTooltip or CreateFrame("GameTooltip", "InventoryReporterScanTooltip", nil, "GameTooltipTemplate")
+  scanningTooltip:SetOwner(WorldFrame, "ANCHOR_NONE")
+  scanningTooltip:ClearLines()
+  local didSucceed = pcall(scanningTooltip.SetBagItem, scanningTooltip, bagIndex, slotIndex)
+  if not didSucceed then
+    scanningTooltip:Hide()
+    return nil
+  end
   local lines = {}
-  for lineIndex = 2, #tooltipData.lines do
-    local leftText = tooltipData.lines[lineIndex].leftText
+  for lineIndex = 2, scanningTooltip:NumLines() do
+    local leftLine = _G["InventoryReporterScanTooltipTextLeft" .. lineIndex]
+    local leftText = leftLine and leftLine:GetText()
     if leftText and leftText ~= "" then table.insert(lines, leftText) end
   end
+  scanningTooltip:Hide()
   return lines
 end
 
