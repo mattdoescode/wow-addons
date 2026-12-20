@@ -51,7 +51,7 @@ addonTable.planSteps = {
   { id = "books", text = "Turn in both books (Antonidas, Rumi of Gnomeregan) to Garion Wendell, Librarian", way = "Stormwind City 48.9 86.5 Garion Wendell", doneWhen = allOf(carryingNone(ANTONIDAS_BOOK_ITEM_ID), carryingNone(RUMI_BOOK_ITEM_ID)) },
   { id = "stockade", text = "Quell the Uprising: kill 1 more Defias Convict in the Stockade, turn in to Warden Thelwater", way = "Stormwind City 51.5 69.4 Warden Thelwater", doneWhen = questGone(387) },
   { id = "alther", text = "Alther's Mill: open Lucius's Lockbox, return the Token of Thievery to Lucius", way = "Redridge Mountains 23.0 52.0 Lucius", doneWhen = questGone(2282) },
-  { id = "sealed-crate", text = "Turn in the Sealed Apprentice Crate to Marcy Baker; also offer her the Waylaid Crate (You're Hired!)", way = "Redridge Mountains 9.7 70.9 Marcy Baker", doneWhen = carryingNone(SEALED_APPRENTICE_CRATE_ITEM_ID) },
+  { id = "sealed-crate", text = "Turn in the Sealed Apprentice Crate to Marcy Baker", way = "Redridge Mountains 9.7 70.9 Marcy Baker", doneWhen = carryingNone(SEALED_APPRENTICE_CRATE_ITEM_ID) },
   { id = "darkshire", text = "Turn in Messenger to Darkshire to Lord Ello Ebonlocke", way = "Duskwood 71.9 46.4 Lord Ello Ebonlocke", doneWhen = questGone(145) },
   { id = "darkshire-fp", text = "Get the Darkshire flight path (right-click when done)", way = "Duskwood 77.5 44.3 Felicia Maline", doneWhen = manual() },
   { id = "fleet", text = "The Third Fleet: Honeymead from the Menethil inn to First Mate Fitzsimmons", way = "Wetlands 10.9 59.6 First Mate Fitzsimmons", doneWhen = questGone(288) },
