@@ -11,6 +11,9 @@ local SWIM_SPEED_POTION_ITEM_ID = 6372
 local ANTONIDAS_BOOK_ITEM_ID = 203754
 local RUMI_BOOK_ITEM_ID = 208860
 local SEALED_APPRENTICE_CRATE_ITEM_ID = 248765
+local DEFIAS_TOWER_KEY_ITEM_ID = 7923
+local KLAVEN_JOURNAL_ITEM_ID = 7908
+local KLAVENS_TOWER_QUEST_ID = 2359
 local SILVER_CONTACT_SPELL_ID = 3973
 local BRONZE_TUBE_SPELL_ID = 3938
 local SMELT_IRON_SPELL_ID = 3307
@@ -47,7 +50,9 @@ addonTable.planSteps = {
   { id = "rogue-expose", text = "Buy Expose Armor rank 2 (70s)", way = "Ironforge 52.0 14.8 Hulfdan Blackbeard", doneWhen = spellRankAtLeast("Expose Armor", 2) },
   { id = "mine-iron", text = "Smelt all your Iron Ore at the forge", way = "Ironforge 51.0 36.7 Forge", doneWhen = carryingNone(IRON_ORE_ITEM_ID) },
   { id = "bars", text = "Type /hotbar apply", doneWhen = actionSlotHolds(1, "Sinister Strike") },
-  { id = "klaven", text = "Klaven's Tower: Pick Pocket the Defias Tower Key, break into the tower in Westfall, turn in to Mathias Shaw", way = "Stormwind City 78.3 70.7 Master Mathias Shaw", doneWhen = questGone(2359) },
+  { id = "klaven-key", text = "Klaven's Tower: Pick Pocket a Malformed Defias Drone for the Defias Tower Key", way = "Westfall 69.5 74.0 Malformed Defias Drone", doneWhen = anyOf(carryingAtLeast(DEFIAS_TOWER_KEY_ITEM_ID, 1), carryingAtLeast(KLAVEN_JOURNAL_ITEM_ID, 1), questGone(KLAVENS_TOWER_QUEST_ID)) },
+  { id = "klaven-chest", text = "Klaven's Tower: open the Duskwood Chest in the tower", way = "Westfall 70.4 73.9 Duskwood Chest", doneWhen = anyOf(carryingAtLeast(KLAVEN_JOURNAL_ITEM_ID, 1), questGone(KLAVENS_TOWER_QUEST_ID)) },
+  { id = "klaven", text = "Klaven's Tower: turn in to Mathias Shaw", way = "Stormwind City 78.3 70.7 Master Mathias Shaw", doneWhen = questGone(KLAVENS_TOWER_QUEST_ID) },
   { id = "books", text = "Turn in both books (Antonidas, Rumi of Gnomeregan) to Garion Wendell, Librarian", way = "Stormwind City 48.9 86.5 Garion Wendell", doneWhen = allOf(carryingNone(ANTONIDAS_BOOK_ITEM_ID), carryingNone(RUMI_BOOK_ITEM_ID)) },
   { id = "stockade", text = "Quell the Uprising: kill 1 more Defias Convict in the Stockade, turn in to Warden Thelwater", way = "Stormwind City 51.5 69.4 Warden Thelwater", doneWhen = questGone(387) },
   { id = "alther", text = "Alther's Mill: open Lucius's Lockbox, return the Token of Thievery to Lucius", way = "Redridge Mountains 23.0 52.0 Lucius", doneWhen = questGone(2282) },
