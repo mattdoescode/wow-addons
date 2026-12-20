@@ -366,10 +366,6 @@
         },
         {
           "isLoaded": true,
-          "name": "PlanChecklist"
-        },
-        {
-          "isLoaded": true,
           "name": "QuestCleanup"
         },
         {
@@ -403,7 +399,7 @@
       ],
       "bags": [
         {
-          "freeSlots": 1,
+          "freeSlots": 0,
           "index": 0,
           "items": [
             {
@@ -424,7 +420,9 @@
                 "2 - 4 Damage",
                 "(1.5 damage per second)",
                 "Durability 15 / 20",
-                "\"Miners need a mining pick for digging.\""
+                "\"Miners need a mining pick for digging.\"",
+                "Sell Price: 1|A:coin-copper:14:14:2:0|a",
+                "Sell or List"
               ],
               "type": "Weapon",
               "vendorPriceInCopper": 2,
@@ -445,7 +443,8 @@
               "tooltipLines": [
                 "Soulbound",
                 "Unique",
-                "Use: Returns you to Astranaar.  Speak to an Innkeeper in a different place to change your home location. (1 |4Hr:Hr; Cooldown)"
+                "Use: Returns you to Astranaar.  Speak to an Innkeeper in a different place to change your home location. (1 Hr Cooldown)",
+                "Sell or List"
               ],
               "type": "Miscellaneous",
               "vendorPriceInCopper": 0,
@@ -466,7 +465,9 @@
               "subType": "Food & Drink",
               "tooltipLines": [
                 "Use: Restores 664 health over 24 sec.  Must remain seated while eating.",
-                "Requires Level 15"
+                "Requires Level 15",
+                "Sell Price: 25|A:coin-copper:14:14:2:0|a",
+                "Sell or List"
               ],
               "type": "Consumable",
               "vendorPriceInCopper": 25,
@@ -487,7 +488,8 @@
               "tooltipLines": [
                 "Quest Item",
                 "Unique",
-                "<Right Click to Read>"
+                "<Right Click to Read>",
+                "Sell or List"
               ],
               "type": "Quest",
               "vendorPriceInCopper": 0,
@@ -508,7 +510,8 @@
               "tooltipLines": [
                 "Quest Item",
                 "Unique",
-                "Use: Fill with moonwell water to prepare the bowl to cleanse food placed in it."
+                "Use: Fill with moonwell water to prepare the bowl to cleanse food placed in it.",
+                "Sell or List"
               ],
               "type": "Quest",
               "vendorPriceInCopper": 0,
@@ -529,7 +532,10 @@
               "subType": "Potions",
               "tooltipLines": [
                 "Use: Increases swim speed by 100% for 20 sec.",
-                "Requires Level 10"
+                "Requires Level 10",
+                "Sell Price: 35|A:coin-copper:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
               ],
               "type": "Consumable",
               "vendorPriceInCopper": 35,
@@ -550,7 +556,8 @@
               "tooltipLines": [
                 "Soulbound",
                 "Unique",
-                "\"The writings of a notable Gnome mage. A fine addition to any library's collection.\""
+                "\"The writings of a notable Gnome mage. A fine addition to any library's collection.\"",
+                "Sell or List"
               ],
               "type": "Reagent",
               "vendorPriceInCopper": 0,
@@ -571,7 +578,8 @@
               "tooltipLines": [
                 "Soulbound",
                 "Unique",
-                "\"Somewhat self-indulgent, but nevertheless a fine addition to any library's collection.\""
+                "\"Somewhat self-indulgent, but nevertheless a fine addition to any library's collection.\"",
+                "Sell or List"
               ],
               "type": "Reagent",
               "vendorPriceInCopper": 0,
@@ -592,7 +600,9 @@
               "subType": "Bandages",
               "tooltipLines": [
                 "Use: Heals 84 damage over 6 sec.",
-                "Requires First Aid (1)"
+                "Requires First Aid (1)",
+                "Sell Price: 1|A:coin-silver:14:14:2:0|a 40|A:coin-copper:14:14:2:0|a",
+                "Sell or List"
               ],
               "type": "Consumable",
               "vendorPriceInCopper": 10,
@@ -612,7 +622,10 @@
               "slot": 10,
               "subType": "Metal & Stone",
               "tooltipLines": [
-                "Crafting Reagent"
+                "Crafting Reagent",
+                "Sell Price: 60|A:coin-copper:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
               ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 15,
@@ -633,14 +646,38 @@
               "subType": "Bandages",
               "tooltipLines": [
                 "Use: Heals 84 damage over 6 sec.",
-                "Requires First Aid (1)"
+                "Requires First Aid (1)",
+                "Sell Price: 2|A:coin-silver:14:14:2:0|a",
+                "Sell or List"
               ],
               "type": "Consumable",
               "vendorPriceInCopper": 10,
               "verdict": "vendor"
             },
             {
-              "count": 5,
+              "count": 20,
+              "icon": 7808148,
+              "id": 279981,
+              "isBound": false,
+              "itemLevel": 4,
+              "link": "|cnIQ1:|Hitem:279981::::::::26:1488:::::::::|h[Basic Campfire Kit]|h|r",
+              "marketValueInCopper": 140,
+              "name": "Basic Campfire Kit",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 12,
+              "subType": "Other",
+              "tooltipLines": [
+                "Use: Builds a basic campfire that allows cooking and the placement of up to 3 additional camp features. Players sitting or crafting nearby for 1 min will gain benefits from other camp features.",
+                "Requires Cooking (1)",
+                "Sell or List"
+              ],
+              "type": "Consumable",
+              "vendorPriceInCopper": 0,
+              "verdict": "auction"
+            },
+            {
+              "count": 4,
               "icon": 134832,
               "id": 1710,
               "isBound": false,
@@ -654,7 +691,9 @@
               "subType": "Potions",
               "tooltipLines": [
                 "Use: Restores 569 to 731 health.",
-                "Requires Level 21"
+                "Requires Level 21",
+                "Sell Price: 5|A:coin-silver:14:14:2:0|a",
+                "Sell or List"
               ],
               "type": "Consumable",
               "vendorPriceInCopper": 125,
@@ -675,7 +714,9 @@
               "subType": "Potions",
               "tooltipLines": [
                 "Use: Restores 569 to 731 health.",
-                "Requires Level 21"
+                "Requires Level 21",
+                "Sell Price: 6|A:coin-silver:14:14:2:0|a 25|A:coin-copper:14:14:2:0|a",
+                "Sell or List"
               ],
               "type": "Consumable",
               "vendorPriceInCopper": 125,
@@ -694,7 +735,8 @@
               "slot": 15,
               "subType": "Quest",
               "tooltipLines": [
-                "Quest Item"
+                "Quest Item",
+                "Sell or List"
               ],
               "type": "Quest",
               "vendorPriceInCopper": 0,
@@ -724,7 +766,9 @@
                 "You haven't collected this appearance",
                 "Use: Teaches you how to craft Filigreed Silky Circlet.",
                 "Bolt of Silk Cloth (8), Fine Thread (4), Cerulean Dye, Spider's Silk (6)",
-                "Requires Tailoring (125)"
+                "Requires Tailoring (125)",
+                "Sell Price: 2|A:coin-silver:14:14:2:0|a 50|A:coin-copper:14:14:2:0|a",
+                "Sell or List"
               ],
               "type": "Recipe",
               "vendorPriceInCopper": 250,
@@ -745,7 +789,8 @@
               "tooltipLines": [
                 "Soulbound",
                 "Unique",
-                "Requires Level 15"
+                "Requires Level 15",
+                "Sell or List"
               ],
               "type": "Miscellaneous",
               "vendorPriceInCopper": 0,
@@ -765,31 +810,35 @@
               "slot": 18,
               "subType": "Metal & Stone",
               "tooltipLines": [
-                "Crafting Reagent"
+                "Crafting Reagent",
+                "Sell Price: 3|A:coin-silver:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
               ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 15,
               "verdict": "auction"
             },
             {
-              "count": 20,
-              "icon": 135435,
-              "id": 4470,
+              "count": 1,
+              "icon": 132594,
+              "id": 16882,
               "isBound": false,
-              "itemLevel": 5,
-              "link": "|cnIQ1:|Hitem:4470::::::::26:1488:::::::::|h[Simple Wood]|h|r",
-              "marketValueInCopper": 84,
-              "name": "Simple Wood",
+              "itemLevel": 20,
+              "link": "|cnIQ1:|Hitem:16882::::::::26:1488:::::::::|h[Battered Junkbox]|h|r",
+              "name": "Battered Junkbox",
               "quality": 1,
               "requiredLevel": 0,
               "slot": 19,
-              "subType": "Other",
+              "subType": "Junk",
               "tooltipLines": [
-                "Crafting Reagent"
+                "Locked",
+                "Requires Pick Lock (1)",
+                "Sell or List"
               ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 9,
-              "verdict": "vendor"
+              "type": "Miscellaneous",
+              "vendorPriceInCopper": 0,
+              "verdict": "unknown"
             },
             {
               "count": 20,
@@ -805,7 +854,10 @@
               "slot": 20,
               "subType": "Metal & Stone",
               "tooltipLines": [
-                "Crafting Reagent"
+                "Crafting Reagent",
+                "Sell Price: 3|A:coin-silver:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
               ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 15,
@@ -833,7 +885,10 @@
               "slot": 1,
               "subType": "Other",
               "tooltipLines": [
-                "Use: Increase sharp weapon damage by 2 for 30 minutes. (1 |4Sec:Sec; Cooldown)"
+                "Use: Increase sharp weapon damage by 2 for 30 minutes. (1 Sec Cooldown)",
+                "Sell Price: 30|A:coin-copper:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
               ],
               "type": "Consumable",
               "vendorPriceInCopper": 3,
@@ -853,8 +908,9 @@
               "slot": 2,
               "subType": "Other",
               "tooltipLines": [
-                "Use: Summons a Reagent Bot that allows you and others nearby to purchase reagents.\r\n\r\nRequires a Campfire nearby. All camping features share a cooldown of 1 |4hour:hrs;.",
-                "Requires Engineering (20)"
+                "Use: Summons a Reagent Bot that allows you and others nearby to purchase reagents.\r\n\r\nRequires a Campfire nearby. All camping features share a cooldown of 1 hour.",
+                "Requires Engineering (20)",
+                "Sell or List"
               ],
               "type": "Consumable",
               "vendorPriceInCopper": 0,
@@ -875,7 +931,8 @@
               "tooltipLines": [
                 "Soulbound",
                 "Unique (30)",
-                "\"Medal awarded for fighting in Warsong Gulch\""
+                "\"Medal awarded for fighting in Warsong Gulch\"",
+                "Sell or List"
               ],
               "type": "Consumable",
               "vendorPriceInCopper": 0,
@@ -896,7 +953,9 @@
               "subType": "Bandages",
               "tooltipLines": [
                 "Use: Heals 144 damage over 6 sec.",
-                "Requires First Aid (20)"
+                "Requires First Aid (20)",
+                "Sell Price: 4|A:coin-silver:14:14:2:0|a",
+                "Sell or List"
               ],
               "type": "Consumable",
               "vendorPriceInCopper": 20,
@@ -917,7 +976,9 @@
               "subType": "Bandages",
               "tooltipLines": [
                 "Use: Heals 144 damage over 6 sec.",
-                "Requires First Aid (20)"
+                "Requires First Aid (20)",
+                "Sell Price: 40|A:coin-copper:14:14:2:0|a",
+                "Sell or List"
               ],
               "type": "Consumable",
               "vendorPriceInCopper": 20,
@@ -942,7 +1003,9 @@
                 "(4.4 damage per second)",
                 "Durability 19 / 25",
                 "Requires Engineering (50)",
-                "|cff00ff00<Made by Plow Cushion>|r"
+                "|cff00ff00<Made by Plow Cushion>|r",
+                "Sell Price: 1|A:coin-silver:14:14:2:0|a 30|A:coin-copper:14:14:2:0|a",
+                "Sell or List"
               ],
               "type": "Weapon",
               "vendorPriceInCopper": 144,
@@ -965,7 +1028,9 @@
                 "Main Hand",
                 "1 - 2 Damage",
                 "(0.7 damage per second)",
-                "Durability 12 / 16"
+                "Durability 12 / 16",
+                "Sell Price: 1|A:coin-copper:14:14:2:0|a",
+                "Sell or List"
               ],
               "type": "Weapon",
               "vendorPriceInCopper": 3,
@@ -988,7 +1053,9 @@
                 "Two-Hand",
                 "2 - 4 Damage",
                 "(1.0 damage per second)",
-                "Durability 12 / 16"
+                "Durability 12 / 16",
+                "Sell Price: 1|A:coin-copper:14:14:2:0|a",
+                "Sell or List"
               ],
               "type": "Weapon",
               "vendorPriceInCopper": 4,
@@ -1007,7 +1074,11 @@
               "requiredLevel": 0,
               "slot": 9,
               "subType": "Other",
-              "tooltipLines": {},
+              "tooltipLines": [
+                "Sell Price: 33|A:coin-copper:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
+              ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 33,
               "verdict": "vendor"
@@ -1026,7 +1097,10 @@
               "slot": 10,
               "subType": "Metal & Stone",
               "tooltipLines": [
-                "Crafting Reagent"
+                "Crafting Reagent",
+                "Sell Price: 18|A:coin-silver:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.01g|r"
               ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 100,
@@ -1046,7 +1120,10 @@
               "slot": 11,
               "subType": "Metal & Stone",
               "tooltipLines": [
-                "Crafting Reagent"
+                "Crafting Reagent",
+                "Sell Price: 13|A:coin-silver:14:14:2:0|a 50|A:coin-copper:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.01g|r"
               ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 75,
@@ -1066,7 +1143,10 @@
               "slot": 12,
               "subType": "Metal & Stone",
               "tooltipLines": [
-                "Crafting Reagent"
+                "Crafting Reagent",
+                "Sell Price: 40|A:coin-silver:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.02g|r"
               ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 200,
@@ -1096,7 +1176,10 @@
               "slot": 1,
               "subType": "Cloth",
               "tooltipLines": [
-                "Crafting Reagent"
+                "Crafting Reagent",
+                "Sell Price: 13|A:coin-silver:14:14:2:0|a 50|A:coin-copper:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.01g|r"
               ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 150,
@@ -1116,7 +1199,10 @@
               "slot": 2,
               "subType": "Cloth",
               "tooltipLines": [
-                "Crafting Reagent"
+                "Crafting Reagent",
+                "Sell Price: 2|A:coin-silver:14:14:2:0|a 60|A:coin-copper:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
               ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 13,
@@ -1136,7 +1222,10 @@
               "slot": 3,
               "subType": "Cloth",
               "tooltipLines": [
-                "Crafting Reagent"
+                "Crafting Reagent",
+                "Sell Price: 2|A:coin-silver:14:14:2:0|a 60|A:coin-copper:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
               ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 13,
@@ -1156,7 +1245,10 @@
               "slot": 4,
               "subType": "Cloth",
               "tooltipLines": [
-                "Crafting Reagent"
+                "Crafting Reagent",
+                "Sell Price: 2|A:coin-silver:14:14:2:0|a 60|A:coin-copper:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
               ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 13,
@@ -1176,7 +1268,10 @@
               "slot": 5,
               "subType": "Cloth",
               "tooltipLines": [
-                "Crafting Reagent"
+                "Crafting Reagent",
+                "Sell Price: 2|A:coin-silver:14:14:2:0|a 60|A:coin-copper:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
               ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 13,
@@ -1196,7 +1291,10 @@
               "slot": 6,
               "subType": "Cloth",
               "tooltipLines": [
-                "Crafting Reagent"
+                "Crafting Reagent",
+                "Sell Price: 1|A:coin-silver:14:14:2:0|a 56|A:coin-copper:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
               ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 13,
@@ -1216,7 +1314,10 @@
               "slot": 7,
               "subType": "Parts",
               "tooltipLines": [
-                "Crafting Reagent"
+                "Crafting Reagent",
+                "Sell Price: 40|A:coin-silver:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.02g|r"
               ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 200,
@@ -1236,7 +1337,10 @@
               "slot": 8,
               "subType": "Parts",
               "tooltipLines": [
-                "Crafting Reagent"
+                "Crafting Reagent",
+                "Sell Price: 8|A:coin-silver:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.02g|r"
               ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 200,
@@ -1256,7 +1360,10 @@
               "slot": 9,
               "subType": "Parts",
               "tooltipLines": [
-                "Crafting Reagent"
+                "Crafting Reagent",
+                "Sell Price: 5|A:coin-silver:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
               ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 25,
@@ -1276,7 +1383,10 @@
               "slot": 10,
               "subType": "Parts",
               "tooltipLines": [
-                "Crafting Reagent"
+                "Crafting Reagent",
+                "Sell Price: 5|A:coin-silver:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
               ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 25,
@@ -1296,7 +1406,10 @@
               "slot": 11,
               "subType": "Parts",
               "tooltipLines": [
-                "Crafting Reagent"
+                "Crafting Reagent",
+                "Sell Price: 5|A:coin-silver:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
               ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 25,
@@ -1316,7 +1429,10 @@
               "slot": 12,
               "subType": "Parts",
               "tooltipLines": [
-                "Crafting Reagent"
+                "Crafting Reagent",
+                "Sell Price: 5|A:coin-silver:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
               ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 25,
@@ -1328,7 +1444,7 @@
           "slots": 12
         },
         {
-          "freeSlots": 2,
+          "freeSlots": 0,
           "id": 5765,
           "index": 3,
           "items": [
@@ -1346,7 +1462,10 @@
               "slot": 1,
               "subType": "Parts",
               "tooltipLines": [
-                "Crafting Reagent"
+                "Crafting Reagent",
+                "Sell Price: 2|A:coin-silver:14:14:2:0|a 50|A:coin-copper:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
               ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 25,
@@ -1366,7 +1485,10 @@
               "slot": 2,
               "subType": "Parts",
               "tooltipLines": [
-                "Crafting Reagent"
+                "Crafting Reagent",
+                "Sell Price: 1|A:coin-silver:14:14:2:0|a 92|A:coin-copper:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
               ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 12,
@@ -1394,21 +1516,24 @@
               "verdict": "vendor"
             },
             {
-              "count": 2,
-              "icon": 134360,
-              "id": 11407,
-              "isBound": false,
+              "count": 1,
+              "icon": 134245,
+              "id": 7923,
+              "isBound": true,
               "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:11407::::::::26:1488:::::::::|h[Torn Bear Pelt]|h|r",
-              "marketValueInCopper": 157,
-              "name": "Torn Bear Pelt",
+              "link": "|cnIQ1:|Hitem:7923::::::::26:1488:::::::::|h[Defias Tower Key]|h|r",
+              "name": "Defias Tower Key",
               "quality": 1,
               "requiredLevel": 0,
               "slot": 4,
-              "subType": "Quest",
-              "tooltipLines": {},
-              "type": "Quest",
-              "vendorPriceInCopper": 108,
+              "subType": "Key",
+              "tooltipLines": [
+                "Quest Item",
+                "Unique",
+                "Sell or List"
+              ],
+              "type": "Key",
+              "vendorPriceInCopper": 0,
               "verdict": "vendor"
             },
             {
@@ -1427,7 +1552,8 @@
                 "Quest Item",
                 "Unique",
                 "\"The journal is waterlogged, but in otherwise good condition.\"",
-                "<Right Click to Read>"
+                "<Right Click to Read>",
+                "Sell or List"
               ],
               "type": "Quest",
               "vendorPriceInCopper": 0,
@@ -1446,7 +1572,8 @@
               "slot": 6,
               "subType": "Quest",
               "tooltipLines": [
-                "Quest Item"
+                "Quest Item",
+                "Sell or List"
               ],
               "type": "Quest",
               "vendorPriceInCopper": 0,
@@ -1465,7 +1592,8 @@
               "slot": 7,
               "subType": "Quest",
               "tooltipLines": [
-                "Quest Item"
+                "Quest Item",
+                "Sell or List"
               ],
               "type": "Quest",
               "vendorPriceInCopper": 0,
@@ -1484,7 +1612,8 @@
               "slot": 8,
               "subType": "Quest",
               "tooltipLines": [
-                "Quest Item"
+                "Quest Item",
+                "Sell or List"
               ],
               "type": "Quest",
               "vendorPriceInCopper": 0,
@@ -1503,7 +1632,11 @@
               "requiredLevel": 0,
               "slot": 9,
               "subType": "Reagent",
-              "tooltipLines": {},
+              "tooltipLines": [
+                "Sell Price: 60|A:coin-copper:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
+              ],
               "type": "Miscellaneous",
               "vendorPriceInCopper": 6,
               "verdict": "vendor"
@@ -1526,6 +1659,56 @@
               ],
               "type": "Miscellaneous",
               "vendorPriceInCopper": 0,
+              "verdict": "vendor"
+            },
+            {
+              "count": 2,
+              "icon": 132911,
+              "id": 2592,
+              "isBound": false,
+              "itemLevel": 15,
+              "link": "|cnIQ1:|Hitem:2592::::::::26:1488:::::::::|h[Wool Cloth]|h|r",
+              "marketValueInCopper": 153,
+              "name": "Wool Cloth",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 11,
+              "subType": "Cloth",
+              "tooltipLines": [
+                "Crafting Reagent",
+                "Sell Price: 66|A:coin-copper:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
+              ],
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 33,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 132492,
+              "id": 3378,
+              "isBound": false,
+              "itemLevel": 21,
+              "link": "|cnIQ0:|Hitem:3378::::::::26:1488:::::::::|h[Brocade Belt]|h|r",
+              "marketValueInCopper": 199,
+              "name": "Brocade Belt",
+              "quality": 0,
+              "requiredLevel": 16,
+              "slot": 12,
+              "subType": "Cloth",
+              "tooltipLines": [
+                "Waist",
+                "18 Armor",
+                "Durability 20 / 20",
+                "Requires Level 16",
+                "Sell Price: 1|A:coin-silver:14:14:2:0|a 32|A:coin-copper:14:14:2:0|a",
+                "|cff999999Rogue score 0, worn 10|r",
+                "Sell or List",
+                "|cff999999Vendor 0.01g|r"
+              ],
+              "type": "Armor",
+              "vendorPriceInCopper": 132,
               "verdict": "vendor"
             }
           ],
@@ -1562,7 +1745,8 @@
               "subType": "Other",
               "tooltipLines": [
                 "Use: Fill the crate with any bundle from the following list:|cnIQ1:\r\n- 10 Stranglekelp\r\n- 10 Bruiseweed\r\n- 10 Wild Steelbloom\r\n- 10 Grave Moss\r\n- 10 Kingsblood",
-                "Requires Level 10"
+                "Requires Level 10",
+                "Sell or List"
               ],
               "type": "Consumable",
               "vendorPriceInCopper": 0,
@@ -1583,7 +1767,10 @@
               "subType": "Other",
               "tooltipLines": [
                 "Crafting Reagent",
-                "\"Used by Blacksmiths to remove impurities.\""
+                "\"Used by Blacksmiths to remove impurities.\"",
+                "Sell Price: 1|A:coin-silver:14:14:2:0|a 50|A:coin-copper:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
               ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 25,
@@ -1603,7 +1790,10 @@
               "slot": 3,
               "subType": "Metal & Stone",
               "tooltipLines": [
-                "Crafting Reagent"
+                "Crafting Reagent",
+                "Sell Price: 15|A:coin-silver:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.01g|r"
               ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 150,
@@ -1623,7 +1813,10 @@
               "slot": 4,
               "subType": "Metal & Stone",
               "tooltipLines": [
-                "Crafting Reagent"
+                "Crafting Reagent",
+                "Sell Price: 10|A:coin-silver:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.02g|r"
               ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 200,
@@ -1643,7 +1836,10 @@
               "slot": 5,
               "subType": "Metal & Stone",
               "tooltipLines": [
-                "Crafting Reagent"
+                "Crafting Reagent",
+                "Sell Price: 3|A:coin-silver:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
               ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 15,
@@ -1663,7 +1859,10 @@
               "slot": 6,
               "subType": "Metal & Stone",
               "tooltipLines": [
-                "Crafting Reagent"
+                "Crafting Reagent",
+                "Sell Price: 20|A:coin-silver:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.01g|r"
               ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 100,
@@ -2707,7 +2906,7 @@
         },
         {
           "count": 1,
-          "durability": 29,
+          "durability": 28,
           "durabilityMax": 45,
           "icon": 135058,
           "id": 10405,
@@ -2742,7 +2941,7 @@
         },
         {
           "count": 1,
-          "durability": 62,
+          "durability": 61,
           "durabilityMax": 95,
           "icon": 132719,
           "id": 273805,
@@ -2817,7 +3016,7 @@
         },
         {
           "count": 1,
-          "durability": 16,
+          "durability": 15,
           "durabilityMax": 25,
           "icon": 132605,
           "id": 3202,
@@ -2904,7 +3103,7 @@
         },
         {
           "count": 1,
-          "durability": 51,
+          "durability": 50,
           "durabilityMax": 80,
           "icon": 135346,
           "id": 11121,
@@ -2967,9 +3166,9 @@
         "name": "Plow Cushion",
         "race": "Dwarf",
         "realm": "Forever",
-        "restedXp": 2504,
+        "restedXp": 896,
         "sex": "Male",
-        "xp": 28888,
+        "xp": 30610,
         "xpMax": 36400
       },
       "lastTrainerVisit": {
@@ -3599,15 +3798,815 @@
         "trainerName": "Ormyr Flinteye"
       },
       "location": {
-        "subZone": "Sentinel Hill",
+        "subZone": "The Dust Plains",
         "zone": "Westfall"
       },
-      "money": 42562,
+      "money": 42902,
       "played": {
-        "levelSeconds": 20147,
-        "totalSeconds": 232179
+        "levelSeconds": 20406,
+        "totalSeconds": 232438
       },
       "professionRecipes": {
+        "Cooking": {
+          "maxSkillLevel": 75,
+          "professionName": "Cooking",
+          "recipes": [
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Baked Salmon",
+              "recipeId": 18247
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Barbecued Buzzard Wing",
+              "recipeId": 4094
+            },
+            {
+              "difficulty": "gray",
+              "isLearned": true,
+              "name": "Basic Campfire",
+              "recipeId": 1229737
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Bat Hachee",
+              "recipeId": 1250144
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Bear Brisket",
+              "recipeId": 1250151
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Bear Bruscitti",
+              "recipeId": 1250147
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Beer Basted Boar Ribs",
+              "recipeId": 2795
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Big Bear Steak",
+              "recipeId": 3397
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Blood Sausage",
+              "recipeId": 3371
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Boiled Clams",
+              "recipeId": 6499
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Breakfast Omelette",
+              "recipeId": 1250157
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": true,
+              "name": "Brilliant Smallfish",
+              "recipeId": 7751
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Briny Seafood Stew",
+              "recipeId": 1295805
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Bristle Whisker Catfish",
+              "recipeId": 7755
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Calcified Smoothie",
+              "recipeId": 1249966
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Carrion Surprise",
+              "recipeId": 15863
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": true,
+              "name": "Charred Wolf Meat",
+              "recipeId": 2538
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Clam Chowder",
+              "recipeId": 6501
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Clam Linguine",
+              "recipeId": 1250158
+            },
+            {
+              "difficulty": "gray",
+              "isLearned": false,
+              "name": "Cleansing Stew",
+              "recipeId": 1255241
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Cooked Crab Claw",
+              "recipeId": 2545
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Cooked Glossy Mightfish",
+              "recipeId": 18239
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Cookie's Feast",
+              "recipeId": 1262978
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Coyote Steak",
+              "recipeId": 2541
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Crab Cake",
+              "recipeId": 2544
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Crispy Bat Wing",
+              "recipeId": 15935
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Crispy Lizard Tail",
+              "recipeId": 6418
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Critter Cookie",
+              "recipeId": 1270632
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Crocolisk Gumbo",
+              "recipeId": 3373
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Crocolisk Steak",
+              "recipeId": 3370
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Curiously Tasty Omelet",
+              "recipeId": 3376
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Darkclaw Bisque",
+              "recipeId": 470359
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Dig Rat Stew",
+              "recipeId": 6417
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Dirge's Kickin' Chimaerok Chops",
+              "recipeId": 25659
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Dragonbreath Chili",
+              "recipeId": 15906
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Dry Pork Ribs",
+              "recipeId": 2546
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Egg Nog",
+              "recipeId": 21144
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Expert Campfire",
+              "recipeId": 1291341
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Filet o' Flank",
+              "recipeId": 1225759
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Filet of Redgill",
+              "recipeId": 18241
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Fillet of Frenzy",
+              "recipeId": 6415
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Flank au Poivre",
+              "recipeId": 1250146
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Giant Clam Scorcho",
+              "recipeId": 7213
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Giant Scrambled Eggs",
+              "recipeId": 1250155
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Gingerbread Cookie",
+              "recipeId": 21143
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Goblin Deviled Clams",
+              "recipeId": 6500
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Goldthorn Tea",
+              "recipeId": 13028
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Gooey Spider Cake",
+              "recipeId": 3377
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Goretusk Liver Pie",
+              "recipeId": 2542
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Grand Lobster Banquet",
+              "recipeId": 1225763
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Grilled Squid",
+              "recipeId": 18240
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Heavy Crocolisk Stew",
+              "recipeId": 24418
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Heavy Kodo Stew",
+              "recipeId": 15910
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": true,
+              "name": "Herb Baked Egg",
+              "recipeId": 8604
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Hot Lion Chops",
+              "recipeId": 3398
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Hot Smoked Bass",
+              "recipeId": 18242
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Hot Wolf Ribs",
+              "recipeId": 15856
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Iron Oven",
+              "recipeId": 1263067
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Journeyman Campfire",
+              "recipeId": 1283400
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Jungle Stew",
+              "recipeId": 15861
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Kaldorei Spider Kabob",
+              "recipeId": 6412
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Lean Venison",
+              "recipeId": 6419
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Lean Wolf Steak",
+              "recipeId": 15853
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Lobster Stew",
+              "recipeId": 18245
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Loch Frenzy Delight",
+              "recipeId": 7754
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Longjaw Mud Snapper",
+              "recipeId": 7753
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Mightfish Steak",
+              "recipeId": 18246
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Mithril Headed Trout",
+              "recipeId": 20916
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Monster Omelet",
+              "recipeId": 15933
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Mrrggl Smrrthle",
+              "recipeId": 1249965
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Murloc Fin Soup",
+              "recipeId": 3372
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Mystery Stew",
+              "recipeId": 15865
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Nightfin Soup",
+              "recipeId": 18243
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Peace Tea",
+              "recipeId": 1249957
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Pincer Bites",
+              "recipeId": 1270635
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Plain Ol' Paletusk",
+              "recipeId": 1295834
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Plated Armorfish",
+              "recipeId": 1319313
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Poached Sunscale Salmon",
+              "recipeId": 18244
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Prehistoric Pulled Raptor",
+              "recipeId": 1250152
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Prowler Steak",
+              "recipeId": 1225758
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Raging Raptor Ribs",
+              "recipeId": 1250150
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Rainbow Fin Albacore",
+              "recipeId": 7827
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Raptor Rouladen",
+              "recipeId": 1250153
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Redridge Goulash",
+              "recipeId": 2547
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Roast Raptor",
+              "recipeId": 15855
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": true,
+              "name": "Roasted Boar Meat",
+              "recipeId": 2540
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Roasted Kodo Meat",
+              "recipeId": 6414
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Rockscale Cod",
+              "recipeId": 7828
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Root Tea",
+              "recipeId": 1249959
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Royal Tea",
+              "recipeId": 1249958
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Runn Tum Tuber Surprise",
+              "recipeId": 22761
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Sage's Tea",
+              "recipeId": 1249962
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Sagefish Delight",
+              "recipeId": 25954
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Savory Deviate Delight",
+              "recipeId": 8238
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Savory Stag Sliders",
+              "recipeId": 1250142
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Savory Turtle Stew",
+              "recipeId": 1250145
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Savory Whimsyfin Delight",
+              "recipeId": 1252566
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Scorpid Surprise",
+              "recipeId": 6413
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Seasoned Wolf Kabob",
+              "recipeId": 2549
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Skywall Souffle",
+              "recipeId": 1270633
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Slimy Smoothie",
+              "recipeId": 1249964
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Slitherskin Mackerel",
+              "recipeId": 7752
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Smoked Bear Meat",
+              "recipeId": 8607
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Smoked Desert Dumplings",
+              "recipeId": 24801
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Smoked Redgill",
+              "recipeId": 470370
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Smoked Sagefish",
+              "recipeId": 25704
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Soaring Pamplona",
+              "recipeId": 1250143
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Soothing Turtle Bisque",
+              "recipeId": 3400
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Specklefin Feast",
+              "recipeId": 1225762
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Spiced Chili Crab",
+              "recipeId": 15915
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Spiced Wolf Meat",
+              "recipeId": 2539
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Spicy Smoothie",
+              "recipeId": 1249967
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Spider Sausage",
+              "recipeId": 21175
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Spinefin Halibut",
+              "recipeId": 1247741
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Spotted Yellowtail",
+              "recipeId": 18238
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Steaming Stag Steak",
+              "recipeId": 1250148
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Strider Stew",
+              "recipeId": 6416
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Succulent Pork Ribs",
+              "recipeId": 2548
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Sunny Tea",
+              "recipeId": 1249961
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Sunrise Omelette",
+              "recipeId": 1225760
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Sweetpaw Jam",
+              "recipeId": 1294014
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Swiftstrike Steak",
+              "recipeId": 1250149
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Tasty Lion Steak",
+              "recipeId": 3399
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Tasty Raptor Bites",
+              "recipeId": 1250156
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Tender Wolf Steak",
+              "recipeId": 22480
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Thistle Tea",
+              "recipeId": 9513
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Triage Tea",
+              "recipeId": 1249960
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Twice-Spiced Raptor Slice",
+              "recipeId": 1250154
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Undermine Clam Chowder",
+              "recipeId": 20626
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Venomous Smoothie",
+              "recipeId": 1249963
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Westfall Stew",
+              "recipeId": 2543
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Wicked Smoothie",
+              "recipeId": 1249968
+            }
+          ],
+          "savedAt": "2026-12-19 19:57:12",
+          "skillLevel": 7
+        },
         "Engineering": {
           "maxSkillLevel": 225,
           "professionName": "Engineering",
@@ -5269,8 +6268,234 @@
               "recipeId": 1319162
             }
           ],
-          "savedAt": "2026-12-19 19:06:36",
+          "savedAt": "2026-12-19 19:31:41",
           "skillLevel": 125
+        },
+        "First Aid": {
+          "maxSkillLevel": 150,
+          "professionName": "First Aid",
+          "recipes": [
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Anti-Venom",
+              "recipeId": 7934
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Clever Poultice",
+              "recipeId": 1259343
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Crystal Infused Bandage",
+              "recipeId": 30021
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Dense Runecloth Bandage",
+              "recipeId": 470349
+            },
+            {
+              "difficulty": "gray",
+              "isLearned": true,
+              "name": "First Aid Kit",
+              "recipeId": 1230117
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Greater Healing Potion",
+              "recipeId": 1244434
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Healing Potion",
+              "recipeId": 1244433
+            },
+            {
+              "difficulty": "green",
+              "isLearned": true,
+              "name": "Heavy Linen Bandage",
+              "recipeId": 3276
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Heavy Mageweave Bandage",
+              "recipeId": 10841
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Heavy Runecloth Bandage",
+              "recipeId": 18630
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Heavy Silk Bandage",
+              "recipeId": 7929
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Heavy Wool Bandage",
+              "recipeId": 3278
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Leather Tourniquet",
+              "recipeId": 1259348
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Lesser Healing Potion",
+              "recipeId": 1244432
+            },
+            {
+              "difficulty": "gray",
+              "isLearned": true,
+              "name": "Linen Bandage",
+              "recipeId": 3275
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Mageweave Bandage",
+              "recipeId": 10840
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Major Healing Potion",
+              "recipeId": 1244436
+            },
+            {
+              "difficulty": "green",
+              "isLearned": true,
+              "name": "Minor Healing Potion",
+              "recipeId": 1244431
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Plague Doctor's Laboratory",
+              "recipeId": 1263001
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Potent Anti-Venom",
+              "recipeId": 1259341
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Powerful Anti-Venom",
+              "recipeId": 23787
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Powerful Poultice",
+              "recipeId": 1259345
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Runecloth Bandage",
+              "recipeId": 18629
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Silk Bandage",
+              "recipeId": 7928
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Simple Poultice",
+              "recipeId": 1259342
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Strong Anti-Venom",
+              "recipeId": 7935
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Superior Healing Potion",
+              "recipeId": 1244435
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Superior Poultice",
+              "recipeId": 1259344
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Surgical Tourniquet",
+              "recipeId": 1259349
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Toxin Study",
+              "recipeId": 1262996
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Wool Bandage",
+              "recipeId": 3277
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Woolen Tourniquet",
+              "recipeId": 1259347
+            }
+          ],
+          "savedAt": "2026-12-19 19:31:41",
+          "skillLevel": 75
+        },
+        "Fishing": {
+          "maxSkillLevel": 75,
+          "professionName": "Fishing",
+          "recipes": [
+            {
+              "difficulty": "gray",
+              "isLearned": false,
+              "name": "Fish Bowl",
+              "recipeId": 1229745
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Fishing Hut",
+              "recipeId": 1262998
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Fishing Rack",
+              "recipeId": 1262990
+            }
+          ],
+          "savedAt": "2026-12-19 19:31:41",
+          "skillLevel": 26
         },
         "Mining": {
           "maxSkillLevel": 225,
@@ -5896,8 +7121,8 @@
               "text": "0/1 Klaven Mortwake's Journal"
             },
             {
-              "isFinished": false,
-              "text": "0/1 Defias Tower Key"
+              "isFinished": true,
+              "text": "1/1 Defias Tower Key"
             }
           ],
           "title": "Klaven's Tower",
@@ -6012,8 +7237,8 @@
           "value": 2000
         }
       ],
-      "savedAt": "2026-12-19 19:27:45",
-      "savedAtEpoch": 1797726465,
+      "savedAt": "2026-12-19 20:14:25",
+      "savedAtEpoch": 1797729265,
       "sectionErrors": {},
       "skills": [
         {
@@ -6387,7 +7612,7 @@
           "modifier": 0,
           "name": "Daggers",
           "parentSkillLineID": 0,
-          "rank": 128,
+          "rank": 129,
           "rankCost": 0,
           "skillID": 173,
           "skillLineCategoryID": 6,
@@ -6960,6 +8185,6 @@
       ]
     }
   },
-  "generatedAt": "2026-12-20T00:27:46+00:00",
+  "generatedAt": "2026-12-20T01:14:28+00:00",
   "player": "matt"
 }
