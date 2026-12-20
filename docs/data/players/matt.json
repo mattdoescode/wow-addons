@@ -444,7 +444,7 @@
                 "Soulbound",
                 "Unique",
                 "Use: Returns you to Astranaar.  Speak to an Innkeeper in a different place to change your home location. (1 Hr Cooldown)",
-                "Cooldown remaining: 40 Min 58 Sec",
+                "Cooldown remaining: 23 Min 50 Sec",
                 "Sell or List"
               ],
               "type": "Miscellaneous",
@@ -540,6 +540,33 @@
               ],
               "type": "Consumable",
               "vendorPriceInCopper": 35,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 134520,
+              "id": 6219,
+              "isBound": false,
+              "itemLevel": 10,
+              "link": "|cnIQ1:|Hitem:6219::::::::26:1488::::::::Player-6935-0305653F:|h[Arclight Spanner]|h|r",
+              "marketValueInCopper": 603,
+              "name": "Arclight Spanner",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 7,
+              "subType": "Miscellaneous",
+              "tooltipLines": [
+                "Main Hand",
+                "7 - 14 Damage",
+                "(4.4 damage per second)",
+                "Durability 25 / 25",
+                "Requires Engineering (50)",
+                "|cff00ff00<Made by Plow Cushion>|r",
+                "Sell Price: 1|A:coin-silver:14:14:2:0|a 44|A:coin-copper:14:14:2:0|a",
+                "Sell or List"
+              ],
+              "type": "Weapon",
+              "vendorPriceInCopper": 144,
               "verdict": "vendor"
             },
             {
@@ -745,26 +772,6 @@
               "verdict": "auction"
             },
             {
-              "count": 1,
-              "icon": 132594,
-              "id": 16882,
-              "isBound": false,
-              "itemLevel": 20,
-              "link": "|cnIQ1:|Hitem:16882::::::::26:1488:::::::::|h[Battered Junkbox]|h|r",
-              "name": "Battered Junkbox",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 19,
-              "subType": "Junk",
-              "tooltipLines": [
-                "<Right Click to Open>",
-                "Sell or List"
-              ],
-              "type": "Miscellaneous",
-              "vendorPriceInCopper": 0,
-              "verdict": "unknown"
-            },
-            {
               "count": 20,
               "icon": 135235,
               "id": 2836,
@@ -791,7 +798,7 @@
           "slots": 20
         },
         {
-          "freeSlots": 2,
+          "freeSlots": 3,
           "id": 5765,
           "index": 1,
           "items": [
@@ -910,33 +917,6 @@
             },
             {
               "count": 1,
-              "icon": 134520,
-              "id": 6219,
-              "isBound": false,
-              "itemLevel": 10,
-              "link": "|cnIQ1:|Hitem:6219::::::::26:1488::::::::Player-6935-0305653F:|h[Arclight Spanner]|h|r",
-              "marketValueInCopper": 603,
-              "name": "Arclight Spanner",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 6,
-              "subType": "Miscellaneous",
-              "tooltipLines": [
-                "Main Hand",
-                "7 - 14 Damage",
-                "(4.4 damage per second)",
-                "Durability 25 / 25",
-                "Requires Engineering (50)",
-                "|cff00ff00<Made by Plow Cushion>|r",
-                "Sell Price: 1|A:coin-silver:14:14:2:0|a 44|A:coin-copper:14:14:2:0|a",
-                "Sell or List"
-              ],
-              "type": "Weapon",
-              "vendorPriceInCopper": 144,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
               "icon": 132932,
               "id": 6256,
               "isBound": false,
@@ -1034,7 +1014,7 @@
           "slots": 12
         },
         {
-          "freeSlots": 2,
+          "freeSlots": 4,
           "id": 5765,
           "index": 2,
           "items": [
@@ -1221,52 +1201,6 @@
               "type": "Trade Goods",
               "vendorPriceInCopper": 200,
               "verdict": "auction"
-            },
-            {
-              "count": 20,
-              "icon": 133218,
-              "id": 4404,
-              "isBound": false,
-              "itemLevel": 18,
-              "link": "|cnIQ1:|Hitem:4404::::::::26:1488:::::::::|h[Silver Contact]|h|r",
-              "marketValueInCopper": 38,
-              "name": "Silver Contact",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 11,
-              "subType": "Parts",
-              "tooltipLines": [
-                "Crafting Reagent",
-                "Sell Price: 5|A:coin-silver:14:14:2:0|a",
-                "Sell or List",
-                "|cff999999Vendor 0.00g|r"
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 25,
-              "verdict": "vendor"
-            },
-            {
-              "count": 20,
-              "icon": 133218,
-              "id": 4404,
-              "isBound": false,
-              "itemLevel": 18,
-              "link": "|cnIQ1:|Hitem:4404::::::::26:1488:::::::::|h[Silver Contact]|h|r",
-              "marketValueInCopper": 38,
-              "name": "Silver Contact",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 12,
-              "subType": "Parts",
-              "tooltipLines": [
-                "Crafting Reagent",
-                "Sell Price: 5|A:coin-silver:14:14:2:0|a",
-                "Sell or List",
-                "|cff999999Vendor 0.00g|r"
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 25,
-              "verdict": "vendor"
             }
           ],
           "name": "Black Silk Pack",
@@ -1274,56 +1208,10 @@
           "slots": 12
         },
         {
-          "freeSlots": 0,
+          "freeSlots": 2,
           "id": 5765,
           "index": 3,
           "items": [
-            {
-              "count": 20,
-              "icon": 133218,
-              "id": 4404,
-              "isBound": false,
-              "itemLevel": 18,
-              "link": "|cnIQ1:|Hitem:4404::::::::26:1488:::::::::|h[Silver Contact]|h|r",
-              "marketValueInCopper": 38,
-              "name": "Silver Contact",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 1,
-              "subType": "Parts",
-              "tooltipLines": [
-                "Crafting Reagent",
-                "Sell Price: 5|A:coin-silver:14:14:2:0|a",
-                "Sell or List",
-                "|cff999999Vendor 0.00g|r"
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 25,
-              "verdict": "vendor"
-            },
-            {
-              "count": 20,
-              "icon": 133218,
-              "id": 4404,
-              "isBound": false,
-              "itemLevel": 18,
-              "link": "|cnIQ1:|Hitem:4404::::::::26:1488:::::::::|h[Silver Contact]|h|r",
-              "marketValueInCopper": 38,
-              "name": "Silver Contact",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 2,
-              "subType": "Parts",
-              "tooltipLines": [
-                "Crafting Reagent",
-                "Sell Price: 5|A:coin-silver:14:14:2:0|a",
-                "Sell or List",
-                "|cff999999Vendor 0.00g|r"
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 25,
-              "verdict": "vendor"
-            },
             {
               "count": 10,
               "icon": 133218,
@@ -1576,7 +1464,7 @@
           "slots": 12
         },
         {
-          "freeSlots": 0,
+          "freeSlots": 1,
           "id": 253664,
           "index": 5,
           "items": [
@@ -1619,29 +1507,6 @@
                 "Crafting Reagent",
                 "\"Used by Blacksmiths to remove impurities.\"",
                 "Sell Price: 1|A:coin-silver:14:14:2:0|a 50|A:coin-copper:14:14:2:0|a",
-                "Sell or List",
-                "|cff999999Vendor 0.00g|r"
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 25,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 133970,
-              "id": 3667,
-              "isBound": false,
-              "itemLevel": 23,
-              "link": "|cnIQ1:|Hitem:3667::::::::26:1488:::::::::|h[Tender Crocolisk Meat]|h|r",
-              "marketValueInCopper": 104,
-              "name": "Tender Crocolisk Meat",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 3,
-              "subType": "Cooking",
-              "tooltipLines": [
-                "Crafting Reagent",
-                "Sell Price: 25|A:coin-copper:14:14:2:0|a",
                 "Sell or List",
                 "|cff999999Vendor 0.00g|r"
               ],
@@ -1733,50 +1598,6 @@
             "slots": 32
           },
           {
-            "freeSlots": 4,
-            "id": 253664,
-            "index": 5,
-            "items": [
-              {
-                "count": 1,
-                "icon": 236994,
-                "id": 248686,
-                "isBound": false,
-                "itemLevel": 1,
-                "link": "|cnIQ1:|Hitem:248686::::::::26:1488:::::::::|h[Waylaid Crate: Journeyman Herbs]|h|r",
-                "marketValueInCopper": 4116,
-                "name": "Waylaid Crate: Journeyman Herbs",
-                "quality": 1,
-                "requiredLevel": 10,
-                "slot": 1,
-                "subType": "Other",
-                "type": "Consumable",
-                "vendorPriceInCopper": 0,
-                "verdict": "auction"
-              },
-              {
-                "count": 3,
-                "icon": 132905,
-                "id": 4306,
-                "isBound": false,
-                "itemLevel": 30,
-                "link": "|cnIQ1:|Hitem:4306::::::::26:1488:::::::::|h[Silk Cloth]|h|r",
-                "marketValueInCopper": 203,
-                "name": "Silk Cloth",
-                "quality": 1,
-                "requiredLevel": 0,
-                "slot": 2,
-                "subType": "Cloth",
-                "type": "Trade Goods",
-                "vendorPriceInCopper": 150,
-                "verdict": "vendor"
-              }
-            ],
-            "name": "Linen Reagent Bag",
-            "quality": 1,
-            "slots": 6
-          },
-          {
             "freeSlots": 48,
             "id": 242709,
             "index": 6,
@@ -1786,7 +1607,7 @@
             "slots": 48
           }
         ],
-        "savedAt": "2026-12-19 18:05:22"
+        "savedAt": "2026-12-19 21:18:19"
       },
       "completedQuests": [
         {
@@ -3024,7 +2845,7 @@
         "name": "Plow Cushion",
         "race": "Dwarf",
         "realm": "Forever",
-        "restedXp": 48,
+        "restedXp": 112,
         "sex": "Male",
         "xp": 31901,
         "xpMax": 36400
@@ -3659,10 +3480,10 @@
         "subZone": "Trade District",
         "zone": "Stormwind City"
       },
-      "money": 39135,
+      "money": 41208,
       "played": {
-        "levelSeconds": 25818,
-        "totalSeconds": 237850
+        "levelSeconds": 26158,
+        "totalSeconds": 238190
       },
       "professionRecipes": {
         "Cooking": {
@@ -6570,6 +6391,64 @@
           "isHeader": true,
           "level": 0,
           "objectives": {},
+          "title": "The Stockade"
+        },
+        {
+          "id": 386,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 25,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/1 Head of Targorr"
+            }
+          ],
+          "title": "What Comes Around...",
+          "zone": "The Stockade"
+        },
+        {
+          "id": 387,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 26,
+          "objectives": [
+            {
+              "isFinished": true,
+              "text": "10/10 Defias Prisoner slain"
+            },
+            {
+              "isFinished": false,
+              "text": "7/8 Defias Convict slain"
+            },
+            {
+              "isFinished": true,
+              "text": "8/8 Defias Insurgent slain"
+            }
+          ],
+          "title": "Quell the Uprising",
+          "zone": "The Stockade"
+        },
+        {
+          "id": 388,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 26,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/10 Red Wool Bandana"
+            }
+          ],
+          "title": "The Color of Blood",
+          "zone": "The Stockade"
+        },
+        {
+          "id": 0,
+          "isComplete": false,
+          "isHeader": true,
+          "level": 0,
+          "objectives": {},
           "title": "Arathi Basin"
         },
         {
@@ -6757,64 +6636,6 @@
           ],
           "title": "You're Hired!",
           "zone": "Redridge Mountains"
-        },
-        {
-          "id": 0,
-          "isComplete": false,
-          "isHeader": true,
-          "level": 0,
-          "objectives": {},
-          "title": "The Stockade"
-        },
-        {
-          "id": 386,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 25,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "0/1 Head of Targorr"
-            }
-          ],
-          "title": "What Comes Around...",
-          "zone": "The Stockade"
-        },
-        {
-          "id": 387,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 26,
-          "objectives": [
-            {
-              "isFinished": true,
-              "text": "10/10 Defias Prisoner slain"
-            },
-            {
-              "isFinished": false,
-              "text": "7/8 Defias Convict slain"
-            },
-            {
-              "isFinished": true,
-              "text": "8/8 Defias Insurgent slain"
-            }
-          ],
-          "title": "Quell the Uprising",
-          "zone": "The Stockade"
-        },
-        {
-          "id": 388,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 26,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "0/10 Red Wool Bandana"
-            }
-          ],
-          "title": "The Color of Blood",
-          "zone": "The Stockade"
         },
         {
           "id": 0,
@@ -7186,8 +7007,8 @@
           "value": 2000
         }
       ],
-      "savedAt": "2026-12-19 21:03:37",
-      "savedAtEpoch": 1797732217,
+      "savedAt": "2026-12-19 21:20:44",
+      "savedAtEpoch": 1797733244,
       "sectionErrors": {},
       "skills": [
         {
@@ -8134,6 +7955,6 @@
       ]
     }
   },
-  "generatedAt": "2026-12-20T02:03:39+00:00",
+  "generatedAt": "2026-12-20T02:22:20+00:00",
   "player": "matt"
 }
