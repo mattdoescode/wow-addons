@@ -132,12 +132,29 @@ local function printLayout()
   end
 end
 
-local RIGHT_BAR_FIRST_SLOT = 25
-local RIGHT_BARS_LAST_SLOT = 48
+local ACTION_BUTTON_FRAME_PREFIXES = {
+  "MultiBarRightButton", "MultiBarLeftButton", "MultiBar5Button", "MultiBar6Button", "MultiBar7Button",
+  "MultiBarBottomRightButton", "MultiBarBottomLeftButton",
+}
+local BUTTONS_PER_BAR = 12
+
+local function readButtonActionSlot(actionButton)
+  local actionSlot = actionButton.action or (actionButton.GetAttribute and actionButton:GetAttribute("action"))
+  return tonumber(actionSlot)
+end
+
+local function isOnRightSideOfScreen(actionButton)
+  local centerX = actionButton:GetCenter()
+  return centerX ~= nil and centerX > UIParent:GetWidth() / 2
+end
 
 local function findEmptyRightBarSlot()
-  for slot = RIGHT_BAR_FIRST_SLOT, RIGHT_BARS_LAST_SLOT do
-    if not GetActionInfo(slot) then return slot end
+  for _, framePrefix in ipairs(ACTION_BUTTON_FRAME_PREFIXES) do
+    for buttonIndex = 1, BUTTONS_PER_BAR do
+      local actionButton = _G[framePrefix .. buttonIndex]
+      local actionSlot = actionButton and actionButton:IsVisible() and isOnRightSideOfScreen(actionButton) and readButtonActionSlot(actionButton)
+      if actionSlot and not GetActionInfo(actionSlot) then return actionSlot end
+    end
   end
   return nil
 end
@@ -149,7 +166,7 @@ local function addToRightBar(spellName)
   end
   local emptySlot = findEmptyRightBarSlot()
   if not emptySlot then
-    printMessage("the right-side bars are full.")
+    printMessage("no empty slot on a bar showing on the right side of your screen.")
     return
   end
   ClearCursor()
@@ -182,5 +199,5 @@ SlashCmdList.HOTBARSETUP = function(input)
   end
   printMessage("/hotbar show: list the layout without changing anything")
   printMessage("/hotbar apply: put it on your bars (replaces those slots, binds Shift + 1 to = to the bottom left bar)")
-  printMessage("/hotbar add <spell name>: put one spell in the first empty slot of your right-side bars")
+  printMessage("/hotbar add <spell name>: put one spell (exact name, e.g. Pick Lock) in the first empty slot of your right-side bars")
 end

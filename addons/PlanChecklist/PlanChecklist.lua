@@ -73,6 +73,12 @@ local CONDITION_CHECKS = {
   carryingNone = function(condition) return countCarried(condition.itemId) == 0 end,
   questGone = function(condition) return not C_QuestLog.IsOnQuest(condition.questId) end,
   actionSlotHolds = function(condition) return readActionSpellName(condition.slot) == condition.spellName end,
+  allOf = function(condition)
+    for _, innerCondition in ipairs(condition.conditions) do
+      if not isConditionMet(innerCondition) then return false end
+    end
+    return true
+  end,
   anyOf = function(condition)
     for _, innerCondition in ipairs(condition.conditions) do
       if isConditionMet(innerCondition) then return true end

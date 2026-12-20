@@ -99,6 +99,18 @@ local function describeEquippedBag(bagIndex, container)
   container.quality = bagQuality
 end
 
+local function readTooltipLines(bagIndex, slotIndex)
+  if not (C_TooltipInfo and C_TooltipInfo.GetBagItem) then return nil end
+  local didSucceed, tooltipData = pcall(C_TooltipInfo.GetBagItem, bagIndex, slotIndex)
+  if not didSucceed or not tooltipData or not tooltipData.lines then return nil end
+  local lines = {}
+  for lineIndex = 2, #tooltipData.lines do
+    local leftText = tooltipData.lines[lineIndex].leftText
+    if leftText and leftText ~= "" then table.insert(lines, leftText) end
+  end
+  return lines
+end
+
 local function collectContainer(bagIndex)
   local slotCount = containerSlotCount(bagIndex)
   if slotCount == 0 then return nil end
@@ -109,6 +121,7 @@ local function collectContainer(bagIndex)
     if itemLink then
       local item = describeItem(itemLink, stackCount, isBound)
       item.slot = slotIndex
+      item.tooltipLines = readTooltipLines(bagIndex, slotIndex)
       table.insert(container.items, item)
     end
   end
