@@ -1,6 +1,308 @@
 {
   "characters": {
     "Forever-Plow Cushion": {
+      "actionBars": [
+        {
+          "actionId": 1759,
+          "actionType": "spell",
+          "name": "Sinister Strike",
+          "slot": 1
+        },
+        {
+          "actionId": 6762,
+          "actionType": "spell",
+          "name": "Eviscerate",
+          "slot": 2
+        },
+        {
+          "actionId": 5171,
+          "actionType": "spell",
+          "name": "Slice and Dice",
+          "slot": 3
+        },
+        {
+          "actionId": 1767,
+          "actionType": "spell",
+          "name": "Kick",
+          "slot": 4
+        },
+        {
+          "actionId": 1777,
+          "actionType": "spell",
+          "name": "Gouge",
+          "slot": 5
+        },
+        {
+          "actionId": 1943,
+          "actionType": "spell",
+          "name": "Rupture",
+          "slot": 6
+        },
+        {
+          "actionId": 5277,
+          "actionType": "spell",
+          "name": "Evasion",
+          "slot": 7
+        },
+        {
+          "actionId": 2983,
+          "actionType": "spell",
+          "name": "Sprint",
+          "slot": 8
+        },
+        {
+          "actionId": 2764,
+          "actionType": "spell",
+          "name": "Throw",
+          "slot": 9
+        },
+        {
+          "actionId": 1966,
+          "actionType": "spell",
+          "name": "Feint",
+          "slot": 10
+        },
+        {
+          "actionId": 8649,
+          "actionType": "spell",
+          "name": "Expose Armor",
+          "slot": 11
+        },
+        {
+          "actionId": 1785,
+          "actionType": "spell",
+          "name": "Stealth",
+          "slot": 12
+        },
+        {
+          "actionId": 1804,
+          "actionType": "spell",
+          "name": "Pick Lock",
+          "slot": 25
+        },
+        {
+          "actionId": 14166,
+          "actionType": "item",
+          "name": "Buccaneer's Bracers",
+          "slot": 37
+        },
+        {
+          "actionId": 1,
+          "actionType": "macro",
+          "name": "Update Site",
+          "slot": 38
+        },
+        {
+          "actionId": 7620,
+          "actionType": "spell",
+          "name": "Fishing",
+          "slot": 39
+        },
+        {
+          "actionId": 929,
+          "actionType": "item",
+          "name": "Healing Potion",
+          "slot": 49
+        },
+        {
+          "actionId": 858,
+          "actionType": "item",
+          "name": "Lesser Healing Potion",
+          "slot": 50
+        },
+        {
+          "actionId": 118,
+          "actionType": "item",
+          "name": "Minor Healing Potion",
+          "slot": 51
+        },
+        {
+          "actionId": 733,
+          "actionType": "item",
+          "name": "Westfall Stew",
+          "slot": 52
+        },
+        {
+          "actionId": 3388,
+          "actionType": "item",
+          "name": "Lesser Troll's Blood Elixir",
+          "slot": 53
+        },
+        {
+          "actionId": 2458,
+          "actionType": "item",
+          "name": "Elixir of Minor Fortitude",
+          "slot": 54
+        },
+        {
+          "actionId": 6219,
+          "actionType": "item",
+          "name": "Arclight Spanner",
+          "slot": 55
+        },
+        {
+          "actionId": 13536,
+          "actionType": "item",
+          "name": "Horn of Awakening",
+          "slot": 56
+        },
+        {
+          "actionId": 899,
+          "actionType": "item",
+          "name": "Venom Web Fang",
+          "slot": 57
+        },
+        {
+          "actionId": 2046,
+          "actionType": "item",
+          "name": "Bluegill Kukri",
+          "slot": 58
+        },
+        {
+          "actionId": 6256,
+          "actionType": "item",
+          "name": "Fishing Pole",
+          "slot": 59
+        },
+        {
+          "actionId": 279950,
+          "actionType": "item",
+          "name": "Reagent Bot",
+          "slot": 60
+        },
+        {
+          "actionId": 1856,
+          "actionType": "spell",
+          "name": "Vanish",
+          "slot": 61
+        },
+        {
+          "actionId": 20594,
+          "actionType": "spell",
+          "name": "Stoneform",
+          "slot": 62
+        },
+        {
+          "actionId": 2581,
+          "actionType": "item",
+          "name": "Heavy Linen Bandage",
+          "slot": 63
+        },
+        {
+          "actionId": 1710,
+          "actionType": "item",
+          "name": "Greater Healing Potion",
+          "slot": 64
+        },
+        {
+          "actionId": 1329283,
+          "actionType": "spell",
+          "name": "Shank",
+          "slot": 65
+        },
+        {
+          "actionId": 1804,
+          "actionType": "spell",
+          "name": "Pick Lock",
+          "slot": 66
+        },
+        {
+          "actionId": 2580,
+          "actionType": "spell",
+          "name": "Find Minerals",
+          "slot": 67
+        },
+        {
+          "actionId": 6948,
+          "actionType": "item",
+          "name": "Hearthstone",
+          "slot": 68
+        },
+        {
+          "actionId": 414,
+          "actionType": "item",
+          "name": "Dalaran Sharp",
+          "slot": 69
+        },
+        {
+          "actionId": 2862,
+          "actionType": "item",
+          "name": "Rough Sharpening Stone",
+          "slot": 70
+        },
+        {
+          "actionId": 4542,
+          "actionType": "item",
+          "name": "Moist Cornbread",
+          "slot": 71
+        },
+        {
+          "actionId": 1710,
+          "actionType": "item",
+          "name": "Greater Healing Potion",
+          "slot": 72
+        },
+        {
+          "actionId": 1833,
+          "actionType": "spell",
+          "name": "Cheap Shot",
+          "slot": 73
+        },
+        {
+          "actionId": 8631,
+          "actionType": "spell",
+          "name": "Garrote",
+          "slot": 74
+        },
+        {
+          "actionId": 6770,
+          "actionType": "spell",
+          "name": "Sap",
+          "slot": 75
+        },
+        {
+          "actionId": 921,
+          "actionType": "spell",
+          "name": "Pick Pocket",
+          "slot": 76
+        },
+        {
+          "actionId": 1725,
+          "actionType": "spell",
+          "name": "Distract",
+          "slot": 77
+        },
+        {
+          "actionId": 1759,
+          "actionType": "spell",
+          "name": "Sinister Strike",
+          "slot": 78
+        },
+        {
+          "actionId": 5277,
+          "actionType": "spell",
+          "name": "Evasion",
+          "slot": 79
+        },
+        {
+          "actionId": 2983,
+          "actionType": "spell",
+          "name": "Sprint",
+          "slot": 80
+        },
+        {
+          "actionId": 2764,
+          "actionType": "spell",
+          "name": "Throw",
+          "slot": 81
+        },
+        {
+          "actionId": 1785,
+          "actionType": "spell",
+          "name": "Stealth",
+          "slot": 84
+        }
+      ],
       "addons": [
         {
           "isLoaded": false,
@@ -64,6 +366,10 @@
         },
         {
           "isLoaded": true,
+          "name": "PlanChecklist"
+        },
+        {
+          "isLoaded": true,
           "name": "QuestCleanup"
         },
         {
@@ -97,7 +403,7 @@
       ],
       "bags": [
         {
-          "freeSlots": 0,
+          "freeSlots": 1,
           "index": 0,
           "items": [
             {
@@ -113,6 +419,13 @@
               "requiredLevel": 1,
               "slot": 1,
               "subType": "Miscellaneous",
+              "tooltipLines": [
+                "Main Hand",
+                "2 - 4 Damage",
+                "(1.5 damage per second)",
+                "Durability 15 / 20",
+                "\"Miners need a mining pick for digging.\""
+              ],
               "type": "Weapon",
               "vendorPriceInCopper": 2,
               "verdict": "vendor"
@@ -129,6 +442,11 @@
               "requiredLevel": 0,
               "slot": 2,
               "subType": "Junk",
+              "tooltipLines": [
+                "Soulbound",
+                "Unique",
+                "Use: Returns you to Astranaar.  Speak to an Innkeeper in a different place to change your home location. (1 |4Hr:Hr; Cooldown)"
+              ],
               "type": "Miscellaneous",
               "vendorPriceInCopper": 0,
               "verdict": "vendor"
@@ -146,6 +464,10 @@
               "requiredLevel": 15,
               "slot": 3,
               "subType": "Food & Drink",
+              "tooltipLines": [
+                "Use: Restores 664 health over 24 sec.  Must remain seated while eating.",
+                "Requires Level 15"
+              ],
               "type": "Consumable",
               "vendorPriceInCopper": 25,
               "verdict": "vendor"
@@ -162,6 +484,11 @@
               "requiredLevel": 0,
               "slot": 4,
               "subType": "Quest",
+              "tooltipLines": [
+                "Quest Item",
+                "Unique",
+                "<Right Click to Read>"
+              ],
               "type": "Quest",
               "vendorPriceInCopper": 0,
               "verdict": "vendor"
@@ -178,6 +505,11 @@
               "requiredLevel": 0,
               "slot": 5,
               "subType": "Quest",
+              "tooltipLines": [
+                "Quest Item",
+                "Unique",
+                "Use: Fill with moonwell water to prepare the bowl to cleanse food placed in it."
+              ],
               "type": "Quest",
               "vendorPriceInCopper": 0,
               "verdict": "vendor"
@@ -195,6 +527,10 @@
               "requiredLevel": 10,
               "slot": 6,
               "subType": "Potions",
+              "tooltipLines": [
+                "Use: Increases swim speed by 100% for 20 sec.",
+                "Requires Level 10"
+              ],
               "type": "Consumable",
               "vendorPriceInCopper": 35,
               "verdict": "vendor"
@@ -211,6 +547,11 @@
               "requiredLevel": 0,
               "slot": 7,
               "subType": "Reagent",
+              "tooltipLines": [
+                "Soulbound",
+                "Unique",
+                "\"The writings of a notable Gnome mage. A fine addition to any library's collection.\""
+              ],
               "type": "Reagent",
               "vendorPriceInCopper": 0,
               "verdict": "vendor"
@@ -227,6 +568,11 @@
               "requiredLevel": 0,
               "slot": 8,
               "subType": "Reagent",
+              "tooltipLines": [
+                "Soulbound",
+                "Unique",
+                "\"Somewhat self-indulgent, but nevertheless a fine addition to any library's collection.\""
+              ],
               "type": "Reagent",
               "vendorPriceInCopper": 0,
               "verdict": "vendor"
@@ -244,6 +590,10 @@
               "requiredLevel": 0,
               "slot": 9,
               "subType": "Bandages",
+              "tooltipLines": [
+                "Use: Heals 84 damage over 6 sec.",
+                "Requires First Aid (1)"
+              ],
               "type": "Consumable",
               "vendorPriceInCopper": 10,
               "verdict": "vendor"
@@ -261,6 +611,9 @@
               "requiredLevel": 0,
               "slot": 10,
               "subType": "Metal & Stone",
+              "tooltipLines": [
+                "Crafting Reagent"
+              ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 15,
               "verdict": "vendor"
@@ -278,25 +631,12 @@
               "requiredLevel": 0,
               "slot": 11,
               "subType": "Bandages",
+              "tooltipLines": [
+                "Use: Heals 84 damage over 6 sec.",
+                "Requires First Aid (1)"
+              ],
               "type": "Consumable",
               "vendorPriceInCopper": 10,
-              "verdict": "vendor"
-            },
-            {
-              "count": 5,
-              "icon": 132179,
-              "id": 5134,
-              "isBound": false,
-              "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:5134::::::::26:1488:::::::::|h[Small Furry Paw]|h|r",
-              "marketValueInCopper": 118,
-              "name": "Small Furry Paw",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 12,
-              "subType": "Quest",
-              "type": "Quest",
-              "vendorPriceInCopper": 92,
               "verdict": "vendor"
             },
             {
@@ -312,6 +652,10 @@
               "requiredLevel": 21,
               "slot": 13,
               "subType": "Potions",
+              "tooltipLines": [
+                "Use: Restores 569 to 731 health.",
+                "Requires Level 21"
+              ],
               "type": "Consumable",
               "vendorPriceInCopper": 125,
               "verdict": "vendor"
@@ -329,6 +673,10 @@
               "requiredLevel": 21,
               "slot": 14,
               "subType": "Potions",
+              "tooltipLines": [
+                "Use: Restores 569 to 731 health.",
+                "Requires Level 21"
+              ],
               "type": "Consumable",
               "vendorPriceInCopper": 125,
               "verdict": "vendor"
@@ -345,6 +693,9 @@
               "requiredLevel": 0,
               "slot": 15,
               "subType": "Quest",
+              "tooltipLines": [
+                "Quest Item"
+              ],
               "type": "Quest",
               "vendorPriceInCopper": 0,
               "verdict": "vendor"
@@ -362,6 +713,19 @@
               "requiredLevel": 1,
               "slot": 16,
               "subType": "Tailoring",
+              "tooltipLines": [
+                "\nFiligreed Silky Circlet",
+                "Binds when picked up",
+                "Head",
+                "38 Armor",
+                "+12 Stamina",
+                "Equip: Increases damage done by Frost spells and effects by up to 14.",
+                "Requires Level 25",
+                "You haven't collected this appearance",
+                "Use: Teaches you how to craft Filigreed Silky Circlet.",
+                "Bolt of Silk Cloth (8), Fine Thread (4), Cerulean Dye, Spider's Silk (6)",
+                "Requires Tailoring (125)"
+              ],
               "type": "Recipe",
               "vendorPriceInCopper": 250,
               "verdict": "vendor"
@@ -378,6 +742,11 @@
               "requiredLevel": 15,
               "slot": 17,
               "subType": "Reagent",
+              "tooltipLines": [
+                "Soulbound",
+                "Unique",
+                "Requires Level 15"
+              ],
               "type": "Miscellaneous",
               "vendorPriceInCopper": 0,
               "verdict": "vendor"
@@ -395,6 +764,9 @@
               "requiredLevel": 0,
               "slot": 18,
               "subType": "Metal & Stone",
+              "tooltipLines": [
+                "Crafting Reagent"
+              ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 15,
               "verdict": "auction"
@@ -412,6 +784,9 @@
               "requiredLevel": 0,
               "slot": 19,
               "subType": "Other",
+              "tooltipLines": [
+                "Crafting Reagent"
+              ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 9,
               "verdict": "vendor"
@@ -429,6 +804,9 @@
               "requiredLevel": 0,
               "slot": 20,
               "subType": "Metal & Stone",
+              "tooltipLines": [
+                "Crafting Reagent"
+              ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 15,
               "verdict": "auction"
@@ -454,6 +832,9 @@
               "requiredLevel": 1,
               "slot": 1,
               "subType": "Other",
+              "tooltipLines": [
+                "Use: Increase sharp weapon damage by 2 for 30 minutes. (1 |4Sec:Sec; Cooldown)"
+              ],
               "type": "Consumable",
               "vendorPriceInCopper": 3,
               "verdict": "vendor"
@@ -471,6 +852,10 @@
               "requiredLevel": 0,
               "slot": 2,
               "subType": "Other",
+              "tooltipLines": [
+                "Use: Summons a Reagent Bot that allows you and others nearby to purchase reagents.\r\n\r\nRequires a Campfire nearby. All camping features share a cooldown of 1 |4hour:hrs;.",
+                "Requires Engineering (20)"
+              ],
               "type": "Consumable",
               "vendorPriceInCopper": 0,
               "verdict": "vendor"
@@ -487,6 +872,11 @@
               "requiredLevel": 0,
               "slot": 3,
               "subType": "Other",
+              "tooltipLines": [
+                "Soulbound",
+                "Unique (30)",
+                "\"Medal awarded for fighting in Warsong Gulch\""
+              ],
               "type": "Consumable",
               "vendorPriceInCopper": 0,
               "verdict": "vendor"
@@ -504,6 +894,10 @@
               "requiredLevel": 0,
               "slot": 4,
               "subType": "Bandages",
+              "tooltipLines": [
+                "Use: Heals 144 damage over 6 sec.",
+                "Requires First Aid (20)"
+              ],
               "type": "Consumable",
               "vendorPriceInCopper": 20,
               "verdict": "vendor"
@@ -521,6 +915,10 @@
               "requiredLevel": 0,
               "slot": 5,
               "subType": "Bandages",
+              "tooltipLines": [
+                "Use: Heals 144 damage over 6 sec.",
+                "Requires First Aid (20)"
+              ],
               "type": "Consumable",
               "vendorPriceInCopper": 20,
               "verdict": "vendor"
@@ -538,6 +936,14 @@
               "requiredLevel": 0,
               "slot": 6,
               "subType": "Miscellaneous",
+              "tooltipLines": [
+                "Main Hand",
+                "7 - 14 Damage",
+                "(4.4 damage per second)",
+                "Durability 19 / 25",
+                "Requires Engineering (50)",
+                "|cff00ff00<Made by Plow Cushion>|r"
+              ],
               "type": "Weapon",
               "vendorPriceInCopper": 144,
               "verdict": "vendor"
@@ -555,6 +961,12 @@
               "requiredLevel": 1,
               "slot": 7,
               "subType": "Miscellaneous",
+              "tooltipLines": [
+                "Main Hand",
+                "1 - 2 Damage",
+                "(0.7 damage per second)",
+                "Durability 12 / 16"
+              ],
               "type": "Weapon",
               "vendorPriceInCopper": 3,
               "verdict": "vendor"
@@ -572,6 +984,12 @@
               "requiredLevel": 0,
               "slot": 8,
               "subType": "Fishing Pole",
+              "tooltipLines": [
+                "Two-Hand",
+                "2 - 4 Damage",
+                "(1.0 damage per second)",
+                "Durability 12 / 16"
+              ],
               "type": "Weapon",
               "vendorPriceInCopper": 4,
               "verdict": "vendor"
@@ -589,6 +1007,7 @@
               "requiredLevel": 0,
               "slot": 9,
               "subType": "Other",
+              "tooltipLines": {},
               "type": "Trade Goods",
               "vendorPriceInCopper": 33,
               "verdict": "vendor"
@@ -606,6 +1025,9 @@
               "requiredLevel": 0,
               "slot": 10,
               "subType": "Metal & Stone",
+              "tooltipLines": [
+                "Crafting Reagent"
+              ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 100,
               "verdict": "auction"
@@ -623,6 +1045,9 @@
               "requiredLevel": 0,
               "slot": 11,
               "subType": "Metal & Stone",
+              "tooltipLines": [
+                "Crafting Reagent"
+              ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 75,
               "verdict": "auction"
@@ -640,6 +1065,9 @@
               "requiredLevel": 0,
               "slot": 12,
               "subType": "Metal & Stone",
+              "tooltipLines": [
+                "Crafting Reagent"
+              ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 200,
               "verdict": "auction"
@@ -667,6 +1095,9 @@
               "requiredLevel": 0,
               "slot": 1,
               "subType": "Cloth",
+              "tooltipLines": [
+                "Crafting Reagent"
+              ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 150,
               "verdict": "vendor"
@@ -684,6 +1115,9 @@
               "requiredLevel": 0,
               "slot": 2,
               "subType": "Cloth",
+              "tooltipLines": [
+                "Crafting Reagent"
+              ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 13,
               "verdict": "vendor"
@@ -701,6 +1135,9 @@
               "requiredLevel": 0,
               "slot": 3,
               "subType": "Cloth",
+              "tooltipLines": [
+                "Crafting Reagent"
+              ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 13,
               "verdict": "vendor"
@@ -718,6 +1155,9 @@
               "requiredLevel": 0,
               "slot": 4,
               "subType": "Cloth",
+              "tooltipLines": [
+                "Crafting Reagent"
+              ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 13,
               "verdict": "vendor"
@@ -735,6 +1175,9 @@
               "requiredLevel": 0,
               "slot": 5,
               "subType": "Cloth",
+              "tooltipLines": [
+                "Crafting Reagent"
+              ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 13,
               "verdict": "vendor"
@@ -752,6 +1195,9 @@
               "requiredLevel": 0,
               "slot": 6,
               "subType": "Cloth",
+              "tooltipLines": [
+                "Crafting Reagent"
+              ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 13,
               "verdict": "vendor"
@@ -769,6 +1215,9 @@
               "requiredLevel": 0,
               "slot": 7,
               "subType": "Parts",
+              "tooltipLines": [
+                "Crafting Reagent"
+              ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 200,
               "verdict": "auction"
@@ -786,6 +1235,9 @@
               "requiredLevel": 0,
               "slot": 8,
               "subType": "Parts",
+              "tooltipLines": [
+                "Crafting Reagent"
+              ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 200,
               "verdict": "auction"
@@ -803,6 +1255,9 @@
               "requiredLevel": 0,
               "slot": 9,
               "subType": "Parts",
+              "tooltipLines": [
+                "Crafting Reagent"
+              ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 25,
               "verdict": "vendor"
@@ -820,6 +1275,9 @@
               "requiredLevel": 0,
               "slot": 10,
               "subType": "Parts",
+              "tooltipLines": [
+                "Crafting Reagent"
+              ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 25,
               "verdict": "vendor"
@@ -837,6 +1295,9 @@
               "requiredLevel": 0,
               "slot": 11,
               "subType": "Parts",
+              "tooltipLines": [
+                "Crafting Reagent"
+              ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 25,
               "verdict": "vendor"
@@ -854,6 +1315,9 @@
               "requiredLevel": 0,
               "slot": 12,
               "subType": "Parts",
+              "tooltipLines": [
+                "Crafting Reagent"
+              ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 25,
               "verdict": "vendor"
@@ -881,6 +1345,9 @@
               "requiredLevel": 0,
               "slot": 1,
               "subType": "Parts",
+              "tooltipLines": [
+                "Crafting Reagent"
+              ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 25,
               "verdict": "vendor"
@@ -898,6 +1365,9 @@
               "requiredLevel": 0,
               "slot": 2,
               "subType": "Parts",
+              "tooltipLines": [
+                "Crafting Reagent"
+              ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 12,
               "verdict": "auction"
@@ -914,6 +1384,11 @@
               "requiredLevel": 0,
               "slot": 3,
               "subType": "Book",
+              "tooltipLines": [
+                "Soulbound",
+                "Unique",
+                "<Right Click to Read>"
+              ],
               "type": "Recipe",
               "vendorPriceInCopper": 0,
               "verdict": "vendor"
@@ -931,6 +1406,7 @@
               "requiredLevel": 0,
               "slot": 4,
               "subType": "Quest",
+              "tooltipLines": {},
               "type": "Quest",
               "vendorPriceInCopper": 108,
               "verdict": "vendor"
@@ -947,6 +1423,12 @@
               "requiredLevel": 0,
               "slot": 5,
               "subType": "Quest",
+              "tooltipLines": [
+                "Quest Item",
+                "Unique",
+                "\"The journal is waterlogged, but in otherwise good condition.\"",
+                "<Right Click to Read>"
+              ],
               "type": "Quest",
               "vendorPriceInCopper": 0,
               "verdict": "vendor"
@@ -963,6 +1445,9 @@
               "requiredLevel": 0,
               "slot": 6,
               "subType": "Quest",
+              "tooltipLines": [
+                "Quest Item"
+              ],
               "type": "Quest",
               "vendorPriceInCopper": 0,
               "verdict": "vendor"
@@ -979,6 +1464,9 @@
               "requiredLevel": 0,
               "slot": 7,
               "subType": "Quest",
+              "tooltipLines": [
+                "Quest Item"
+              ],
               "type": "Quest",
               "vendorPriceInCopper": 0,
               "verdict": "vendor"
@@ -995,6 +1483,9 @@
               "requiredLevel": 0,
               "slot": 8,
               "subType": "Quest",
+              "tooltipLines": [
+                "Quest Item"
+              ],
               "type": "Quest",
               "vendorPriceInCopper": 0,
               "verdict": "vendor"
@@ -1012,6 +1503,7 @@
               "requiredLevel": 0,
               "slot": 9,
               "subType": "Reagent",
+              "tooltipLines": {},
               "type": "Miscellaneous",
               "vendorPriceInCopper": 6,
               "verdict": "vendor"
@@ -1028,6 +1520,10 @@
               "requiredLevel": 1,
               "slot": 10,
               "subType": "Junk",
+              "tooltipLines": [
+                "Soulbound",
+                "\"Deliver the completed crate to your faction's trade representative.\""
+              ],
               "type": "Miscellaneous",
               "vendorPriceInCopper": 0,
               "verdict": "vendor"
@@ -1064,6 +1560,10 @@
               "requiredLevel": 10,
               "slot": 1,
               "subType": "Other",
+              "tooltipLines": [
+                "Use: Fill the crate with any bundle from the following list:|cnIQ1:\r\n- 10 Stranglekelp\r\n- 10 Bruiseweed\r\n- 10 Wild Steelbloom\r\n- 10 Grave Moss\r\n- 10 Kingsblood",
+                "Requires Level 10"
+              ],
               "type": "Consumable",
               "vendorPriceInCopper": 0,
               "verdict": "auction"
@@ -1081,6 +1581,10 @@
               "requiredLevel": 0,
               "slot": 2,
               "subType": "Other",
+              "tooltipLines": [
+                "Crafting Reagent",
+                "\"Used by Blacksmiths to remove impurities.\""
+              ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 25,
               "verdict": "vendor"
@@ -1098,6 +1602,9 @@
               "requiredLevel": 0,
               "slot": 3,
               "subType": "Metal & Stone",
+              "tooltipLines": [
+                "Crafting Reagent"
+              ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 150,
               "verdict": "auction"
@@ -1115,6 +1622,9 @@
               "requiredLevel": 0,
               "slot": 4,
               "subType": "Metal & Stone",
+              "tooltipLines": [
+                "Crafting Reagent"
+              ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 200,
               "verdict": "vendor"
@@ -1132,6 +1642,9 @@
               "requiredLevel": 0,
               "slot": 5,
               "subType": "Metal & Stone",
+              "tooltipLines": [
+                "Crafting Reagent"
+              ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 15,
               "verdict": "auction"
@@ -1149,6 +1662,9 @@
               "requiredLevel": 0,
               "slot": 6,
               "subType": "Metal & Stone",
+              "tooltipLines": [
+                "Crafting Reagent"
+              ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 100,
               "verdict": "auction"
@@ -2451,7 +2967,7 @@
         "name": "Plow Cushion",
         "race": "Dwarf",
         "realm": "Forever",
-        "restedXp": 2494,
+        "restedXp": 2504,
         "sex": "Male",
         "xp": 28888,
         "xpMax": 36400
@@ -3083,13 +3599,13 @@
         "trainerName": "Ormyr Flinteye"
       },
       "location": {
-        "subZone": "Old Town",
-        "zone": "Stormwind City"
+        "subZone": "Sentinel Hill",
+        "zone": "Westfall"
       },
-      "money": 42212,
+      "money": 42562,
       "played": {
-        "levelSeconds": 17875,
-        "totalSeconds": 229907
+        "levelSeconds": 20147,
+        "totalSeconds": 232179
       },
       "professionRecipes": {
         "Engineering": {
@@ -4958,6 +5474,10 @@
           "isKnown": true,
           "name": "Silver Contact",
           "spellId": 3973
+        },
+        {
+          "isKnown": false,
+          "spellId": 279981
         }
       ],
       "quests": [
@@ -5492,8 +6012,8 @@
           "value": 2000
         }
       ],
-      "savedAt": "2026-12-19 19:23:25",
-      "savedAtEpoch": 1797726205,
+      "savedAt": "2026-12-19 19:27:45",
+      "savedAtEpoch": 1797726465,
       "sectionErrors": {},
       "skills": [
         {
@@ -6360,21 +6880,21 @@
         }
       ],
       "stats": {
-        "agility": 77,
-        "armor": 654,
-        "attackPower": 318,
+        "agility": 84,
+        "armor": 668,
+        "attackPower": 329,
         "blockChance": 0,
-        "critChance": 16.95929908752441,
-        "dodgeChance": 17.07859992980957,
+        "critChance": 17.59560012817383,
+        "dodgeChance": 18.35119819641113,
         "health": null,
-        "healthMax": 1376,
-        "intellect": 27,
+        "healthMax": 1466,
+        "intellect": 29,
         "parryChance": 5.079999923706055,
         "power": null,
         "powerMax": 100,
         "powerType": "ENERGY",
-        "rangedAttackPower": 326,
-        "rangedCritChance": 16.83929824829102,
+        "rangedAttackPower": 340,
+        "rangedCritChance": 17.47559928894043,
         "resistances": {
           "Arcane": 0,
           "Fire": 3,
@@ -6384,9 +6904,9 @@
           "Shadow": 0
         },
         "spellCritChance": 9.999999046325684,
-        "spirit": 40,
-        "stamina": 68,
-        "strength": 43
+        "spirit": 44,
+        "stamina": 74,
+        "strength": 47
       },
       "talents": [
         {
@@ -6440,6 +6960,6 @@
       ]
     }
   },
-  "generatedAt": "2026-12-20T00:23:26+00:00",
+  "generatedAt": "2026-12-20T00:27:46+00:00",
   "player": "matt"
 }
