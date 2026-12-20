@@ -24,19 +24,20 @@ local function carryingAtLeast(itemId, count) return { kind = "carryingAtLeast",
 local function carryingNone(itemId) return { kind = "carryingNone", itemId = itemId } end
 local function questGone(questId) return { kind = "questGone", questId = questId } end
 local function actionSlotHolds(slot, spellName) return { kind = "actionSlotHolds", slot = slot, spellName = spellName } end
+local function allOf(...) return { kind = "allOf", conditions = { ... } } end
 local function anyOf(...) return { kind = "anyOf", conditions = { ... } } end
 local function manual() return { kind = "manual" } end
 
 addonTable.planTitle = "Plow's road to 30"
 addonTable.planSteps = {
-  { id = "vendor-junk", text = "Sell Small Furry Paws and Torn Bear Pelts to any vendor (about 7s)", doneWhen = { kind = "allOf", conditions = { carryingNone(SMALL_FURRY_PAW_ITEM_ID), carryingNone(TORN_BEAR_PELT_ITEM_ID) } } },
+  { id = "vendor-junk", text = "Sell Small Furry Paws and Torn Bear Pelts to any vendor (about 7s)", doneWhen = allOf(carryingNone(SMALL_FURRY_PAW_ITEM_ID), carryingNone(TORN_BEAR_PELT_ITEM_ID)) },
   { id = "eng-90", text = "Craft Coarse Blasting Powder until Engineering 90", way = "Ironforge 67.5 42.9 Trixie Quikswitch", doneWhen = skillAtLeast("Engineering", 90) },
   { id = "eng-learn-contact", text = "Buy Silver Contact from Trixie (3s)", way = "Ironforge 67.5 42.9 Trixie Quikswitch", doneWhen = spellKnown(SILVER_CONTACT_SPELL_ID) },
   { id = "eng-105", text = "Craft Silver Contact until Engineering 105", doneWhen = skillAtLeast("Engineering", 105) },
   { id = "eng-learn-tube", text = "Buy Bronze Tube from Trixie (4s 50c)", way = "Ironforge 67.5 42.9 Trixie Quikswitch", doneWhen = spellKnown(BRONZE_TUBE_SPELL_ID) },
   { id = "eng-125", text = "Craft Bronze Tube at the anvil until Engineering 125", way = "Ironforge 52.5 41.7 Anvil", doneWhen = skillAtLeast("Engineering", 125) },
   { id = "eng-expert", text = "Train Expert Engineering from Springspindle (50s)", way = "Ironforge 68.5 43.5 Springspindle Fizzlegear", doneWhen = skillCapAtLeast("Engineering", EXPERT_SKILL_CAP) },
-  { id = "ah-sell", text = "List Pattern: Filigreed Silky Circlet (about 12s) and Swim Speed Potion (about 5s) on the Auction House", way = "Ironforge 24.2 74.7 Auctioneer Redmuse", doneWhen = { kind = "allOf", conditions = { carryingNone(SILKY_CIRCLET_PATTERN_ITEM_ID), carryingNone(SWIM_SPEED_POTION_ITEM_ID) } } },
+  { id = "ah-sell", text = "List Pattern: Filigreed Silky Circlet (about 12s) and Swim Speed Potion (about 5s) on the Auction House", way = "Ironforge 24.2 74.7 Auctioneer Redmuse", doneWhen = allOf(carryingNone(SILKY_CIRCLET_PATTERN_ITEM_ID), carryingNone(SWIM_SPEED_POTION_ITEM_ID)) },
   { id = "buy-flint", text = "Buy 1 Flint and Tinder at the Auction House", way = "Ironforge 24.2 74.7 Auctioneer Redmuse", doneWhen = carryingAtLeast(FLINT_AND_TINDER_ITEM_ID, 1) },
   { id = "buy-wood", text = "Buy 10 Simple Wood at the Auction House", way = "Ironforge 24.2 74.7 Auctioneer Redmuse", doneWhen = carryingAtLeast(SIMPLE_WOOD_ITEM_ID, 1) },
   { id = "buy-silver", text = "Buy 10 Silver Ore at the Auction House", way = "Ironforge 24.2 74.7 Auctioneer Redmuse", doneWhen = anyOf(skillAtLeast("Mining", 125), carryingAtLeast(SILVER_ORE_ITEM_ID, 30)) },
@@ -47,7 +48,7 @@ addonTable.planSteps = {
   { id = "mine-iron", text = "Smelt all your Iron Ore at the forge", way = "Ironforge 51.0 36.7 Forge", doneWhen = carryingNone(IRON_ORE_ITEM_ID) },
   { id = "bars", text = "Type /hotbar apply", doneWhen = actionSlotHolds(1, "Sinister Strike") },
   { id = "klaven", text = "Klaven's Tower: Pick Pocket the Defias Tower Key, break into the tower in Westfall, turn in to Mathias Shaw", way = "Stormwind City 78.3 70.7 Master Mathias Shaw", doneWhen = questGone(2359) },
-  { id = "books", text = "Turn in both books (Antonidas, Rumi of Gnomeregan) to Garion Wendell, Librarian", way = "Stormwind City 48.9 86.5 Garion Wendell", doneWhen = { kind = "allOf", conditions = { carryingNone(ANTONIDAS_BOOK_ITEM_ID), carryingNone(RUMI_BOOK_ITEM_ID) } } },
+  { id = "books", text = "Turn in both books (Antonidas, Rumi of Gnomeregan) to Garion Wendell, Librarian", way = "Stormwind City 48.9 86.5 Garion Wendell", doneWhen = allOf(carryingNone(ANTONIDAS_BOOK_ITEM_ID), carryingNone(RUMI_BOOK_ITEM_ID)) },
   { id = "stockade", text = "Quell the Uprising: kill 1 more Defias Convict in the Stockade, turn in to Warden Thelwater", way = "Stormwind City 51.5 69.4 Warden Thelwater", doneWhen = questGone(387) },
   { id = "alther", text = "Alther's Mill: open Lucius's Lockbox, return the Token of Thievery to Lucius", way = "Redridge Mountains 23.0 52.0 Lucius", doneWhen = questGone(2282) },
   { id = "sealed-crate", text = "Turn in the Sealed Apprentice Crate to Marcy Baker; also offer her the Waylaid Crate (You're Hired!)", way = "Redridge Mountains 9.7 70.9 Marcy Baker", doneWhen = carryingNone(SEALED_APPRENTICE_CRATE_ITEM_ID) },

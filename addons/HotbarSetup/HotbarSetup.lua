@@ -166,7 +166,7 @@ local function addToRightBar(spellName)
   end
   local emptySlot = findEmptyRightBarSlot()
   if not emptySlot then
-    printMessage("no empty slot on a bar showing on the right side of your screen.")
+    printMessage("no empty slot on a bar showing on the right side of your screen. Turn on Right Action Bar 1 in Options > Action Bars.")
     return
   end
   ClearCursor()
