@@ -29,6 +29,21 @@ local function isSpellKnown(spellId)
   return IsPlayerSpell and IsPlayerSpell(spellId) or false
 end
 
+local function readKnownSpellRank(spellName)
+  local highestRank = 0
+  for skillLineIndex = 1, C_SpellBook.GetNumSpellBookSkillLines() do
+    local skillLine = C_SpellBook.GetSpellBookSkillLineInfo(skillLineIndex)
+    local slotOffset = skillLine and skillLine.itemIndexOffset or 0
+    for slotIndex = slotOffset + 1, slotOffset + (skillLine and skillLine.numSpellBookItems or 0) do
+      local itemInfo = C_SpellBook.GetSpellBookItemInfo(slotIndex, Enum.SpellBookSpellBank.Player)
+      local isKnownMatch = itemInfo and itemInfo.name == spellName and itemInfo.itemType == Enum.SpellBookItemType.Spell
+      local rankNumber = isKnownMatch and tonumber((itemInfo.subName or ""):match("(%d+)")) or 0
+      if rankNumber > highestRank then highestRank = rankNumber end
+    end
+  end
+  return highestRank
+end
+
 local function countCarried(itemId)
   local readCount = (C_Item and C_Item.GetItemCount) or GetItemCount
   return readCount(itemId) or 0
@@ -53,6 +68,7 @@ local CONDITION_CHECKS = {
     return skillLine ~= nil and (skillLine.maxRank or 0) >= condition.cap
   end,
   spellKnown = function(condition) return isSpellKnown(condition.spellId) end,
+  spellRankAtLeast = function(condition) return readKnownSpellRank(condition.spellName) >= condition.rank end,
   carryingAtLeast = function(condition) return countCarried(condition.itemId) >= condition.count end,
   carryingNone = function(condition) return countCarried(condition.itemId) == 0 end,
   questGone = function(condition) return not C_QuestLog.IsOnQuest(condition.questId) end,

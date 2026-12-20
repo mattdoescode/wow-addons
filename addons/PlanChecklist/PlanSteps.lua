@@ -7,12 +7,12 @@ local SIMPLE_WOOD_ITEM_ID = 4470
 local SILVER_CONTACT_SPELL_ID = 3973
 local BRONZE_TUBE_SPELL_ID = 3938
 local SMELT_IRON_SPELL_ID = 3307
-local EXPOSE_ARMOR_RANK_TWO_SPELL_ID = 8649
 local EXPERT_SKILL_CAP = 225
 
 local function skillAtLeast(skillName, rank) return { kind = "skillAtLeast", skillName = skillName, rank = rank } end
 local function skillCapAtLeast(skillName, cap) return { kind = "skillCapAtLeast", skillName = skillName, cap = cap } end
 local function spellKnown(spellId) return { kind = "spellKnown", spellId = spellId } end
+local function spellRankAtLeast(spellName, rank) return { kind = "spellRankAtLeast", spellName = spellName, rank = rank } end
 local function carryingAtLeast(itemId, count) return { kind = "carryingAtLeast", itemId = itemId, count = count } end
 local function carryingNone(itemId) return { kind = "carryingNone", itemId = itemId } end
 local function questGone(questId) return { kind = "questGone", questId = questId } end
@@ -35,7 +35,7 @@ addonTable.planSteps = {
   { id = "mine-125", text = "Smelt Silver Ore at the forge until Mining 125", way = "Ironforge 51.0 36.7 Forge", doneWhen = skillAtLeast("Mining", 125) },
   { id = "mine-expert", text = "Train Expert Mining from Geofram (45s)", way = "Ironforge 50.0 26.3 Geofram Bouldertoe", doneWhen = skillCapAtLeast("Mining", EXPERT_SKILL_CAP) },
   { id = "mine-learn-iron", text = "Buy Smelt Iron from Geofram (4s 50c)", way = "Ironforge 50.0 26.3 Geofram Bouldertoe", doneWhen = spellKnown(SMELT_IRON_SPELL_ID) },
-  { id = "rogue-expose", text = "Buy Expose Armor rank 2 (70s)", way = "Ironforge 52.0 14.8 Hulfdan Blackbeard", doneWhen = spellKnown(EXPOSE_ARMOR_RANK_TWO_SPELL_ID) },
+  { id = "rogue-expose", text = "Buy Expose Armor rank 2 (70s)", way = "Ironforge 52.0 14.8 Hulfdan Blackbeard", doneWhen = spellRankAtLeast("Expose Armor", 2) },
   { id = "mine-iron", text = "Smelt all your Iron Ore at the forge", way = "Ironforge 51.0 36.7 Forge", doneWhen = carryingNone(IRON_ORE_ITEM_ID) },
   { id = "bars", text = "Type /hotbar apply", doneWhen = actionSlotHolds(1, "Sinister Strike") },
   { id = "klaven", text = "Klaven's Tower: Pick Pocket the Defias Tower Key, break into the tower in Westfall, turn in to Mathias Shaw", way = "Stormwind City 78.3 70.7 Master Mathias Shaw", doneWhen = questGone(2359) },
