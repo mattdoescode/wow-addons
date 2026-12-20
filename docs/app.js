@@ -248,7 +248,7 @@ function renderSpellbook(spells) {
 
 function renderAbilities() {
   const character = getCharacter();
-  tabContent.innerHTML = `<h2 class="section-title">Last trainer visit</h2>${renderTrainerVisit(character.lastTrainerVisit)}<h2 class="section-title">Spellbook</h2>${renderSpellbook(getArray(character.spellbook))}`;
+  tabContent.innerHTML = `<h2 class="section-title">Last trainer visit</h2>${renderTrainerVisit(character.lastTrainerVisit)}<h2 class="section-title">Spellbook</h2>${renderSpellbook(getArray(character.spellbook))}<h2 class="section-title">Action bars</h2>${renderStatusList(getArray(character.actionBars), (action) => action.name ?? `${action.actionType} ${action.actionId}`, (action) => `Slot ${escapeHtml(action.slot)}`)}`;
 }
 
 const SKILL_UP_CHANCE_BY_DIFFICULTY = { orange: "Orange, always a point", yellow: "Yellow, usually a point", green: "Green, rarely a point", gray: "Gray, no points" };

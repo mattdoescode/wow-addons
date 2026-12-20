@@ -431,7 +431,7 @@ local function mergeProfessionRecipes(previousRecipesByProfession)
 end
 
 local TRACKED_PROFESSION_SPELL_IDS = {
-  basicCampfire = 818, findMinerals = 2580, findHerbs = 2383,
+  basicCampfire = 818, basicCampfireForever = 279981, findMinerals = 2580, findHerbs = 2383,
   smeltCopper = 2657, smeltTin = 3304, smeltBronze = 2659, smeltSilver = 2658, smeltIron = 3307,
   coarseBlastingPowder = 3929, coarseDynamite = 3931, silverContact = 3973, bronzeTube = 3938, smallBronzeBomb = 3941, flyingTigerGoggles = 3934,
   heavyLinenBandage = 3276, woolBandage = 3277, heavyWoolBandage = 3278,
@@ -454,6 +454,26 @@ local function collectProfessionSpells()
   end
   table.sort(professionSpells, function(first, second) return first.spellId < second.spellId end)
   return professionSpells
+end
+
+local ACTION_SLOT_COUNT = 120
+
+local function describeAction(actionType, actionId)
+  if actionType == "spell" then return readSpellName(actionId) end
+  if actionType == "item" then return C_Item and C_Item.GetItemNameByID and C_Item.GetItemNameByID(actionId) or nil end
+  if actionType == "macro" then return GetMacroInfo and (GetMacroInfo(actionId)) or nil end
+  return nil
+end
+
+local function collectActionBars()
+  local actions = {}
+  for actionSlot = 1, ACTION_SLOT_COUNT do
+    local actionType, actionId = GetActionInfo(actionSlot)
+    if actionType then
+      table.insert(actions, { slot = actionSlot, actionType = actionType, actionId = actionId, name = describeAction(actionType, actionId) })
+    end
+  end
+  return actions
 end
 
 local function collectLoadedAddons()
@@ -678,6 +698,7 @@ local function takeSnapshot()
   snapshot.professionRecipes = mergeProfessionRecipes(previousSnapshot.professionRecipes)
   runSection(snapshot, "professionSpells", collectProfessionSpells)
   runSection(snapshot, "addons", collectLoadedAddons)
+  runSection(snapshot, "actionBars", collectActionBars)
   runSection(snapshot, "skills", collectSkills)
   runSection(snapshot, "reputations", collectReputations)
   runSection(snapshot, "quests", collectQuests)
@@ -795,7 +816,7 @@ local EVENT_HANDLERS = {
 
 local SNAPSHOT_EVENTS = {
   "PLAYER_ENTERING_WORLD", "BAG_UPDATE_DELAYED", "PLAYER_EQUIPMENT_CHANGED", "PLAYER_MONEY", "SKILL_LINES_CHANGED",
-  "UPDATE_INVENTORY_DURABILITY", "ZONE_CHANGED_NEW_AREA", "PLAYER_LEVEL_UP", "PLAYER_XP_UPDATE", "UPDATE_FACTION",
+  "UPDATE_INVENTORY_DURABILITY", "ZONE_CHANGED_NEW_AREA", "PLAYER_LEVEL_UP", "ACTIONBAR_SLOT_CHANGED", "PLAYER_XP_UPDATE", "UPDATE_FACTION",
   "QUEST_LOG_UPDATE", "CHARACTER_POINTS_CHANGED", "PLAYERBANKSLOTS_CHANGED", "PLAYER_GUILD_UPDATE",
   "SPELLS_CHANGED", "LEARNED_SPELL_IN_TAB",
 }
@@ -819,7 +840,7 @@ end)
 SLASH_INVENTORYREPORTER1 = "/invreport"
 local HELP_LINES = {
   "/invreport: save a snapshot and reload the UI so your character site updates now.",
-  "Saves bags (with bag names), bank (open it once), gear, stats, talents, spellbook, what your last trainer offered, every recipe in each profession window you open, key profession spells (campfire, smelting, engineering, bandages), which addons loaded, skills, reputation, quests, gold and time played for every character you log in.",
+  "Saves bags (with bag names), bank (open it once), gear, stats, talents, spellbook, what your last trainer offered, every recipe in each profession window you open, key profession spells (campfire, smelting, engineering, bandages), which addons loaded, what is on your action bars, skills, reputation, quests, gold and time played for every character you log in.",
   "WoW writes the file on logout, /reload or exit. The \"Update Site\" macro runs /invreport for you.",
 }
 
