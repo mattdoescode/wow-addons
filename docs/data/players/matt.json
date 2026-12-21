@@ -417,7 +417,7 @@
       ],
       "bags": [
         {
-          "freeSlots": 8,
+          "freeSlots": 0,
           "index": 0,
           "items": [
             {
@@ -426,7 +426,7 @@
               "id": 1410,
               "isBound": true,
               "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:1410::::::::27:1488:::::::::|h[Ebonlocke's Response to Solomon]|h|r",
+              "link": "|cnIQ1:|Hitem:1410::::::::28:1488:::::::::|h[Ebonlocke's Response to Solomon]|h|r",
               "name": "Ebonlocke's Response to Solomon",
               "quality": 1,
               "requiredLevel": 0,
@@ -448,7 +448,7 @@
               "id": 6948,
               "isBound": true,
               "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:6948::::::::27:1488::75:::::::|h[Hearthstone]|h|r",
+              "link": "|cnIQ1:|Hitem:6948::::::::28:1488::75:::::::|h[Hearthstone]|h|r",
               "name": "Hearthstone",
               "quality": 1,
               "requiredLevel": 0,
@@ -457,11 +457,54 @@
               "tooltipLines": [
                 "Soulbound",
                 "Unique",
-                "Use: Returns you to Astranaar.  Speak to an Innkeeper in a different place to change your home location. (1 Hr Cooldown)",
+                "Use: Returns you to Deepwater Tavern.  Speak to an Innkeeper in a different place to change your home location. (1 Hr Cooldown)",
+                "Cooldown remaining: 57 Min 45 Sec",
                 "Sell or List"
               ],
               "type": "Miscellaneous",
               "vendorPriceInCopper": 0,
+              "verdict": "vendor"
+            },
+            {
+              "count": 2,
+              "icon": 132484,
+              "id": 3337,
+              "isBound": true,
+              "itemLevel": 1,
+              "link": "|cnIQ1:|Hitem:3337::::::::28:1488:::::::::|h[Dragonmaw War Banner]|h|r",
+              "name": "Dragonmaw War Banner",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 3,
+              "subType": "Quest",
+              "tooltipLines": [
+                "Quest Item",
+                "Sell or List"
+              ],
+              "type": "Quest",
+              "vendorPriceInCopper": 0,
+              "verdict": "vendor"
+            },
+            {
+              "count": 5,
+              "icon": 134437,
+              "id": 6453,
+              "isBound": false,
+              "itemLevel": 26,
+              "link": "|cnIQ1:|Hitem:6453::::::::28:1488:::::::::|h[Strong Anti-Venom]|h|r",
+              "marketValueInCopper": 74,
+              "name": "Strong Anti-Venom",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 4,
+              "subType": "Other",
+              "tooltipLines": [
+                "Use: Target is cured of poisons up to level 35. (1 Min Cooldown)",
+                "Sell Price: 3|A:coin-silver:14:14:2:0|a 10|A:coin-copper:14:14:2:0|a",
+                "Sell or List"
+              ],
+              "type": "Consumable",
+              "vendorPriceInCopper": 62,
               "verdict": "vendor"
             },
             {
@@ -470,7 +513,7 @@
               "id": 12346,
               "isBound": true,
               "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:12346::::::::27:1488::11:::::::|h[Empty Cleansing Bowl]|h|r",
+              "link": "|cnIQ1:|Hitem:12346::::::::28:1488::11:::::::|h[Empty Cleansing Bowl]|h|r",
               "name": "Empty Cleansing Bowl",
               "quality": 1,
               "requiredLevel": 0,
@@ -492,8 +535,8 @@
               "id": 6372,
               "isBound": false,
               "itemLevel": 20,
-              "link": "|cnIQ1:|Hitem:6372::::::::27:1488:::::::::|h[Swim Speed Potion]|h|r",
-              "marketValueInCopper": 481,
+              "link": "|cnIQ1:|Hitem:6372::::::::28:1488:::::::::|h[Swim Speed Potion]|h|r",
+              "marketValueInCopper": 478,
               "name": "Swim Speed Potion",
               "quality": 1,
               "requiredLevel": 10,
@@ -516,8 +559,8 @@
               "id": 6219,
               "isBound": false,
               "itemLevel": 10,
-              "link": "|cnIQ1:|Hitem:6219::::::::27:1488::::::::Player-6935-0305653F:|h[Arclight Spanner]|h|r",
-              "marketValueInCopper": 514,
+              "link": "|cnIQ1:|Hitem:6219::::::::28:1488::::::::Player-6935-0305653F:|h[Arclight Spanner]|h|r",
+              "marketValueInCopper": 506,
               "name": "Arclight Spanner",
               "quality": 1,
               "requiredLevel": 0,
@@ -543,7 +586,7 @@
               "id": 2581,
               "isBound": false,
               "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:2581::::::::27:1488:::::::::|h[Heavy Linen Bandage]|h|r",
+              "link": "|cnIQ1:|Hitem:2581::::::::28:1488:::::::::|h[Heavy Linen Bandage]|h|r",
               "marketValueInCopper": 20,
               "name": "Heavy Linen Bandage",
               "quality": 1,
@@ -566,7 +609,7 @@
               "id": 1251,
               "isBound": false,
               "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:1251::::::::27:1488:::::::::|h[Linen Bandage]|h|r",
+              "link": "|cnIQ1:|Hitem:1251::::::::28:1488:::::::::|h[Linen Bandage]|h|r",
               "marketValueInCopper": 14,
               "name": "Linen Bandage",
               "quality": 1,
@@ -589,7 +632,7 @@
               "id": 2581,
               "isBound": false,
               "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:2581::::::::27:1488:::::::::|h[Heavy Linen Bandage]|h|r",
+              "link": "|cnIQ1:|Hitem:2581::::::::28:1488:::::::::|h[Heavy Linen Bandage]|h|r",
               "marketValueInCopper": 20,
               "name": "Heavy Linen Bandage",
               "quality": 1,
@@ -612,7 +655,7 @@
               "id": 1251,
               "isBound": false,
               "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:1251::::::::27:1488:::::::::|h[Linen Bandage]|h|r",
+              "link": "|cnIQ1:|Hitem:1251::::::::28:1488:::::::::|h[Linen Bandage]|h|r",
               "marketValueInCopper": 14,
               "name": "Linen Bandage",
               "quality": 1,
@@ -631,25 +674,52 @@
             },
             {
               "count": 2,
-              "icon": 134832,
-              "id": 1710,
+              "icon": 134321,
+              "id": 878,
               "isBound": false,
-              "itemLevel": 31,
-              "link": "|cnIQ1:|Hitem:1710::::::::27:1488:::::::::|h[Greater Healing Potion]|h|r",
-              "marketValueInCopper": 439,
-              "name": "Greater Healing Potion",
-              "quality": 1,
-              "requiredLevel": 21,
-              "slot": 13,
-              "subType": "Potions",
+              "itemLevel": 20,
+              "link": "|cnIQ0:|Hitem:878::::::::28:1488:::::::::|h[Fist-sized Spinneret]|h|r",
+              "marketValueInCopper": 96,
+              "name": "Fist-sized Spinneret",
+              "quality": 0,
+              "requiredLevel": 0,
+              "slot": 12,
+              "subType": "Other",
               "tooltipLines": [
-                "Use: Restores 569 to 731 health.",
-                "Requires Level 21",
-                "Sell Price: 2|A:coin-silver:14:14:2:0|a 50|A:coin-copper:14:14:2:0|a",
-                "Sell or List"
+                "Sell Price: 1|A:coin-silver:14:14:2:0|a 12|A:coin-copper:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.01g|r"
               ],
-              "type": "Consumable",
-              "vendorPriceInCopper": 125,
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 56,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 135493,
+              "id": 2785,
+              "isBound": false,
+              "itemLevel": 28,
+              "link": "|cnIQ0:|Hitem:2785::::::::28:1488::1::1:28:6874:::::|h[Stiff Recurve Bow]|h|r",
+              "marketValueInCopper": 1532,
+              "name": "Stiff Recurve Bow",
+              "quality": 0,
+              "requiredLevel": 23,
+              "slot": 13,
+              "subType": "Bows",
+              "tooltipLines": [
+                "Ranged",
+                "13 - 25 Damage",
+                "(6.8 damage per second)",
+                "Durability 60 / 60",
+                "Requires Level 23",
+                "Sell Price: 10|A:coin-silver:14:14:2:0|a 62|A:coin-copper:14:14:2:0|a",
+                "|cff999999Rogue score 3, worn 13|r",
+                "Sell or List",
+                "|cff999999Vendor 0.11g|r"
+              ],
+              "type": "Weapon",
+              "vendorPriceInCopper": 1062,
               "verdict": "vendor"
             },
             {
@@ -658,8 +728,8 @@
               "id": 1710,
               "isBound": false,
               "itemLevel": 31,
-              "link": "|cnIQ1:|Hitem:1710::::::::27:1488:::::::::|h[Greater Healing Potion]|h|r",
-              "marketValueInCopper": 439,
+              "link": "|cnIQ1:|Hitem:1710::::::::28:1488:::::::::|h[Greater Healing Potion]|h|r",
+              "marketValueInCopper": 443,
               "name": "Greater Healing Potion",
               "quality": 1,
               "requiredLevel": 21,
@@ -681,7 +751,7 @@
               "id": 5464,
               "isBound": true,
               "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:5464::::::::27:1488:::::::::|h[Iron Shaft]|h|r",
+              "link": "|cnIQ1:|Hitem:5464::::::::28:1488:::::::::|h[Iron Shaft]|h|r",
               "name": "Iron Shaft",
               "quality": 1,
               "requiredLevel": 0,
@@ -694,6 +764,120 @@
               "type": "Quest",
               "vendorPriceInCopper": 0,
               "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 134321,
+              "id": 4428,
+              "isBound": false,
+              "itemLevel": 1,
+              "link": "|cnIQ0:|Hitem:4428::::::::28:1488:::::::::|h[Spider Palp]|h|r",
+              "marketValueInCopper": 330,
+              "name": "Spider Palp",
+              "quality": 0,
+              "requiredLevel": 0,
+              "slot": 16,
+              "subType": "Junk",
+              "tooltipLines": [
+                "Sell Price: 3|A:coin-silver:14:14:2:0|a 31|A:coin-copper:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.03g|r"
+              ],
+              "type": "Miscellaneous",
+              "vendorPriceInCopper": 331,
+              "verdict": "vendor"
+            },
+            {
+              "count": 3,
+              "icon": 134577,
+              "id": 3340,
+              "isBound": false,
+              "itemLevel": 22,
+              "link": "|cnIQ1:|Hitem:3340::::::::28:1488:::::::::|h[Incendicite Ore]|h|r",
+              "marketValueInCopper": 54,
+              "name": "Incendicite Ore",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 17,
+              "subType": "Quest",
+              "tooltipLines": [
+                "Sell Price: 93|A:coin-copper:14:14:2:0|a",
+                "Sell or List"
+              ],
+              "type": "Quest",
+              "vendorPriceInCopper": 31,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 134875,
+              "id": 2459,
+              "isBound": false,
+              "itemLevel": 15,
+              "link": "|cnIQ1:|Hitem:2459::::::::28:1488:::::::::|h[Swiftness Potion]|h|r",
+              "marketValueInCopper": 1481,
+              "name": "Swiftness Potion",
+              "quality": 1,
+              "requiredLevel": 5,
+              "slot": 18,
+              "subType": "Potions",
+              "tooltipLines": [
+                "Use: Increases run speed by 50% for 15 sec.",
+                "Requires Level 5",
+                "Sell Price: 25|A:coin-copper:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
+              ],
+              "type": "Consumable",
+              "vendorPriceInCopper": 25,
+              "verdict": "auction"
+            },
+            {
+              "count": 1,
+              "icon": 133633,
+              "id": 280766,
+              "isBound": true,
+              "itemLevel": 33,
+              "link": "|cnIQ2:|Hitem:280766::::::::28:1488::11:::::::|h[Satchel of Potions]|h|r",
+              "name": "Satchel of Potions",
+              "quality": 2,
+              "requiredLevel": 1,
+              "slot": 19,
+              "subType": "Miscellaneous",
+              "tooltipLines": [
+                "Soulbound",
+                "Trinket",
+                "Use: Reach into the bag and hope for the best. (10 Min Cooldown)",
+                "\"Not every potion is meant for consumption.\"",
+                "Sell Price: 24|A:coin-silver:14:14:2:0|a 89|A:coin-copper:14:14:2:0|a",
+                "Sell or List"
+              ],
+              "type": "Armor",
+              "vendorPriceInCopper": 2489,
+              "verdict": "vendor"
+            },
+            {
+              "count": 4,
+              "icon": 134832,
+              "id": 1710,
+              "isBound": false,
+              "itemLevel": 31,
+              "link": "|cnIQ1:|Hitem:1710::::::::28:1488:::::::::|h[Greater Healing Potion]|h|r",
+              "marketValueInCopper": 443,
+              "name": "Greater Healing Potion",
+              "quality": 1,
+              "requiredLevel": 21,
+              "slot": 20,
+              "subType": "Potions",
+              "tooltipLines": [
+                "Use: Restores 569 to 731 health.",
+                "Requires Level 21",
+                "Sell Price: 5|A:coin-silver:14:14:2:0|a",
+                "Sell or List"
+              ],
+              "type": "Consumable",
+              "vendorPriceInCopper": 125,
+              "verdict": "auction"
             }
           ],
           "slots": 20
@@ -704,12 +888,12 @@
           "index": 1,
           "items": [
             {
-              "count": 10,
+              "count": 8,
               "icon": 135248,
               "id": 2862,
               "isBound": false,
               "itemLevel": 5,
-              "link": "|cnIQ1:|Hitem:2862::::::::27:1488:::::::::|h[Rough Sharpening Stone]|h|r",
+              "link": "|cnIQ1:|Hitem:2862::::::::28:1488:::::::::|h[Rough Sharpening Stone]|h|r",
               "marketValueInCopper": 18,
               "name": "Rough Sharpening Stone",
               "quality": 1,
@@ -718,7 +902,7 @@
               "subType": "Other",
               "tooltipLines": [
                 "Use: Increase sharp weapon damage by 2 for 30 minutes. (1 Sec Cooldown)",
-                "Sell Price: 30|A:coin-copper:14:14:2:0|a",
+                "Sell Price: 24|A:coin-copper:14:14:2:0|a",
                 "Sell or List",
                 "|cff999999Vendor 0.00g|r"
               ],
@@ -732,7 +916,7 @@
               "id": 279981,
               "isBound": false,
               "itemLevel": 4,
-              "link": "|cnIQ1:|Hitem:279981::::::::27:1488:::::::::|h[Basic Campfire Kit]|h|r",
+              "link": "|cnIQ1:|Hitem:279981::::::::28:1488:::::::::|h[Basic Campfire Kit]|h|r",
               "marketValueInCopper": 131,
               "name": "Basic Campfire Kit",
               "quality": 1,
@@ -754,8 +938,8 @@
               "id": 279950,
               "isBound": false,
               "itemLevel": 4,
-              "link": "|cnIQ1:|Hitem:279950::::::::27:1488:::::::::|h[Reagent Bot]|h|r",
-              "marketValueInCopper": 906,
+              "link": "|cnIQ1:|Hitem:279950::::::::28:1488:::::::::|h[Reagent Bot]|h|r",
+              "marketValueInCopper": 901,
               "name": "Reagent Bot",
               "quality": 1,
               "requiredLevel": 0,
@@ -776,7 +960,7 @@
               "id": 20558,
               "isBound": true,
               "itemLevel": 1,
-              "link": "|cnIQ2:|Hitem:20558::::::::27:1488:::::::::|h[Warsong Gulch Mark of Honor]|h|r",
+              "link": "|cnIQ2:|Hitem:20558::::::::28:1488:::::::::|h[Warsong Gulch Mark of Honor]|h|r",
               "name": "Warsong Gulch Mark of Honor",
               "quality": 2,
               "requiredLevel": 0,
@@ -798,7 +982,7 @@
               "id": 279276,
               "isBound": false,
               "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:279276::::::::27:1488:::::::::|h[Mathystral Amulet Fragment]|h|r",
+              "link": "|cnIQ1:|Hitem:279276::::::::28:1488:::::::::|h[Mathystral Amulet Fragment]|h|r",
               "marketValueInCopper": 31,
               "name": "Mathystral Amulet Fragment",
               "quality": 1,
@@ -820,7 +1004,7 @@
               "id": 2581,
               "isBound": false,
               "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:2581::::::::27:1488:::::::::|h[Heavy Linen Bandage]|h|r",
+              "link": "|cnIQ1:|Hitem:2581::::::::28:1488:::::::::|h[Heavy Linen Bandage]|h|r",
               "marketValueInCopper": 20,
               "name": "Heavy Linen Bandage",
               "quality": 1,
@@ -843,7 +1027,7 @@
               "id": 2581,
               "isBound": false,
               "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:2581::::::::27:1488:::::::::|h[Heavy Linen Bandage]|h|r",
+              "link": "|cnIQ1:|Hitem:2581::::::::28:1488:::::::::|h[Heavy Linen Bandage]|h|r",
               "marketValueInCopper": 20,
               "name": "Heavy Linen Bandage",
               "quality": 1,
@@ -866,12 +1050,12 @@
               "id": 2901,
               "isBound": false,
               "itemLevel": 4,
-              "link": "|cnIQ1:|Hitem:2901::::::::27:1488::14:::::::|h[Mining Pick]|h|r",
-              "marketValueInCopper": 116,
+              "link": "|cnIQ1:|Hitem:2901::::::::28:1488::14:::::::|h[Mining Pick]|h|r",
+              "marketValueInCopper": 115,
               "name": "Mining Pick",
               "quality": 1,
               "requiredLevel": 1,
-              "slot": 9,
+              "slot": 8,
               "subType": "Miscellaneous",
               "tooltipLines": [
                 "Main Hand",
@@ -892,12 +1076,12 @@
               "id": 6256,
               "isBound": false,
               "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:6256::::::::27:1488::14:::::::|h[Fishing Pole]|h|r",
-              "marketValueInCopper": 216,
+              "link": "|cnIQ1:|Hitem:6256::::::::28:1488::14:::::::|h[Fishing Pole]|h|r",
+              "marketValueInCopper": 214,
               "name": "Fishing Pole",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 10,
+              "slot": 9,
               "subType": "Fishing Pole",
               "tooltipLines": [
                 "Two-Hand",
@@ -917,8 +1101,8 @@
               "id": 4471,
               "isBound": false,
               "itemLevel": 5,
-              "link": "|cnIQ1:|Hitem:4471::::::::27:1488:::::::::|h[Flint and Tinder]|h|r",
-              "marketValueInCopper": 133,
+              "link": "|cnIQ1:|Hitem:4471::::::::28:1488:::::::::|h[Flint and Tinder]|h|r",
+              "marketValueInCopper": 132,
               "name": "Flint and Tinder",
               "quality": 1,
               "requiredLevel": 0,
@@ -939,7 +1123,7 @@
               "id": 8046,
               "isBound": true,
               "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:8046::::::::27:1488:::::::::|h[Kearnen's Journal]|h|r",
+              "link": "|cnIQ1:|Hitem:8046::::::::28:1488:::::::::|h[Kearnen's Journal]|h|r",
               "name": "Kearnen's Journal",
               "quality": 1,
               "requiredLevel": 0,
@@ -960,21 +1144,44 @@
           "slots": 12
         },
         {
-          "freeSlots": 3,
+          "freeSlots": 1,
           "id": 5765,
           "index": 2,
           "items": [
+            {
+              "count": 1,
+              "icon": 294481,
+              "id": 270865,
+              "isBound": true,
+              "itemLevel": 1,
+              "link": "|cnIQ1:|Hitem:270865::::::::28:1488:::::::::|h[Titan Relic]|h|r",
+              "name": "Titan Relic",
+              "quality": 1,
+              "requiredLevel": 1,
+              "slot": 2,
+              "subType": "Quest",
+              "tooltipLines": [
+                "Soulbound",
+                "Unique",
+                "This Item Begins a Quest",
+                "\"Fragmented remnants of the construct, refracting light like a kaleidoscope.\"",
+                "Sell or List"
+              ],
+              "type": "Quest",
+              "vendorPriceInCopper": 0,
+              "verdict": "vendor"
+            },
             {
               "count": 1,
               "icon": 133741,
               "id": 5505,
               "isBound": true,
               "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:5505::::::::27:1488:::::::::|h[Teronis' Journal]|h|r",
+              "link": "|cnIQ1:|Hitem:5505::::::::28:1488:::::::::|h[Teronis' Journal]|h|r",
               "name": "Teronis' Journal",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 1,
+              "slot": 3,
               "subType": "Quest",
               "tooltipLines": [
                 "Quest Item",
@@ -993,11 +1200,11 @@
               "id": 5445,
               "isBound": true,
               "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:5445::::::::27:1488:::::::::|h[Ring of Zoram]|h|r",
+              "link": "|cnIQ1:|Hitem:5445::::::::28:1488:::::::::|h[Ring of Zoram]|h|r",
               "name": "Ring of Zoram",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 2,
+              "slot": 4,
               "subType": "Quest",
               "tooltipLines": [
                 "Quest Item",
@@ -1013,11 +1220,11 @@
               "id": 5437,
               "isBound": true,
               "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:5437::::::::27:1488:::::::::|h[Bathran's Hair]|h|r",
+              "link": "|cnIQ1:|Hitem:5437::::::::28:1488:::::::::|h[Bathran's Hair]|h|r",
               "name": "Bathran's Hair",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 3,
+              "slot": 5,
               "subType": "Quest",
               "tooltipLines": [
                 "Quest Item",
@@ -1033,11 +1240,11 @@
               "id": 3630,
               "isBound": true,
               "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:3630::::::::27:1488:::::::::|h[Head of Targorr]|h|r",
+              "link": "|cnIQ1:|Hitem:3630::::::::28:1488:::::::::|h[Head of Targorr]|h|r",
               "name": "Head of Targorr",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 4,
+              "slot": 6,
               "subType": "Quest",
               "tooltipLines": [
                 "Quest Item",
@@ -1054,11 +1261,11 @@
               "id": 3628,
               "isBound": true,
               "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:3628::::::::27:1488:::::::::|h[Hand of Dextren Ward]|h|r",
+              "link": "|cnIQ1:|Hitem:3628::::::::28:1488:::::::::|h[Hand of Dextren Ward]|h|r",
               "name": "Hand of Dextren Ward",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 5,
+              "slot": 7,
               "subType": "Quest",
               "tooltipLines": [
                 "Quest Item",
@@ -1075,11 +1282,11 @@
               "id": 3397,
               "isBound": true,
               "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:3397::::::::27:1488:::::::::|h[Young Crocolisk Skin]|h|r",
+              "link": "|cnIQ1:|Hitem:3397::::::::28:1488:::::::::|h[Young Crocolisk Skin]|h|r",
               "name": "Young Crocolisk Skin",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 6,
+              "slot": 8,
               "subType": "Quest",
               "tooltipLines": [
                 "Quest Item",
@@ -1095,11 +1302,11 @@
               "id": 5060,
               "isBound": true,
               "itemLevel": 15,
-              "link": "|cnIQ1:|Hitem:5060::::::::27:1488:::::::::|h[Thieves' Tools]|h|r",
+              "link": "|cnIQ1:|Hitem:5060::::::::28:1488:::::::::|h[Thieves' Tools]|h|r",
               "name": "Thieves' Tools",
               "quality": 1,
               "requiredLevel": 15,
-              "slot": 7,
+              "slot": 9,
               "subType": "Reagent",
               "tooltipLines": [
                 "Soulbound",
@@ -1117,11 +1324,11 @@
               "id": 248765,
               "isBound": true,
               "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:248765::::::::27:1488:::::::::|h[Sealed Apprentice Crate]|h|r",
+              "link": "|cnIQ1:|Hitem:248765::::::::28:1488:::::::::|h[Sealed Apprentice Crate]|h|r",
               "name": "Sealed Apprentice Crate",
               "quality": 1,
               "requiredLevel": 1,
-              "slot": 8,
+              "slot": 10,
               "subType": "Junk",
               "tooltipLines": [
                 "Soulbound",
@@ -1132,16 +1339,39 @@
               "verdict": "vendor"
             },
             {
+              "count": 2,
+              "icon": 132917,
+              "id": 17056,
+              "isBound": false,
+              "itemLevel": 1,
+              "link": "|cnIQ1:|Hitem:17056::::::::28:1488:::::::::|h[Light Feather]|h|r",
+              "marketValueInCopper": 534,
+              "name": "Light Feather",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 11,
+              "subType": "Reagent",
+              "tooltipLines": [
+                "Crafting Reagent",
+                "Sell Price: 14|A:coin-copper:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
+              ],
+              "type": "Miscellaneous",
+              "vendorPriceInCopper": 7,
+              "verdict": "vendor"
+            },
+            {
               "count": 1,
               "icon": 134245,
               "id": 7923,
               "isBound": true,
               "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:7923::::::::27:1488:::::::::|h[Defias Tower Key]|h|r",
+              "link": "|cnIQ1:|Hitem:7923::::::::28:1488:::::::::|h[Defias Tower Key]|h|r",
               "name": "Defias Tower Key",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 9,
+              "slot": 12,
               "subType": "Key",
               "tooltipLines": [
                 "Quest Item",
@@ -1176,126 +1406,10 @@
           "slots": 12
         },
         {
-          "freeSlots": 1,
+          "freeSlots": 6,
           "id": 253664,
           "index": 5,
-          "items": [
-            {
-              "count": 18,
-              "icon": 135242,
-              "id": 2775,
-              "isBound": false,
-              "itemLevel": 10,
-              "link": "|cnIQ2:|Hitem:2775::::::::27:1488:::::::::|h[Silver Ore]|h|r",
-              "marketValueInCopper": 1147,
-              "name": "Silver Ore",
-              "quality": 2,
-              "requiredLevel": 0,
-              "slot": 2,
-              "subType": "Metal & Stone",
-              "tooltipLines": [
-                "Crafting Reagent",
-                "Sell Price: 13|A:coin-silver:14:14:2:0|a 50|A:coin-copper:14:14:2:0|a",
-                "Sell or List",
-                "|cff999999Vendor 0.01g|r"
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 75,
-              "verdict": "vendor"
-            },
-            {
-              "count": 4,
-              "icon": 134254,
-              "id": 2319,
-              "isBound": false,
-              "itemLevel": 20,
-              "link": "|cnIQ1:|Hitem:2319::::::::27:1488:::::::::|h[Medium Leather]|h|r",
-              "marketValueInCopper": 158,
-              "name": "Medium Leather",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 3,
-              "subType": "Leather",
-              "tooltipLines": [
-                "Crafting Reagent",
-                "Sell Price: 2|A:coin-silver:14:14:2:0|a",
-                "Sell or List",
-                "|cff999999Vendor 0.01g|r"
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 50,
-              "verdict": "vendor"
-            },
-            {
-              "count": 8,
-              "icon": 132911,
-              "id": 2592,
-              "isBound": false,
-              "itemLevel": 15,
-              "link": "|cnIQ1:|Hitem:2592::::::::27:1488:::::::::|h[Wool Cloth]|h|r",
-              "marketValueInCopper": 154,
-              "name": "Wool Cloth",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 4,
-              "subType": "Cloth",
-              "tooltipLines": [
-                "Crafting Reagent",
-                "Sell Price: 2|A:coin-silver:14:14:2:0|a 64|A:coin-copper:14:14:2:0|a",
-                "Sell or List",
-                "|cff999999Vendor 0.00g|r"
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 33,
-              "verdict": "vendor"
-            },
-            {
-              "count": 11,
-              "icon": 132889,
-              "id": 2589,
-              "isBound": false,
-              "itemLevel": 5,
-              "link": "|cnIQ1:|Hitem:2589::::::::27:1488:::::::::|h[Linen Cloth]|h|r",
-              "marketValueInCopper": 26,
-              "name": "Linen Cloth",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 5,
-              "subType": "Cloth",
-              "tooltipLines": [
-                "Crafting Reagent",
-                "Sell Price: 1|A:coin-silver:14:14:2:0|a 43|A:coin-copper:14:14:2:0|a",
-                "Sell or List",
-                "|cff999999Vendor 0.00g|r"
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 13,
-              "verdict": "vendor"
-            },
-            {
-              "count": 2,
-              "icon": 132917,
-              "id": 17056,
-              "isBound": false,
-              "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:17056::::::::27:1488:::::::::|h[Light Feather]|h|r",
-              "marketValueInCopper": 533,
-              "name": "Light Feather",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 6,
-              "subType": "Reagent",
-              "tooltipLines": [
-                "Crafting Reagent",
-                "Sell Price: 14|A:coin-copper:14:14:2:0|a",
-                "Sell or List",
-                "|cff999999Vendor 0.00g|r"
-              ],
-              "type": "Miscellaneous",
-              "vendorPriceInCopper": 7,
-              "verdict": "vendor"
-            }
-          ],
+          "items": {},
           "name": "Linen Reagent Bag",
           "quality": 1,
           "slots": 6
@@ -1827,6 +1941,10 @@
           "title": "Frostmane Hold"
         },
         {
+          "id": 288,
+          "title": "The Third Fleet"
+        },
+        {
           "id": 291,
           "title": "The Reports"
         },
@@ -2306,8 +2424,20 @@
           "title": "Stolen Blasting Powder"
         },
         {
+          "id": 95647,
+          "title": "Lost in the Thicket Things"
+        },
+        {
           "id": 95737,
           "title": "Seeking Caitlin"
+        },
+        {
+          "id": 95772,
+          "title": "Songblade Search"
+        },
+        {
+          "id": 95809,
+          "title": "Heartwoven"
         },
         {
           "id": 95998,
@@ -2506,6 +2636,10 @@
           "title": "Shipping Label"
         },
         {
+          "id": 98282,
+          "title": "Alchemical Hazards"
+        },
+        {
           "id": 98285,
           "title": "Camping 101: Engineering"
         },
@@ -2567,13 +2701,13 @@
       "equipment": [
         {
           "count": 1,
-          "durability": 40,
+          "durability": 33,
           "durabilityMax": 40,
           "icon": 133694,
           "id": 7997,
           "isBound": true,
           "itemLevel": 15,
-          "link": "|cnIQ0:|Hitem:7997::::::::27:1488:::::::::|h[Red Defias Mask]|h|r",
+          "link": "|cnIQ0:|Hitem:7997::::::::28:1488:::::::::|h[Red Defias Mask]|h|r",
           "name": "Red Defias Mask",
           "quality": 0,
           "requiredLevel": 0,
@@ -2585,14 +2719,14 @@
         },
         {
           "count": 1,
-          "durability": 45,
+          "durability": 40,
           "durabilityMax": 45,
           "icon": 135039,
           "id": 4709,
           "isBound": true,
           "itemLevel": 25,
-          "link": "|cnIQ2:|Hitem:4709::::::::27:1488::1::1:28:5250:::::|h[Forest Leather Mantle]|h|r",
-          "marketValueInCopper": 3658,
+          "link": "|cnIQ2:|Hitem:4709::::::::28:1488::1::1:28:5250:::::|h[Forest Leather Mantle]|h|r",
+          "marketValueInCopper": 3638,
           "name": "Forest Leather Mantle",
           "quality": 2,
           "requiredLevel": 20,
@@ -2608,7 +2742,7 @@
           "id": 3342,
           "isBound": true,
           "itemLevel": 15,
-          "link": "|cnIQ1:|Hitem:3342::::::::27:1488::11:::::::|h[Captain Sander's Shirt]|h|r",
+          "link": "|cnIQ1:|Hitem:3342::::::::28:1488::11:::::::|h[Captain Sander's Shirt]|h|r",
           "name": "Captain Sander's Shirt",
           "quality": 1,
           "requiredLevel": 0,
@@ -2620,13 +2754,13 @@
         },
         {
           "count": 1,
-          "durability": 95,
+          "durability": 78,
           "durabilityMax": 95,
           "icon": 132719,
           "id": 273805,
           "isBound": true,
           "itemLevel": 26,
-          "link": "|cnIQ3:|Hitem:273805::::::::27:1488::1::1:28:5250:::::|h[Blackrock Harness]|h|r",
+          "link": "|cnIQ3:|Hitem:273805::::::::28:1488::1::1:28:5250:::::|h[Blackrock Harness]|h|r",
           "name": "Blackrock Harness",
           "quality": 3,
           "requiredLevel": 21,
@@ -2638,14 +2772,14 @@
         },
         {
           "count": 1,
-          "durability": 30,
+          "durability": 25,
           "durabilityMax": 30,
           "icon": 132492,
           "id": 4249,
           "isBound": true,
           "itemLevel": 25,
-          "link": "|cnIQ2:|Hitem:4249::::::::27:1488::::::::Player-6936-054C7A49:|h[Dark Leather Belt]|h|r",
-          "marketValueInCopper": 912,
+          "link": "|cnIQ2:|Hitem:4249::::::::28:1488::::::::Player-6936-054C7A49:|h[Dark Leather Belt]|h|r",
+          "marketValueInCopper": 916,
           "name": "Dark Leather Belt",
           "quality": 2,
           "requiredLevel": 20,
@@ -2657,14 +2791,14 @@
         },
         {
           "count": 1,
-          "durability": 60,
+          "durability": 49,
           "durabilityMax": 60,
           "icon": 134587,
           "id": 14574,
           "isBound": true,
           "itemLevel": 26,
-          "link": "|cnIQ2:|Hitem:14574::::::::27:1488::1::1:28:5237:::::|h[Bristlebark Britches]|h|r",
-          "marketValueInCopper": 5335,
+          "link": "|cnIQ2:|Hitem:14574::::::::28:1488::1::1:28:5237:::::|h[Bristlebark Britches]|h|r",
+          "marketValueInCopper": 5329,
           "name": "Bristlebark Britches",
           "quality": 2,
           "requiredLevel": 21,
@@ -2676,13 +2810,13 @@
         },
         {
           "count": 1,
-          "durability": 35,
+          "durability": 29,
           "durabilityMax": 35,
           "icon": 132539,
           "id": 6582,
           "isBound": true,
           "itemLevel": 22,
-          "link": "|cnIQ2:|Hitem:6582::::::::27:1488:::1:12741::::::|h[Scouting Boots of Fire Protection]|h|r",
+          "link": "|cnIQ2:|Hitem:6582::::::::28:1488:::1:12741::::::|h[Scouting Boots of Fire Protection]|h|r",
           "marketValueInCopper": 2128,
           "name": "Scouting Boots of Fire Protection",
           "quality": 2,
@@ -2695,14 +2829,14 @@
         },
         {
           "count": 1,
-          "durability": 25,
+          "durability": 22,
           "durabilityMax": 25,
           "icon": 132605,
           "id": 3202,
           "isBound": true,
           "itemLevel": 24,
-          "link": "|cnIQ2:|Hitem:3202::::::::27:1488:::::::::|h[Forest Leather Bracers]|h|r",
-          "marketValueInCopper": 3038,
+          "link": "|cnIQ2:|Hitem:3202::::::::28:1488:::::::::|h[Forest Leather Bracers]|h|r",
+          "marketValueInCopper": 3031,
           "name": "Forest Leather Bracers",
           "quality": 2,
           "requiredLevel": 19,
@@ -2714,14 +2848,14 @@
         },
         {
           "count": 1,
-          "durability": 30,
+          "durability": 24,
           "durabilityMax": 30,
           "icon": 132961,
           "id": 15334,
           "isBound": true,
           "itemLevel": 27,
-          "link": "|cnIQ2:|Hitem:15334::::::::27:1488::1:1:12751:1:28:5237:::::|h[Wrangler's Gloves of the Bandit]|h|r",
-          "marketValueInCopper": 5000,
+          "link": "|cnIQ2:|Hitem:15334::::::::28:1488::1:1:12751:1:28:5237:::::|h[Wrangler's Gloves of the Bandit]|h|r",
+          "marketValueInCopper": 4963,
           "name": "Wrangler's Gloves of the Bandit",
           "quality": 2,
           "requiredLevel": 22,
@@ -2737,7 +2871,7 @@
           "id": 6743,
           "isBound": true,
           "itemLevel": 25,
-          "link": "|cnIQ2:|Hitem:6743::::::::27:1488::11:::::::|h[Sustaining Ring]|h|r",
+          "link": "|cnIQ2:|Hitem:6743::::::::28:1488::11:::::::|h[Sustaining Ring]|h|r",
           "name": "Sustaining Ring",
           "quality": 2,
           "requiredLevel": 0,
@@ -2753,8 +2887,8 @@
           "id": 12006,
           "isBound": true,
           "itemLevel": 22,
-          "link": "|cnIQ2:|Hitem:12006::::::::27:1488::1:1:12724::::::|h[Meadow Ring of the Falcon]|h|r",
-          "marketValueInCopper": 11636,
+          "link": "|cnIQ2:|Hitem:12006::::::::28:1488::1:1:12724::::::|h[Meadow Ring of the Falcon]|h|r",
+          "marketValueInCopper": 11702,
           "name": "Meadow Ring of the Falcon",
           "quality": 2,
           "requiredLevel": 17,
@@ -2770,7 +2904,7 @@
           "id": 6901,
           "isBound": true,
           "itemLevel": 29,
-          "link": "|cnIQ3:|Hitem:6901::::::::27:1488::1::1:28:5237:::::|h[Glowing Thresher Cape]|h|r",
+          "link": "|cnIQ3:|Hitem:6901::::::::28:1488::1::1:28:5237:::::|h[Glowing Thresher Cape]|h|r",
           "name": "Glowing Thresher Cape",
           "quality": 3,
           "requiredLevel": 24,
@@ -2782,13 +2916,13 @@
         },
         {
           "count": 1,
-          "durability": 80,
+          "durability": 67,
           "durabilityMax": 80,
           "icon": 135346,
           "id": 11121,
           "isBound": true,
           "itemLevel": 27,
-          "link": "|cnIQ3:|Hitem:11121::::::::27:1488::1::1:28:5237:::::|h[Darkwater Talwar]|h|r",
+          "link": "|cnIQ3:|Hitem:11121::::::::28:1488::1::1:28:5237:::::|h[Darkwater Talwar]|h|r",
           "name": "Darkwater Talwar",
           "quality": 3,
           "requiredLevel": 22,
@@ -2800,14 +2934,14 @@
         },
         {
           "count": 1,
-          "durability": 50,
+          "durability": 38,
           "durabilityMax": 50,
           "icon": 135652,
           "id": 5752,
           "isBound": true,
           "itemLevel": 27,
-          "link": "|cnIQ2:|Hitem:5752::::::::27:1488:::::::::|h[Wyvern Tailspike]|h|r",
-          "marketValueInCopper": 6022,
+          "link": "|cnIQ2:|Hitem:5752::::::::28:1488:::::::::|h[Wyvern Tailspike]|h|r",
+          "marketValueInCopper": 6033,
           "name": "Wyvern Tailspike",
           "quality": 2,
           "requiredLevel": 22,
@@ -2819,13 +2953,13 @@
         },
         {
           "count": 1,
-          "durability": 240,
+          "durability": 216,
           "durabilityMax": 240,
           "icon": 134427,
           "id": 285292,
           "isBound": true,
           "itemLevel": 21,
-          "link": "|cnIQ3:|Hitem:285292::::::::27:1488::1::1:28:5240:::::|h[Dull Sawblade]|h|r",
+          "link": "|cnIQ3:|Hitem:285292::::::::28:1488::1::1:28:5240:::::|h[Dull Sawblade]|h|r",
           "name": "Dull Sawblade",
           "quality": 3,
           "requiredLevel": 16,
@@ -2841,14 +2975,14 @@
         "classFile": "ROGUE",
         "faction": "Alliance",
         "firstName": "Plow",
-        "level": 27,
+        "level": 28,
         "name": "Plow Cushion",
         "race": "Dwarf",
         "realm": "Forever",
-        "restedXp": 52,
+        "restedXp": 2,
         "sex": "Male",
-        "xp": 16879,
-        "xpMax": 38900
+        "xp": 2518,
+        "xpMax": 41400
       },
       "lastTrainerVisit": {
         "savedAt": "2026-12-19 19:11:27",
@@ -3477,13 +3611,13 @@
         "trainerName": "Ormyr Flinteye"
       },
       "location": {
-        "subZone": "Menethil Keep",
+        "subZone": "",
         "zone": "Wetlands"
       },
-      "money": 95669,
+      "money": 100261,
       "played": {
-        "levelSeconds": 29242,
-        "totalSeconds": 241274
+        "levelSeconds": 2681,
+        "totalSeconds": 244696
       },
       "professionRecipes": {
         "Cooking": {
@@ -6516,26 +6650,12 @@
           "title": "Excavation Site: Wetlands"
         },
         {
-          "id": 95647,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 31,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "0/1 Learn what happened to Ardin Grassman"
-            }
-          ],
-          "title": "Lost in the Thicket Things",
-          "zone": "Excavation Site: Wetlands"
-        },
-        {
-          "id": 95772,
+          "id": 95795,
           "isComplete": true,
           "isHeader": false,
           "level": 31,
           "objectives": {},
-          "title": "Songblade Search",
+          "title": "Fallen in the Fen",
           "zone": "Excavation Site: Wetlands"
         },
         {
@@ -6695,20 +6815,6 @@
           "zone": "Wetlands"
         },
         {
-          "id": 98282,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 22,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "0/1 Unruptured Stalker Gland"
-            }
-          ],
-          "title": "Alchemical Hazards",
-          "zone": "Wetlands"
-        },
-        {
           "id": 98197,
           "isComplete": false,
           "isHeader": false,
@@ -6777,20 +6883,6 @@
           "zone": "Wetlands"
         },
         {
-          "id": 288,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 27,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "0/1 Flagon of Dwarven Honeymead"
-            }
-          ],
-          "title": "The Third Fleet",
-          "zone": "Wetlands"
-        },
-        {
           "id": 98221,
           "isComplete": false,
           "isHeader": false,
@@ -6824,7 +6916,7 @@
           "objectives": [
             {
               "isFinished": false,
-              "text": "0/8 Dragonmaw War Banner"
+              "text": "2/8 Dragonmaw War Banner"
             }
           ],
           "title": "War Banners",
@@ -6842,6 +6934,56 @@
             }
           ],
           "title": "Bloom of the Heavens",
+          "zone": "Wetlands"
+        },
+        {
+          "id": 98245,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 29,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/10 Razormaw Incisor"
+            }
+          ],
+          "title": "Razormaw Needling",
+          "zone": "Wetlands"
+        },
+        {
+          "id": 289,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 29,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/13 Cursed Sailor slain"
+            },
+            {
+              "isFinished": false,
+              "text": "0/5 Cursed Marine slain"
+            },
+            {
+              "isFinished": false,
+              "text": "0/1 Snellig's Snuffbox"
+            }
+          ],
+          "title": "The Cursed Crew",
+          "zone": "Wetlands"
+        },
+        {
+          "id": 98246,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 29,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/12 Perfect Razormaw Egg"
+            }
+          ],
+          "title": "Trying Times",
           "zone": "Wetlands"
         },
         {
@@ -7054,10 +7196,18 @@
           "name": "Azeroth Commerce Authority",
           "standingLabel": "Neutral",
           "value": 2000
+        },
+        {
+          "isHeader": false,
+          "max": 3000,
+          "min": 0,
+          "name": "Wildhammer Clan",
+          "standingLabel": "Neutral",
+          "value": 500
         }
       ],
-      "savedAt": "2026-12-20 19:59:49",
-      "savedAtEpoch": 1797814789,
+      "savedAt": "2026-12-20 20:56:50",
+      "savedAtEpoch": 1797818210,
       "sectionErrors": {},
       "skills": [
         {
@@ -7197,7 +7347,7 @@
           "modifier": 0,
           "name": "Mining",
           "parentSkillLineID": 186,
-          "rank": 138,
+          "rank": 139,
           "rankCost": 0,
           "skillID": 2946,
           "skillLineCategoryID": 11,
@@ -7215,7 +7365,7 @@
           "modifier": 0,
           "name": "Mining",
           "parentSkillLineID": 0,
-          "rank": 138,
+          "rank": 139,
           "rankCost": 0,
           "skillID": 186,
           "skillLineCategoryID": 11,
@@ -7354,7 +7504,7 @@
           "isAbandonable": false,
           "isCollapsed": false,
           "isHeader": false,
-          "maxRank": 135,
+          "maxRank": 140,
           "minLevel": 0,
           "modifier": 0,
           "name": "Lockpicking",
@@ -7390,7 +7540,7 @@
           "isAbandonable": false,
           "isCollapsed": false,
           "isHeader": false,
-          "maxRank": 135,
+          "maxRank": 140,
           "minLevel": 0,
           "modifier": 0,
           "name": "Axes",
@@ -7408,7 +7558,7 @@
           "isAbandonable": false,
           "isCollapsed": false,
           "isHeader": false,
-          "maxRank": 135,
+          "maxRank": 140,
           "minLevel": 0,
           "modifier": 0,
           "name": "Crossbows",
@@ -7426,12 +7576,12 @@
           "isAbandonable": false,
           "isCollapsed": false,
           "isHeader": false,
-          "maxRank": 135,
+          "maxRank": 140,
           "minLevel": 0,
           "modifier": 0,
           "name": "Daggers",
           "parentSkillLineID": 0,
-          "rank": 133,
+          "rank": 134,
           "rankCost": 0,
           "skillID": 173,
           "skillLineCategoryID": 6,
@@ -7444,12 +7594,12 @@
           "isAbandonable": false,
           "isCollapsed": false,
           "isHeader": false,
-          "maxRank": 135,
+          "maxRank": 140,
           "minLevel": 0,
           "modifier": 4,
           "name": "Defense",
           "parentSkillLineID": 0,
-          "rank": 130,
+          "rank": 131,
           "rankCost": 0,
           "skillID": 95,
           "skillLineCategoryID": 6,
@@ -7462,7 +7612,7 @@
           "isAbandonable": false,
           "isCollapsed": false,
           "isHeader": false,
-          "maxRank": 135,
+          "maxRank": 140,
           "minLevel": 0,
           "modifier": 0,
           "name": "Guns",
@@ -7480,7 +7630,7 @@
           "isAbandonable": false,
           "isCollapsed": false,
           "isHeader": false,
-          "maxRank": 135,
+          "maxRank": 140,
           "minLevel": 0,
           "modifier": 0,
           "name": "Swords",
@@ -7498,7 +7648,7 @@
           "isAbandonable": false,
           "isCollapsed": false,
           "isHeader": false,
-          "maxRank": 135,
+          "maxRank": 140,
           "minLevel": 0,
           "modifier": 0,
           "name": "Thrown",
@@ -7516,7 +7666,7 @@
           "isAbandonable": false,
           "isCollapsed": false,
           "isHeader": false,
-          "maxRank": 135,
+          "maxRank": 140,
           "minLevel": 0,
           "modifier": 0,
           "name": "Unarmed",
@@ -7924,21 +8074,21 @@
         }
       ],
       "stats": {
-        "agility": 78,
-        "armor": 662,
-        "attackPower": 222,
+        "agility": 88,
+        "armor": 682,
+        "attackPower": 199,
         "blockChance": 0,
-        "critChance": 6.800600051879883,
-        "dodgeChance": 16.64119911193848,
+        "critChance": 7.151999473571777,
+        "dodgeChance": 17.59279823303223,
         "health": null,
-        "healthMax": 1470,
-        "intellect": 27,
-        "parryChance": 4.960000038146973,
+        "healthMax": 1745,
+        "intellect": 29,
+        "parryChance": 4.800000190734863,
         "power": null,
         "powerMax": 100,
         "powerType": "ENERGY",
-        "rangedAttackPower": 189,
-        "rangedCritChance": 6.560599803924561,
+        "rangedAttackPower": 210,
+        "rangedCritChance": 6.911999702453613,
         "resistances": {
           "Arcane": 0,
           "Fire": 3,
@@ -7948,20 +8098,26 @@
           "Shadow": 0
         },
         "spellCritChance": 0,
-        "spirit": 44,
-        "stamina": 73,
-        "strength": 44
+        "spirit": 49,
+        "stamina": 110,
+        "strength": 49
       },
       "talents": [
         {
           "name": "Rogue",
-          "pointsSpent": 18,
+          "pointsSpent": 19,
           "talents": [
             {
               "maxRank": 3,
               "name": "Coup de Grace",
               "rank": 3,
               "spellId": 14162
+            },
+            {
+              "maxRank": 2,
+              "name": "Weapon Expertise",
+              "rank": 1,
+              "spellId": 30919
             },
             {
               "maxRank": 3,
@@ -8004,6 +8160,6 @@
       ]
     }
   },
-  "generatedAt": "2026-12-21T00:59:50+00:00",
+  "generatedAt": "2026-12-21T01:56:53+00:00",
   "player": "matt"
 }
