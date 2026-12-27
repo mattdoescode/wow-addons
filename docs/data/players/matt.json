@@ -3,7 +3,7 @@
     "Forever-Plow Cushion": {
       "actionBars": [
         {
-          "actionId": 1759,
+          "actionId": 1760,
           "actionType": "spell",
           "name": "Sinister Strike",
           "slot": 1
@@ -33,7 +33,7 @@
           "slot": 5
         },
         {
-          "actionId": 1943,
+          "actionId": 8639,
           "actionType": "spell",
           "name": "Rupture",
           "slot": 6
@@ -57,7 +57,7 @@
           "slot": 9
         },
         {
-          "actionId": 1966,
+          "actionId": 6768,
           "actionType": "spell",
           "name": "Feint",
           "slot": 10
@@ -87,7 +87,7 @@
           "slot": 37
         },
         {
-          "actionId": 1,
+          "actionId": 2,
           "actionType": "macro",
           "name": "Update Site",
           "slot": 38
@@ -99,15 +99,33 @@
           "slot": 39
         },
         {
-          "actionId": 929,
+          "actionId": 279981,
           "actionType": "item",
-          "name": "Healing Potion",
+          "name": "Basic Campfire Kit",
+          "slot": 40
+        },
+        {
+          "actionId": 279950,
+          "actionType": "item",
+          "name": "Reagent Bot",
+          "slot": 41
+        },
+        {
+          "actionId": 2862,
+          "actionType": "item",
+          "name": "Rough Sharpening Stone",
+          "slot": 42
+        },
+        {
+          "actionId": 1251,
+          "actionType": "item",
+          "name": "Linen Bandage",
           "slot": 49
         },
         {
-          "actionId": 858,
+          "actionId": 2581,
           "actionType": "item",
-          "name": "Lesser Healing Potion",
+          "name": "Heavy Linen Bandage",
           "slot": 50
         },
         {
@@ -249,13 +267,13 @@
           "slot": 73
         },
         {
-          "actionId": 8631,
+          "actionId": 8632,
           "actionType": "spell",
           "name": "Garrote",
           "slot": 74
         },
         {
-          "actionId": 6770,
+          "actionId": 2070,
           "actionType": "spell",
           "name": "Sap",
           "slot": 75
@@ -273,7 +291,7 @@
           "slot": 77
         },
         {
-          "actionId": 1759,
+          "actionId": 1760,
           "actionType": "spell",
           "name": "Sinister Strike",
           "slot": 78
@@ -305,48 +323,16 @@
       ],
       "addons": [
         {
-          "isLoaded": false,
-          "name": "Details"
-        },
-        {
-          "isLoaded": false,
-          "name": "Details_Compare2"
-        },
-        {
-          "isLoaded": false,
-          "name": "Details_EncounterDetails"
-        },
-        {
-          "isLoaded": false,
-          "name": "Details_RaidCheck"
-        },
-        {
-          "isLoaded": false,
-          "name": "Details_DataStorage"
-        },
-        {
-          "isLoaded": false,
-          "name": "Details_Streamer"
-        },
-        {
-          "isLoaded": false,
-          "name": "Details_TinyThreat"
-        },
-        {
-          "isLoaded": false,
-          "name": "Details_Vanguard"
+          "isLoaded": true,
+          "name": "Attune"
         },
         {
           "isLoaded": true,
-          "name": "ForeverCore"
+          "name": "Auctionator"
         },
         {
           "isLoaded": true,
-          "name": "Guidelime"
-        },
-        {
-          "isLoaded": true,
-          "name": "GuideLime_TUGs_Forever"
+          "name": "ForeverDungeonJournal"
         },
         {
           "isLoaded": true,
@@ -358,11 +344,11 @@
         },
         {
           "isLoaded": true,
-          "name": "KeepMySettings"
+          "name": "LayerSwap"
         },
         {
           "isLoaded": true,
-          "name": "MoveAny"
+          "name": "OpenMap"
         },
         {
           "isLoaded": true,
@@ -386,6 +372,10 @@
         },
         {
           "isLoaded": true,
+          "name": "RareScanner"
+        },
+        {
+          "isLoaded": true,
           "name": "SellOrList"
         },
         {
@@ -403,31 +393,32 @@
       ],
       "bags": [
         {
-          "freeSlots": 1,
+          "freeSlots": 8,
           "index": 0,
           "items": [
             {
               "count": 1,
-              "icon": 134708,
-              "id": 2901,
-              "isBound": false,
-              "itemLevel": 4,
-              "link": "|cnIQ1:|Hitem:2901::::::::26:1488::14:::::::|h[Mining Pick]|h|r",
-              "marketValueInCopper": 129,
-              "name": "Mining Pick",
+              "icon": 133460,
+              "id": 17126,
+              "isBound": true,
+              "itemLevel": 1,
+              "link": "|cnIQ1:|Hitem:17126::::::::30:1488::::::::Player-6935-0305653F:|h[Elegant Letter]|h|r",
+              "name": "Elegant Letter",
               "quality": 1,
-              "requiredLevel": 1,
+              "requiredLevel": 24,
               "slot": 1,
-              "subType": "Miscellaneous",
+              "subType": "Quest",
               "tooltipLines": [
-                "Main Hand",
-                "2 - 4 Damage",
-                "(1.5 damage per second)",
-                "Durability 15 / 20",
-                "\"Miners need a mining pick for digging.\""
+                "Quest Item",
+                "Unique",
+                "This Item Begins a Quest",
+                "Classes: Rogue",
+                "Requires Level 24",
+                "|cff00ff00<Made by Plow Cushion>|r",
+                "Sell or List"
               ],
-              "type": "Weapon",
-              "vendorPriceInCopper": 2,
+              "type": "Quest",
+              "vendorPriceInCopper": 0,
               "verdict": "vendor"
             },
             {
@@ -436,7 +427,7 @@
               "id": 6948,
               "isBound": true,
               "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:6948::::::::26:1488::75:::::::|h[Hearthstone]|h|r",
+              "link": "|cnIQ1:|Hitem:6948::::::::30:1488::75:::::::|h[Hearthstone]|h|r",
               "name": "Hearthstone",
               "quality": 1,
               "requiredLevel": 0,
@@ -445,51 +436,10 @@
               "tooltipLines": [
                 "Soulbound",
                 "Unique",
-                "Use: Returns you to Astranaar.  Speak to an Innkeeper in a different place to change your home location. (1 |4Hr:Hr; Cooldown)"
+                "Use: Returns you to Deepwater Tavern.  Speak to an Innkeeper in a different place to change your home location. (1 Hr Cooldown)",
+                "Sell or List"
               ],
               "type": "Miscellaneous",
-              "vendorPriceInCopper": 0,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 134529,
-              "id": 4606,
-              "isBound": false,
-              "itemLevel": 25,
-              "link": "|cnIQ1:|Hitem:4606::::::::26:1488:::::::::|h[Spongy Morel]|h|r",
-              "marketValueInCopper": 25,
-              "name": "Spongy Morel",
-              "quality": 1,
-              "requiredLevel": 15,
-              "slot": 3,
-              "subType": "Food & Drink",
-              "tooltipLines": [
-                "Use: Restores 664 health over 24 sec.  Must remain seated while eating.",
-                "Requires Level 15"
-              ],
-              "type": "Consumable",
-              "vendorPriceInCopper": 25,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 133460,
-              "id": 1409,
-              "isBound": true,
-              "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:1409::::::::26:1488:::::::::|h[Solomon's Plea to Darkshire]|h|r",
-              "name": "Solomon's Plea to Darkshire",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 4,
-              "subType": "Quest",
-              "tooltipLines": [
-                "Quest Item",
-                "Unique",
-                "<Right Click to Read>"
-              ],
-              "type": "Quest",
               "vendorPriceInCopper": 0,
               "verdict": "vendor"
             },
@@ -499,7 +449,7 @@
               "id": 12346,
               "isBound": true,
               "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:12346::::::::26:1488::11:::::::|h[Empty Cleansing Bowl]|h|r",
+              "link": "|cnIQ1:|Hitem:12346::::::::30:1488::11:::::::|h[Empty Cleansing Bowl]|h|r",
               "name": "Empty Cleansing Bowl",
               "quality": 1,
               "requiredLevel": 0,
@@ -508,7 +458,8 @@
               "tooltipLines": [
                 "Quest Item",
                 "Unique",
-                "Use: Fill with moonwell water to prepare the bowl to cleanse food placed in it."
+                "Use: Fill with moonwell water to prepare the bowl to cleanse food placed in it.",
+                "Sell or List"
               ],
               "type": "Quest",
               "vendorPriceInCopper": 0,
@@ -516,75 +467,62 @@
             },
             {
               "count": 1,
-              "icon": 134754,
-              "id": 6372,
+              "icon": 134520,
+              "id": 6219,
               "isBound": false,
-              "itemLevel": 20,
-              "link": "|cnIQ1:|Hitem:6372::::::::26:1488:::::::::|h[Swim Speed Potion]|h|r",
-              "marketValueInCopper": 514,
-              "name": "Swim Speed Potion",
-              "quality": 1,
-              "requiredLevel": 10,
-              "slot": 6,
-              "subType": "Potions",
-              "tooltipLines": [
-                "Use: Increases swim speed by 100% for 20 sec.",
-                "Requires Level 10"
-              ],
-              "type": "Consumable",
-              "vendorPriceInCopper": 35,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 133744,
-              "id": 208860,
-              "isBound": true,
               "itemLevel": 10,
-              "link": "|cnIQ1:|Hitem:208860::::::::26:1488:::::::::|h[Rumi of Gnomeregan: The Collected Works]|h|r",
-              "name": "Rumi of Gnomeregan: The Collected Works",
+              "link": "|cnIQ1:|Hitem:6219::::::::30:1488::::::::Player-6935-0305653F:|h[Arclight Spanner]|h|r",
+              "marketValueInCopper": 474,
+              "name": "Arclight Spanner",
               "quality": 1,
               "requiredLevel": 0,
               "slot": 7,
-              "subType": "Reagent",
+              "subType": "Miscellaneous",
               "tooltipLines": [
-                "Soulbound",
-                "Unique",
-                "\"The writings of a notable Gnome mage. A fine addition to any library's collection.\""
+                "Main Hand",
+                "7 - 14 Damage",
+                "(4.4 damage per second)",
+                "Durability 19 / 25",
+                "Requires Engineering (50)",
+                "|cff00ff00<Made by Plow Cushion>|r",
+                "Sell Price: 1|A:coin-silver:14:14:2:0|a 30|A:coin-copper:14:14:2:0|a",
+                "Sell or List"
               ],
-              "type": "Reagent",
-              "vendorPriceInCopper": 0,
+              "type": "Weapon",
+              "vendorPriceInCopper": 144,
               "verdict": "vendor"
             },
             {
-              "count": 1,
-              "icon": 133744,
-              "id": 203754,
-              "isBound": true,
-              "itemLevel": 10,
-              "link": "|cnIQ1:|Hitem:203754::::::::26:1488:::::::::|h[Archmage Antonidas: The Unabridged Autobiography]|h|r",
-              "name": "Archmage Antonidas: The Unabridged Autobiography",
+              "count": 20,
+              "icon": 133688,
+              "id": 2581,
+              "isBound": false,
+              "itemLevel": 1,
+              "link": "|cnIQ1:|Hitem:2581::::::::30:1488:::::::::|h[Heavy Linen Bandage]|h|r",
+              "marketValueInCopper": 19,
+              "name": "Heavy Linen Bandage",
               "quality": 1,
               "requiredLevel": 0,
               "slot": 8,
-              "subType": "Reagent",
+              "subType": "Bandages",
               "tooltipLines": [
-                "Soulbound",
-                "Unique",
-                "\"Somewhat self-indulgent, but nevertheless a fine addition to any library's collection.\""
+                "Use: Heals 144 damage over 6 sec.",
+                "Requires First Aid (20)",
+                "Sell Price: 4|A:coin-silver:14:14:2:0|a",
+                "Sell or List"
               ],
-              "type": "Reagent",
-              "vendorPriceInCopper": 0,
+              "type": "Consumable",
+              "vendorPriceInCopper": 20,
               "verdict": "vendor"
             },
             {
-              "count": 14,
+              "count": 11,
               "icon": 133685,
               "id": 1251,
               "isBound": false,
               "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:1251::::::::26:1488:::::::::|h[Linen Bandage]|h|r",
-              "marketValueInCopper": 12,
+              "link": "|cnIQ1:|Hitem:1251::::::::30:1488:::::::::|h[Linen Bandage]|h|r",
+              "marketValueInCopper": 17,
               "name": "Linen Bandage",
               "quality": 1,
               "requiredLevel": 0,
@@ -592,30 +530,12 @@
               "subType": "Bandages",
               "tooltipLines": [
                 "Use: Heals 84 damage over 6 sec.",
-                "Requires First Aid (1)"
+                "Requires First Aid (1)",
+                "Sell Price: 1|A:coin-silver:14:14:2:0|a 10|A:coin-copper:14:14:2:0|a",
+                "Sell or List"
               ],
               "type": "Consumable",
               "vendorPriceInCopper": 10,
-              "verdict": "vendor"
-            },
-            {
-              "count": 4,
-              "icon": 135235,
-              "id": 2836,
-              "isBound": false,
-              "itemLevel": 15,
-              "link": "|cnIQ1:|Hitem:2836::::::::26:1488:::::::::|h[Coarse Stone]|h|r",
-              "marketValueInCopper": 145,
-              "name": "Coarse Stone",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 10,
-              "subType": "Metal & Stone",
-              "tooltipLines": [
-                "Crafting Reagent"
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 15,
               "verdict": "vendor"
             },
             {
@@ -624,8 +544,8 @@
               "id": 1251,
               "isBound": false,
               "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:1251::::::::26:1488:::::::::|h[Linen Bandage]|h|r",
-              "marketValueInCopper": 12,
+              "link": "|cnIQ1:|Hitem:1251::::::::30:1488:::::::::|h[Linen Bandage]|h|r",
+              "marketValueInCopper": 17,
               "name": "Linen Bandage",
               "quality": 1,
               "requiredLevel": 0,
@@ -633,41 +553,45 @@
               "subType": "Bandages",
               "tooltipLines": [
                 "Use: Heals 84 damage over 6 sec.",
-                "Requires First Aid (1)"
+                "Requires First Aid (1)",
+                "Sell Price: 2|A:coin-silver:14:14:2:0|a",
+                "Sell or List"
               ],
               "type": "Consumable",
               "vendorPriceInCopper": 10,
               "verdict": "vendor"
             },
             {
-              "count": 5,
-              "icon": 134832,
-              "id": 1710,
+              "count": 1,
+              "icon": 134829,
+              "id": 118,
               "isBound": false,
-              "itemLevel": 31,
-              "link": "|cnIQ1:|Hitem:1710::::::::26:1488:::::::::|h[Greater Healing Potion]|h|r",
-              "marketValueInCopper": 455,
-              "name": "Greater Healing Potion",
+              "itemLevel": 5,
+              "link": "|cnIQ1:|Hitem:118::::::::30:1488:::::::::|h[Minor Healing Potion]|h|r",
+              "marketValueInCopper": 13,
+              "name": "Minor Healing Potion",
               "quality": 1,
-              "requiredLevel": 21,
+              "requiredLevel": 1,
               "slot": 13,
               "subType": "Potions",
               "tooltipLines": [
-                "Use: Restores 569 to 731 health.",
-                "Requires Level 21"
+                "Use: Restores 88 to 112 health.",
+                "Sell Price: 5|A:coin-copper:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
               ],
               "type": "Consumable",
-              "vendorPriceInCopper": 125,
+              "vendorPriceInCopper": 5,
               "verdict": "vendor"
             },
             {
-              "count": 5,
+              "count": 2,
               "icon": 134832,
               "id": 1710,
               "isBound": false,
               "itemLevel": 31,
-              "link": "|cnIQ1:|Hitem:1710::::::::26:1488:::::::::|h[Greater Healing Potion]|h|r",
-              "marketValueInCopper": 455,
+              "link": "|cnIQ1:|Hitem:1710::::::::30:1488:::::::::|h[Greater Healing Potion]|h|r",
+              "marketValueInCopper": 458,
               "name": "Greater Healing Potion",
               "quality": 1,
               "requiredLevel": 21,
@@ -675,7 +599,9 @@
               "subType": "Potions",
               "tooltipLines": [
                 "Use: Restores 569 to 731 health.",
-                "Requires Level 21"
+                "Requires Level 21",
+                "Sell Price: 2|A:coin-silver:14:14:2:0|a 50|A:coin-copper:14:14:2:0|a",
+                "Sell or List"
               ],
               "type": "Consumable",
               "vendorPriceInCopper": 125,
@@ -687,129 +613,67 @@
               "id": 5464,
               "isBound": true,
               "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:5464::::::::26:1488:::::::::|h[Iron Shaft]|h|r",
+              "link": "|cnIQ1:|Hitem:5464::::::::30:1488:::::::::|h[Iron Shaft]|h|r",
               "name": "Iron Shaft",
               "quality": 1,
               "requiredLevel": 0,
               "slot": 15,
               "subType": "Quest",
               "tooltipLines": [
-                "Quest Item"
+                "Quest Item",
+                "Sell or List"
               ],
               "type": "Quest",
               "vendorPriceInCopper": 0,
               "verdict": "vendor"
             },
             {
-              "count": 1,
-              "icon": 134939,
-              "id": 253978,
+              "count": 6,
+              "icon": 135238,
+              "id": 2838,
               "isBound": false,
-              "itemLevel": 30,
-              "link": "|cnIQ3:|Hitem:253978::::::::26:1488::1::1:28:5250:::::|h[Pattern: Filigreed Silky Circlet]|h|r",
-              "marketValueInCopper": 1273,
-              "name": "Pattern: Filigreed Silky Circlet",
-              "quality": 3,
-              "requiredLevel": 1,
-              "slot": 16,
-              "subType": "Tailoring",
-              "tooltipLines": [
-                "\nFiligreed Silky Circlet",
-                "Binds when picked up",
-                "Head",
-                "38 Armor",
-                "+12 Stamina",
-                "Equip: Increases damage done by Frost spells and effects by up to 14.",
-                "Requires Level 25",
-                "You haven't collected this appearance",
-                "Use: Teaches you how to craft Filigreed Silky Circlet.",
-                "Bolt of Silk Cloth (8), Fine Thread (4), Cerulean Dye, Spider's Silk (6)",
-                "Requires Tailoring (125)"
-              ],
-              "type": "Recipe",
-              "vendorPriceInCopper": 250,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 134065,
-              "id": 5060,
-              "isBound": true,
-              "itemLevel": 15,
-              "link": "|cnIQ1:|Hitem:5060::::::::26:1488:::::::::|h[Thieves' Tools]|h|r",
-              "name": "Thieves' Tools",
+              "itemLevel": 25,
+              "link": "|cnIQ1:|Hitem:2838::::::::30:1488:::::::::|h[Heavy Stone]|h|r",
+              "marketValueInCopper": 343,
+              "name": "Heavy Stone",
               "quality": 1,
-              "requiredLevel": 15,
+              "requiredLevel": 0,
               "slot": 17,
-              "subType": "Reagent",
+              "subType": "Metal & Stone",
               "tooltipLines": [
-                "Soulbound",
-                "Unique",
-                "Requires Level 15"
+                "Crafting Reagent",
+                "Sell Price: 3|A:coin-silver:14:14:2:0|a 60|A:coin-copper:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.01g|r"
               ],
-              "type": "Miscellaneous",
-              "vendorPriceInCopper": 0,
-              "verdict": "vendor"
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 60,
+              "verdict": "auction"
             },
             {
-              "count": 20,
-              "icon": 135235,
-              "id": 2836,
+              "count": 1,
+              "icon": 133057,
+              "id": 5956,
               "isBound": false,
-              "itemLevel": 15,
-              "link": "|cnIQ1:|Hitem:2836::::::::26:1488:::::::::|h[Coarse Stone]|h|r",
-              "marketValueInCopper": 145,
-              "name": "Coarse Stone",
+              "itemLevel": 1,
+              "link": "|cnIQ1:|Hitem:5956::::::::30:1488::14:::::::|h[Blacksmith Hammer]|h|r",
+              "marketValueInCopper": 369,
+              "name": "Blacksmith Hammer",
               "quality": 1,
-              "requiredLevel": 0,
+              "requiredLevel": 1,
               "slot": 18,
-              "subType": "Metal & Stone",
+              "subType": "Miscellaneous",
               "tooltipLines": [
-                "Crafting Reagent"
+                "Main Hand",
+                "1 - 2 Damage",
+                "(0.7 damage per second)",
+                "Durability 16 / 16",
+                "Sell Price: 3|A:coin-copper:14:14:2:0|a",
+                "Sell or List"
               ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 15,
-              "verdict": "auction"
-            },
-            {
-              "count": 20,
-              "icon": 135435,
-              "id": 4470,
-              "isBound": false,
-              "itemLevel": 5,
-              "link": "|cnIQ1:|Hitem:4470::::::::26:1488:::::::::|h[Simple Wood]|h|r",
-              "marketValueInCopper": 84,
-              "name": "Simple Wood",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 19,
-              "subType": "Other",
-              "tooltipLines": [
-                "Crafting Reagent"
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 9,
+              "type": "Weapon",
+              "vendorPriceInCopper": 3,
               "verdict": "vendor"
-            },
-            {
-              "count": 20,
-              "icon": 135235,
-              "id": 2836,
-              "isBound": false,
-              "itemLevel": 15,
-              "link": "|cnIQ1:|Hitem:2836::::::::26:1488:::::::::|h[Coarse Stone]|h|r",
-              "marketValueInCopper": 145,
-              "name": "Coarse Stone",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 20,
-              "subType": "Metal & Stone",
-              "tooltipLines": [
-                "Crafting Reagent"
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 15,
-              "verdict": "auction"
             }
           ],
           "slots": 20
@@ -820,45 +684,49 @@
           "index": 1,
           "items": [
             {
-              "count": 10,
+              "count": 5,
               "icon": 135248,
               "id": 2862,
               "isBound": false,
               "itemLevel": 5,
-              "link": "|cnIQ1:|Hitem:2862::::::::26:1488:::::::::|h[Rough Sharpening Stone]|h|r",
-              "marketValueInCopper": 16,
+              "link": "|cnIQ1:|Hitem:2862::::::::30:1488:::::::::|h[Rough Sharpening Stone]|h|r",
+              "marketValueInCopper": 17,
               "name": "Rough Sharpening Stone",
               "quality": 1,
               "requiredLevel": 1,
               "slot": 1,
               "subType": "Other",
               "tooltipLines": [
-                "Use: Increase sharp weapon damage by 2 for 30 minutes. (1 |4Sec:Sec; Cooldown)"
+                "Use: Increase sharp weapon damage by 2 for 30 minutes. (1 Sec Cooldown)",
+                "Sell Price: 15|A:coin-copper:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
               ],
               "type": "Consumable",
               "vendorPriceInCopper": 3,
               "verdict": "vendor"
             },
             {
-              "count": 1,
-              "icon": 133871,
-              "id": 279950,
+              "count": 19,
+              "icon": 7808148,
+              "id": 279981,
               "isBound": false,
               "itemLevel": 4,
-              "link": "|cnIQ1:|Hitem:279950::::::::26:1488:::::::::|h[Reagent Bot]|h|r",
-              "marketValueInCopper": 894,
-              "name": "Reagent Bot",
+              "link": "|cnIQ1:|Hitem:279981::::::::30:1488:::::::::|h[Basic Campfire Kit]|h|r",
+              "marketValueInCopper": 151,
+              "name": "Basic Campfire Kit",
               "quality": 1,
               "requiredLevel": 0,
               "slot": 2,
               "subType": "Other",
               "tooltipLines": [
-                "Use: Summons a Reagent Bot that allows you and others nearby to purchase reagents.\r\n\r\nRequires a Campfire nearby. All camping features share a cooldown of 1 |4hour:hrs;.",
-                "Requires Engineering (20)"
+                "Use: Builds a basic campfire that allows cooking and the placement of up to 3 additional camp features. Players sitting or crafting nearby for 1 min will gain benefits from other camp features.",
+                "Requires Cooking (1)",
+                "Sell or List"
               ],
               "type": "Consumable",
               "vendorPriceInCopper": 0,
-              "verdict": "vendor"
+              "verdict": "auction"
             },
             {
               "count": 1,
@@ -866,7 +734,7 @@
               "id": 20558,
               "isBound": true,
               "itemLevel": 1,
-              "link": "|cnIQ2:|Hitem:20558::::::::26:1488:::::::::|h[Warsong Gulch Mark of Honor]|h|r",
+              "link": "|cnIQ2:|Hitem:20558::::::::30:1488:::::::::|h[Warsong Gulch Mark of Honor]|h|r",
               "name": "Warsong Gulch Mark of Honor",
               "quality": 2,
               "requiredLevel": 0,
@@ -875,7 +743,30 @@
               "tooltipLines": [
                 "Soulbound",
                 "Unique (30)",
-                "\"Medal awarded for fighting in Warsong Gulch\""
+                "\"Medal awarded for fighting in Warsong Gulch\"",
+                "Sell or List"
+              ],
+              "type": "Consumable",
+              "vendorPriceInCopper": 0,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 441146,
+              "id": 279276,
+              "isBound": false,
+              "itemLevel": 1,
+              "link": "|cnIQ1:|Hitem:279276::::::::30:1488:::::::::|h[Mathystral Amulet Fragment]|h|r",
+              "marketValueInCopper": 41,
+              "name": "Mathystral Amulet Fragment",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 4,
+              "subType": "Other",
+              "tooltipLines": [
+                "Unique (20)",
+                "Use: Combine 20 Mathystral Amulet Fragments into a restored Mathystral Amulet.",
+                "Sell or List"
               ],
               "type": "Consumable",
               "vendorPriceInCopper": 0,
@@ -887,29 +778,8 @@
               "id": 2581,
               "isBound": false,
               "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:2581::::::::26:1488:::::::::|h[Heavy Linen Bandage]|h|r",
-              "marketValueInCopper": 20,
-              "name": "Heavy Linen Bandage",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 4,
-              "subType": "Bandages",
-              "tooltipLines": [
-                "Use: Heals 144 damage over 6 sec.",
-                "Requires First Aid (20)"
-              ],
-              "type": "Consumable",
-              "vendorPriceInCopper": 20,
-              "verdict": "vendor"
-            },
-            {
-              "count": 2,
-              "icon": 133688,
-              "id": 2581,
-              "isBound": false,
-              "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:2581::::::::26:1488:::::::::|h[Heavy Linen Bandage]|h|r",
-              "marketValueInCopper": 20,
+              "link": "|cnIQ1:|Hitem:2581::::::::30:1488:::::::::|h[Heavy Linen Bandage]|h|r",
+              "marketValueInCopper": 19,
               "name": "Heavy Linen Bandage",
               "quality": 1,
               "requiredLevel": 0,
@@ -917,58 +787,109 @@
               "subType": "Bandages",
               "tooltipLines": [
                 "Use: Heals 144 damage over 6 sec.",
-                "Requires First Aid (20)"
+                "Requires First Aid (20)",
+                "Sell Price: 4|A:coin-silver:14:14:2:0|a",
+                "Sell or List"
               ],
               "type": "Consumable",
               "vendorPriceInCopper": 20,
               "verdict": "vendor"
             },
             {
-              "count": 1,
-              "icon": 134520,
-              "id": 6219,
+              "count": 20,
+              "icon": 133688,
+              "id": 2581,
               "isBound": false,
-              "itemLevel": 10,
-              "link": "|cnIQ1:|Hitem:6219::::::::26:1488::::::::Player-6935-0305653F:|h[Arclight Spanner]|h|r",
-              "marketValueInCopper": 624,
-              "name": "Arclight Spanner",
+              "itemLevel": 1,
+              "link": "|cnIQ1:|Hitem:2581::::::::30:1488:::::::::|h[Heavy Linen Bandage]|h|r",
+              "marketValueInCopper": 19,
+              "name": "Heavy Linen Bandage",
               "quality": 1,
               "requiredLevel": 0,
               "slot": 6,
-              "subType": "Miscellaneous",
+              "subType": "Bandages",
               "tooltipLines": [
-                "Main Hand",
-                "7 - 14 Damage",
-                "(4.4 damage per second)",
-                "Durability 19 / 25",
-                "Requires Engineering (50)",
-                "|cff00ff00<Made by Plow Cushion>|r"
+                "Use: Heals 144 damage over 6 sec.",
+                "Requires First Aid (20)",
+                "Sell Price: 4|A:coin-silver:14:14:2:0|a",
+                "Sell or List"
               ],
-              "type": "Weapon",
-              "vendorPriceInCopper": 144,
+              "type": "Consumable",
+              "vendorPriceInCopper": 20,
+              "verdict": "vendor"
+            },
+            {
+              "count": 5,
+              "icon": 134831,
+              "id": 929,
+              "isBound": false,
+              "itemLevel": 22,
+              "link": "|cnIQ1:|Hitem:929::::::::30:1488:::::::::|h[Healing Potion]|h|r",
+              "marketValueInCopper": 128,
+              "name": "Healing Potion",
+              "quality": 1,
+              "requiredLevel": 12,
+              "slot": 7,
+              "subType": "Potions",
+              "tooltipLines": [
+                "Use: Restores 350 to 450 health.",
+                "Requires Level 12",
+                "Sell Price: 3|A:coin-silver:14:14:2:0|a 75|A:coin-copper:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.01g|r"
+              ],
+              "type": "Consumable",
+              "vendorPriceInCopper": 75,
+              "verdict": "vendor"
+            },
+            {
+              "count": 3,
+              "icon": 134831,
+              "id": 929,
+              "isBound": false,
+              "itemLevel": 22,
+              "link": "|cnIQ1:|Hitem:929::::::::30:1488:::::::::|h[Healing Potion]|h|r",
+              "marketValueInCopper": 128,
+              "name": "Healing Potion",
+              "quality": 1,
+              "requiredLevel": 12,
+              "slot": 8,
+              "subType": "Potions",
+              "tooltipLines": [
+                "Use: Restores 350 to 450 health.",
+                "Requires Level 12",
+                "Sell Price: 2|A:coin-silver:14:14:2:0|a 25|A:coin-copper:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.01g|r"
+              ],
+              "type": "Consumable",
+              "vendorPriceInCopper": 75,
               "verdict": "vendor"
             },
             {
               "count": 1,
-              "icon": 133057,
-              "id": 5956,
+              "icon": 134708,
+              "id": 2901,
               "isBound": false,
-              "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:5956::::::::26:1488::14:::::::|h[Blacksmith Hammer]|h|r",
-              "marketValueInCopper": 512,
-              "name": "Blacksmith Hammer",
+              "itemLevel": 4,
+              "link": "|cnIQ1:|Hitem:2901::::::::30:1488::14:::::::|h[Mining Pick]|h|r",
+              "marketValueInCopper": 111,
+              "name": "Mining Pick",
               "quality": 1,
               "requiredLevel": 1,
-              "slot": 7,
+              "slot": 9,
               "subType": "Miscellaneous",
               "tooltipLines": [
                 "Main Hand",
-                "1 - 2 Damage",
-                "(0.7 damage per second)",
-                "Durability 12 / 16"
+                "2 - 4 Damage",
+                "(1.5 damage per second)",
+                "Durability 15 / 20",
+                "\"Miners need a mining pick for digging.\"",
+                "Sell Price: 1|A:coin-copper:14:14:2:0|a",
+                "Sell or List"
               ],
               "type": "Weapon",
-              "vendorPriceInCopper": 3,
+              "vendorPriceInCopper": 2,
               "verdict": "vendor"
             },
             {
@@ -977,18 +898,20 @@
               "id": 6256,
               "isBound": false,
               "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:6256::::::::26:1488::14:::::::|h[Fishing Pole]|h|r",
-              "marketValueInCopper": 258,
+              "link": "|cnIQ1:|Hitem:6256::::::::30:1488::14:::::::|h[Fishing Pole]|h|r",
+              "marketValueInCopper": 100,
               "name": "Fishing Pole",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 8,
+              "slot": 10,
               "subType": "Fishing Pole",
               "tooltipLines": [
                 "Two-Hand",
                 "2 - 4 Damage",
                 "(1.0 damage per second)",
-                "Durability 12 / 16"
+                "Durability 12 / 16",
+                "Sell Price: 1|A:coin-copper:14:14:2:0|a",
+                "Sell or List"
               ],
               "type": "Weapon",
               "vendorPriceInCopper": 4,
@@ -996,393 +919,15 @@
             },
             {
               "count": 1,
-              "icon": 135237,
-              "id": 4471,
-              "isBound": false,
-              "itemLevel": 5,
-              "link": "|cnIQ1:|Hitem:4471::::::::26:1488:::::::::|h[Flint and Tinder]|h|r",
-              "marketValueInCopper": 150,
-              "name": "Flint and Tinder",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 9,
-              "subType": "Other",
-              "tooltipLines": {},
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 33,
-              "verdict": "vendor"
-            },
-            {
-              "count": 18,
-              "icon": 133215,
-              "id": 2842,
-              "isBound": false,
-              "itemLevel": 10,
-              "link": "|cnIQ2:|Hitem:2842::::::::26:1488:::::::::|h[Silver Bar]|h|r",
-              "marketValueInCopper": 839,
-              "name": "Silver Bar",
-              "quality": 2,
-              "requiredLevel": 0,
-              "slot": 10,
-              "subType": "Metal & Stone",
-              "tooltipLines": [
-                "Crafting Reagent"
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 100,
-              "verdict": "auction"
-            },
-            {
-              "count": 18,
-              "icon": 135242,
-              "id": 2775,
-              "isBound": false,
-              "itemLevel": 10,
-              "link": "|cnIQ2:|Hitem:2775::::::::26:1488:::::::::|h[Silver Ore]|h|r",
-              "marketValueInCopper": 1087,
-              "name": "Silver Ore",
-              "quality": 2,
-              "requiredLevel": 0,
-              "slot": 11,
-              "subType": "Metal & Stone",
-              "tooltipLines": [
-                "Crafting Reagent"
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 75,
-              "verdict": "auction"
-            },
-            {
-              "count": 20,
-              "icon": 133232,
-              "id": 3575,
-              "isBound": false,
-              "itemLevel": 30,
-              "link": "|cnIQ1:|Hitem:3575::::::::26:1488:::::::::|h[Iron Bar]|h|r",
-              "marketValueInCopper": 428,
-              "name": "Iron Bar",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 12,
-              "subType": "Metal & Stone",
-              "tooltipLines": [
-                "Crafting Reagent"
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 200,
-              "verdict": "auction"
-            }
-          ],
-          "name": "Black Silk Pack",
-          "quality": 1,
-          "slots": 12
-        },
-        {
-          "freeSlots": 0,
-          "id": 5765,
-          "index": 2,
-          "items": [
-            {
-              "count": 9,
-              "icon": 132905,
-              "id": 4306,
-              "isBound": false,
-              "itemLevel": 30,
-              "link": "|cnIQ1:|Hitem:4306::::::::26:1488:::::::::|h[Silk Cloth]|h|r",
-              "marketValueInCopper": 203,
-              "name": "Silk Cloth",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 1,
-              "subType": "Cloth",
-              "tooltipLines": [
-                "Crafting Reagent"
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 150,
-              "verdict": "vendor"
-            },
-            {
-              "count": 20,
-              "icon": 132889,
-              "id": 2589,
-              "isBound": false,
-              "itemLevel": 5,
-              "link": "|cnIQ1:|Hitem:2589::::::::26:1488:::::::::|h[Linen Cloth]|h|r",
-              "marketValueInCopper": 27,
-              "name": "Linen Cloth",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 2,
-              "subType": "Cloth",
-              "tooltipLines": [
-                "Crafting Reagent"
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 13,
-              "verdict": "vendor"
-            },
-            {
-              "count": 20,
-              "icon": 132889,
-              "id": 2589,
-              "isBound": false,
-              "itemLevel": 5,
-              "link": "|cnIQ1:|Hitem:2589::::::::26:1488:::::::::|h[Linen Cloth]|h|r",
-              "marketValueInCopper": 27,
-              "name": "Linen Cloth",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 3,
-              "subType": "Cloth",
-              "tooltipLines": [
-                "Crafting Reagent"
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 13,
-              "verdict": "vendor"
-            },
-            {
-              "count": 20,
-              "icon": 132889,
-              "id": 2589,
-              "isBound": false,
-              "itemLevel": 5,
-              "link": "|cnIQ1:|Hitem:2589::::::::26:1488:::::::::|h[Linen Cloth]|h|r",
-              "marketValueInCopper": 27,
-              "name": "Linen Cloth",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 4,
-              "subType": "Cloth",
-              "tooltipLines": [
-                "Crafting Reagent"
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 13,
-              "verdict": "vendor"
-            },
-            {
-              "count": 20,
-              "icon": 132889,
-              "id": 2589,
-              "isBound": false,
-              "itemLevel": 5,
-              "link": "|cnIQ1:|Hitem:2589::::::::26:1488:::::::::|h[Linen Cloth]|h|r",
-              "marketValueInCopper": 27,
-              "name": "Linen Cloth",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 5,
-              "subType": "Cloth",
-              "tooltipLines": [
-                "Crafting Reagent"
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 13,
-              "verdict": "vendor"
-            },
-            {
-              "count": 12,
-              "icon": 132889,
-              "id": 2589,
-              "isBound": false,
-              "itemLevel": 5,
-              "link": "|cnIQ1:|Hitem:2589::::::::26:1488:::::::::|h[Linen Cloth]|h|r",
-              "marketValueInCopper": 27,
-              "name": "Linen Cloth",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 6,
-              "subType": "Cloth",
-              "tooltipLines": [
-                "Crafting Reagent"
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 13,
-              "verdict": "vendor"
-            },
-            {
-              "count": 20,
-              "icon": 133024,
-              "id": 4371,
-              "isBound": false,
-              "itemLevel": 21,
-              "link": "|cnIQ1:|Hitem:4371::::::::26:1488:::::::::|h[Bronze Tube]|h|r",
-              "marketValueInCopper": 749,
-              "name": "Bronze Tube",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 7,
-              "subType": "Parts",
-              "tooltipLines": [
-                "Crafting Reagent"
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 200,
-              "verdict": "auction"
-            },
-            {
-              "count": 4,
-              "icon": 133024,
-              "id": 4371,
-              "isBound": false,
-              "itemLevel": 21,
-              "link": "|cnIQ1:|Hitem:4371::::::::26:1488:::::::::|h[Bronze Tube]|h|r",
-              "marketValueInCopper": 749,
-              "name": "Bronze Tube",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 8,
-              "subType": "Parts",
-              "tooltipLines": [
-                "Crafting Reagent"
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 200,
-              "verdict": "auction"
-            },
-            {
-              "count": 20,
-              "icon": 133218,
-              "id": 4404,
-              "isBound": false,
-              "itemLevel": 18,
-              "link": "|cnIQ1:|Hitem:4404::::::::26:1488:::::::::|h[Silver Contact]|h|r",
-              "marketValueInCopper": 39,
-              "name": "Silver Contact",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 9,
-              "subType": "Parts",
-              "tooltipLines": [
-                "Crafting Reagent"
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 25,
-              "verdict": "vendor"
-            },
-            {
-              "count": 20,
-              "icon": 133218,
-              "id": 4404,
-              "isBound": false,
-              "itemLevel": 18,
-              "link": "|cnIQ1:|Hitem:4404::::::::26:1488:::::::::|h[Silver Contact]|h|r",
-              "marketValueInCopper": 39,
-              "name": "Silver Contact",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 10,
-              "subType": "Parts",
-              "tooltipLines": [
-                "Crafting Reagent"
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 25,
-              "verdict": "vendor"
-            },
-            {
-              "count": 20,
-              "icon": 133218,
-              "id": 4404,
-              "isBound": false,
-              "itemLevel": 18,
-              "link": "|cnIQ1:|Hitem:4404::::::::26:1488:::::::::|h[Silver Contact]|h|r",
-              "marketValueInCopper": 39,
-              "name": "Silver Contact",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 11,
-              "subType": "Parts",
-              "tooltipLines": [
-                "Crafting Reagent"
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 25,
-              "verdict": "vendor"
-            },
-            {
-              "count": 20,
-              "icon": 133218,
-              "id": 4404,
-              "isBound": false,
-              "itemLevel": 18,
-              "link": "|cnIQ1:|Hitem:4404::::::::26:1488:::::::::|h[Silver Contact]|h|r",
-              "marketValueInCopper": 39,
-              "name": "Silver Contact",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 12,
-              "subType": "Parts",
-              "tooltipLines": [
-                "Crafting Reagent"
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 25,
-              "verdict": "vendor"
-            }
-          ],
-          "name": "Black Silk Pack",
-          "quality": 1,
-          "slots": 12
-        },
-        {
-          "freeSlots": 2,
-          "id": 5765,
-          "index": 3,
-          "items": [
-            {
-              "count": 10,
-              "icon": 133218,
-              "id": 4404,
-              "isBound": false,
-              "itemLevel": 18,
-              "link": "|cnIQ1:|Hitem:4404::::::::26:1488:::::::::|h[Silver Contact]|h|r",
-              "marketValueInCopper": 39,
-              "name": "Silver Contact",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 1,
-              "subType": "Parts",
-              "tooltipLines": [
-                "Crafting Reagent"
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 25,
-              "verdict": "vendor"
-            },
-            {
-              "count": 16,
-              "icon": 133849,
-              "id": 4364,
-              "isBound": false,
-              "itemLevel": 15,
-              "link": "|cnIQ1:|Hitem:4364::::::::26:1488:::::::::|h[Coarse Blasting Powder]|h|r",
-              "marketValueInCopper": 158,
-              "name": "Coarse Blasting Powder",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 2,
-              "subType": "Parts",
-              "tooltipLines": [
-                "Crafting Reagent"
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 12,
-              "verdict": "auction"
-            },
-            {
-              "count": 1,
               "icon": 133736,
               "id": 8046,
               "isBound": true,
               "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:8046::::::::26:1488:::::::::|h[Kearnen's Journal]|h|r",
+              "link": "|cnIQ1:|Hitem:8046::::::::30:1488:::::::::|h[Kearnen's Journal]|h|r",
               "name": "Kearnen's Journal",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 3,
+              "slot": 11,
               "subType": "Book",
               "tooltipLines": [
                 "Soulbound",
@@ -1394,21 +939,100 @@
               "verdict": "vendor"
             },
             {
-              "count": 2,
-              "icon": 134360,
-              "id": 11407,
-              "isBound": false,
-              "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:11407::::::::26:1488:::::::::|h[Torn Bear Pelt]|h|r",
-              "marketValueInCopper": 157,
-              "name": "Torn Bear Pelt",
+              "count": 1,
+              "icon": 237450,
+              "id": 209848,
+              "isBound": true,
+              "itemLevel": 25,
+              "link": "|cnIQ1:|Hitem:209848::::::::30:1488:::::::::|h[Goaz Scrolls]|h|r",
+              "name": "Goaz Scrolls",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 4,
+              "slot": 12,
+              "subType": "Reagent",
+              "tooltipLines": [
+                "Soulbound",
+                "Unique",
+                "\"Written in lost Titan script, but nevertheless a fine addition to any library's collection.\"",
+                "Sell or List"
+              ],
+              "type": "Reagent",
+              "vendorPriceInCopper": 0,
+              "verdict": "vendor"
+            }
+          ],
+          "name": "Black Silk Pack",
+          "quality": 1,
+          "slots": 12
+        },
+        {
+          "freeSlots": 1,
+          "id": 5765,
+          "index": 2,
+          "items": [
+            {
+              "count": 1,
+              "icon": 134457,
+              "id": 280394,
+              "isBound": true,
+              "itemLevel": 1,
+              "link": "|cnIQ1:|Hitem:280394::::::::30:1488::11:::::::|h[Goaz Stone]|h|r",
+              "name": "Goaz Stone",
+              "quality": 1,
+              "requiredLevel": 1,
+              "slot": 1,
               "subType": "Quest",
-              "tooltipLines": {},
+              "tooltipLines": [
+                "Quest Item",
+                "Use: Activate a Goaz Warder. (10 Sec Cooldown)",
+                "Sell or List"
+              ],
               "type": "Quest",
-              "vendorPriceInCopper": 108,
+              "vendorPriceInCopper": 0,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 348548,
+              "id": 279924,
+              "isBound": true,
+              "itemLevel": 1,
+              "link": "|cnIQ1:|Hitem:279924::::::::30:1488:::::::::|h[Nord'el]|h|r",
+              "name": "Nord'el",
+              "quality": 1,
+              "requiredLevel": 1,
+              "slot": 2,
+              "subType": "Quest",
+              "tooltipLines": [
+                "Quest Item",
+                "Unique",
+                "Sell or List"
+              ],
+              "type": "Quest",
+              "vendorPriceInCopper": 0,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 294481,
+              "id": 270865,
+              "isBound": true,
+              "itemLevel": 1,
+              "link": "|cnIQ1:|Hitem:270865::::::::30:1488:::::::::|h[Titan Relic]|h|r",
+              "name": "Titan Relic",
+              "quality": 1,
+              "requiredLevel": 1,
+              "slot": 3,
+              "subType": "Quest",
+              "tooltipLines": [
+                "Soulbound",
+                "Unique",
+                "This Item Begins a Quest",
+                "\"Fragmented remnants of the construct, refracting light like a kaleidoscope.\"",
+                "Sell or List"
+              ],
+              "type": "Quest",
+              "vendorPriceInCopper": 0,
               "verdict": "vendor"
             },
             {
@@ -1417,17 +1041,18 @@
               "id": 5505,
               "isBound": true,
               "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:5505::::::::26:1488:::::::::|h[Teronis' Journal]|h|r",
+              "link": "|cnIQ1:|Hitem:5505::::::::30:1488:::::::::|h[Teronis' Journal]|h|r",
               "name": "Teronis' Journal",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 5,
+              "slot": 4,
               "subType": "Quest",
               "tooltipLines": [
                 "Quest Item",
                 "Unique",
                 "\"The journal is waterlogged, but in otherwise good condition.\"",
-                "<Right Click to Read>"
+                "<Right Click to Read>",
+                "Sell or List"
               ],
               "type": "Quest",
               "vendorPriceInCopper": 0,
@@ -1439,14 +1064,15 @@
               "id": 5445,
               "isBound": true,
               "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:5445::::::::26:1488:::::::::|h[Ring of Zoram]|h|r",
+              "link": "|cnIQ1:|Hitem:5445::::::::30:1488:::::::::|h[Ring of Zoram]|h|r",
               "name": "Ring of Zoram",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 6,
+              "slot": 5,
               "subType": "Quest",
               "tooltipLines": [
-                "Quest Item"
+                "Quest Item",
+                "Sell or List"
               ],
               "type": "Quest",
               "vendorPriceInCopper": 0,
@@ -1458,54 +1084,81 @@
               "id": 5437,
               "isBound": true,
               "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:5437::::::::26:1488:::::::::|h[Bathran's Hair]|h|r",
+              "link": "|cnIQ1:|Hitem:5437::::::::30:1488:::::::::|h[Bathran's Hair]|h|r",
               "name": "Bathran's Hair",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 6,
+              "subType": "Quest",
+              "tooltipLines": [
+                "Quest Item",
+                "Sell or List"
+              ],
+              "type": "Quest",
+              "vendorPriceInCopper": 0,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 134458,
+              "id": 5233,
+              "isBound": true,
+              "itemLevel": 1,
+              "link": "|cnIQ1:|Hitem:5233::::::::30:1488:::::::::|h[Stone of Relu]|h|r",
+              "name": "Stone of Relu",
               "quality": 1,
               "requiredLevel": 0,
               "slot": 7,
               "subType": "Quest",
               "tooltipLines": [
-                "Quest Item"
+                "Quest Item",
+                "Sell or List"
               ],
               "type": "Quest",
               "vendorPriceInCopper": 0,
               "verdict": "vendor"
             },
             {
-              "count": 2,
-              "icon": 134304,
-              "id": 3397,
+              "count": 1,
+              "icon": 132943,
+              "id": 3628,
               "isBound": true,
               "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:3397::::::::26:1488:::::::::|h[Young Crocolisk Skin]|h|r",
-              "name": "Young Crocolisk Skin",
+              "link": "|cnIQ1:|Hitem:3628::::::::30:1488:::::::::|h[Hand of Dextren Ward]|h|r",
+              "name": "Hand of Dextren Ward",
               "quality": 1,
               "requiredLevel": 0,
               "slot": 8,
               "subType": "Quest",
               "tooltipLines": [
-                "Quest Item"
+                "Quest Item",
+                "Unique",
+                "Sell or List"
               ],
               "type": "Quest",
               "vendorPriceInCopper": 0,
               "verdict": "vendor"
             },
             {
-              "count": 10,
-              "icon": 134387,
-              "id": 5140,
-              "isBound": false,
-              "itemLevel": 20,
-              "link": "|cnIQ1:|Hitem:5140::::::::26:1488:::::::::|h[Flash Powder]|h|r",
-              "marketValueInCopper": 109,
-              "name": "Flash Powder",
+              "count": 1,
+              "icon": 134065,
+              "id": 5060,
+              "isBound": true,
+              "itemLevel": 15,
+              "link": "|cnIQ1:|Hitem:5060::::::::30:1488:::::::::|h[Thieves' Tools]|h|r",
+              "name": "Thieves' Tools",
               "quality": 1,
-              "requiredLevel": 0,
+              "requiredLevel": 15,
               "slot": 9,
               "subType": "Reagent",
-              "tooltipLines": {},
+              "tooltipLines": [
+                "Soulbound",
+                "Unique",
+                "Requires Level 15",
+                "Sell or List"
+              ],
               "type": "Miscellaneous",
-              "vendorPriceInCopper": 6,
+              "vendorPriceInCopper": 0,
               "verdict": "vendor"
             },
             {
@@ -1514,7 +1167,7 @@
               "id": 248765,
               "isBound": true,
               "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:248765::::::::26:1488:::::::::|h[Sealed Apprentice Crate]|h|r",
+              "link": "|cnIQ1:|Hitem:248765::::::::30:1488:::::::::|h[Sealed Apprentice Crate]|h|r",
               "name": "Sealed Apprentice Crate",
               "quality": 1,
               "requiredLevel": 1,
@@ -1527,8 +1180,38 @@
               "type": "Miscellaneous",
               "vendorPriceInCopper": 0,
               "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 134245,
+              "id": 7923,
+              "isBound": true,
+              "itemLevel": 1,
+              "link": "|cnIQ1:|Hitem:7923::::::::30:1488:::::::::|h[Defias Tower Key]|h|r",
+              "name": "Defias Tower Key",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 11,
+              "subType": "Key",
+              "tooltipLines": [
+                "Quest Item",
+                "Unique",
+                "Sell or List"
+              ],
+              "type": "Key",
+              "vendorPriceInCopper": 0,
+              "verdict": "vendor"
             }
           ],
+          "name": "Black Silk Pack",
+          "quality": 1,
+          "slots": 12
+        },
+        {
+          "freeSlots": 12,
+          "id": 5765,
+          "index": 3,
+          "items": {},
           "name": "Black Silk Pack",
           "quality": 1,
           "slots": 12
@@ -1543,202 +1226,15 @@
           "slots": 12
         },
         {
-          "freeSlots": 0,
+          "freeSlots": 6,
           "id": 253664,
           "index": 5,
-          "items": [
-            {
-              "count": 1,
-              "icon": 236994,
-              "id": 248686,
-              "isBound": false,
-              "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:248686::::::::26:1488:::::::::|h[Waylaid Crate: Journeyman Herbs]|h|r",
-              "marketValueInCopper": 4123,
-              "name": "Waylaid Crate: Journeyman Herbs",
-              "quality": 1,
-              "requiredLevel": 10,
-              "slot": 1,
-              "subType": "Other",
-              "tooltipLines": [
-                "Use: Fill the crate with any bundle from the following list:|cnIQ1:\r\n- 10 Stranglekelp\r\n- 10 Bruiseweed\r\n- 10 Wild Steelbloom\r\n- 10 Grave Moss\r\n- 10 Kingsblood",
-                "Requires Level 10"
-              ],
-              "type": "Consumable",
-              "vendorPriceInCopper": 0,
-              "verdict": "auction"
-            },
-            {
-              "count": 6,
-              "icon": 133588,
-              "id": 2880,
-              "isBound": false,
-              "itemLevel": 5,
-              "link": "|cnIQ1:|Hitem:2880::::::::26:1488:::::::::|h[Weak Flux]|h|r",
-              "marketValueInCopper": 164,
-              "name": "Weak Flux",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 2,
-              "subType": "Other",
-              "tooltipLines": [
-                "Crafting Reagent",
-                "\"Used by Blacksmiths to remove impurities.\""
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 25,
-              "verdict": "vendor"
-            },
-            {
-              "count": 10,
-              "icon": 134572,
-              "id": 2772,
-              "isBound": false,
-              "itemLevel": 30,
-              "link": "|cnIQ1:|Hitem:2772::::::::26:1488:::::::::|h[Iron Ore]|h|r",
-              "marketValueInCopper": 362,
-              "name": "Iron Ore",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 3,
-              "subType": "Metal & Stone",
-              "tooltipLines": [
-                "Crafting Reagent"
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 150,
-              "verdict": "auction"
-            },
-            {
-              "count": 5,
-              "icon": 133232,
-              "id": 3575,
-              "isBound": false,
-              "itemLevel": 30,
-              "link": "|cnIQ1:|Hitem:3575::::::::26:1488:::::::::|h[Iron Bar]|h|r",
-              "marketValueInCopper": 428,
-              "name": "Iron Bar",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 4,
-              "subType": "Metal & Stone",
-              "tooltipLines": [
-                "Crafting Reagent"
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 200,
-              "verdict": "vendor"
-            },
-            {
-              "count": 20,
-              "icon": 135235,
-              "id": 2836,
-              "isBound": false,
-              "itemLevel": 15,
-              "link": "|cnIQ1:|Hitem:2836::::::::26:1488:::::::::|h[Coarse Stone]|h|r",
-              "marketValueInCopper": 145,
-              "name": "Coarse Stone",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 5,
-              "subType": "Metal & Stone",
-              "tooltipLines": [
-                "Crafting Reagent"
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 15,
-              "verdict": "auction"
-            },
-            {
-              "count": 20,
-              "icon": 133215,
-              "id": 2842,
-              "isBound": false,
-              "itemLevel": 10,
-              "link": "|cnIQ2:|Hitem:2842::::::::26:1488:::::::::|h[Silver Bar]|h|r",
-              "marketValueInCopper": 839,
-              "name": "Silver Bar",
-              "quality": 2,
-              "requiredLevel": 0,
-              "slot": 6,
-              "subType": "Metal & Stone",
-              "tooltipLines": [
-                "Crafting Reagent"
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 100,
-              "verdict": "auction"
-            }
-          ],
+          "items": {},
           "name": "Linen Reagent Bag",
           "quality": 1,
           "slots": 6
         }
       ],
-      "bank": {
-        "bags": [
-          {
-            "freeSlots": 32,
-            "index": -1,
-            "items": {},
-            "slots": 32
-          },
-          {
-            "freeSlots": 4,
-            "id": 253664,
-            "index": 5,
-            "items": [
-              {
-                "count": 1,
-                "icon": 236994,
-                "id": 248686,
-                "isBound": false,
-                "itemLevel": 1,
-                "link": "|cnIQ1:|Hitem:248686::::::::26:1488:::::::::|h[Waylaid Crate: Journeyman Herbs]|h|r",
-                "marketValueInCopper": 4116,
-                "name": "Waylaid Crate: Journeyman Herbs",
-                "quality": 1,
-                "requiredLevel": 10,
-                "slot": 1,
-                "subType": "Other",
-                "type": "Consumable",
-                "vendorPriceInCopper": 0,
-                "verdict": "auction"
-              },
-              {
-                "count": 3,
-                "icon": 132905,
-                "id": 4306,
-                "isBound": false,
-                "itemLevel": 30,
-                "link": "|cnIQ1:|Hitem:4306::::::::26:1488:::::::::|h[Silk Cloth]|h|r",
-                "marketValueInCopper": 203,
-                "name": "Silk Cloth",
-                "quality": 1,
-                "requiredLevel": 0,
-                "slot": 2,
-                "subType": "Cloth",
-                "type": "Trade Goods",
-                "vendorPriceInCopper": 150,
-                "verdict": "vendor"
-              }
-            ],
-            "name": "Linen Reagent Bag",
-            "quality": 1,
-            "slots": 6
-          },
-          {
-            "freeSlots": 48,
-            "id": 242709,
-            "index": 6,
-            "items": {},
-            "name": "Character Bank Tab Bag (DNT)",
-            "quality": 1,
-            "slots": 48
-          }
-        ],
-        "savedAt": "2026-12-19 18:05:22"
-      },
       "completedQuests": [
         {
           "id": 9,
@@ -1865,6 +1361,14 @@
           "title": "Messenger to Westfall"
         },
         {
+          "id": 145,
+          "title": "Messenger to Darkshire"
+        },
+        {
+          "id": 146,
+          "title": "Messenger to Darkshire"
+        },
+        {
           "id": 151,
           "title": "Poor Old Blanchy"
         },
@@ -1953,20 +1457,68 @@
           "title": "A Dark Threat Looms"
         },
         {
+          "id": 275,
+          "title": "Blisters on the Land"
+        },
+        {
+          "id": 276,
+          "title": "Tramping Paws"
+        },
+        {
+          "id": 277,
+          "title": "Fire Taboo"
+        },
+        {
           "id": 279,
           "title": "Claws from the Deep"
+        },
+        {
+          "id": 281,
+          "title": "Reclaiming Goods"
         },
         {
           "id": 282,
           "title": "Senir's Observations"
         },
         {
+          "id": 284,
+          "title": "The Search Continues"
+        },
+        {
+          "id": 285,
+          "title": "Search More Hovels"
+        },
+        {
+          "id": 286,
+          "title": "Return the Statuette"
+        },
+        {
           "id": 287,
           "title": "Frostmane Hold"
         },
         {
+          "id": 288,
+          "title": "The Third Fleet"
+        },
+        {
+          "id": 289,
+          "title": "The Cursed Crew"
+        },
+        {
+          "id": 290,
+          "title": "Lifting the Curse"
+        },
+        {
           "id": 291,
           "title": "The Reports"
+        },
+        {
+          "id": 292,
+          "title": "The Eye of Paleth"
+        },
+        {
+          "id": 293,
+          "title": "Cleansing the Eye"
         },
         {
           "id": 297,
@@ -1977,12 +1529,24 @@
           "title": "Excavation Progress Report"
         },
         {
+          "id": 299,
+          "title": "Uncovering the Past"
+        },
+        {
           "id": 301,
           "title": "Report to Ironforge"
         },
         {
           "id": 302,
           "title": "Powder to Ironband"
+        },
+        {
+          "id": 305,
+          "title": "In Search of the Excavation Team"
+        },
+        {
+          "id": 306,
+          "title": "In Search of the Excavation Team"
         },
         {
           "id": 307,
@@ -2041,6 +1605,18 @@
           "title": "Crocolisk Hunting"
         },
         {
+          "id": 386,
+          "title": "What Comes Around..."
+        },
+        {
+          "id": 387,
+          "title": "Quell the Uprising"
+        },
+        {
+          "id": 388,
+          "title": "The Color of Blood"
+        },
+        {
           "id": 389,
           "title": "Bazil Thredd"
         },
@@ -2089,8 +1665,28 @@
           "title": "The Greenwarden"
         },
         {
+          "id": 464,
+          "title": "War Banners"
+        },
+        {
           "id": 470,
           "title": "Digging Through the Ooze"
+        },
+        {
+          "id": 471,
+          "title": "Apprentice's Duties"
+        },
+        {
+          "id": 484,
+          "title": "Young Crocolisk Skins"
+        },
+        {
+          "id": 631,
+          "title": "The Thandol Span"
+        },
+        {
+          "id": 632,
+          "title": "The Thandol Span"
         },
         {
           "id": 729,
@@ -2223,6 +1819,10 @@
         {
           "id": 1200,
           "title": "Blackfathom Villainy"
+        },
+        {
+          "id": 1274,
+          "title": "The Missing Diplomat"
         },
         {
           "id": 1275,
@@ -2388,6 +1988,14 @@
           "id": 78242
         },
         {
+          "id": 79091,
+          "title": "Archmage Antonidas: The Unabridged Autobiography"
+        },
+        {
+          "id": 79093,
+          "title": "Rumi of Gnomeregan: The Collected Works"
+        },
+        {
           "id": 86758,
           "title": "Twisting the Knife"
         },
@@ -2428,8 +2036,28 @@
           "title": "Stolen Blasting Powder"
         },
         {
+          "id": 95646,
+          "title": "Horrors in the Highland"
+        },
+        {
+          "id": 95647,
+          "title": "Lost in the Thicket Things"
+        },
+        {
           "id": 95737,
           "title": "Seeking Caitlin"
+        },
+        {
+          "id": 95772,
+          "title": "Songblade Search"
+        },
+        {
+          "id": 95795,
+          "title": "Fallen in the Fen"
+        },
+        {
+          "id": 95809,
+          "title": "Heartwoven"
         },
         {
           "id": 95998,
@@ -2620,12 +2248,40 @@
           "title": "It's All Fun and Games Until..."
         },
         {
+          "id": 98189,
+          "title": "Return the Statuette"
+        },
+        {
+          "id": 98190,
+          "title": "A Friend of the Family"
+        },
+        {
+          "id": 98208,
+          "title": "Bloom of the Heavens"
+        },
+        {
+          "id": 98216,
+          "title": "Understanding Our Present"
+        },
+        {
+          "id": 98245,
+          "title": "Razormaw Needling"
+        },
+        {
+          "id": 98246,
+          "title": "Trying Times"
+        },
+        {
           "id": 98247,
           "title": "Shipping Label"
         },
         {
           "id": 98248,
           "title": "Shipping Label"
+        },
+        {
+          "id": 98282,
+          "title": "Alchemical Hazards"
         },
         {
           "id": 98285,
@@ -2667,6 +2323,10 @@
           "title": "Unrequited Love"
         },
         {
+          "id": 98815,
+          "title": "Highland Hides"
+        },
+        {
           "id": 99158,
           "title": "Dawn in the Mountains"
         },
@@ -2695,7 +2355,7 @@
           "id": 7997,
           "isBound": true,
           "itemLevel": 15,
-          "link": "|cnIQ0:|Hitem:7997::::::::26:1488:::::::::|h[Red Defias Mask]|h|r",
+          "link": "|cnIQ0:|Hitem:7997::::::::30:1488:::::::::|h[Red Defias Mask]|h|r",
           "name": "Red Defias Mask",
           "quality": 0,
           "requiredLevel": 0,
@@ -2707,21 +2367,21 @@
         },
         {
           "count": 1,
-          "durability": 29,
+          "durability": 30,
           "durabilityMax": 45,
-          "icon": 135058,
-          "id": 10405,
+          "icon": 135039,
+          "id": 4709,
           "isBound": true,
-          "itemLevel": 22,
-          "link": "|cnIQ1:|Hitem:10405::::::::26:1488::1::1:28:5240:::::|h[Bandit Shoulders]|h|r",
-          "marketValueInCopper": 3031,
-          "name": "Bandit Shoulders",
-          "quality": 1,
-          "requiredLevel": 17,
+          "itemLevel": 25,
+          "link": "|cnIQ2:|Hitem:4709::::::::30:1488::1::1:28:5250:::::|h[Forest Leather Mantle]|h|r",
+          "marketValueInCopper": 4101,
+          "name": "Forest Leather Mantle",
+          "quality": 2,
+          "requiredLevel": 20,
           "slot": "Shoulder",
           "subType": "Leather",
           "type": "Armor",
-          "vendorPriceInCopper": 409,
+          "vendorPriceInCopper": 982,
           "verdict": "vendor"
         },
         {
@@ -2730,7 +2390,7 @@
           "id": 3342,
           "isBound": true,
           "itemLevel": 15,
-          "link": "|cnIQ1:|Hitem:3342::::::::26:1488::11:::::::|h[Captain Sander's Shirt]|h|r",
+          "link": "|cnIQ1:|Hitem:3342::::::::30:1488::11:::::::|h[Captain Sander's Shirt]|h|r",
           "name": "Captain Sander's Shirt",
           "quality": 1,
           "requiredLevel": 0,
@@ -2748,7 +2408,7 @@
           "id": 273805,
           "isBound": true,
           "itemLevel": 26,
-          "link": "|cnIQ3:|Hitem:273805::::::::26:1488::1::1:28:5250:::::|h[Blackrock Harness]|h|r",
+          "link": "|cnIQ3:|Hitem:273805::::::::30:1488::1::1:28:5250:::::|h[Blackrock Harness]|h|r",
           "name": "Blackrock Harness",
           "quality": 3,
           "requiredLevel": 21,
@@ -2760,14 +2420,14 @@
         },
         {
           "count": 1,
-          "durability": 20,
+          "durability": 19,
           "durabilityMax": 30,
           "icon": 132492,
           "id": 4249,
           "isBound": true,
           "itemLevel": 25,
-          "link": "|cnIQ2:|Hitem:4249::::::::26:1488::::::::Player-6936-054C7A49:|h[Dark Leather Belt]|h|r",
-          "marketValueInCopper": 915,
+          "link": "|cnIQ2:|Hitem:4249::::::::30:1488::::::::Player-6936-054C7A49:|h[Dark Leather Belt]|h|r",
+          "marketValueInCopper": 928,
           "name": "Dark Leather Belt",
           "quality": 2,
           "requiredLevel": 20,
@@ -2779,14 +2439,14 @@
         },
         {
           "count": 1,
-          "durability": 38,
+          "durability": 39,
           "durabilityMax": 60,
           "icon": 134587,
           "id": 14574,
           "isBound": true,
           "itemLevel": 26,
-          "link": "|cnIQ2:|Hitem:14574::::::::26:1488::1::1:28:5237:::::|h[Bristlebark Britches]|h|r",
-          "marketValueInCopper": 4787,
+          "link": "|cnIQ2:|Hitem:14574::::::::30:1488::1::1:28:5237:::::|h[Bristlebark Britches]|h|r",
+          "marketValueInCopper": 4960,
           "name": "Bristlebark Britches",
           "quality": 2,
           "requiredLevel": 21,
@@ -2798,14 +2458,14 @@
         },
         {
           "count": 1,
-          "durability": 23,
+          "durability": 24,
           "durabilityMax": 35,
           "icon": 132539,
           "id": 6582,
           "isBound": true,
           "itemLevel": 22,
-          "link": "|cnIQ2:|Hitem:6582::::::::26:1488:::1:12741::::::|h[Scouting Boots of Fire Protection]|h|r",
-          "marketValueInCopper": 2284,
+          "link": "|cnIQ2:|Hitem:6582::::::::30:1488:::1:12741::::::|h[Scouting Boots of Fire Protection]|h|r",
+          "marketValueInCopper": 2314,
           "name": "Scouting Boots of Fire Protection",
           "quality": 2,
           "requiredLevel": 17,
@@ -2823,8 +2483,8 @@
           "id": 3202,
           "isBound": true,
           "itemLevel": 24,
-          "link": "|cnIQ2:|Hitem:3202::::::::26:1488:::::::::|h[Forest Leather Bracers]|h|r",
-          "marketValueInCopper": 3012,
+          "link": "|cnIQ2:|Hitem:3202::::::::30:1488:::::::::|h[Forest Leather Bracers]|h|r",
+          "marketValueInCopper": 4355,
           "name": "Forest Leather Bracers",
           "quality": 2,
           "requiredLevel": 19,
@@ -2836,14 +2496,14 @@
         },
         {
           "count": 1,
-          "durability": 19,
+          "durability": 20,
           "durabilityMax": 30,
           "icon": 132961,
           "id": 15334,
           "isBound": true,
           "itemLevel": 27,
-          "link": "|cnIQ2:|Hitem:15334::::::::26:1488::1:1:12751:1:28:5237:::::|h[Wrangler's Gloves of the Bandit]|h|r",
-          "marketValueInCopper": 4977,
+          "link": "|cnIQ2:|Hitem:15334::::::::30:1488::1:1:12751:1:28:5237:::::|h[Wrangler's Gloves of the Bandit]|h|r",
+          "marketValueInCopper": 5861,
           "name": "Wrangler's Gloves of the Bandit",
           "quality": 2,
           "requiredLevel": 22,
@@ -2859,7 +2519,7 @@
           "id": 6743,
           "isBound": true,
           "itemLevel": 25,
-          "link": "|cnIQ2:|Hitem:6743::::::::26:1488::11:::::::|h[Sustaining Ring]|h|r",
+          "link": "|cnIQ2:|Hitem:6743::::::::30:1488::11:::::::|h[Sustaining Ring]|h|r",
           "name": "Sustaining Ring",
           "quality": 2,
           "requiredLevel": 0,
@@ -2875,8 +2535,8 @@
           "id": 12006,
           "isBound": true,
           "itemLevel": 22,
-          "link": "|cnIQ2:|Hitem:12006::::::::26:1488::1:1:12724::::::|h[Meadow Ring of the Falcon]|h|r",
-          "marketValueInCopper": 9381,
+          "link": "|cnIQ2:|Hitem:12006::::::::30:1488::1:1:12724::::::|h[Meadow Ring of the Falcon]|h|r",
+          "marketValueInCopper": 11050,
           "name": "Meadow Ring of the Falcon",
           "quality": 2,
           "requiredLevel": 17,
@@ -2892,7 +2552,7 @@
           "id": 6901,
           "isBound": true,
           "itemLevel": 29,
-          "link": "|cnIQ3:|Hitem:6901::::::::26:1488::1::1:28:5237:::::|h[Glowing Thresher Cape]|h|r",
+          "link": "|cnIQ3:|Hitem:6901::::::::30:1488::1::1:28:5237:::::|h[Glowing Thresher Cape]|h|r",
           "name": "Glowing Thresher Cape",
           "quality": 3,
           "requiredLevel": 24,
@@ -2910,7 +2570,7 @@
           "id": 11121,
           "isBound": true,
           "itemLevel": 27,
-          "link": "|cnIQ3:|Hitem:11121::::::::26:1488::1::1:28:5237:::::|h[Darkwater Talwar]|h|r",
+          "link": "|cnIQ3:|Hitem:11121::::::::30:1488::1::1:28:5237:::::|h[Darkwater Talwar]|h|r",
           "name": "Darkwater Talwar",
           "quality": 3,
           "requiredLevel": 22,
@@ -2928,8 +2588,8 @@
           "id": 5752,
           "isBound": true,
           "itemLevel": 27,
-          "link": "|cnIQ2:|Hitem:5752::::::::26:1488:::::::::|h[Wyvern Tailspike]|h|r",
-          "marketValueInCopper": 5975,
+          "link": "|cnIQ2:|Hitem:5752::::::::30:1488:::::::::|h[Wyvern Tailspike]|h|r",
+          "marketValueInCopper": 6922,
           "name": "Wyvern Tailspike",
           "quality": 2,
           "requiredLevel": 22,
@@ -2941,13 +2601,13 @@
         },
         {
           "count": 1,
-          "durability": 154,
+          "durability": 133,
           "durabilityMax": 240,
           "icon": 134427,
           "id": 285292,
           "isBound": true,
           "itemLevel": 21,
-          "link": "|cnIQ3:|Hitem:285292::::::::26:1488::1::1:28:5240:::::|h[Dull Sawblade]|h|r",
+          "link": "|cnIQ3:|Hitem:285292::::::::30:1488::1::1:28:5240:::::|h[Dull Sawblade]|h|r",
           "name": "Dull Sawblade",
           "quality": 3,
           "requiredLevel": 16,
@@ -2963,17 +2623,17 @@
         "classFile": "ROGUE",
         "faction": "Alliance",
         "firstName": "Plow",
-        "level": 26,
+        "level": 30,
         "name": "Plow Cushion",
         "race": "Dwarf",
         "realm": "Forever",
-        "restedXp": 2504,
+        "restedXp": 20834,
         "sex": "Male",
-        "xp": 28888,
-        "xpMax": 36400
+        "xp": 10033,
+        "xpMax": 47400
       },
       "lastTrainerVisit": {
-        "savedAt": "2026-12-19 19:11:27",
+        "savedAt": "2026-12-26 19:08:33",
         "services": [
           {
             "costInCopper": 3870,
@@ -2996,42 +2656,10 @@
           {
             "costInCopper": 7200,
             "levelRequired": 28,
-            "name": "Backstab",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 7200,
-            "levelRequired": 28,
-            "name": "Feint",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 7200,
-            "levelRequired": 28,
             "name": "Instant Poison II",
             "rank": "unavailable",
             "requiredSkillName": "Poisons",
             "requiredSkillRank": 120,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 7200,
-            "levelRequired": 28,
-            "name": "Rupture",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 7200,
-            "levelRequired": 28,
-            "name": "Sap",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
             "status": "unavailable"
           },
           {
@@ -3041,38 +2669,6 @@
             "rank": "unavailable",
             "requiredSkillName": "Poisons",
             "requiredSkillRank": 130,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 8100,
-            "levelRequired": 30,
-            "name": "Disarm Trap",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 8100,
-            "levelRequired": 30,
-            "name": "Garrote",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 8100,
-            "levelRequired": 30,
-            "name": "Kidney Shot",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 8100,
-            "levelRequired": 30,
-            "name": "Sinister Strike",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
             "status": "unavailable"
           },
           {
@@ -3596,1799 +3192,18 @@
             "status": "unavailable"
           }
         ],
-        "trainerName": "Ormyr Flinteye"
+        "trainerName": "Lord Tony Romano"
       },
       "location": {
-        "subZone": "Sentinel Hill",
-        "zone": "Westfall"
+        "subZone": "The Sea of Cinders",
+        "zone": "Searing Gorge"
       },
-      "money": 42562,
+      "money": 110506,
       "played": {
-        "levelSeconds": 20147,
-        "totalSeconds": 232179
+        "levelSeconds": 10508,
+        "totalSeconds": 265906
       },
-      "professionRecipes": {
-        "Engineering": {
-          "maxSkillLevel": 225,
-          "professionName": "Engineering",
-          "recipes": [
-            {
-              "difficulty": "yellow",
-              "isLearned": false,
-              "name": "9-60 Battery Pack",
-              "recipeId": 1293088
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Accurate Scope",
-              "recipeId": 3979
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Advanced Target Dummy",
-              "recipeId": 3965
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Alarm-O-Bot",
-              "recipeId": 23096
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Anarchist's Workbench",
-              "recipeId": 1263083
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Aquadynamic Fish Attractor",
-              "recipeId": 9271
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Arcane Bomb",
-              "recipeId": 19831
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Arcane Megabomb",
-              "recipeId": 1213573
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Arcanite Dragonling",
-              "recipeId": 19830
-            },
-            {
-              "difficulty": "gray",
-              "isLearned": true,
-              "name": "Arclight Spanner",
-              "recipeId": 7430
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Bent Goggles",
-              "recipeId": 1308184
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Big Bronze Bomb",
-              "recipeId": 3950
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Big Iron Bomb",
-              "recipeId": 3967
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Biznicks 247x128 Accurascope",
-              "recipeId": 22793
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Bloodvine Goggles",
-              "recipeId": 24356
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Bloodvine Lens",
-              "recipeId": 24357
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Blue Firework",
-              "recipeId": 23067
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Blue Rocket Cluster",
-              "recipeId": 26423
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Bright-Eye Goggles",
-              "recipeId": 12587
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Bronze Framework",
-              "recipeId": 3953
-            },
-            {
-              "difficulty": "yellow",
-              "isLearned": true,
-              "name": "Bronze Tube",
-              "recipeId": 3938
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Catseye Ultra Goggles",
-              "recipeId": 12607
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Centaur Banner Deployment Device",
-              "recipeId": 1286792
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Clanking Cord",
-              "recipeId": 1308180
-            },
-            {
-              "difficulty": "gray",
-              "isLearned": true,
-              "name": "Coarse Blasting Powder",
-              "recipeId": 3929
-            },
-            {
-              "difficulty": "gray",
-              "isLearned": true,
-              "name": "Coarse Dynamite",
-              "recipeId": 3931
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Compact Critter Carrier",
-              "recipeId": 1266920
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Compact Harvest Reaper Kit",
-              "recipeId": 3963
-            },
-            {
-              "difficulty": "gray",
-              "isLearned": false,
-              "name": "Copper Modulator",
-              "recipeId": 3926
-            },
-            {
-              "difficulty": "gray",
-              "isLearned": true,
-              "name": "Copper Tube",
-              "recipeId": 3924
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Core Marksman Rifle",
-              "recipeId": 22795
-            },
-            {
-              "difficulty": "gray",
-              "isLearned": false,
-              "name": "Crafted Heavy Shot",
-              "recipeId": 3930
-            },
-            {
-              "difficulty": "gray",
-              "isLearned": true,
-              "name": "Crafted Light Shot",
-              "recipeId": 3920
-            },
-            {
-              "difficulty": "yellow",
-              "isLearned": false,
-              "name": "Crafted Solid Shot",
-              "recipeId": 3947
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Craftsman's Monocle",
-              "recipeId": 3966
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Creepy Censor Sensors",
-              "recipeId": 1221012
-            },
-            {
-              "difficulty": "gray",
-              "isLearned": false,
-              "name": "Crude Scope",
-              "recipeId": 3977
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Dark Iron Bomb",
-              "recipeId": 19799
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Dark Iron Rifle",
-              "recipeId": 19796
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Deadly Blunderbuss",
-              "recipeId": 3936
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Deadly Scope",
-              "recipeId": 12597
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Deepdive Helmet",
-              "recipeId": 12617
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Delicate Arcanite Converter",
-              "recipeId": 19815
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Dense Blasting Powder",
-              "recipeId": 19788
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Dense Dynamite",
-              "recipeId": 23070
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Dented Goggles",
-              "recipeId": 1308186
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Dimensional Ripper - Everlook",
-              "recipeId": 23486
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Dimensional Transporter - Mt. Hyjal",
-              "recipeId": 1266936
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Discombobulator Ray",
-              "recipeId": 3959
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "EZ and SAF Field Transporter: Mt. Hyjal",
-              "recipeId": 1266934
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "EZ-Thro Bronze Mortar",
-              "recipeId": 1266915
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "EZ-Thro Copper Bomb XL",
-              "recipeId": 1266908
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "EZ-Thro Dark Bomb",
-              "recipeId": 1266930
-            },
-            {
-              "difficulty": "green",
-              "isLearned": false,
-              "name": "EZ-Thro Dynamite",
-              "recipeId": 8339
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "EZ-Thro Dynamite II",
-              "recipeId": 23069
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "EZ-Thro Field Transporter: Gadgetzan",
-              "recipeId": 1266932
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "EZ-Thro Fireproof Fuse",
-              "recipeId": 1266914
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "EZ-Thro Grenade",
-              "recipeId": 1266916
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "EZ-Thro Magnetic Displacer",
-              "recipeId": 1266942
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "EZ-Thro Mana Bomb",
-              "recipeId": 1266931
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "EZ-Thro Shell",
-              "recipeId": 1266928
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "EZ-Thro Thorium Grenade",
-              "recipeId": 1266929
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "EZ-Thro Tru-Trigger",
-              "recipeId": 1266921
-            },
-            {
-              "difficulty": "gray",
-              "isLearned": false,
-              "name": "EZ-Thro Wrap",
-              "recipeId": 1266907
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Emergency Field Cloak",
-              "recipeId": 1266919
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Explosive Arrow",
-              "recipeId": 12719
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Explosive Sheep",
-              "recipeId": 3955
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Ez-Thro Radiation Bomb",
-              "recipeId": 435966
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Field Repair Bot 74A",
-              "recipeId": 22704
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Fiery Core Sharpshooter Rifle",
-              "recipeId": 461710
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Fire Goggles",
-              "recipeId": 12594
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Firework Cluster Launcher",
-              "recipeId": 26443
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Firework Launcher",
-              "recipeId": 26442
-            },
-            {
-              "difficulty": "yellow",
-              "isLearned": false,
-              "name": "Flame Deflector",
-              "recipeId": 3944
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Flash Bomb",
-              "recipeId": 8243
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Flawless Arcanite Rifle",
-              "recipeId": 19833
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Floppy Goggles",
-              "recipeId": 1308183
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Flying Tiger Goggles",
-              "recipeId": 3934
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Force Reactive Disk",
-              "recipeId": 22797
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "G00 DV-1B3 Generator",
-              "recipeId": 1213586
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Gizmo Girdle",
-              "recipeId": 1308179
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Gnomish Army Knife",
-              "recipeId": 1266924
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Gnomish Battle Chicken",
-              "recipeId": 12906
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Gnomish Cloaking Device",
-              "recipeId": 3971
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Gnomish Death Ray",
-              "recipeId": 12759
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Gnomish Goggles",
-              "recipeId": 12897
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Gnomish Ham Radio",
-              "recipeId": 12904
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Gnomish Harm Prevention Belt",
-              "recipeId": 12903
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Gnomish Mind Control Cap",
-              "recipeId": 12907
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Gnomish Net-o-Matic Projector",
-              "recipeId": 12902
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Gnomish Poultryizer",
-              "recipeId": 1266937
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Gnomish Rocket Boots",
-              "recipeId": 12905
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Gnomish Shrink Ray",
-              "recipeId": 12899
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Gnomish Universal Remote",
-              "recipeId": 9269
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Gnomish Weather Machine",
-              "recipeId": 1266939
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Goblin \"Boom\" Box",
-              "recipeId": 12720
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Goblin Bomb Dispenser",
-              "recipeId": 12755
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Goblin Construction Helmet",
-              "recipeId": 12718
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Goblin Dragon Gun",
-              "recipeId": 12908
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Goblin Jumper Cables",
-              "recipeId": 9273
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Goblin Jumper Cables XL",
-              "recipeId": 23078
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Goblin Land Mine",
-              "recipeId": 3968
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Goblin Mining Helmet",
-              "recipeId": 12717
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Goblin Mortar",
-              "recipeId": 12716
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Goblin Radio",
-              "recipeId": 12722
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Goblin Rocket Boots",
-              "recipeId": 8895
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Goblin Rocket Fuel Recipe",
-              "recipeId": 12715
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Goblin Rocket Helmet",
-              "recipeId": 12758
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Goblin Sapper Charge",
-              "recipeId": 12760
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Gold Power Core",
-              "recipeId": 12584
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Green Firework",
-              "recipeId": 23068
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Green Lens",
-              "recipeId": 12622
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Green Rocket Cluster",
-              "recipeId": 26424
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Green Tinted Goggles",
-              "recipeId": 3956
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Gyrochronatom",
-              "recipeId": 3961
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Gyrofreeze Ice Reflector",
-              "recipeId": 23077
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Gyromatic Micro-Adjustor",
-              "recipeId": 12590
-            },
-            {
-              "difficulty": "gray",
-              "isLearned": true,
-              "name": "Handful of Copper Bolts",
-              "recipeId": 3922
-            },
-            {
-              "difficulty": "gray",
-              "isLearned": false,
-              "name": "Harvester Override Signalcaster",
-              "recipeId": 1302161
-            },
-            {
-              "difficulty": "yellow",
-              "isLearned": false,
-              "name": "Heavy Blasting Powder",
-              "recipeId": 3945
-            },
-            {
-              "difficulty": "yellow",
-              "isLearned": false,
-              "name": "Heavy Dynamite",
-              "recipeId": 3946
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Hi-Explosive Bomb",
-              "recipeId": 12619
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Hi-Impact Mithril Slugs",
-              "recipeId": 12596
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "High-Yield Radiation Bomb",
-              "recipeId": 435964
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Hoof-Shaped Foot Pedal",
-              "recipeId": 1286796
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Hyper Deluxe Sniper Rifle Mk XVII",
-              "recipeId": 1306547
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Hyper-Radiant Flame Reflector",
-              "recipeId": 23081
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Hyperconductive Goldwap",
-              "recipeId": 435960
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Ice Deflector",
-              "recipeId": 3957
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Inlaid Mithril Cylinder Plans",
-              "recipeId": 12895
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Iron Grenade",
-              "recipeId": 3962
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Iron Strut",
-              "recipeId": 3958
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Large Blue Rocket",
-              "recipeId": 26420
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Large Blue Rocket Cluster",
-              "recipeId": 26426
-            },
-            {
-              "difficulty": "yellow",
-              "isLearned": false,
-              "name": "Large Copper Bomb",
-              "recipeId": 3937
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Large Green Rocket",
-              "recipeId": 26421
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Large Green Rocket Cluster",
-              "recipeId": 26427
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Large Purple Rocket",
-              "recipeId": 1319157
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Large Purple Rocket Cluster",
-              "recipeId": 1319163
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Large Red Rocket",
-              "recipeId": 26422
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Large Red Rocket Cluster",
-              "recipeId": 26428
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Large Seaforium Charge",
-              "recipeId": 3972
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Large White Rocket",
-              "recipeId": 1319158
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Large White Rocket Cluster",
-              "recipeId": 1319164
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Large Yellow Rocket",
-              "recipeId": 1319159
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Large Yellow Rocket Cluster",
-              "recipeId": 1319165
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Lifelike Mechanical Toad",
-              "recipeId": 19793
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Lil' Smoky",
-              "recipeId": 15633
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Loot-A-Rang",
-              "recipeId": 1266925
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Lovingly Crafted Boomstick",
-              "recipeId": 3939
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Major Recombobulator",
-              "recipeId": 23079
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Master Engineer's Goggles",
-              "recipeId": 19825
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Masterwork Target Dummy",
-              "recipeId": 19814
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Mechanical Dragonling",
-              "recipeId": 3969
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Mechanical Repair Kit",
-              "recipeId": 15255
-            },
-            {
-              "difficulty": "green",
-              "isLearned": false,
-              "name": "Mechanical Squirrel",
-              "recipeId": 3928
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Minor Recombobulator",
-              "recipeId": 3952
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Mithril Blunderbuss",
-              "recipeId": 12595
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Mithril Casing",
-              "recipeId": 12599
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Mithril Frag Bomb",
-              "recipeId": 12603
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Mithril Gyro-Shot",
-              "recipeId": 12621
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Mithril Heavy-bore Rifle",
-              "recipeId": 12614
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Mithril Mechanical Dragonling",
-              "recipeId": 12624
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Mithril Tube",
-              "recipeId": 12589
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Mobile Alarm",
-              "recipeId": 12900
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Moongazer's Lens",
-              "recipeId": 1277782
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Moonsight Rifle",
-              "recipeId": 3954
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "No Slip SAF-T Padding",
-              "recipeId": 1266909
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Obsidian Blasting Powder",
-              "recipeId": 1213646
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Obsidian Bomb",
-              "recipeId": 1213578
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Obsidian Scope",
-              "recipeId": 1217207
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Obsidian Shotgun",
-              "recipeId": 1214145
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Ornate Spyglass",
-              "recipeId": 6458
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Parachute Cloak",
-              "recipeId": 12616
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Pet Bombling",
-              "recipeId": 15628
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Polished Truesilver Gears",
-              "recipeId": 435956
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Pop-Up Shrub",
-              "recipeId": 1228088
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Portable Bronze Mortar",
-              "recipeId": 3960
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Powerful Seaforium Charge",
-              "recipeId": 23080
-            },
-            {
-              "difficulty": "green",
-              "isLearned": false,
-              "name": "Practice Lock",
-              "recipeId": 8334
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Purple Rocket Cluster",
-              "recipeId": 1319160
-            },
-            {
-              "difficulty": "gray",
-              "isLearned": true,
-              "name": "Reagent Bot",
-              "recipeId": 1230656
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Red Firework",
-              "recipeId": 23066
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Red Rocket Cluster",
-              "recipeId": 26425
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Repair Bot",
-              "recipeId": 1263034
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Rose Colored Goggles",
-              "recipeId": 12618
-            },
-            {
-              "difficulty": "gray",
-              "isLearned": true,
-              "name": "Rough Blasting Powder",
-              "recipeId": 3918
-            },
-            {
-              "difficulty": "gray",
-              "isLearned": true,
-              "name": "Rough Boomstick",
-              "recipeId": 3925
-            },
-            {
-              "difficulty": "gray",
-              "isLearned": true,
-              "name": "Rough Copper Bomb",
-              "recipeId": 3923
-            },
-            {
-              "difficulty": "gray",
-              "isLearned": true,
-              "name": "Rough Dynamite",
-              "recipeId": 3919
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "SAF-T Bell",
-              "recipeId": 1266912
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "SAF-T Bomb",
-              "recipeId": 1266918
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "SAF-T Bronze Bomb",
-              "recipeId": 1266910
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "SAF-T Casing",
-              "recipeId": 1266917
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "SAF-T Clever Dynamite",
-              "recipeId": 1266927
-            },
-            {
-              "difficulty": "gray",
-              "isLearned": false,
-              "name": "SAF-T Copper Bomb",
-              "recipeId": 1266906
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "SAF-T Disposable Parachute",
-              "recipeId": 1266923
-            },
-            {
-              "difficulty": "gray",
-              "isLearned": false,
-              "name": "SAF-T Dynamite",
-              "recipeId": 1266905
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "SAF-T Emergency Ripper: Everlook",
-              "recipeId": 1266933
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "SAF-T Jumbo Dynamite",
-              "recipeId": 1266911
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "SAF-T Nitro Boosts",
-              "recipeId": 1266941
-            },
-            {
-              "difficulty": "gray",
-              "isLearned": false,
-              "name": "SAF-T Tabs",
-              "recipeId": 1266893
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "SAF-T Teleport",
-              "recipeId": 1266943
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "SAF-T Tube",
-              "recipeId": 1266926
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "SAF-T Ultra Precision Scope",
-              "recipeId": 1306546
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Salt Shaker",
-              "recipeId": 19567
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Sandpaper",
-              "recipeId": 1249634
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Satchel of Bronze Bombs",
-              "recipeId": 1317959
-            },
-            {
-              "difficulty": "gray",
-              "isLearned": false,
-              "name": "Satchel of Copper Bombs",
-              "recipeId": 1317958
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Satchel of Dark Iron Bombs",
-              "recipeId": 1317961
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Satchel of Iron Bombs",
-              "recipeId": 1317960
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Semisafe Transporter: New Avalon",
-              "recipeId": 1226213
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Serrated Strap",
-              "recipeId": 1308182
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Shadow Goggles",
-              "recipeId": 3940
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Shafety Sheep",
-              "recipeId": 1266913
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Shredder Autosalvage Unit",
-              "recipeId": 424641
-            },
-            {
-              "difficulty": "green",
-              "isLearned": true,
-              "name": "Silver Contact",
-              "recipeId": 3973
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Silver-plated Shotgun",
-              "recipeId": 3949
-            },
-            {
-              "difficulty": "yellow",
-              "isLearned": false,
-              "name": "Small Blue Rocket",
-              "recipeId": 26416
-            },
-            {
-              "difficulty": "yellow",
-              "isLearned": false,
-              "name": "Small Bronze Bomb",
-              "recipeId": 3941
-            },
-            {
-              "difficulty": "yellow",
-              "isLearned": false,
-              "name": "Small Green Rocket",
-              "recipeId": 26417
-            },
-            {
-              "difficulty": "yellow",
-              "isLearned": false,
-              "name": "Small Purple Rocket",
-              "recipeId": 1319154
-            },
-            {
-              "difficulty": "yellow",
-              "isLearned": false,
-              "name": "Small Red Rocket",
-              "recipeId": 26418
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Small Seaforium Charge",
-              "recipeId": 3933
-            },
-            {
-              "difficulty": "yellow",
-              "isLearned": false,
-              "name": "Small White Rocket",
-              "recipeId": 1319155
-            },
-            {
-              "difficulty": "yellow",
-              "isLearned": false,
-              "name": "Small Yellow Rocket",
-              "recipeId": 1319156
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Snake Burst Firework",
-              "recipeId": 23507
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Sniper Scope",
-              "recipeId": 12620
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Snowmaster 9000",
-              "recipeId": 21940
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Solid Blasting Powder",
-              "recipeId": 12585
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Solid Dynamite",
-              "recipeId": 12586
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Soul Vessel",
-              "recipeId": 431362
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Spellpower Goggles Xtreme",
-              "recipeId": 12615
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Spellpower Goggles Xtreme Plus",
-              "recipeId": 19794
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Standard Scope",
-              "recipeId": 3978
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Stealthman 52",
-              "recipeId": 1266940
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Steam Tonk Controller",
-              "recipeId": 28327
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Stuckbutton Goggles",
-              "recipeId": 1308185
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Swiftfeather Arrow",
-              "recipeId": 1293849
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Swiftstrike Shot",
-              "recipeId": 1293850
-            },
-            {
-              "difficulty": "yellow",
-              "isLearned": false,
-              "name": "Target Dummy",
-              "recipeId": 3932
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "The Big One",
-              "recipeId": 12754
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "The Fumigator",
-              "recipeId": 1213576
-            },
-            {
-              "difficulty": "gray",
-              "isLearned": false,
-              "name": "The Mortar: Reloaded",
-              "recipeId": 13240
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Thorium Grenade",
-              "recipeId": 19790
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Thorium Rifle",
-              "recipeId": 19792
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Thorium Shells",
-              "recipeId": 19800
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Thorium Tube",
-              "recipeId": 19795
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Thorium Widget",
-              "recipeId": 19791
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Tinker: Magnetic Displacement",
-              "recipeId": 1226212
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Tinker: Nitro Boosts",
-              "recipeId": 1226211
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Tinker: Teleport",
-              "recipeId": 1226210
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Tinkerbox",
-              "recipeId": 1226206
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Tinkerbox: Magnetic Displacement",
-              "recipeId": 1226209
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Tinkerbox: Nitro Boosts",
-              "recipeId": 1226208
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Tinkerbox: Teleport",
-              "recipeId": 1226207
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Tranquil Mechanical Yeti",
-              "recipeId": 26011
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Tru-Trigger Frag Bomb",
-              "recipeId": 1266922
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Truesilver Transformer",
-              "recipeId": 23071
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Tuned Force Reactive Disk",
-              "recipeId": 1213588
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Ultra-Flash Shadow Reflector",
-              "recipeId": 23082
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Ultralight Goblin Glider",
-              "recipeId": 1266938
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Ultrasafe Rechargeable Battery",
-              "recipeId": 1266935
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Ultrasafe Transporter - Gadgetzan",
-              "recipeId": 23489
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Unsanctified Grenade",
-              "recipeId": 1317270
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Unstable Trigger",
-              "recipeId": 12591
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Voice Amplification Modulator",
-              "recipeId": 19819
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Void-Powered Invoker's Vambraces",
-              "recipeId": 446236
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Void-Powered Protector's Vambraces",
-              "recipeId": 446238
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Void-Powered Slayer's Vambraces",
-              "recipeId": 446237
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Whimsical Waistwrap",
-              "recipeId": 1308178
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Whirling Truesilver Gearwall",
-              "recipeId": 435958
-            },
-            {
-              "difficulty": "yellow",
-              "isLearned": false,
-              "name": "Whirring Bronze Gizmo",
-              "recipeId": 3942
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "White Rocket Cluster",
-              "recipeId": 1319161
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "World Enlarger",
-              "recipeId": 23129
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Yellow Rocket Cluster",
-              "recipeId": 1319162
-            }
-          ],
-          "savedAt": "2026-12-19 19:06:36",
-          "skillLevel": 125
-        },
-        "Mining": {
-          "maxSkillLevel": 225,
-          "professionName": "Mining",
-          "recipes": [
-            {
-              "difficulty": "gray",
-              "isLearned": true,
-              "name": "Lodestone",
-              "recipeId": 1230161
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Molten Foundry",
-              "recipeId": 1263071
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Rock Garden",
-              "recipeId": 1262975
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Smelt Azerothium",
-              "recipeId": 1249637
-            },
-            {
-              "difficulty": "gray",
-              "isLearned": true,
-              "name": "Smelt Bronze",
-              "recipeId": 2659
-            },
-            {
-              "difficulty": "gray",
-              "isLearned": true,
-              "name": "Smelt Copper",
-              "recipeId": 2657
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Smelt Dark Iron",
-              "recipeId": 14891
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Smelt Elementium",
-              "recipeId": 22967
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Smelt Gold",
-              "recipeId": 3308
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Smelt Heavy Thorium",
-              "recipeId": 1306126
-            },
-            {
-              "difficulty": "green",
-              "isLearned": true,
-              "name": "Smelt Iron",
-              "recipeId": 3307
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Smelt Mithril",
-              "recipeId": 10097
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Smelt Obsidian-Infused Thorium Bar",
-              "recipeId": 1213638
-            },
-            {
-              "difficulty": "gray",
-              "isLearned": true,
-              "name": "Smelt Silver",
-              "recipeId": 2658
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Smelt Steel",
-              "recipeId": 3569
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Smelt Thorium",
-              "recipeId": 16153
-            },
-            {
-              "difficulty": "gray",
-              "isLearned": true,
-              "name": "Smelt Tin",
-              "recipeId": 3304
-            },
-            {
-              "difficulty": "orange",
-              "isLearned": false,
-              "name": "Smelt Truesilver",
-              "recipeId": 10098
-            }
-          ],
-          "savedAt": "2026-12-19 19:10:12",
-          "skillLevel": 138
-        }
-      },
+      "professionRecipes": {},
       "professionSpells": [
         {
           "isKnown": false,
@@ -5587,21 +3402,21 @@
           "isHeader": true,
           "level": 0,
           "objectives": {},
-          "title": "Excavation Site: Wetlands"
+          "title": "Duskwood"
         },
         {
-          "id": 95647,
+          "id": 96139,
           "isComplete": false,
           "isHeader": false,
-          "level": 31,
+          "level": 23,
           "objectives": [
             {
               "isFinished": false,
-              "text": "0/1 Learn what happened to Ardin Grassman"
+              "text": "0/1 Raven Hill Tome"
             }
           ],
-          "title": "Lost in the Thicket Things",
-          "zone": "Excavation Site: Wetlands"
+          "title": "The Valor Family",
+          "zone": "Duskwood"
         },
         {
           "id": 0,
@@ -5648,20 +3463,6 @@
           "title": "Redridge Mountains"
         },
         {
-          "id": 145,
-          "isComplete": true,
-          "isHeader": false,
-          "level": 18,
-          "objectives": [
-            {
-              "isFinished": true,
-              "text": "Magistrate Solomon wants you to take a letter to Lord Ebonlocke in Darkshire."
-            }
-          ],
-          "title": "Messenger to Darkshire",
-          "zone": "Redridge Mountains"
-        },
-        {
           "id": 100360,
           "isComplete": false,
           "isHeader": false,
@@ -5684,25 +3485,17 @@
           "title": "The Stockade"
         },
         {
-          "id": 387,
-          "isComplete": false,
+          "id": 377,
+          "isComplete": true,
           "isHeader": false,
           "level": 26,
           "objectives": [
             {
               "isFinished": true,
-              "text": "10/10 Defias Prisoner slain"
-            },
-            {
-              "isFinished": false,
-              "text": "7/8 Defias Convict slain"
-            },
-            {
-              "isFinished": true,
-              "text": "8/8 Defias Insurgent slain"
+              "text": "1/1 Hand of Dextren Ward"
             }
           ],
-          "title": "Quell the Uprising",
+          "title": "Crime and Punishment",
           "zone": "The Stockade"
         },
         {
@@ -5736,38 +3529,6 @@
           "title": "Wetlands"
         },
         {
-          "id": 276,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 21,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "0/15 Mosshide Gnoll slain"
-            },
-            {
-              "isFinished": false,
-              "text": "0/10 Mosshide Mongrel slain"
-            }
-          ],
-          "title": "Tramping Paws",
-          "zone": "Wetlands"
-        },
-        {
-          "id": 98282,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 22,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "0/1 Unruptured Stalker Gland"
-            }
-          ],
-          "title": "Alchemical Hazards",
-          "zone": "Wetlands"
-        },
-        {
           "id": 98197,
           "isComplete": false,
           "isHeader": false,
@@ -5786,26 +3547,21 @@
           "zone": "Wetlands"
         },
         {
-          "id": 484,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 22,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "2/6 Young Crocolisk Skin"
-            }
-          ],
-          "title": "Young Crocolisk Skins",
-          "zone": "Wetlands"
-        },
-        {
-          "id": 305,
+          "id": 294,
           "isComplete": true,
           "isHeader": false,
           "level": 24,
-          "objectives": {},
-          "title": "In Search of the Excavation Team",
+          "objectives": [
+            {
+              "isFinished": true,
+              "text": "10/10 Mottled Raptor slain"
+            },
+            {
+              "isFinished": true,
+              "text": "10/10 Mottled Screecher slain"
+            }
+          ],
+          "title": "Ormer's Revenge",
           "zone": "Wetlands"
         },
         {
@@ -5815,8 +3571,8 @@
           "level": 24,
           "objectives": [
             {
-              "isFinished": false,
-              "text": "0/1 Stone of Relu"
+              "isFinished": true,
+              "text": "1/1 Stone of Relu"
             },
             {
               "isFinished": false,
@@ -5827,40 +3583,191 @@
           "zone": "Wetlands"
         },
         {
-          "id": 281,
-          "isComplete": true,
-          "isHeader": false,
-          "level": 25,
-          "objectives": {},
-          "title": "Reclaiming Goods",
-          "zone": "Wetlands"
-        },
-        {
-          "id": 288,
+          "id": 98072,
           "isComplete": false,
           "isHeader": false,
           "level": 27,
           "objectives": [
             {
               "isFinished": false,
-              "text": "0/1 Flagon of Dwarven Honeymead"
+              "text": "0/8 Pristine Crimson Scale"
             }
           ],
-          "title": "The Third Fleet",
+          "title": "Crocs of the Sky",
           "zone": "Wetlands"
         },
         {
-          "id": 464,
+          "id": 98221,
           "isComplete": false,
           "isHeader": false,
           "level": 28,
           "objectives": [
             {
               "isFinished": false,
-              "text": "0/8 Dragonmaw War Banner"
+              "text": "0/1 Attack Plan: Menethil Harbor destroyed"
+            },
+            {
+              "isFinished": false,
+              "text": "0/1 Attack Plan: Thelsamar destroyed"
+            },
+            {
+              "isFinished": false,
+              "text": "0/1 Attack Plan: Southshore destroyed"
+            },
+            {
+              "isFinished": false,
+              "text": "0/1 Attack Plan: Ironforge destroyed"
             }
           ],
-          "title": "War Banners",
+          "title": "From the Ashes",
+          "zone": "Wetlands"
+        },
+        {
+          "id": 98209,
+          "isComplete": true,
+          "isHeader": false,
+          "level": 29,
+          "objectives": [
+            {
+              "isFinished": true,
+              "text": "Bring Nord'el to Thundris Windweaver in Auberdine in Darkshore.\r\n\r\nYou recall Sylessa mentioning a boat in Menethil Harbor can take you there."
+            }
+          ],
+          "title": "Bloom of the Heavens",
+          "zone": "Wetlands"
+        },
+        {
+          "id": 98283,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 30,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/1 Malignant Rotclaw Flesh"
+            },
+            {
+              "isFinished": false,
+              "text": "0/1 Carnage's Head"
+            }
+          ],
+          "title": "Carnage",
+          "zone": "Wetlands"
+        },
+        {
+          "id": 98291,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 30,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/8 Dragonmaw Reclaimer slain"
+            },
+            {
+              "isFinished": false,
+              "text": "0/5 Dragonmaw Soulbinder slain"
+            },
+            {
+              "isFinished": false,
+              "text": "0/3 Dragonmaw Infiltrator slain"
+            }
+          ],
+          "title": "Death to the Dragonmaw",
+          "zone": "Wetlands"
+        },
+        {
+          "id": 303,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 30,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "1/15 Dark Iron Dwarf slain"
+            },
+            {
+              "isFinished": false,
+              "text": "0/5 Dark Iron Tunneler slain"
+            },
+            {
+              "isFinished": false,
+              "text": "0/5 Dark Iron Saboteur slain"
+            },
+            {
+              "isFinished": false,
+              "text": "0/5 Dark Iron Demolitionist slain"
+            }
+          ],
+          "title": "The Dark Iron War",
+          "zone": "Wetlands"
+        },
+        {
+          "id": 88756,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 31,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/3 Stolen Explosives"
+            }
+          ],
+          "title": "Bring Back a Bang",
+          "zone": "Wetlands"
+        },
+        {
+          "id": 633,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 31,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/1 Cache of Explosives Destroyed"
+            }
+          ],
+          "title": "The Thandol Span",
+          "zone": "Wetlands"
+        },
+        {
+          "id": 98310,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 32,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/1 Heart of Ados"
+            },
+            {
+              "isFinished": false,
+              "text": "0/1 Heart of Modr"
+            },
+            {
+              "isFinished": false,
+              "text": "0/1 Heart of Golm"
+            },
+            {
+              "isFinished": false,
+              "text": "0/1 Heart of Neru"
+            }
+          ],
+          "title": "Gleaning Our Future",
+          "zone": "Wetlands"
+        },
+        {
+          "id": 304,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 34,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/1 Ear of Balgaras"
+            }
+          ],
+          "title": "A Grim Task",
           "zone": "Wetlands"
         },
         {
@@ -5896,8 +3803,8 @@
               "text": "0/1 Klaven Mortwake's Journal"
             },
             {
-              "isFinished": false,
-              "text": "0/1 Defias Tower Key"
+              "isFinished": true,
+              "text": "1/1 Defias Tower Key"
             }
           ],
           "title": "Klaven's Tower",
@@ -5937,7 +3844,7 @@
           "min": 3000,
           "name": "Alliance",
           "standingLabel": "Friendly",
-          "value": 5536
+          "value": 6017
         },
         {
           "isHeader": false,
@@ -5945,15 +3852,15 @@
           "min": 3000,
           "name": "Darnassus",
           "standingLabel": "Friendly",
-          "value": 8262
+          "value": 8818
         },
         {
           "isHeader": false,
-          "max": 9000,
-          "min": 3000,
+          "max": 21000,
+          "min": 9000,
           "name": "Gnomeregan Exiles",
-          "standingLabel": "Friendly",
-          "value": 8702
+          "standingLabel": "Honored",
+          "value": 9183
         },
         {
           "isHeader": false,
@@ -5961,15 +3868,15 @@
           "min": 9000,
           "name": "Ironforge",
           "standingLabel": "Honored",
-          "value": 11021
+          "value": 11971
         },
         {
           "isHeader": false,
-          "max": 9000,
-          "min": 3000,
+          "max": 21000,
+          "min": 9000,
           "name": "Stormwind",
-          "standingLabel": "Friendly",
-          "value": 8047
+          "standingLabel": "Honored",
+          "value": 9428
         },
         {
           "isHeader": true,
@@ -6010,10 +3917,18 @@
           "name": "Azeroth Commerce Authority",
           "standingLabel": "Neutral",
           "value": 2000
+        },
+        {
+          "isHeader": false,
+          "max": 3000,
+          "min": 0,
+          "name": "Wildhammer Clan",
+          "standingLabel": "Neutral",
+          "value": 700
         }
       ],
-      "savedAt": "2026-12-19 19:27:45",
-      "savedAtEpoch": 1797726465,
+      "savedAt": "2026-12-26 19:13:57",
+      "savedAtEpoch": 1798330437,
       "sectionErrors": {},
       "skills": [
         {
@@ -6153,7 +4068,7 @@
           "modifier": 0,
           "name": "Mining",
           "parentSkillLineID": 186,
-          "rank": 138,
+          "rank": 141,
           "rankCost": 0,
           "skillID": 2946,
           "skillLineCategoryID": 11,
@@ -6171,7 +4086,7 @@
           "modifier": 0,
           "name": "Mining",
           "parentSkillLineID": 0,
-          "rank": 138,
+          "rank": 141,
           "rankCost": 0,
           "skillID": 186,
           "skillLineCategoryID": 11,
@@ -6243,7 +4158,7 @@
           "modifier": 0,
           "name": "First Aid",
           "parentSkillLineID": 129,
-          "rank": 75,
+          "rank": 91,
           "rankCost": 0,
           "skillID": 2942,
           "skillLineCategoryID": 9,
@@ -6261,7 +4176,7 @@
           "modifier": 0,
           "name": "First Aid",
           "parentSkillLineID": 0,
-          "rank": 75,
+          "rank": 91,
           "rankCost": 0,
           "skillID": 129,
           "skillLineCategoryID": 9,
@@ -6310,12 +4225,12 @@
           "isAbandonable": false,
           "isCollapsed": false,
           "isHeader": false,
-          "maxRank": 130,
+          "maxRank": 150,
           "minLevel": 0,
           "modifier": 0,
           "name": "Lockpicking",
           "parentSkillLineID": 0,
-          "rank": 1,
+          "rank": 3,
           "rankCost": 0,
           "skillID": 633,
           "skillLineCategoryID": 9,
@@ -6346,7 +4261,7 @@
           "isAbandonable": false,
           "isCollapsed": false,
           "isHeader": false,
-          "maxRank": 130,
+          "maxRank": 150,
           "minLevel": 0,
           "modifier": 0,
           "name": "Axes",
@@ -6364,7 +4279,7 @@
           "isAbandonable": false,
           "isCollapsed": false,
           "isHeader": false,
-          "maxRank": 130,
+          "maxRank": 150,
           "minLevel": 0,
           "modifier": 0,
           "name": "Crossbows",
@@ -6382,12 +4297,12 @@
           "isAbandonable": false,
           "isCollapsed": false,
           "isHeader": false,
-          "maxRank": 130,
+          "maxRank": 150,
           "minLevel": 0,
           "modifier": 0,
           "name": "Daggers",
           "parentSkillLineID": 0,
-          "rank": 128,
+          "rank": 144,
           "rankCost": 0,
           "skillID": 173,
           "skillLineCategoryID": 6,
@@ -6400,12 +4315,12 @@
           "isAbandonable": false,
           "isCollapsed": false,
           "isHeader": false,
-          "maxRank": 130,
+          "maxRank": 150,
           "minLevel": 0,
           "modifier": 4,
           "name": "Defense",
           "parentSkillLineID": 0,
-          "rank": 128,
+          "rank": 143,
           "rankCost": 0,
           "skillID": 95,
           "skillLineCategoryID": 6,
@@ -6418,7 +4333,7 @@
           "isAbandonable": false,
           "isCollapsed": false,
           "isHeader": false,
-          "maxRank": 130,
+          "maxRank": 150,
           "minLevel": 0,
           "modifier": 0,
           "name": "Guns",
@@ -6436,12 +4351,12 @@
           "isAbandonable": false,
           "isCollapsed": false,
           "isHeader": false,
-          "maxRank": 130,
+          "maxRank": 150,
           "minLevel": 0,
           "modifier": 0,
           "name": "Swords",
           "parentSkillLineID": 0,
-          "rank": 129,
+          "rank": 145,
           "rankCost": 0,
           "skillID": 43,
           "skillLineCategoryID": 6,
@@ -6454,12 +4369,12 @@
           "isAbandonable": false,
           "isCollapsed": false,
           "isHeader": false,
-          "maxRank": 130,
+          "maxRank": 150,
           "minLevel": 0,
           "modifier": 0,
           "name": "Thrown",
           "parentSkillLineID": 0,
-          "rank": 126,
+          "rank": 140,
           "rankCost": 0,
           "skillID": 176,
           "skillLineCategoryID": 6,
@@ -6472,12 +4387,12 @@
           "isAbandonable": false,
           "isCollapsed": false,
           "isHeader": false,
-          "maxRank": 130,
+          "maxRank": 150,
           "minLevel": 0,
           "modifier": 0,
           "name": "Unarmed",
           "parentSkillLineID": 0,
-          "rank": 111,
+          "rank": 113,
           "rankCost": 0,
           "skillID": 162,
           "skillLineCategoryID": 6,
@@ -6710,8 +4625,8 @@
           "isKnown": true,
           "isPassive": false,
           "name": "Backstab",
-          "rank": "Rank 3",
-          "spellId": 2590,
+          "rank": "Rank 4",
+          "spellId": 2591,
           "tab": "Combat"
         },
         {
@@ -6725,8 +4640,8 @@
           "isKnown": true,
           "isPassive": false,
           "name": "Feint",
-          "rank": "Rank 1",
-          "spellId": 1966,
+          "rank": "Rank 2",
+          "spellId": 6768,
           "tab": "Combat"
         },
         {
@@ -6757,8 +4672,8 @@
           "isKnown": true,
           "isPassive": false,
           "name": "Sinister Strike",
-          "rank": "Rank 4",
-          "spellId": 1759,
+          "rank": "Rank 5",
+          "spellId": 1760,
           "tab": "Combat"
         },
         {
@@ -6768,6 +4683,13 @@
           "rank": "Rank 1",
           "spellId": 2983,
           "tab": "Combat"
+        },
+        {
+          "isKnown": true,
+          "isPassive": false,
+          "name": "Disarm Trap",
+          "spellId": 1842,
+          "tab": "Subtlety"
         },
         {
           "isKnown": true,
@@ -6787,8 +4709,8 @@
           "isKnown": true,
           "isPassive": false,
           "name": "Sap",
-          "rank": "Rank 1",
-          "spellId": 6770,
+          "rank": "Rank 2",
+          "spellId": 2070,
           "tab": "Subtlety"
         },
         {
@@ -6858,16 +4780,24 @@
           "isKnown": true,
           "isPassive": false,
           "name": "Garrote",
-          "rank": "Rank 2",
-          "spellId": 8631,
+          "rank": "Rank 3",
+          "spellId": 8632,
+          "tab": "Assassination"
+        },
+        {
+          "isKnown": true,
+          "isPassive": false,
+          "name": "Kidney Shot",
+          "rank": "Rank 1",
+          "spellId": 408,
           "tab": "Assassination"
         },
         {
           "isKnown": true,
           "isPassive": false,
           "name": "Rupture",
-          "rank": "Rank 1",
-          "spellId": 1943,
+          "rank": "Rank 2",
+          "spellId": 8639,
           "tab": "Assassination"
         },
         {
@@ -6880,21 +4810,21 @@
         }
       ],
       "stats": {
-        "agility": 84,
-        "armor": 668,
-        "attackPower": 329,
+        "agility": 92,
+        "armor": 690,
+        "attackPower": 208,
         "blockChance": 0,
-        "critChance": 17.59560012817383,
-        "dodgeChance": 18.35119819641113,
+        "critChance": 6.874800682067871,
+        "dodgeChance": 17.02960014343262,
         "health": null,
-        "healthMax": 1466,
-        "intellect": 29,
-        "parryChance": 5.079999923706055,
+        "healthMax": 1738,
+        "intellect": 30,
+        "parryChance": 4.880000114440918,
         "power": null,
         "powerMax": 100,
         "powerType": "ENERGY",
-        "rangedAttackPower": 340,
-        "rangedCritChance": 17.47559928894043,
+        "rangedAttackPower": 220,
+        "rangedCritChance": 6.674799919128418,
         "resistances": {
           "Arcane": 0,
           "Fire": 3,
@@ -6903,15 +4833,15 @@
           "Nature": 0,
           "Shadow": 0
         },
-        "spellCritChance": 9.999999046325684,
-        "spirit": 44,
-        "stamina": 74,
-        "strength": 47
+        "spellCritChance": 0,
+        "spirit": 50,
+        "stamina": 86,
+        "strength": 50
       },
       "talents": [
         {
           "name": "Rogue",
-          "pointsSpent": 17,
+          "pointsSpent": 21,
           "talents": [
             {
               "maxRank": 3,
@@ -6920,9 +4850,15 @@
               "spellId": 14162
             },
             {
+              "maxRank": 2,
+              "name": "Weapon Expertise",
+              "rank": 1,
+              "spellId": 30919
+            },
+            {
               "maxRank": 3,
               "name": "Aggression",
-              "rank": 2,
+              "rank": 3,
               "spellId": 18427
             },
             {
@@ -6950,16 +4886,28 @@
               "spellId": 1329265
             },
             {
+              "maxRank": 1,
+              "name": "Flawless Execution",
+              "rank": 1,
+              "spellId": 1310711
+            },
+            {
               "maxRank": 5,
               "name": "Lightning Reflexes",
               "rank": 3,
               "spellId": 13712
+            },
+            {
+              "maxRank": 2,
+              "name": "Dual Wield Specialization",
+              "rank": 1,
+              "spellId": 13715
             }
           ]
         }
       ]
     }
   },
-  "generatedAt": "2026-12-20T00:27:46+00:00",
+  "generatedAt": "2026-12-27T00:14:00+00:00",
   "player": "matt"
 }
