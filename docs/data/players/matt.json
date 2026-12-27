@@ -536,7 +536,7 @@
               "isBound": false,
               "itemLevel": 10,
               "link": "|cnIQ1:|Hitem:6219::::::::30:1488::::::::Player-6935-0305653F:|h[Arclight Spanner]|h|r",
-              "marketValueInCopper": 474,
+              "marketValueInCopper": 470,
               "name": "Arclight Spanner",
               "quality": 1,
               "requiredLevel": 0,
@@ -658,7 +658,7 @@
               "isBound": true,
               "itemLevel": 25,
               "link": "|cnIQ2:|Hitem:4249::::::::30:1488::::::::Player-6936-054C7A49:|h[Dark Leather Belt]|h|r",
-              "marketValueInCopper": 928,
+              "marketValueInCopper": 930,
               "name": "Dark Leather Belt",
               "quality": 2,
               "requiredLevel": 20,
@@ -711,7 +711,7 @@
               "isBound": false,
               "itemLevel": 31,
               "link": "|cnIQ1:|Hitem:1710::::::::30:1488:::::::::|h[Greater Healing Potion]|h|r",
-              "marketValueInCopper": 458,
+              "marketValueInCopper": 459,
               "name": "Greater Healing Potion",
               "quality": 1,
               "requiredLevel": 21,
@@ -777,7 +777,7 @@
               "isBound": false,
               "itemLevel": 25,
               "link": "|cnIQ1:|Hitem:2838::::::::30:1488:::::::::|h[Heavy Stone]|h|r",
-              "marketValueInCopper": 343,
+              "marketValueInCopper": 342,
               "name": "Heavy Stone",
               "quality": 1,
               "requiredLevel": 0,
@@ -791,7 +791,7 @@
               ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 60,
-              "verdict": "auction"
+              "verdict": "vendor"
             },
             {
               "count": 1,
@@ -800,7 +800,7 @@
               "isBound": false,
               "itemLevel": 1,
               "link": "|cnIQ1:|Hitem:5956::::::::30:1488::14:::::::|h[Blacksmith Hammer]|h|r",
-              "marketValueInCopper": 369,
+              "marketValueInCopper": 366,
               "name": "Blacksmith Hammer",
               "quality": 1,
               "requiredLevel": 1,
@@ -825,7 +825,7 @@
               "isBound": false,
               "itemLevel": 28,
               "link": "|cnIQ0:|Hitem:1825::::::::30:1488::1::1:28:5242:::::|h[Bulky Bludgeon]|h|r",
-              "marketValueInCopper": 1844,
+              "marketValueInCopper": 1843,
               "name": "Bulky Bludgeon",
               "quality": 0,
               "requiredLevel": 23,
@@ -853,7 +853,7 @@
               "isBound": false,
               "itemLevel": 28,
               "link": "|cnIQ0:|Hitem:1831::::::::30:1488::1::1:28:5242:::::|h[Oaken War Staff]|h|r",
-              "marketValueInCopper": 2308,
+              "marketValueInCopper": 2301,
               "name": "Oaken War Staff",
               "quality": 0,
               "requiredLevel": 23,
@@ -882,13 +882,13 @@
           "index": 1,
           "items": [
             {
-              "count": 2,
+              "count": 1,
               "icon": 135248,
               "id": 2862,
               "isBound": false,
               "itemLevel": 5,
               "link": "|cnIQ1:|Hitem:2862::::::::30:1488:::::::::|h[Rough Sharpening Stone]|h|r",
-              "marketValueInCopper": 17,
+              "marketValueInCopper": 28,
               "name": "Rough Sharpening Stone",
               "quality": 1,
               "requiredLevel": 1,
@@ -896,7 +896,7 @@
               "subType": "Other",
               "tooltipLines": [
                 "Use: Increase sharp weapon damage by 2 for 30 minutes. (1 Sec Cooldown)",
-                "Sell Price: 6|A:coin-copper:14:14:2:0|a",
+                "Sell Price: 3|A:coin-copper:14:14:2:0|a",
                 "Sell or List",
                 "|cff999999Vendor 0.00g|r"
               ],
@@ -955,7 +955,7 @@
               "isBound": false,
               "itemLevel": 1,
               "link": "|cnIQ1:|Hitem:279276::::::::30:1488:::::::::|h[Mathystral Amulet Fragment]|h|r",
-              "marketValueInCopper": 41,
+              "marketValueInCopper": 40,
               "name": "Mathystral Amulet Fragment",
               "quality": 1,
               "requiredLevel": 0,
@@ -1427,7 +1427,7 @@
           "slots": 12
         },
         {
-          "freeSlots": 11,
+          "freeSlots": 10,
           "id": 5765,
           "index": 3,
           "items": [
@@ -1449,7 +1449,7 @@
                 "26 - 49 Damage",
                 "(17.0 damage per second)",
                 "Chance on hit: Sends a shadowy bolt at the enemy causing 28 Shadow damage.",
-                "Sharpened +2 (26 min)",
+                "Sharpened +2 (22 min)",
                 "Durability 34 / 80",
                 "Requires Level 22",
                 "Sell Price: 36|A:coin-silver:14:14:2:0|a 47|A:coin-copper:14:14:2:0|a",
@@ -1458,6 +1458,36 @@
               ],
               "type": "Weapon",
               "vendorPriceInCopper": 4050,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 132629,
+              "id": 6592,
+              "isBound": false,
+              "itemLevel": 29,
+              "link": "|cnIQ2:|Hitem:6592::::::::30:1488::1:1:12753:1:28:5242:::::|h[Battleforge Armor of the Champion]|h|r",
+              "marketValueInCopper": 3445,
+              "name": "Battleforge Armor of the Champion",
+              "quality": 2,
+              "requiredLevel": 24,
+              "slot": 2,
+              "subType": "Mail",
+              "tooltipLines": [
+                "Binds when equipped",
+                "Chest",
+                "195 Armor",
+                "+5 Strength",
+                "+8 Stamina",
+                "Equip: Increased Defense +2.",
+                "Durability 100 / 100",
+                "Requires Level 24",
+                "Sell Price: 24|A:coin-silver:14:14:2:0|a 47|A:coin-copper:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.24g|r"
+              ],
+              "type": "Armor",
+              "vendorPriceInCopper": 2447,
               "verdict": "vendor"
             }
           ],
@@ -2671,7 +2701,7 @@
           "isBound": true,
           "itemLevel": 25,
           "link": "|cnIQ2:|Hitem:4709::::::::30:1488::1::1:28:5250:::::|h[Forest Leather Mantle]|h|r",
-          "marketValueInCopper": 4101,
+          "marketValueInCopper": 4084,
           "name": "Forest Leather Mantle",
           "quality": 2,
           "requiredLevel": 20,
@@ -2717,7 +2747,7 @@
         },
         {
           "count": 1,
-          "durability": 34,
+          "durability": 33,
           "durabilityMax": 35,
           "icon": 132501,
           "id": 274042,
@@ -2735,14 +2765,14 @@
         },
         {
           "count": 1,
-          "durability": 21,
+          "durability": 20,
           "durabilityMax": 60,
           "icon": 134587,
           "id": 14574,
           "isBound": true,
           "itemLevel": 26,
           "link": "|cnIQ2:|Hitem:14574::::::::30:1488::1::1:28:5237:::::|h[Bristlebark Britches]|h|r",
-          "marketValueInCopper": 4960,
+          "marketValueInCopper": 4941,
           "name": "Bristlebark Britches",
           "quality": 2,
           "requiredLevel": 21,
@@ -2761,7 +2791,7 @@
           "isBound": true,
           "itemLevel": 22,
           "link": "|cnIQ2:|Hitem:6582::::::::30:1488:::1:12741::::::|h[Scouting Boots of Fire Protection]|h|r",
-          "marketValueInCopper": 2314,
+          "marketValueInCopper": 2317,
           "name": "Scouting Boots of Fire Protection",
           "quality": 2,
           "requiredLevel": 17,
@@ -2780,7 +2810,7 @@
           "isBound": true,
           "itemLevel": 24,
           "link": "|cnIQ2:|Hitem:3202::::::::30:1488:::::::::|h[Forest Leather Bracers]|h|r",
-          "marketValueInCopper": 4355,
+          "marketValueInCopper": 4356,
           "name": "Forest Leather Bracers",
           "quality": 2,
           "requiredLevel": 19,
@@ -2799,7 +2829,7 @@
           "isBound": true,
           "itemLevel": 27,
           "link": "|cnIQ2:|Hitem:15334::::::::30:1488::1:1:12751:1:28:5237:::::|h[Wrangler's Gloves of the Bandit]|h|r",
-          "marketValueInCopper": 5861,
+          "marketValueInCopper": 5854,
           "name": "Wrangler's Gloves of the Bandit",
           "quality": 2,
           "requiredLevel": 22,
@@ -2832,7 +2862,7 @@
           "isBound": true,
           "itemLevel": 22,
           "link": "|cnIQ2:|Hitem:12006::::::::30:1488::1:1:12724::::::|h[Meadow Ring of the Falcon]|h|r",
-          "marketValueInCopper": 11050,
+          "marketValueInCopper": 11117,
           "name": "Meadow Ring of the Falcon",
           "quality": 2,
           "requiredLevel": 17,
@@ -2860,7 +2890,7 @@
         },
         {
           "count": 1,
-          "durability": 65,
+          "durability": 64,
           "durabilityMax": 65,
           "icon": 135638,
           "id": 9453,
@@ -2878,14 +2908,14 @@
         },
         {
           "count": 1,
-          "durability": 19,
+          "durability": 18,
           "durabilityMax": 50,
           "icon": 135652,
           "id": 5752,
           "isBound": true,
           "itemLevel": 27,
           "link": "|cnIQ2:|Hitem:5752::::::::30:1488:::::::::|h[Wyvern Tailspike]|h|r",
-          "marketValueInCopper": 6922,
+          "marketValueInCopper": 6921,
           "name": "Wyvern Tailspike",
           "quality": 2,
           "requiredLevel": 22,
@@ -2923,9 +2953,9 @@
         "name": "Plow Cushion",
         "race": "Dwarf",
         "realm": "Forever",
-        "restedXp": 16186,
+        "restedXp": 15114,
         "sex": "Male",
-        "xp": 17155,
+        "xp": 18227,
         "xpMax": 47400
       },
       "lastTrainerVisit": {
@@ -3494,10 +3524,10 @@
         "subZone": "",
         "zone": "Gnomeregan"
       },
-      "money": 111299,
+      "money": 111793,
       "played": {
-        "levelSeconds": 1469,
-        "totalSeconds": 267692
+        "levelSeconds": 4193,
+        "totalSeconds": 270416
       },
       "professionRecipes": {},
       "professionSpells": [
@@ -3592,106 +3622,6 @@
         }
       ],
       "quests": [
-        {
-          "id": 0,
-          "isComplete": false,
-          "isHeader": true,
-          "level": 0,
-          "objectives": {},
-          "title": "Arathi Basin"
-        },
-        {
-          "id": 8374,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 29,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "0/3 Arathi Basin Mark of Honor"
-            }
-          ],
-          "title": "Claiming Arathi Basin",
-          "zone": "Arathi Basin"
-        },
-        {
-          "id": 0,
-          "isComplete": false,
-          "isHeader": true,
-          "level": 0,
-          "objectives": {},
-          "title": "Ashenvale"
-        },
-        {
-          "id": 1010,
-          "isComplete": true,
-          "isHeader": false,
-          "level": 20,
-          "objectives": [
-            {
-              "isFinished": true,
-              "text": "5/5 Bathran's Hair"
-            }
-          ],
-          "title": "Bathran's Hair",
-          "zone": "Ashenvale"
-        },
-        {
-          "id": 1009,
-          "isComplete": true,
-          "isHeader": false,
-          "level": 25,
-          "objectives": [
-            {
-              "isFinished": true,
-              "text": "1/1 Ring of Zoram"
-            }
-          ],
-          "title": "Ruuzel",
-          "zone": "Ashenvale"
-        },
-        {
-          "id": 1026,
-          "isComplete": true,
-          "isHeader": false,
-          "level": 27,
-          "objectives": [
-            {
-              "isFinished": true,
-              "text": "1/1 Iron Shaft"
-            }
-          ],
-          "title": "Raene's Cleansing",
-          "zone": "Ashenvale"
-        },
-        {
-          "id": 1011,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 29,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "0/1 Bottle of Disease"
-            }
-          ],
-          "title": "Forsaken Diseases",
-          "zone": "Ashenvale"
-        },
-        {
-          "id": 1022,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 30,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "0/1 View the Tome of Mel'Thandris"
-            }
-          ],
-          "title": "The Howling Vale",
-          "zone": "Ashenvale"
-        },
         {
           "id": 0,
           "isComplete": false,
@@ -3844,28 +3774,6 @@
           ],
           "title": "Crime and Punishment",
           "zone": "The Stockade"
-        },
-        {
-          "id": 0,
-          "isComplete": false,
-          "isHeader": true,
-          "level": 0,
-          "objectives": {},
-          "title": "Warsong Gulch"
-        },
-        {
-          "id": 8399,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 29,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "1/3 Warsong Gulch Mark of Honor"
-            }
-          ],
-          "title": "Fight for Warsong Gulch",
-          "zone": "Warsong Gulch"
         },
         {
           "id": 0,
@@ -4123,6 +4031,128 @@
           "isHeader": true,
           "level": 0,
           "objectives": {},
+          "title": "Arathi Basin"
+        },
+        {
+          "id": 8374,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 29,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/3 Arathi Basin Mark of Honor"
+            }
+          ],
+          "title": "Claiming Arathi Basin",
+          "zone": "Arathi Basin"
+        },
+        {
+          "id": 0,
+          "isComplete": false,
+          "isHeader": true,
+          "level": 0,
+          "objectives": {},
+          "title": "Ashenvale"
+        },
+        {
+          "id": 1010,
+          "isComplete": true,
+          "isHeader": false,
+          "level": 20,
+          "objectives": [
+            {
+              "isFinished": true,
+              "text": "5/5 Bathran's Hair"
+            }
+          ],
+          "title": "Bathran's Hair",
+          "zone": "Ashenvale"
+        },
+        {
+          "id": 1009,
+          "isComplete": true,
+          "isHeader": false,
+          "level": 25,
+          "objectives": [
+            {
+              "isFinished": true,
+              "text": "1/1 Ring of Zoram"
+            }
+          ],
+          "title": "Ruuzel",
+          "zone": "Ashenvale"
+        },
+        {
+          "id": 1026,
+          "isComplete": true,
+          "isHeader": false,
+          "level": 27,
+          "objectives": [
+            {
+              "isFinished": true,
+              "text": "1/1 Iron Shaft"
+            }
+          ],
+          "title": "Raene's Cleansing",
+          "zone": "Ashenvale"
+        },
+        {
+          "id": 1011,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 29,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/1 Bottle of Disease"
+            }
+          ],
+          "title": "Forsaken Diseases",
+          "zone": "Ashenvale"
+        },
+        {
+          "id": 1022,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 30,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/1 View the Tome of Mel'Thandris"
+            }
+          ],
+          "title": "The Howling Vale",
+          "zone": "Ashenvale"
+        },
+        {
+          "id": 0,
+          "isComplete": false,
+          "isHeader": true,
+          "level": 0,
+          "objectives": {},
+          "title": "Warsong Gulch"
+        },
+        {
+          "id": 8399,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 29,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "1/3 Warsong Gulch Mark of Honor"
+            }
+          ],
+          "title": "Fight for Warsong Gulch",
+          "zone": "Warsong Gulch"
+        },
+        {
+          "id": 0,
+          "isComplete": false,
+          "isHeader": true,
+          "level": 0,
+          "objectives": {},
           "title": "Rogue"
         },
         {
@@ -4288,8 +4318,8 @@
           "value": 700
         }
       ],
-      "savedAt": "2026-12-26 19:59:29",
-      "savedAtEpoch": 1798333169,
+      "savedAt": "2026-12-26 20:03:38",
+      "savedAtEpoch": 1798333418,
       "sectionErrors": {},
       "skills": [
         {
@@ -4663,7 +4693,7 @@
           "modifier": 0,
           "name": "Daggers",
           "parentSkillLineID": 0,
-          "rank": 147,
+          "rank": 148,
           "rankCost": 0,
           "skillID": 173,
           "skillLineCategoryID": 6,
@@ -5172,10 +5202,10 @@
       ],
       "stats": {
         "agility": 80,
-        "armor": 680,
+        "armor": 1070,
         "attackPower": 208,
         "blockChance": 0,
-        "critChance": 6.031999588012695,
+        "critChance": 6.072000026702881,
         "dodgeChance": 15.26399993896484,
         "health": null,
         "healthMax": 1573,
@@ -5269,6 +5299,6 @@
       ]
     }
   },
-  "generatedAt": "2026-12-27T00:59:33+00:00",
+  "generatedAt": "2026-12-27T01:03:41+00:00",
   "player": "matt"
 }
