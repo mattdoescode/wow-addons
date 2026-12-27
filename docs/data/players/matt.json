@@ -27,15 +27,15 @@
           "slot": 4
         },
         {
-          "actionId": 1777,
+          "actionId": 1329283,
           "actionType": "spell",
-          "name": "Gouge",
+          "name": "Shank",
           "slot": 5
         },
         {
-          "actionId": 8639,
+          "actionId": 408,
           "actionType": "spell",
-          "name": "Rupture",
+          "name": "Kidney Shot",
           "slot": 6
         },
         {
@@ -213,15 +213,15 @@
           "slot": 64
         },
         {
-          "actionId": 1329283,
+          "actionId": 1777,
           "actionType": "spell",
-          "name": "Shank",
+          "name": "Gouge",
           "slot": 65
         },
         {
-          "actionId": 1804,
+          "actionId": 8639,
           "actionType": "spell",
-          "name": "Pick Lock",
+          "name": "Rupture",
           "slot": 66
         },
         {
@@ -393,32 +393,30 @@
       ],
       "bags": [
         {
-          "freeSlots": 8,
+          "freeSlots": 0,
           "index": 0,
           "items": [
             {
               "count": 1,
-              "icon": 133460,
-              "id": 17126,
-              "isBound": true,
-              "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:17126::::::::30:1488::::::::Player-6935-0305653F:|h[Elegant Letter]|h|r",
-              "name": "Elegant Letter",
+              "icon": 133950,
+              "id": 4542,
+              "isBound": false,
+              "itemLevel": 25,
+              "link": "|cnIQ1:|Hitem:4542::::::::30:1488:::::::::|h[Moist Cornbread]|h|r",
+              "marketValueInCopper": 43,
+              "name": "Moist Cornbread",
               "quality": 1,
-              "requiredLevel": 24,
+              "requiredLevel": 15,
               "slot": 1,
-              "subType": "Quest",
+              "subType": "Food & Drink",
               "tooltipLines": [
-                "Quest Item",
-                "Unique",
-                "This Item Begins a Quest",
-                "Classes: Rogue",
-                "Requires Level 24",
-                "|cff00ff00<Made by Plow Cushion>|r",
+                "Use: Restores 664 health over 24 sec.  Must remain seated while eating.",
+                "Requires Level 15",
+                "Sell Price: 25|A:coin-copper:14:14:2:0|a",
                 "Sell or List"
               ],
-              "type": "Quest",
-              "vendorPriceInCopper": 0,
+              "type": "Consumable",
+              "vendorPriceInCopper": 25,
               "verdict": "vendor"
             },
             {
@@ -444,6 +442,50 @@
               "verdict": "vendor"
             },
             {
+              "count": 3,
+              "icon": 132996,
+              "id": 9309,
+              "isBound": true,
+              "itemLevel": 1,
+              "link": "|cnIQ1:|Hitem:9309::::::::30:1488:::::::::|h[Robo-mechanical Guts]|h|r",
+              "name": "Robo-mechanical Guts",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 3,
+              "subType": "Quest",
+              "tooltipLines": [
+                "Quest Item",
+                "Sell or List"
+              ],
+              "type": "Quest",
+              "vendorPriceInCopper": 0,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 133215,
+              "id": 9279,
+              "isBound": true,
+              "itemLevel": 1,
+              "link": "|cnIQ1:|Hitem:9279::::::::30:1488:::::::::|h[White Punch Card]|h|r",
+              "name": "White Punch Card",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 4,
+              "subType": "Quest",
+              "tooltipLines": [
+                "Soulbound",
+                "Unique",
+                "\"Grants access to Matrix Punchograph 3005-A\"",
+                "<Right Click to Read>",
+                "Sell Price: 45|A:coin-copper:14:14:2:0|a",
+                "Sell or List"
+              ],
+              "type": "Quest",
+              "vendorPriceInCopper": 45,
+              "verdict": "vendor"
+            },
+            {
               "count": 1,
               "icon": 133748,
               "id": 12346,
@@ -463,6 +505,28 @@
               ],
               "type": "Quest",
               "vendorPriceInCopper": 0,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 134140,
+              "id": 9363,
+              "isBound": true,
+              "itemLevel": 1,
+              "link": "|cnIQ1:|Hitem:9363::::::::30:1488::11:::::::|h[Sparklematic-Wrapped Box]|h|r",
+              "name": "Sparklematic-Wrapped Box",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 6,
+              "subType": "Junk",
+              "tooltipLines": [
+                "Soulbound",
+                "<Right Click to Open>",
+                "Sell Price: 12|A:coin-copper:14:14:2:0|a",
+                "Sell or List"
+              ],
+              "type": "Miscellaneous",
+              "vendorPriceInCopper": 12,
               "verdict": "vendor"
             },
             {
@@ -493,7 +557,7 @@
               "verdict": "vendor"
             },
             {
-              "count": 20,
+              "count": 19,
               "icon": 133688,
               "id": 2581,
               "isBound": false,
@@ -508,7 +572,7 @@
               "tooltipLines": [
                 "Use: Heals 144 damage over 6 sec.",
                 "Requires First Aid (20)",
-                "Sell Price: 4|A:coin-silver:14:14:2:0|a",
+                "Sell Price: 3|A:coin-silver:14:14:2:0|a 80|A:coin-copper:14:14:2:0|a",
                 "Sell or List"
               ],
               "type": "Consumable",
@@ -539,6 +603,32 @@
               "verdict": "vendor"
             },
             {
+              "count": 1,
+              "icon": 134583,
+              "id": 1759,
+              "isBound": false,
+              "itemLevel": 26,
+              "link": "|cnIQ0:|Hitem:1759::::::::30:1488::1::1:28:5242:::::|h[Reinforced Chain Pants]|h|r",
+              "marketValueInCopper": 1087,
+              "name": "Reinforced Chain Pants",
+              "quality": 0,
+              "requiredLevel": 21,
+              "slot": 10,
+              "subType": "Mail",
+              "tooltipLines": [
+                "Legs",
+                "146 Armor",
+                "Durability 70 / 70",
+                "Requires Level 21",
+                "Sell Price: 7|A:coin-silver:14:14:2:0|a 32|A:coin-copper:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.07g|r"
+              ],
+              "type": "Armor",
+              "vendorPriceInCopper": 732,
+              "verdict": "vendor"
+            },
+            {
               "count": 20,
               "icon": 133685,
               "id": 1251,
@@ -559,6 +649,36 @@
               ],
               "type": "Consumable",
               "vendorPriceInCopper": 10,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 132492,
+              "id": 4249,
+              "isBound": true,
+              "itemLevel": 25,
+              "link": "|cnIQ2:|Hitem:4249::::::::30:1488::::::::Player-6936-054C7A49:|h[Dark Leather Belt]|h|r",
+              "marketValueInCopper": 928,
+              "name": "Dark Leather Belt",
+              "quality": 2,
+              "requiredLevel": 20,
+              "slot": 12,
+              "subType": "Leather",
+              "tooltipLines": [
+                "Soulbound",
+                "Waist",
+                "48 Armor",
+                "+4 Agility",
+                "+4 Stamina",
+                "Durability 12 / 30",
+                "Requires Level 20",
+                "|cff00ff00<Made by Anthony Bourslain>|r",
+                "Sell Price: 5|A:coin-silver:14:14:2:0|a 95|A:coin-copper:14:14:2:0|a",
+                "|cff999999Rogue score 10, worn 17|r",
+                "Sell or List"
+              ],
+              "type": "Armor",
+              "vendorPriceInCopper": 703,
               "verdict": "vendor"
             },
             {
@@ -585,7 +705,7 @@
               "verdict": "vendor"
             },
             {
-              "count": 2,
+              "count": 1,
               "icon": 134832,
               "id": 1710,
               "isBound": false,
@@ -600,7 +720,7 @@
               "tooltipLines": [
                 "Use: Restores 569 to 731 health.",
                 "Requires Level 21",
-                "Sell Price: 2|A:coin-silver:14:14:2:0|a 50|A:coin-copper:14:14:2:0|a",
+                "Sell Price: 1|A:coin-silver:14:14:2:0|a 25|A:coin-copper:14:14:2:0|a",
                 "Sell or List"
               ],
               "type": "Consumable",
@@ -625,6 +745,29 @@
               ],
               "type": "Quest",
               "vendorPriceInCopper": 0,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 133970,
+              "id": 3770,
+              "isBound": false,
+              "itemLevel": 25,
+              "link": "|cnIQ1:|Hitem:3770::::::::30:1488:::::::::|h[Mutton Chop]|h|r",
+              "marketValueInCopper": 27,
+              "name": "Mutton Chop",
+              "quality": 1,
+              "requiredLevel": 15,
+              "slot": 16,
+              "subType": "Food & Drink",
+              "tooltipLines": [
+                "Use: Restores 664 health over 24 sec.  Must remain seated while eating.",
+                "Requires Level 15",
+                "Sell Price: 25|A:coin-copper:14:14:2:0|a",
+                "Sell or List"
+              ],
+              "type": "Consumable",
+              "vendorPriceInCopper": 25,
               "verdict": "vendor"
             },
             {
@@ -674,6 +817,61 @@
               "type": "Weapon",
               "vendorPriceInCopper": 3,
               "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 133046,
+              "id": 1825,
+              "isBound": false,
+              "itemLevel": 28,
+              "link": "|cnIQ0:|Hitem:1825::::::::30:1488::1::1:28:5242:::::|h[Bulky Bludgeon]|h|r",
+              "marketValueInCopper": 1844,
+              "name": "Bulky Bludgeon",
+              "quality": 0,
+              "requiredLevel": 23,
+              "slot": 19,
+              "subType": "One-Handed Maces",
+              "tooltipLines": [
+                "Main Hand",
+                "17 - 32 Damage",
+                "(8.7 damage per second)",
+                "Durability 70 / 70",
+                "Requires Level 23",
+                "Sell Price: 15|A:coin-silver:14:14:2:0|a 48|A:coin-copper:14:14:2:0|a",
+                "|cff999999Rogue score 122, worn main hand 287|r",
+                "Sell or List",
+                "|cff999999Vendor 0.15g|r"
+              ],
+              "type": "Weapon",
+              "vendorPriceInCopper": 1548,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 135145,
+              "id": 1831,
+              "isBound": false,
+              "itemLevel": 28,
+              "link": "|cnIQ0:|Hitem:1831::::::::30:1488::1::1:28:5242:::::|h[Oaken War Staff]|h|r",
+              "marketValueInCopper": 2308,
+              "name": "Oaken War Staff",
+              "quality": 0,
+              "requiredLevel": 23,
+              "slot": 20,
+              "subType": "Staves",
+              "tooltipLines": [
+                "Two-Hand",
+                "33 - 51 Damage",
+                "(11.4 damage per second)",
+                "Durability 80 / 80",
+                "Requires Level 23",
+                "Sell Price: 17|A:coin-silver:14:14:2:0|a 90|A:coin-copper:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.18g|r"
+              ],
+              "type": "Weapon",
+              "vendorPriceInCopper": 1790,
+              "verdict": "vendor"
             }
           ],
           "slots": 20
@@ -684,7 +882,7 @@
           "index": 1,
           "items": [
             {
-              "count": 5,
+              "count": 2,
               "icon": 135248,
               "id": 2862,
               "isBound": false,
@@ -698,7 +896,7 @@
               "subType": "Other",
               "tooltipLines": [
                 "Use: Increase sharp weapon damage by 2 for 30 minutes. (1 Sec Cooldown)",
-                "Sell Price: 15|A:coin-copper:14:14:2:0|a",
+                "Sell Price: 6|A:coin-copper:14:14:2:0|a",
                 "Sell or List",
                 "|cff999999Vendor 0.00g|r"
               ],
@@ -966,7 +1164,7 @@
           "slots": 12
         },
         {
-          "freeSlots": 1,
+          "freeSlots": 0,
           "id": 5765,
           "index": 2,
           "items": [
@@ -1183,6 +1381,27 @@
             },
             {
               "count": 1,
+              "icon": 133434,
+              "id": 17125,
+              "isBound": true,
+              "itemLevel": 1,
+              "link": "|cnIQ1:|Hitem:17125::::::::30:1488:::::::::|h[Seal of Ravenholdt]|h|r",
+              "name": "Seal of Ravenholdt",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 11,
+              "subType": "Quest",
+              "tooltipLines": [
+                "Quest Item",
+                "Unique",
+                "Sell or List"
+              ],
+              "type": "Quest",
+              "vendorPriceInCopper": 0,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
               "icon": 134245,
               "id": 7923,
               "isBound": true,
@@ -1191,7 +1410,7 @@
               "name": "Defias Tower Key",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 11,
+              "slot": 12,
               "subType": "Key",
               "tooltipLines": [
                 "Quest Item",
@@ -1208,10 +1427,40 @@
           "slots": 12
         },
         {
-          "freeSlots": 12,
+          "freeSlots": 11,
           "id": 5765,
           "index": 3,
-          "items": {},
+          "items": [
+            {
+              "count": 1,
+              "icon": 135346,
+              "id": 11121,
+              "isBound": true,
+              "itemLevel": 27,
+              "link": "|cnIQ3:|Hitem:11121::::::::30:1488::1::1:28:5237:::::|h[Darkwater Talwar]|h|r",
+              "name": "Darkwater Talwar",
+              "quality": 3,
+              "requiredLevel": 22,
+              "slot": 1,
+              "subType": "One-Handed Swords",
+              "tooltipLines": [
+                "Soulbound",
+                "Main Hand",
+                "26 - 49 Damage",
+                "(17.0 damage per second)",
+                "Chance on hit: Sends a shadowy bolt at the enemy causing 28 Shadow damage.",
+                "Sharpened +2 (26 min)",
+                "Durability 34 / 80",
+                "Requires Level 22",
+                "Sell Price: 36|A:coin-silver:14:14:2:0|a 47|A:coin-copper:14:14:2:0|a",
+                "|cff999999Rogue score 239, worn main hand 287|r",
+                "Sell or List"
+              ],
+              "type": "Weapon",
+              "vendorPriceInCopper": 4050,
+              "verdict": "vendor"
+            }
+          ],
           "name": "Black Silk Pack",
           "quality": 1,
           "slots": 12
@@ -1226,10 +1475,34 @@
           "slots": 12
         },
         {
-          "freeSlots": 6,
+          "freeSlots": 5,
           "id": 253664,
           "index": 5,
-          "items": {},
+          "items": [
+            {
+              "count": 4,
+              "icon": 132905,
+              "id": 4306,
+              "isBound": false,
+              "itemLevel": 30,
+              "link": "|cnIQ1:|Hitem:4306::::::::30:1488:::::::::|h[Silk Cloth]|h|r",
+              "marketValueInCopper": 214,
+              "name": "Silk Cloth",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 1,
+              "subType": "Cloth",
+              "tooltipLines": [
+                "Crafting Reagent",
+                "Sell Price: 6|A:coin-silver:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.01g|r"
+              ],
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 150,
+              "verdict": "vendor"
+            }
+          ],
           "name": "Linen Reagent Bag",
           "quality": 1,
           "slots": 6
@@ -1897,6 +2170,14 @@
           "title": "Tinkmaster Overspark"
         },
         {
+          "id": 2951,
+          "title": "The Sparklematic 5200!"
+        },
+        {
+          "id": 2952,
+          "title": "The Sparklematic 5200!"
+        },
+        {
           "id": 3109,
           "title": "Encrypted Rune"
         },
@@ -1915,6 +2196,22 @@
         {
           "id": 4581,
           "title": "Kayneth Stillwind"
+        },
+        {
+          "id": 4601,
+          "title": "The Sparklematic 5200!"
+        },
+        {
+          "id": 4602,
+          "title": "The Sparklematic 5200!"
+        },
+        {
+          "id": 4605,
+          "title": "The Sparklematic 5200!"
+        },
+        {
+          "id": 4606,
+          "title": "The Sparklematic 5200!"
         },
         {
           "id": 4740,
@@ -2349,7 +2646,7 @@
       "equipment": [
         {
           "count": 1,
-          "durability": 26,
+          "durability": 16,
           "durabilityMax": 40,
           "icon": 133694,
           "id": 7997,
@@ -2367,7 +2664,7 @@
         },
         {
           "count": 1,
-          "durability": 30,
+          "durability": 20,
           "durabilityMax": 45,
           "icon": 135039,
           "id": 4709,
@@ -2402,7 +2699,7 @@
         },
         {
           "count": 1,
-          "durability": 62,
+          "durability": 42,
           "durabilityMax": 95,
           "icon": 132719,
           "id": 273805,
@@ -2420,26 +2717,25 @@
         },
         {
           "count": 1,
-          "durability": 19,
-          "durabilityMax": 30,
-          "icon": 132492,
-          "id": 4249,
+          "durability": 34,
+          "durabilityMax": 35,
+          "icon": 132501,
+          "id": 274042,
           "isBound": true,
-          "itemLevel": 25,
-          "link": "|cnIQ2:|Hitem:4249::::::::30:1488::::::::Player-6936-054C7A49:|h[Dark Leather Belt]|h|r",
-          "marketValueInCopper": 928,
-          "name": "Dark Leather Belt",
-          "quality": 2,
-          "requiredLevel": 20,
+          "itemLevel": 34,
+          "link": "|cnIQ3:|Hitem:274042::::::::30:1488::1::1:28:5242:::::|h[Skullduggery Belt]|h|r",
+          "name": "Skullduggery Belt",
+          "quality": 3,
+          "requiredLevel": 29,
           "slot": "Waist",
           "subType": "Leather",
           "type": "Armor",
-          "vendorPriceInCopper": 703,
+          "vendorPriceInCopper": 1987,
           "verdict": "vendor"
         },
         {
           "count": 1,
-          "durability": 39,
+          "durability": 21,
           "durabilityMax": 60,
           "icon": 134587,
           "id": 14574,
@@ -2458,7 +2754,7 @@
         },
         {
           "count": 1,
-          "durability": 24,
+          "durability": 17,
           "durabilityMax": 35,
           "icon": 132539,
           "id": 6582,
@@ -2477,7 +2773,7 @@
         },
         {
           "count": 1,
-          "durability": 16,
+          "durability": 12,
           "durabilityMax": 25,
           "icon": 132605,
           "id": 3202,
@@ -2496,7 +2792,7 @@
         },
         {
           "count": 1,
-          "durability": 20,
+          "durability": 14,
           "durabilityMax": 30,
           "icon": 132961,
           "id": 15334,
@@ -2564,25 +2860,25 @@
         },
         {
           "count": 1,
-          "durability": 51,
-          "durabilityMax": 80,
-          "icon": 135346,
-          "id": 11121,
+          "durability": 65,
+          "durabilityMax": 65,
+          "icon": 135638,
+          "id": 9453,
           "isBound": true,
-          "itemLevel": 27,
-          "link": "|cnIQ3:|Hitem:11121::::::::30:1488::1::1:28:5237:::::|h[Darkwater Talwar]|h|r",
-          "name": "Darkwater Talwar",
+          "itemLevel": 32,
+          "link": "|cnIQ3:|Hitem:9453::::::::30:1488::1::1:28:5242:::::|h[Toxic Revenger]|h|r",
+          "name": "Toxic Revenger",
           "quality": 3,
-          "requiredLevel": 22,
+          "requiredLevel": 27,
           "slot": "Main Hand",
-          "subType": "One-Handed Swords",
+          "subType": "Daggers",
           "type": "Weapon",
-          "vendorPriceInCopper": 4050,
+          "vendorPriceInCopper": 6522,
           "verdict": "vendor"
         },
         {
           "count": 1,
-          "durability": 31,
+          "durability": 19,
           "durabilityMax": 50,
           "icon": 135652,
           "id": 5752,
@@ -2601,7 +2897,7 @@
         },
         {
           "count": 1,
-          "durability": 133,
+          "durability": 78,
           "durabilityMax": 240,
           "icon": 134427,
           "id": 285292,
@@ -2627,9 +2923,9 @@
         "name": "Plow Cushion",
         "race": "Dwarf",
         "realm": "Forever",
-        "restedXp": 20834,
+        "restedXp": 16186,
         "sex": "Male",
-        "xp": 10033,
+        "xp": 17155,
         "xpMax": 47400
       },
       "lastTrainerVisit": {
@@ -3195,13 +3491,13 @@
         "trainerName": "Lord Tony Romano"
       },
       "location": {
-        "subZone": "The Sea of Cinders",
-        "zone": "Searing Gorge"
+        "subZone": "",
+        "zone": "Gnomeregan"
       },
-      "money": 110506,
+      "money": 111299,
       "played": {
-        "levelSeconds": 10508,
-        "totalSeconds": 265906
+        "levelSeconds": 1469,
+        "totalSeconds": 267692
       },
       "professionRecipes": {},
       "professionSpells": [
@@ -3441,6 +3737,29 @@
           "zone": "Gnomeregan"
         },
         {
+          "id": 2927,
+          "isComplete": true,
+          "isHeader": false,
+          "level": 27,
+          "objectives": {},
+          "title": "The Day After",
+          "zone": "Gnomeregan"
+        },
+        {
+          "id": 2930,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 30,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/1 Prismatic Punch Card"
+            }
+          ],
+          "title": "Data Rescue",
+          "zone": "Gnomeregan"
+        },
+        {
           "id": 2924,
           "isComplete": false,
           "isHeader": false,
@@ -3452,6 +3771,34 @@
             }
           ],
           "title": "Essential Artificials",
+          "zone": "Gnomeregan"
+        },
+        {
+          "id": 2928,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 30,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "3/24 Robo-mechanical Guts"
+            }
+          ],
+          "title": "Gyrodrillmatic Excavationators",
+          "zone": "Gnomeregan"
+        },
+        {
+          "id": 2929,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 35,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/1 Mekgineer Thermaplugg slain"
+            }
+          ],
+          "title": "The Grand Betrayal",
           "zone": "Gnomeregan"
         },
         {
@@ -3811,6 +4158,20 @@
           "zone": "Rogue"
         },
         {
+          "id": 6681,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 24,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/1 Rite of Cunning"
+            }
+          ],
+          "title": "The Manor, Ravenholdt",
+          "zone": "Rogue"
+        },
+        {
           "id": 0,
           "isComplete": false,
           "isHeader": true,
@@ -3927,8 +4288,8 @@
           "value": 700
         }
       ],
-      "savedAt": "2026-12-26 19:13:57",
-      "savedAtEpoch": 1798330437,
+      "savedAt": "2026-12-26 19:59:29",
+      "savedAtEpoch": 1798333169,
       "sectionErrors": {},
       "skills": [
         {
@@ -4302,7 +4663,7 @@
           "modifier": 0,
           "name": "Daggers",
           "parentSkillLineID": 0,
-          "rank": 144,
+          "rank": 147,
           "rankCost": 0,
           "skillID": 173,
           "skillLineCategoryID": 6,
@@ -4320,7 +4681,7 @@
           "modifier": 4,
           "name": "Defense",
           "parentSkillLineID": 0,
-          "rank": 143,
+          "rank": 145,
           "rankCost": 0,
           "skillID": 95,
           "skillLineCategoryID": 6,
@@ -4356,7 +4717,7 @@
           "modifier": 0,
           "name": "Swords",
           "parentSkillLineID": 0,
-          "rank": 145,
+          "rank": 148,
           "rankCost": 0,
           "skillID": 43,
           "skillLineCategoryID": 6,
@@ -4810,21 +5171,21 @@
         }
       ],
       "stats": {
-        "agility": 92,
-        "armor": 690,
+        "agility": 80,
+        "armor": 680,
         "attackPower": 208,
         "blockChance": 0,
-        "critChance": 6.874800682067871,
-        "dodgeChance": 17.02960014343262,
+        "critChance": 6.031999588012695,
+        "dodgeChance": 15.26399993896484,
         "health": null,
-        "healthMax": 1738,
-        "intellect": 30,
-        "parryChance": 4.880000114440918,
+        "healthMax": 1573,
+        "intellect": 28,
+        "parryChance": 4.960000038146973,
         "power": null,
         "powerMax": 100,
         "powerType": "ENERGY",
-        "rangedAttackPower": 220,
-        "rangedCritChance": 6.674799919128418,
+        "rangedAttackPower": 212,
+        "rangedCritChance": 5.751999855041504,
         "resistances": {
           "Arcane": 0,
           "Fire": 3,
@@ -4834,9 +5195,9 @@
           "Shadow": 0
         },
         "spellCritChance": 0,
-        "spirit": 50,
-        "stamina": 86,
-        "strength": 50
+        "spirit": 53,
+        "stamina": 95,
+        "strength": 46
       },
       "talents": [
         {
@@ -4908,6 +5269,6 @@
       ]
     }
   },
-  "generatedAt": "2026-12-27T00:14:00+00:00",
+  "generatedAt": "2026-12-27T00:59:33+00:00",
   "player": "matt"
 }
