@@ -27,15 +27,15 @@
           "slot": 4
         },
         {
-          "actionId": 1329283,
+          "actionId": 2591,
           "actionType": "spell",
-          "name": "Shank",
+          "name": "Backstab",
           "slot": 5
         },
         {
-          "actionId": 408,
+          "actionId": 1329283,
           "actionType": "spell",
-          "name": "Kidney Shot",
+          "name": "Shank",
           "slot": 6
         },
         {
@@ -219,9 +219,9 @@
           "slot": 65
         },
         {
-          "actionId": 8639,
+          "actionId": 408,
           "actionType": "spell",
-          "name": "Rupture",
+          "name": "Kidney Shot",
           "slot": 66
         },
         {
@@ -267,9 +267,9 @@
           "slot": 73
         },
         {
-          "actionId": 8632,
+          "actionId": 8724,
           "actionType": "spell",
-          "name": "Garrote",
+          "name": "Ambush",
           "slot": 74
         },
         {
@@ -313,6 +313,12 @@
           "actionType": "spell",
           "name": "Throw",
           "slot": 81
+        },
+        {
+          "actionId": 8632,
+          "actionType": "spell",
+          "name": "Garrote",
+          "slot": 82
         },
         {
           "actionId": 1785,
@@ -442,7 +448,7 @@
               "verdict": "vendor"
             },
             {
-              "count": 3,
+              "count": 7,
               "icon": 132996,
               "id": 9309,
               "isBound": true,
@@ -621,6 +627,8 @@
                 "Durability 70 / 70",
                 "Requires Level 21",
                 "Sell Price: 7|A:coin-silver:14:14:2:0|a 32|A:coin-copper:14:14:2:0|a",
+                " ",
+                "Cannot change equip status while in combat",
                 "Sell or List",
                 "|cff999999Vendor 0.07g|r"
               ],
@@ -674,6 +682,8 @@
                 "Requires Level 20",
                 "|cff00ff00<Made by Anthony Bourslain>|r",
                 "Sell Price: 5|A:coin-silver:14:14:2:0|a 95|A:coin-copper:14:14:2:0|a",
+                " ",
+                "Cannot change equip status while in combat",
                 "|cff999999Rogue score 10, worn 17|r",
                 "Sell or List"
               ],
@@ -1427,7 +1437,7 @@
           "slots": 12
         },
         {
-          "freeSlots": 10,
+          "freeSlots": 6,
           "id": 5765,
           "index": 3,
           "items": [
@@ -1449,7 +1459,7 @@
                 "26 - 49 Damage",
                 "(17.0 damage per second)",
                 "Chance on hit: Sends a shadowy bolt at the enemy causing 28 Shadow damage.",
-                "Sharpened +2 (22 min)",
+                "Sharpened +2 (12 min)",
                 "Durability 34 / 80",
                 "Requires Level 22",
                 "Sell Price: 36|A:coin-silver:14:14:2:0|a 47|A:coin-copper:14:14:2:0|a",
@@ -1483,11 +1493,116 @@
                 "Durability 100 / 100",
                 "Requires Level 24",
                 "Sell Price: 24|A:coin-silver:14:14:2:0|a 47|A:coin-copper:14:14:2:0|a",
+                " ",
+                "Cannot change equip status while in combat",
                 "Sell or List",
                 "|cff999999Vendor 0.24g|r"
               ],
               "type": "Armor",
               "vendorPriceInCopper": 2447,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 132605,
+              "id": 3202,
+              "isBound": true,
+              "itemLevel": 24,
+              "link": "|cnIQ2:|Hitem:3202::::::::30:1488:::::::::|h[Forest Leather Bracers]|h|r",
+              "marketValueInCopper": 4356,
+              "name": "Forest Leather Bracers",
+              "quality": 2,
+              "requiredLevel": 19,
+              "slot": 3,
+              "subType": "Leather",
+              "tooltipLines": [
+                "Soulbound",
+                "Wrist",
+                "37 Armor",
+                "+5 Agility",
+                "Durability 12 / 25",
+                "Requires Level 19",
+                "Sell Price: 5|A:coin-silver:14:14:2:0|a 6|A:coin-copper:14:14:2:0|a",
+                " ",
+                "Cannot change equip status while in combat",
+                "|cff999999Rogue score 10, worn 12|r",
+                "Sell or List"
+              ],
+              "type": "Armor",
+              "vendorPriceInCopper": 584,
+              "verdict": "vendor"
+            },
+            {
+              "count": 2,
+              "icon": 132995,
+              "id": 9278,
+              "isBound": true,
+              "itemLevel": 1,
+              "link": "|cnIQ1:|Hitem:9278::::::::30:1488:::::::::|h[Essential Artificial]|h|r",
+              "name": "Essential Artificial",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 4,
+              "subType": "Quest",
+              "tooltipLines": [
+                "Quest Item",
+                "Sell or List"
+              ],
+              "type": "Quest",
+              "vendorPriceInCopper": 0,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 132612,
+              "id": 4049,
+              "isBound": true,
+              "itemLevel": 28,
+              "link": "|cnIQ2:|Hitem:4049::::::::30:1488::1::1:28:5242:::::|h[Emblazoned Bracers]|h|r",
+              "marketValueInCopper": 1801,
+              "name": "Emblazoned Bracers",
+              "quality": 2,
+              "requiredLevel": 23,
+              "slot": 5,
+              "subType": "Leather",
+              "tooltipLines": [
+                "Soulbound",
+                "Wrist",
+                "40 Armor",
+                "+5 Stamina",
+                "+2 Intellect",
+                "Durability 30 / 30",
+                "Requires Level 23",
+                "Sell Price: 8|A:coin-silver:14:14:2:0|a 88|A:coin-copper:14:14:2:0|a",
+                " ",
+                "Cannot change equip status while in combat",
+                "|cff999999Rogue score 2, worn 12|r",
+                "Sell or List"
+              ],
+              "type": "Armor",
+              "vendorPriceInCopper": 888,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 132386,
+              "id": 9308,
+              "isBound": false,
+              "itemLevel": 1,
+              "link": "|cnIQ1:|Hitem:9308::::::::30:1488:::::::::|h[Grime-Encrusted Object]|h|r",
+              "marketValueInCopper": 72,
+              "name": "Grime-Encrusted Object",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 6,
+              "subType": "Quest",
+              "tooltipLines": [
+                "\"Caked grime obscures the true identity of this object.\"",
+                "Sell Price: 38|A:coin-copper:14:14:2:0|a",
+                "Sell or List"
+              ],
+              "type": "Quest",
+              "vendorPriceInCopper": 38,
               "verdict": "vendor"
             }
           ],
@@ -1510,7 +1625,7 @@
           "index": 5,
           "items": [
             {
-              "count": 4,
+              "count": 5,
               "icon": 132905,
               "id": 4306,
               "isBound": false,
@@ -1524,7 +1639,7 @@
               "subType": "Cloth",
               "tooltipLines": [
                 "Crafting Reagent",
-                "Sell Price: 6|A:coin-silver:14:14:2:0|a",
+                "Sell Price: 7|A:coin-silver:14:14:2:0|a 50|A:coin-copper:14:14:2:0|a",
                 "Sell or List",
                 "|cff999999Vendor 0.01g|r"
               ],
@@ -2676,7 +2791,7 @@
       "equipment": [
         {
           "count": 1,
-          "durability": 16,
+          "durability": 15,
           "durabilityMax": 40,
           "icon": 133694,
           "id": 7997,
@@ -2747,7 +2862,7 @@
         },
         {
           "count": 1,
-          "durability": 33,
+          "durability": 32,
           "durabilityMax": 35,
           "icon": 132501,
           "id": 274042,
@@ -2765,7 +2880,7 @@
         },
         {
           "count": 1,
-          "durability": 20,
+          "durability": 19,
           "durabilityMax": 60,
           "icon": 134587,
           "id": 14574,
@@ -2803,21 +2918,21 @@
         },
         {
           "count": 1,
-          "durability": 12,
-          "durabilityMax": 25,
-          "icon": 132605,
-          "id": 3202,
+          "durability": 30,
+          "durabilityMax": 30,
+          "icon": 132602,
+          "id": 9829,
           "isBound": true,
-          "itemLevel": 24,
-          "link": "|cnIQ2:|Hitem:3202::::::::30:1488:::::::::|h[Forest Leather Bracers]|h|r",
-          "marketValueInCopper": 4356,
-          "name": "Forest Leather Bracers",
+          "itemLevel": 29,
+          "link": "|cnIQ2:|Hitem:9829::::::::30:1488::1:1:12733:1:28:5242:::::|h[Scaled Leather Bracers of Power]|h|r",
+          "marketValueInCopper": 2388,
+          "name": "Scaled Leather Bracers of Power",
           "quality": 2,
-          "requiredLevel": 19,
+          "requiredLevel": 24,
           "slot": "Wrist",
           "subType": "Leather",
           "type": "Armor",
-          "vendorPriceInCopper": 584,
+          "vendorPriceInCopper": 1020,
           "verdict": "vendor"
         },
         {
@@ -2890,7 +3005,7 @@
         },
         {
           "count": 1,
-          "durability": 64,
+          "durability": 63,
           "durabilityMax": 65,
           "icon": 135638,
           "id": 9453,
@@ -2908,7 +3023,7 @@
         },
         {
           "count": 1,
-          "durability": 18,
+          "durability": 16,
           "durabilityMax": 50,
           "icon": 135652,
           "id": 5752,
@@ -2953,9 +3068,9 @@
         "name": "Plow Cushion",
         "race": "Dwarf",
         "realm": "Forever",
-        "restedXp": 15114,
+        "restedXp": 11464,
         "sex": "Male",
-        "xp": 18227,
+        "xp": 21877,
         "xpMax": 47400
       },
       "lastTrainerVisit": {
@@ -3521,13 +3636,13 @@
         "trainerName": "Lord Tony Romano"
       },
       "location": {
-        "subZone": "",
+        "subZone": "Launch Bay",
         "zone": "Gnomeregan"
       },
-      "money": 111793,
+      "money": 112810,
       "played": {
-        "levelSeconds": 4193,
-        "totalSeconds": 270416
+        "levelSeconds": 4436,
+        "totalSeconds": 270659
       },
       "professionRecipes": {},
       "professionSpells": [
@@ -3628,6 +3743,106 @@
           "isHeader": true,
           "level": 0,
           "objectives": {},
+          "title": "Arathi Basin"
+        },
+        {
+          "id": 8374,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 29,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/3 Arathi Basin Mark of Honor"
+            }
+          ],
+          "title": "Claiming Arathi Basin",
+          "zone": "Arathi Basin"
+        },
+        {
+          "id": 0,
+          "isComplete": false,
+          "isHeader": true,
+          "level": 0,
+          "objectives": {},
+          "title": "Ashenvale"
+        },
+        {
+          "id": 1010,
+          "isComplete": true,
+          "isHeader": false,
+          "level": 20,
+          "objectives": [
+            {
+              "isFinished": true,
+              "text": "5/5 Bathran's Hair"
+            }
+          ],
+          "title": "Bathran's Hair",
+          "zone": "Ashenvale"
+        },
+        {
+          "id": 1009,
+          "isComplete": true,
+          "isHeader": false,
+          "level": 25,
+          "objectives": [
+            {
+              "isFinished": true,
+              "text": "1/1 Ring of Zoram"
+            }
+          ],
+          "title": "Ruuzel",
+          "zone": "Ashenvale"
+        },
+        {
+          "id": 1026,
+          "isComplete": true,
+          "isHeader": false,
+          "level": 27,
+          "objectives": [
+            {
+              "isFinished": true,
+              "text": "1/1 Iron Shaft"
+            }
+          ],
+          "title": "Raene's Cleansing",
+          "zone": "Ashenvale"
+        },
+        {
+          "id": 1011,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 29,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/1 Bottle of Disease"
+            }
+          ],
+          "title": "Forsaken Diseases",
+          "zone": "Ashenvale"
+        },
+        {
+          "id": 1022,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 30,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/1 View the Tome of Mel'Thandris"
+            }
+          ],
+          "title": "The Howling Vale",
+          "zone": "Ashenvale"
+        },
+        {
+          "id": 0,
+          "isComplete": false,
+          "isHeader": true,
+          "level": 0,
+          "objectives": {},
           "title": "Duskwood"
         },
         {
@@ -3697,7 +3912,7 @@
           "objectives": [
             {
               "isFinished": false,
-              "text": "0/12 Essential Artificial"
+              "text": "2/12 Essential Artificial"
             }
           ],
           "title": "Essential Artificials",
@@ -3711,7 +3926,7 @@
           "objectives": [
             {
               "isFinished": false,
-              "text": "3/24 Robo-mechanical Guts"
+              "text": "7/24 Robo-mechanical Guts"
             }
           ],
           "title": "Gyrodrillmatic Excavationators",
@@ -3774,6 +3989,28 @@
           ],
           "title": "Crime and Punishment",
           "zone": "The Stockade"
+        },
+        {
+          "id": 0,
+          "isComplete": false,
+          "isHeader": true,
+          "level": 0,
+          "objectives": {},
+          "title": "Warsong Gulch"
+        },
+        {
+          "id": 8399,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 29,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "1/3 Warsong Gulch Mark of Honor"
+            }
+          ],
+          "title": "Fight for Warsong Gulch",
+          "zone": "Warsong Gulch"
         },
         {
           "id": 0,
@@ -4031,128 +4268,6 @@
           "isHeader": true,
           "level": 0,
           "objectives": {},
-          "title": "Arathi Basin"
-        },
-        {
-          "id": 8374,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 29,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "0/3 Arathi Basin Mark of Honor"
-            }
-          ],
-          "title": "Claiming Arathi Basin",
-          "zone": "Arathi Basin"
-        },
-        {
-          "id": 0,
-          "isComplete": false,
-          "isHeader": true,
-          "level": 0,
-          "objectives": {},
-          "title": "Ashenvale"
-        },
-        {
-          "id": 1010,
-          "isComplete": true,
-          "isHeader": false,
-          "level": 20,
-          "objectives": [
-            {
-              "isFinished": true,
-              "text": "5/5 Bathran's Hair"
-            }
-          ],
-          "title": "Bathran's Hair",
-          "zone": "Ashenvale"
-        },
-        {
-          "id": 1009,
-          "isComplete": true,
-          "isHeader": false,
-          "level": 25,
-          "objectives": [
-            {
-              "isFinished": true,
-              "text": "1/1 Ring of Zoram"
-            }
-          ],
-          "title": "Ruuzel",
-          "zone": "Ashenvale"
-        },
-        {
-          "id": 1026,
-          "isComplete": true,
-          "isHeader": false,
-          "level": 27,
-          "objectives": [
-            {
-              "isFinished": true,
-              "text": "1/1 Iron Shaft"
-            }
-          ],
-          "title": "Raene's Cleansing",
-          "zone": "Ashenvale"
-        },
-        {
-          "id": 1011,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 29,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "0/1 Bottle of Disease"
-            }
-          ],
-          "title": "Forsaken Diseases",
-          "zone": "Ashenvale"
-        },
-        {
-          "id": 1022,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 30,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "0/1 View the Tome of Mel'Thandris"
-            }
-          ],
-          "title": "The Howling Vale",
-          "zone": "Ashenvale"
-        },
-        {
-          "id": 0,
-          "isComplete": false,
-          "isHeader": true,
-          "level": 0,
-          "objectives": {},
-          "title": "Warsong Gulch"
-        },
-        {
-          "id": 8399,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 29,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "1/3 Warsong Gulch Mark of Honor"
-            }
-          ],
-          "title": "Fight for Warsong Gulch",
-          "zone": "Warsong Gulch"
-        },
-        {
-          "id": 0,
-          "isComplete": false,
-          "isHeader": true,
-          "level": 0,
-          "objectives": {},
           "title": "Rogue"
         },
         {
@@ -4318,8 +4433,8 @@
           "value": 700
         }
       ],
-      "savedAt": "2026-12-26 20:03:38",
-      "savedAtEpoch": 1798333418,
+      "savedAt": "2026-12-26 20:13:35",
+      "savedAtEpoch": 1798334015,
       "sectionErrors": {},
       "skills": [
         {
@@ -4693,7 +4808,7 @@
           "modifier": 0,
           "name": "Daggers",
           "parentSkillLineID": 0,
-          "rank": 148,
+          "rank": 149,
           "rankCost": 0,
           "skillID": 173,
           "skillLineCategoryID": 6,
@@ -5201,12 +5316,12 @@
         }
       ],
       "stats": {
-        "agility": 80,
-        "armor": 1070,
-        "attackPower": 208,
+        "agility": 75,
+        "armor": 1063,
+        "attackPower": 215,
         "blockChance": 0,
-        "critChance": 6.072000026702881,
-        "dodgeChance": 15.26399993896484,
+        "critChance": 5.727499961853027,
+        "dodgeChance": 14.49499988555908,
         "health": null,
         "healthMax": 1573,
         "intellect": 28,
@@ -5214,8 +5329,8 @@
         "power": null,
         "powerMax": 100,
         "powerType": "ENERGY",
-        "rangedAttackPower": 212,
-        "rangedCritChance": 5.751999855041504,
+        "rangedAttackPower": 214,
+        "rangedCritChance": 5.367499351501465,
         "resistances": {
           "Arcane": 0,
           "Fire": 3,
@@ -5299,6 +5414,6 @@
       ]
     }
   },
-  "generatedAt": "2026-12-27T01:03:41+00:00",
+  "generatedAt": "2026-12-27T01:13:38+00:00",
   "player": "matt"
 }
