@@ -79,6 +79,9 @@ local CONDITION_CHECKS = {
     if C_QuestLog.IsQuestFlaggedCompleted(condition.questId) then return true end
     return C_QuestLog.IsOnQuest(condition.questId) and C_QuestLog.IsComplete(condition.questId)
   end,
+  hearthSetIn = function(condition) return PlanChecklistDB.hearthZones[condition.zoneName] == true end,
+  flightKnownIn = function(condition) return PlanChecklistDB.flightZones[condition.zoneName] == true end,
+  moneyAtLeast = function(condition) return (GetMoney() or 0) >= condition.copper end,
   actionSlotHolds = function(condition) return readActionSpellName(condition.slot) == condition.spellName end,
   allOf = function(condition)
     for _, innerCondition in ipairs(condition.conditions) do
@@ -190,12 +193,23 @@ local function onRowClick(rowButton, mouseButton)
   setWaypoint(step)
 end
 
+local function showNote(rowButton)
+  local step = rowButton.step
+  if not (step and step.note) then return end
+  GameTooltip:SetOwner(rowButton, "ANCHOR_LEFT")
+  GameTooltip:AddLine(step.text, 1, 0.82, 0, true)
+  for noteLine in step.note:gmatch("[^\n]+") do GameTooltip:AddLine(noteLine, 1, 1, 1, true) end
+  GameTooltip:Show()
+end
+
 local function createRow(rowIndex)
   local rowButton = CreateFrame("Button", nil, frame)
   rowButton:SetSize(FRAME_WIDTH - 16, ROW_HEIGHT)
   rowButton:SetPoint("TOPLEFT", 8, -24 - (rowIndex - 1) * ROW_HEIGHT)
   rowButton:RegisterForClicks("LeftButtonUp", "RightButtonUp")
   rowButton:SetScript("OnClick", onRowClick)
+  rowButton:SetScript("OnEnter", showNote)
+  rowButton:SetScript("OnLeave", function() GameTooltip:Hide() end)
   rowButton:SetHighlightTexture("Interface\\QuestFrame\\UI-QuestTitleHighlight", "ADD")
   rowButton.label = rowButton:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall")
   rowButton.label:SetAllPoints()
@@ -233,6 +247,8 @@ end
 local function initialize()
   PlanChecklistDB = type(PlanChecklistDB) == "table" and PlanChecklistDB or {}
   PlanChecklistDB.manuallyDoneStepIds = PlanChecklistDB.manuallyDoneStepIds or {}
+  PlanChecklistDB.hearthZones = PlanChecklistDB.hearthZones or {}
+  PlanChecklistDB.flightZones = PlanChecklistDB.flightZones or {}
   createFrame()
   for _, step in ipairs(addonTable.planSteps) do completedStepIds[step.id] = isStepDone(step) end
   refreshRows()
@@ -240,16 +256,24 @@ end
 
 local REFRESH_EVENTS = {
   "SKILL_LINES_CHANGED", "BAG_UPDATE_DELAYED", "SPELLS_CHANGED", "LEARNED_SPELL_IN_TAB", "QUEST_LOG_UPDATE",
-  "ACTIONBAR_SLOT_CHANGED", "TRADE_SKILL_LIST_UPDATE", "CHAT_MSG_SKILL", "PLAYER_LEVEL_UP",
+  "ACTIONBAR_SLOT_CHANGED", "TRADE_SKILL_LIST_UPDATE", "CHAT_MSG_SKILL", "PLAYER_LEVEL_UP", "PLAYER_MONEY", "HEARTHSTONE_BOUND", "TAXIMAP_OPENED", "UI_INFO_MESSAGE",
 }
 
 local eventFrame = CreateFrame("Frame")
 eventFrame:RegisterEvent("PLAYER_LOGIN")
 for _, eventName in ipairs(REFRESH_EVENTS) do pcall(eventFrame.RegisterEvent, eventFrame, eventName) end
-eventFrame:SetScript("OnEvent", function(_, eventName)
+eventFrame:SetScript("OnEvent", function(_, eventName, _, message)
   if eventName == "PLAYER_LOGIN" then
     initialize()
     return
+  end
+  if eventName == "UI_INFO_MESSAGE" and message ~= ERR_NEWTAXIPATH then return end
+  local isFlightEvent = eventName == "TAXIMAP_OPENED" or eventName == "UI_INFO_MESSAGE"
+  if isFlightEvent and PlanChecklistDB and PlanChecklistDB.flightZones then
+    PlanChecklistDB.flightZones[GetRealZoneText() or ""] = true
+  end
+  if eventName == "HEARTHSTONE_BOUND" and PlanChecklistDB then
+    PlanChecklistDB.hearthZones[GetRealZoneText() or ""] = true
   end
   scheduleRefresh()
 end)
@@ -259,6 +283,8 @@ SlashCmdList.PLANCHECKLIST = function(input)
   local command = strtrim(input or ""):lower()
   if command == "reset" then
     PlanChecklistDB.manuallyDoneStepIds = {}
+    PlanChecklistDB.hearthZones = {}
+    PlanChecklistDB.flightZones = {}
     PlanChecklistDB.position = nil
     frame:ClearAllPoints()
     frame:SetPoint("RIGHT", UIParent, "RIGHT", -40, 80)
