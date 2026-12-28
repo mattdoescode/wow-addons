@@ -81,6 +81,11 @@
           "slot": 25
         },
         {
+          "actionId": "BattlePet-0-00000033C4C2",
+          "actionType": "summonpet",
+          "slot": 31
+        },
+        {
           "actionId": 14166,
           "actionType": "item",
           "name": "Buccaneer's Bracers",
@@ -117,10 +122,33 @@
           "slot": 42
         },
         {
+          "actionId": "BattlePet-0-0000002B992C",
+          "actionType": "summonpet",
+          "slot": 43
+        },
+        {
           "actionId": 2481,
           "actionType": "spell",
           "name": "Find Treasure",
           "slot": 44
+        },
+        {
+          "actionId": 286203,
+          "actionType": "item",
+          "name": "Festive Mystery Gift",
+          "slot": 45
+        },
+        {
+          "actionId": 21328,
+          "actionType": "item",
+          "name": "Wand of Holiday Cheer",
+          "slot": 46
+        },
+        {
+          "actionId": 21235,
+          "actionType": "item",
+          "name": "Winter Veil Roast",
+          "slot": 47
         },
         {
           "actionId": 1251,
@@ -405,7 +433,7 @@
       ],
       "bags": [
         {
-          "freeSlots": 8,
+          "freeSlots": 5,
           "index": 0,
           "items": [
             {
@@ -452,7 +480,7 @@
                 "Soulbound",
                 "Unique",
                 "Use: Returns you to Thunderbrew Distillery.  Speak to an Innkeeper in a different place to change your home location. (1 Hr Cooldown)",
-                "Cooldown remaining: 35 Min 56 Sec",
+                "Cooldown remaining: 11 Min 20 Sec",
                 "Sell or List"
               ],
               "type": "Miscellaneous",
@@ -626,6 +654,28 @@
               "verdict": "vendor"
             },
             {
+              "count": 5,
+              "icon": 132387,
+              "id": 17202,
+              "isBound": false,
+              "itemLevel": 5,
+              "link": "|cnIQ1:|Hitem:17202::::::::31:1488:::::::::|h[Snowball]|h|r",
+              "marketValueInCopper": 60,
+              "name": "Snowball",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 10,
+              "subType": "Holiday",
+              "tooltipLines": [
+                "Use: Throw me! (1 Sec Cooldown)",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
+              ],
+              "type": "Miscellaneous",
+              "vendorPriceInCopper": 0,
+              "verdict": "vendor"
+            },
+            {
               "count": 20,
               "icon": 133685,
               "id": 1251,
@@ -646,6 +696,50 @@
               ],
               "type": "Consumable",
               "vendorPriceInCopper": 10,
+              "verdict": "vendor"
+            },
+            {
+              "count": 5,
+              "icon": 134018,
+              "id": 21254,
+              "isBound": true,
+              "itemLevel": 55,
+              "link": "|cnIQ1:|Hitem:21254::::::::31:1488:::::::::|h[Winter Veil Cookie]|h|r",
+              "name": "Winter Veil Cookie",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 12,
+              "subType": "Food & Drink",
+              "tooltipLines": [
+                "Soulbound",
+                "Use: Restores 2% of your health per second for 24 sec.  Must remain seated while eating.  If you spend at least 10 seconds eating you will become well fed and gain Stamina and Spirit for 15 min.",
+                "\"Fresh from the oven.\"",
+                "Sell or List"
+              ],
+              "type": "Consumable",
+              "vendorPriceInCopper": 0,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 135464,
+              "id": 21328,
+              "isBound": true,
+              "itemLevel": 1,
+              "link": "|cnIQ1:|Hitem:21328::::::::31:1488::11:::::::|h[Wand of Holiday Cheer]|h|r",
+              "name": "Wand of Holiday Cheer",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 14,
+              "subType": "Junk",
+              "tooltipLines": [
+                "Soulbound",
+                "Use: Fills targets with holiday cheer. (2 Min Cooldown)",
+                "Duration: 10 days",
+                "Cooldown remaining: 42 Sec"
+              ],
+              "type": "Miscellaneous",
+              "vendorPriceInCopper": 0,
               "verdict": "vendor"
             },
             {
@@ -1283,10 +1377,31 @@
           "slots": 12
         },
         {
-          "freeSlots": 9,
+          "freeSlots": 8,
           "id": 5765,
           "index": 4,
           "items": [
+            {
+              "count": 5,
+              "icon": 134006,
+              "id": 21235,
+              "isBound": true,
+              "itemLevel": 55,
+              "link": "|cnIQ1:|Hitem:21235::::::::31:1488:::::::::|h[Winter Veil Roast]|h|r",
+              "name": "Winter Veil Roast",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 3,
+              "subType": "Food & Drink",
+              "tooltipLines": [
+                "Soulbound",
+                "Use: Restores 2% of your health per second for 25 sec.  Must remain seated while eating.",
+                "Sell or List"
+              ],
+              "type": "Consumable",
+              "vendorPriceInCopper": 0,
+              "verdict": "vendor"
+            },
             {
               "count": 1,
               "icon": 236995,
@@ -1353,10 +1468,32 @@
           "slots": 12
         },
         {
-          "freeSlots": 1,
+          "freeSlots": 0,
           "id": 253664,
           "index": 5,
           "items": [
+            {
+              "count": 5,
+              "icon": 133644,
+              "id": 17194,
+              "isBound": false,
+              "itemLevel": 5,
+              "link": "|cnIQ1:|Hitem:17194::::::::31:1488:::::::::|h[Holiday Spices]|h|r",
+              "marketValueInCopper": 14,
+              "name": "Holiday Spices",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 1,
+              "subType": "Holiday",
+              "tooltipLines": [
+                "Crafting Reagent",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
+              ],
+              "type": "Miscellaneous",
+              "vendorPriceInCopper": 0,
+              "verdict": "vendor"
+            },
             {
               "count": 2,
               "icon": 134437,
@@ -2288,6 +2425,22 @@
           "title": "A Donation of Wool"
         },
         {
+          "id": 8744,
+          "title": "A Carefully Wrapped Present"
+        },
+        {
+          "id": 8767,
+          "title": "A Gently Shaken Gift"
+        },
+        {
+          "id": 8768,
+          "title": "A Gaily Wrapped Present"
+        },
+        {
+          "id": 8803,
+          "title": "A Festive Gift"
+        },
+        {
           "id": 78242
         },
         {
@@ -2630,6 +2783,10 @@
           "title": "Highland Hides"
         },
         {
+          "id": 99145,
+          "title": "A Winter Veil Gift"
+        },
+        {
           "id": 99158,
           "title": "Dawn in the Mountains"
         },
@@ -2930,7 +3087,7 @@
         "name": "Plow Cushion",
         "race": "Dwarf",
         "realm": "Forever",
-        "restedXp": 7780,
+        "restedXp": 7902,
         "sex": "Male",
         "xp": 28100,
         "xpMax": 50800
@@ -3489,13 +3646,13 @@
         "trainerName": "Osborne the Night Man"
       },
       "location": {
-        "subZone": "Old Town",
-        "zone": "Stormwind City"
+        "subZone": "Ironforge",
+        "zone": "Ironforge"
       },
-      "money": 232986,
+      "money": 232966,
       "played": {
-        "levelSeconds": 9038,
-        "totalSeconds": 285002
+        "levelSeconds": 9702,
+        "totalSeconds": 285666
       },
       "professionRecipes": {
         "Poisons": {
@@ -4225,6 +4382,15 @@
           "title": "Seasonal"
         },
         {
+          "id": 7042,
+          "isComplete": true,
+          "isHeader": false,
+          "level": 60,
+          "objectives": {},
+          "title": "Stolen Winter Veil Treats",
+          "zone": "Seasonal"
+        },
+        {
           "id": 7025,
           "isComplete": false,
           "isHeader": false,
@@ -4333,8 +4499,8 @@
           "value": 700
         }
       ],
-      "savedAt": "2026-12-28 00:09:11",
-      "savedAtEpoch": 1798434551,
+      "savedAt": "2026-12-28 00:33:47",
+      "savedAtEpoch": 1798436027,
       "sectionErrors": {},
       "skills": [
         {
@@ -5363,6 +5529,6 @@
       ]
     }
   },
-  "generatedAt": "2026-12-28T05:09:16+00:00",
+  "generatedAt": "2026-12-28T05:34:11+00:00",
   "player": "matt"
 }
