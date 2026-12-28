@@ -433,7 +433,7 @@
       ],
       "bags": [
         {
-          "freeSlots": 1,
+          "freeSlots": 9,
           "index": 0,
           "items": [
             {
@@ -483,78 +483,6 @@
                 "Sell or List"
               ],
               "type": "Miscellaneous",
-              "vendorPriceInCopper": 0,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 134520,
-              "id": 9608,
-              "isBound": true,
-              "itemLevel": 32,
-              "link": "|cnIQ2:|Hitem:9608::::::::31:1488::11:::::::|h[Shoni's Disarming Tool]|h|r",
-              "name": "Shoni's Disarming Tool",
-              "quality": 2,
-              "requiredLevel": 0,
-              "slot": 3,
-              "subType": "One-Handed Axes",
-              "tooltipLines": [
-                "Soulbound",
-                "Off Hand",
-                "22 - 41 Damage",
-                "(16.6 damage per second)",
-                "+4 Spirit",
-                "Chance on hit: Disarm target's weapon for 5 sec.",
-                "Durability 75 / 75",
-                "Sell Price: 54|A:coin-silver:14:14:2:0|a 35|A:coin-copper:14:14:2:0|a",
-                "Sell or List"
-              ],
-              "type": "Weapon",
-              "vendorPriceInCopper": 5435,
-              "verdict": "vendor"
-            },
-            {
-              "count": 20,
-              "icon": 132273,
-              "id": 6947,
-              "isBound": true,
-              "itemLevel": 20,
-              "link": "|cnIQ1:|Hitem:6947::::::::31:1488:::::::::|h[Instant Poison]|h|r",
-              "name": "Instant Poison",
-              "quality": 1,
-              "requiredLevel": 20,
-              "slot": 4,
-              "subType": "Other",
-              "tooltipLines": [
-                "Soulbound",
-                "Use: Coats a weapon with poison that lasts for 30 minutes.\r\nEach strike has a 20% chance of poisoning the enemy which instantly inflicts 16 to 20 Nature damage.  60 charges.",
-                "Classes: Rogue",
-                "Requires Level 20",
-                "Sell or List"
-              ],
-              "type": "Consumable",
-              "vendorPriceInCopper": 0,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 133748,
-              "id": 12346,
-              "isBound": true,
-              "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:12346::::::::31:1488::11:::::::|h[Empty Cleansing Bowl]|h|r",
-              "name": "Empty Cleansing Bowl",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 5,
-              "subType": "Quest",
-              "tooltipLines": [
-                "Quest Item",
-                "Unique",
-                "Use: Fill with moonwell water to prepare the bowl to cleanse food placed in it.",
-                "Sell or List"
-              ],
-              "type": "Quest",
               "vendorPriceInCopper": 0,
               "verdict": "vendor"
             },
@@ -698,52 +626,6 @@
               "verdict": "vendor"
             },
             {
-              "count": 20,
-              "icon": 132273,
-              "id": 6947,
-              "isBound": true,
-              "itemLevel": 20,
-              "link": "|cnIQ1:|Hitem:6947::::::::31:1488:::::::::|h[Instant Poison]|h|r",
-              "name": "Instant Poison",
-              "quality": 1,
-              "requiredLevel": 20,
-              "slot": 12,
-              "subType": "Other",
-              "tooltipLines": [
-                "Soulbound",
-                "Use: Coats a weapon with poison that lasts for 30 minutes.\r\nEach strike has a 20% chance of poisoning the enemy which instantly inflicts 16 to 20 Nature damage.  60 charges.",
-                "Classes: Rogue",
-                "Requires Level 20",
-                "Sell or List"
-              ],
-              "type": "Consumable",
-              "vendorPriceInCopper": 0,
-              "verdict": "vendor"
-            },
-            {
-              "count": 20,
-              "icon": 132273,
-              "id": 6947,
-              "isBound": true,
-              "itemLevel": 20,
-              "link": "|cnIQ1:|Hitem:6947::::::::31:1488:::::::::|h[Instant Poison]|h|r",
-              "name": "Instant Poison",
-              "quality": 1,
-              "requiredLevel": 20,
-              "slot": 13,
-              "subType": "Other",
-              "tooltipLines": [
-                "Soulbound",
-                "Use: Coats a weapon with poison that lasts for 30 minutes.\r\nEach strike has a 20% chance of poisoning the enemy which instantly inflicts 16 to 20 Nature damage.  60 charges.",
-                "Classes: Rogue",
-                "Requires Level 20",
-                "Sell or List"
-              ],
-              "type": "Consumable",
-              "vendorPriceInCopper": 0,
-              "verdict": "vendor"
-            },
-            {
               "count": 1,
               "icon": 135464,
               "id": 21328,
@@ -785,52 +667,6 @@
               "verdict": "vendor"
             },
             {
-              "count": 20,
-              "icon": 132273,
-              "id": 6947,
-              "isBound": true,
-              "itemLevel": 20,
-              "link": "|cnIQ1:|Hitem:6947::::::::31:1488:::::::::|h[Instant Poison]|h|r",
-              "name": "Instant Poison",
-              "quality": 1,
-              "requiredLevel": 20,
-              "slot": 16,
-              "subType": "Other",
-              "tooltipLines": [
-                "Soulbound",
-                "Use: Coats a weapon with poison that lasts for 30 minutes.\r\nEach strike has a 20% chance of poisoning the enemy which instantly inflicts 16 to 20 Nature damage.  60 charges.",
-                "Classes: Rogue",
-                "Requires Level 20",
-                "Sell or List"
-              ],
-              "type": "Consumable",
-              "vendorPriceInCopper": 0,
-              "verdict": "vendor"
-            },
-            {
-              "count": 9,
-              "icon": 132273,
-              "id": 6947,
-              "isBound": true,
-              "itemLevel": 20,
-              "link": "|cnIQ1:|Hitem:6947::::::::31:1488:::::::::|h[Instant Poison]|h|r",
-              "name": "Instant Poison",
-              "quality": 1,
-              "requiredLevel": 20,
-              "slot": 17,
-              "subType": "Other",
-              "tooltipLines": [
-                "Soulbound",
-                "Use: Coats a weapon with poison that lasts for 30 minutes.\r\nEach strike has a 20% chance of poisoning the enemy which instantly inflicts 16 to 20 Nature damage.  60 charges.",
-                "Classes: Rogue",
-                "Requires Level 20",
-                "Sell or List"
-              ],
-              "type": "Consumable",
-              "vendorPriceInCopper": 0,
-              "verdict": "vendor"
-            },
-            {
               "count": 1,
               "icon": 133057,
               "id": 5956,
@@ -854,107 +690,15 @@
               "type": "Weapon",
               "vendorPriceInCopper": 3,
               "verdict": "vendor"
-            },
-            {
-              "count": 20,
-              "icon": 132273,
-              "id": 6947,
-              "isBound": true,
-              "itemLevel": 20,
-              "link": "|cnIQ1:|Hitem:6947::::::::31:1488:::::::::|h[Instant Poison]|h|r",
-              "name": "Instant Poison",
-              "quality": 1,
-              "requiredLevel": 20,
-              "slot": 20,
-              "subType": "Other",
-              "tooltipLines": [
-                "Soulbound",
-                "Use: Coats a weapon with poison that lasts for 30 minutes.\r\nEach strike has a 20% chance of poisoning the enemy which instantly inflicts 16 to 20 Nature damage.  60 charges.",
-                "Classes: Rogue",
-                "Requires Level 20",
-                "Sell or List"
-              ],
-              "type": "Consumable",
-              "vendorPriceInCopper": 0,
-              "verdict": "vendor"
             }
           ],
           "slots": 20
         },
         {
-          "freeSlots": 0,
+          "freeSlots": 5,
           "id": 5765,
           "index": 1,
           "items": [
-            {
-              "count": 10,
-              "icon": 132290,
-              "id": 2892,
-              "isBound": true,
-              "itemLevel": 30,
-              "link": "|cnIQ1:|Hitem:2892::::::::31:1488:::::::::|h[Deadly Poison]|h|r",
-              "name": "Deadly Poison",
-              "quality": 1,
-              "requiredLevel": 30,
-              "slot": 1,
-              "subType": "Other",
-              "tooltipLines": [
-                "Soulbound",
-                "Use: Coats a weapon with poison that lasts for 30 minutes.\r\nEach strike has a 30% chance of poisoning the enemy for 32 Nature damage over 12 sec.  Stacks up to 5 times on a single target.  90 charges.",
-                "Classes: Rogue",
-                "Requires Level 30",
-                "Sell or List"
-              ],
-              "type": "Consumable",
-              "vendorPriceInCopper": 0,
-              "verdict": "vendor"
-            },
-            {
-              "count": 10,
-              "icon": 132273,
-              "id": 6949,
-              "isBound": true,
-              "itemLevel": 28,
-              "link": "|cnIQ1:|Hitem:6949::::::::31:1488:::::::::|h[Instant Poison II]|h|r",
-              "name": "Instant Poison II",
-              "quality": 1,
-              "requiredLevel": 28,
-              "slot": 2,
-              "subType": "Other",
-              "tooltipLines": [
-                "Soulbound",
-                "Use: Coats a weapon with poison that lasts for 30 minutes.\r\nEach strike has a 20% chance of poisoning the enemy which instantly inflicts 25 to 31 Nature damage.  85 charges.",
-                "Classes: Rogue",
-                "Requires Level 28",
-                "Sell or List"
-              ],
-              "type": "Consumable",
-              "vendorPriceInCopper": 0,
-              "verdict": "vendor"
-            },
-            {
-              "count": 20,
-              "icon": 132273,
-              "id": 6947,
-              "isBound": true,
-              "itemLevel": 20,
-              "link": "|cnIQ1:|Hitem:6947::::::::31:1488:::::::::|h[Instant Poison]|h|r",
-              "name": "Instant Poison",
-              "quality": 1,
-              "requiredLevel": 20,
-              "slot": 3,
-              "subType": "Other",
-              "tooltipLines": [
-                "Soulbound",
-                "Use: Coats a weapon with poison that lasts for 30 minutes.\r\nEach strike has a 20% chance of poisoning the enemy which instantly inflicts 16 to 20 Nature damage.  60 charges.",
-                "Classes: Rogue",
-                "Requires Level 20",
-                "Sell or List"
-              ],
-              "type": "Consumable",
-              "vendorPriceInCopper": 0,
-              "verdict": "vendor"
-            },
             {
               "count": 19,
               "icon": 7808148,
@@ -971,57 +715,13 @@
               "tooltipLines": [
                 "Use: Builds a basic campfire that allows cooking and the placement of up to 3 additional camp features. Players sitting or crafting nearby for 1 min will gain benefits from other camp features.",
                 "Requires Cooking (1)",
-                "Sell or List"
+                "Sell or List",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
               ],
               "type": "Consumable",
               "vendorPriceInCopper": 0,
               "verdict": "auction"
-            },
-            {
-              "count": 1,
-              "icon": 134328,
-              "id": 262889,
-              "isBound": false,
-              "itemLevel": 1,
-              "link": "|cnIQ3:|Hitem:262889::::::::31:1488:::::::::|h[Sealed Expert's Writ]|h|r",
-              "marketValueInCopper": 361,
-              "name": "Sealed Expert's Writ",
-              "quality": 3,
-              "requiredLevel": 10,
-              "slot": 5,
-              "subType": "Other",
-              "tooltipLines": [
-                "Use: Tear open the envelope to reveal the writ. The resulting order will be for an Expert craftsman.",
-                "Requires Level 10",
-                "\"A pending crafting order intercepted in transit. Perhaps you can be the means to its end.\"",
-                "Sell or List"
-              ],
-              "type": "Consumable",
-              "vendorPriceInCopper": 0,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 134328,
-              "id": 262888,
-              "isBound": false,
-              "itemLevel": 1,
-              "link": "|cnIQ3:|Hitem:262888::::::::31:1488:::::::::|h[Sealed Journeyman's Writ]|h|r",
-              "marketValueInCopper": 905,
-              "name": "Sealed Journeyman's Writ",
-              "quality": 3,
-              "requiredLevel": 10,
-              "slot": 6,
-              "subType": "Other",
-              "tooltipLines": [
-                "Use: Tear open the envelope to reveal the writ. The resulting order will be for a Journeyman craftsman.",
-                "Requires Level 10",
-                "\"A pending crafting order intercepted in transit. Perhaps you can be the means to its end.\"",
-                "Sell or List"
-              ],
-              "type": "Consumable",
-              "vendorPriceInCopper": 0,
-              "verdict": "vendor"
             },
             {
               "count": 1,
@@ -1162,7 +862,7 @@
           "slots": 12
         },
         {
-          "freeSlots": 0,
+          "freeSlots": 3,
           "id": 5765,
           "index": 2,
           "items": [
@@ -1261,73 +961,6 @@
               ],
               "type": "Weapon",
               "vendorPriceInCopper": 4,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 132911,
-              "id": 2592,
-              "isBound": false,
-              "itemLevel": 15,
-              "link": "|cnIQ1:|Hitem:2592::::::::31:1488:::::::::|h[Wool Cloth]|h|r",
-              "marketValueInCopper": 142,
-              "name": "Wool Cloth",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 5,
-              "subType": "Cloth",
-              "tooltipLines": [
-                "Crafting Reagent",
-                "Sell Price: 33|A:coin-copper:14:14:2:0|a",
-                "Sell or List",
-                "|cff999999Vendor 0.00g|r"
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 33,
-              "verdict": "vendor"
-            },
-            {
-              "count": 3,
-              "icon": 132889,
-              "id": 2589,
-              "isBound": false,
-              "itemLevel": 5,
-              "link": "|cnIQ1:|Hitem:2589::::::::31:1488:::::::::|h[Linen Cloth]|h|r",
-              "marketValueInCopper": 25,
-              "name": "Linen Cloth",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 6,
-              "subType": "Cloth",
-              "tooltipLines": [
-                "Crafting Reagent",
-                "Sell Price: 39|A:coin-copper:14:14:2:0|a",
-                "Sell or List",
-                "|cff999999Vendor 0.00g|r"
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 13,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 133736,
-              "id": 8046,
-              "isBound": true,
-              "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:8046::::::::31:1488:::::::::|h[Kearnen's Journal]|h|r",
-              "name": "Kearnen's Journal",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 7,
-              "subType": "Book",
-              "tooltipLines": [
-                "Soulbound",
-                "Unique",
-                "<Right Click to Read>"
-              ],
-              "type": "Recipe",
-              "vendorPriceInCopper": 0,
               "verdict": "vendor"
             },
             {
@@ -1446,7 +1079,7 @@
           "slots": 12
         },
         {
-          "freeSlots": 1,
+          "freeSlots": 3,
           "id": 5765,
           "index": 3,
           "items": [
@@ -1465,51 +1098,6 @@
               "tooltipLines": [
                 "Quest Item",
                 "Unique",
-                "Sell or List"
-              ],
-              "type": "Quest",
-              "vendorPriceInCopper": 0,
-              "verdict": "vendor"
-            },
-            {
-              "count": 10,
-              "icon": 132386,
-              "id": 9308,
-              "isBound": false,
-              "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:9308::::::::31:1488:::::::::|h[Grime-Encrusted Object]|h|r",
-              "marketValueInCopper": 72,
-              "name": "Grime-Encrusted Object",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 2,
-              "subType": "Quest",
-              "tooltipLines": [
-                "\"Caked grime obscures the true identity of this object.\"",
-                "Sell Price: 3|A:coin-silver:14:14:2:0|a 80|A:coin-copper:14:14:2:0|a",
-                "Sell or List"
-              ],
-              "type": "Quest",
-              "vendorPriceInCopper": 38,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 133741,
-              "id": 5505,
-              "isBound": true,
-              "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:5505::::::::31:1488:::::::::|h[Teronis' Journal]|h|r",
-              "name": "Teronis' Journal",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 3,
-              "subType": "Quest",
-              "tooltipLines": [
-                "Quest Item",
-                "Unique",
-                "\"The journal is waterlogged, but in otherwise good condition.\"",
-                "<Right Click to Read>",
                 "Sell or List"
               ],
               "type": "Quest",
@@ -1686,16 +1274,86 @@
           "slots": 12
         },
         {
-          "freeSlots": 12,
+          "freeSlots": 9,
           "id": 5765,
           "index": 4,
-          "items": {},
+          "items": [
+            {
+              "count": 20,
+              "icon": 132273,
+              "id": 6947,
+              "isBound": true,
+              "itemLevel": 20,
+              "link": "|cnIQ1:|Hitem:6947::::::::31:1488:::::::::|h[Instant Poison]|h|r",
+              "name": "Instant Poison",
+              "quality": 1,
+              "requiredLevel": 20,
+              "slot": 10,
+              "subType": "Other",
+              "tooltipLines": [
+                "Soulbound",
+                "Use: Coats a weapon with poison that lasts for 30 minutes.\r\nEach strike has a 20% chance of poisoning the enemy which instantly inflicts 16 to 20 Nature damage.  60 charges.",
+                "Classes: Rogue",
+                "Requires Level 20",
+                "Sell or List"
+              ],
+              "type": "Consumable",
+              "vendorPriceInCopper": 0,
+              "verdict": "vendor"
+            },
+            {
+              "count": 10,
+              "icon": 132273,
+              "id": 6949,
+              "isBound": true,
+              "itemLevel": 28,
+              "link": "|cnIQ1:|Hitem:6949::::::::31:1488:::::::::|h[Instant Poison II]|h|r",
+              "name": "Instant Poison II",
+              "quality": 1,
+              "requiredLevel": 28,
+              "slot": 11,
+              "subType": "Other",
+              "tooltipLines": [
+                "Soulbound",
+                "Use: Coats a weapon with poison that lasts for 30 minutes.\r\nEach strike has a 20% chance of poisoning the enemy which instantly inflicts 25 to 31 Nature damage.  85 charges.",
+                "Classes: Rogue",
+                "Requires Level 28",
+                "Sell or List"
+              ],
+              "type": "Consumable",
+              "vendorPriceInCopper": 0,
+              "verdict": "vendor"
+            },
+            {
+              "count": 10,
+              "icon": 132290,
+              "id": 2892,
+              "isBound": true,
+              "itemLevel": 30,
+              "link": "|cnIQ1:|Hitem:2892::::::::31:1488:::::::::|h[Deadly Poison]|h|r",
+              "name": "Deadly Poison",
+              "quality": 1,
+              "requiredLevel": 30,
+              "slot": 12,
+              "subType": "Other",
+              "tooltipLines": [
+                "Soulbound",
+                "Use: Coats a weapon with poison that lasts for 30 minutes.\r\nEach strike has a 30% chance of poisoning the enemy for 32 Nature damage over 12 sec.  Stacks up to 5 times on a single target.  90 charges.",
+                "Classes: Rogue",
+                "Requires Level 30",
+                "Sell or List"
+              ],
+              "type": "Consumable",
+              "vendorPriceInCopper": 0,
+              "verdict": "vendor"
+            }
+          ],
           "name": "Black Silk Pack",
           "quality": 1,
           "slots": 12
         },
         {
-          "freeSlots": 0,
+          "freeSlots": 4,
           "id": 253664,
           "index": 5,
           "items": [
@@ -1715,8 +1373,7 @@
               "tooltipLines": [
                 "Crafting Reagent",
                 "Sell Price: 2|A:coin-silver:14:14:2:0|a",
-                "Sell or List",
-                "|cff999999Vendor 0.00g|r"
+                "Sell or List"
               ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 10,
@@ -1738,103 +1395,10 @@
               "tooltipLines": [
                 "Crafting Reagent",
                 "Sell Price: 2|A:coin-silver:14:14:2:0|a",
-                "Sell or List",
-                "|cff999999Vendor 0.00g|r"
+                "Sell or List"
               ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 10,
-              "verdict": "vendor"
-            },
-            {
-              "count": 20,
-              "icon": 134865,
-              "id": 3372,
-              "isBound": false,
-              "itemLevel": 25,
-              "link": "|cnIQ1:|Hitem:3372::::::::31:1488:::::::::|h[Leaded Vial]|h|r",
-              "marketValueInCopper": 86,
-              "name": "Leaded Vial",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 3,
-              "subType": "Other",
-              "tooltipLines": [
-                "Crafting Reagent",
-                "Sell Price: 2|A:coin-silver:14:14:2:0|a",
-                "Sell or List",
-                "|cff999999Vendor 0.00g|r"
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 10,
-              "verdict": "vendor"
-            },
-            {
-              "count": 2,
-              "icon": 134437,
-              "id": 3174,
-              "isBound": false,
-              "itemLevel": 10,
-              "link": "|cnIQ1:|Hitem:3174::::::::31:1488:::::::::|h[Spider Ichor]|h|r",
-              "marketValueInCopper": 28,
-              "name": "Spider Ichor",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 4,
-              "subType": "Cooking",
-              "tooltipLines": [
-                "Crafting Reagent",
-                "Sell Price: 32|A:coin-copper:14:14:2:0|a",
-                "Sell or List",
-                "|cff999999Vendor 0.00g|r"
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 16,
-              "verdict": "vendor"
-            },
-            {
-              "count": 4,
-              "icon": 134566,
-              "id": 2770,
-              "isBound": false,
-              "itemLevel": 10,
-              "link": "|cnIQ1:|Hitem:2770::::::::31:1488:::::::::|h[Copper Ore]|h|r",
-              "marketValueInCopper": 159,
-              "name": "Copper Ore",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 5,
-              "subType": "Metal & Stone",
-              "tooltipLines": [
-                "Crafting Reagent",
-                "Sell Price: 20|A:coin-copper:14:14:2:0|a",
-                "Sell or List",
-                "|cff999999Vendor 0.00g|r"
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 5,
-              "verdict": "vendor"
-            },
-            {
-              "count": 4,
-              "icon": 135232,
-              "id": 2835,
-              "isBound": false,
-              "itemLevel": 5,
-              "link": "|cnIQ1:|Hitem:2835::::::::31:1488:::::::::|h[Rough Stone]|h|r",
-              "marketValueInCopper": 11,
-              "name": "Rough Stone",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 6,
-              "subType": "Metal & Stone",
-              "tooltipLines": [
-                "Crafting Reagent",
-                "Sell Price: 8|A:coin-copper:14:14:2:0|a",
-                "Sell or List",
-                "|cff999999Vendor 0.00g|r"
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 2,
               "verdict": "vendor"
             }
           ],
@@ -1843,6 +1407,462 @@
           "slots": 6
         }
       ],
+      "bank": {
+        "bags": [
+          {
+            "freeSlots": 31,
+            "index": -1,
+            "items": [
+              {
+                "count": 1,
+                "icon": 134240,
+                "id": 6893,
+                "isBound": true,
+                "itemLevel": 1,
+                "link": "|cnIQ1:|Hitem:6893::::::::31:1488::1::1:28:5242:::::|h[Workshop Key]|h|r",
+                "name": "Workshop Key",
+                "quality": 1,
+                "requiredLevel": 0,
+                "slot": 1,
+                "subType": "Key",
+                "tooltipLines": [
+                  "Soulbound",
+                  "Unique",
+                  "Sell or List"
+                ],
+                "type": "Key",
+                "vendorPriceInCopper": 0,
+                "verdict": "vendor"
+              }
+            ],
+            "slots": 32
+          },
+          {
+            "freeSlots": 30,
+            "id": 242709,
+            "index": 6,
+            "items": [
+              {
+                "count": 20,
+                "icon": 133232,
+                "id": 3575,
+                "isBound": false,
+                "itemLevel": 30,
+                "link": "|cnIQ1:|Hitem:3575::::::::31:1488:::::::::|h[Iron Bar]|h|r",
+                "marketValueInCopper": 486,
+                "name": "Iron Bar",
+                "quality": 1,
+                "requiredLevel": 0,
+                "slot": 1,
+                "subType": "Metal & Stone",
+                "tooltipLines": [
+                  "Crafting Reagent",
+                  "Sell Price: 40|A:coin-silver:14:14:2:0|a",
+                  "Sell or List",
+                  "|cff999999Vendor 0.02g|r"
+                ],
+                "type": "Trade Goods",
+                "vendorPriceInCopper": 200,
+                "verdict": "auction"
+              },
+              {
+                "count": 5,
+                "icon": 133232,
+                "id": 3575,
+                "isBound": false,
+                "itemLevel": 30,
+                "link": "|cnIQ1:|Hitem:3575::::::::31:1488:::::::::|h[Iron Bar]|h|r",
+                "marketValueInCopper": 486,
+                "name": "Iron Bar",
+                "quality": 1,
+                "requiredLevel": 0,
+                "slot": 2,
+                "subType": "Metal & Stone",
+                "tooltipLines": [
+                  "Crafting Reagent",
+                  "Sell Price: 10|A:coin-silver:14:14:2:0|a",
+                  "Sell or List",
+                  "|cff999999Vendor 0.02g|r"
+                ],
+                "type": "Trade Goods",
+                "vendorPriceInCopper": 200,
+                "verdict": "auction"
+              },
+              {
+                "count": 10,
+                "icon": 134572,
+                "id": 2772,
+                "isBound": false,
+                "itemLevel": 30,
+                "link": "|cnIQ1:|Hitem:2772::::::::31:1488:::::::::|h[Iron Ore]|h|r",
+                "marketValueInCopper": 454,
+                "name": "Iron Ore",
+                "quality": 1,
+                "requiredLevel": 0,
+                "slot": 3,
+                "subType": "Metal & Stone",
+                "tooltipLines": [
+                  "Crafting Reagent",
+                  "Sell Price: 15|A:coin-silver:14:14:2:0|a",
+                  "Sell or List",
+                  "|cff999999Vendor 0.01g|r"
+                ],
+                "type": "Trade Goods",
+                "vendorPriceInCopper": 150,
+                "verdict": "auction"
+              },
+              {
+                "count": 8,
+                "icon": 133215,
+                "id": 2842,
+                "isBound": false,
+                "itemLevel": 10,
+                "link": "|cnIQ2:|Hitem:2842::::::::31:1488:::::::::|h[Silver Bar]|h|r",
+                "marketValueInCopper": 1002,
+                "name": "Silver Bar",
+                "quality": 2,
+                "requiredLevel": 0,
+                "slot": 4,
+                "subType": "Metal & Stone",
+                "tooltipLines": [
+                  "Crafting Reagent",
+                  "Sell Price: 8|A:coin-silver:14:14:2:0|a",
+                  "Sell or List",
+                  "|cff999999Vendor 0.01g|r"
+                ],
+                "type": "Trade Goods",
+                "vendorPriceInCopper": 100,
+                "verdict": "auction"
+              },
+              {
+                "count": 20,
+                "icon": 135235,
+                "id": 2836,
+                "isBound": false,
+                "itemLevel": 15,
+                "link": "|cnIQ1:|Hitem:2836::::::::31:1488:::::::::|h[Coarse Stone]|h|r",
+                "marketValueInCopper": 179,
+                "name": "Coarse Stone",
+                "quality": 1,
+                "requiredLevel": 0,
+                "slot": 5,
+                "subType": "Metal & Stone",
+                "tooltipLines": [
+                  "Crafting Reagent",
+                  "Sell Price: 3|A:coin-silver:14:14:2:0|a",
+                  "Sell or List",
+                  "|cff999999Vendor 0.00g|r"
+                ],
+                "type": "Trade Goods",
+                "vendorPriceInCopper": 15,
+                "verdict": "auction"
+              },
+              {
+                "count": 20,
+                "icon": 135235,
+                "id": 2836,
+                "isBound": false,
+                "itemLevel": 15,
+                "link": "|cnIQ1:|Hitem:2836::::::::31:1488:::::::::|h[Coarse Stone]|h|r",
+                "marketValueInCopper": 179,
+                "name": "Coarse Stone",
+                "quality": 1,
+                "requiredLevel": 0,
+                "slot": 6,
+                "subType": "Metal & Stone",
+                "tooltipLines": [
+                  "Crafting Reagent",
+                  "Sell Price: 3|A:coin-silver:14:14:2:0|a",
+                  "Sell or List",
+                  "|cff999999Vendor 0.00g|r"
+                ],
+                "type": "Trade Goods",
+                "vendorPriceInCopper": 15,
+                "verdict": "auction"
+              },
+              {
+                "count": 20,
+                "icon": 135235,
+                "id": 2836,
+                "isBound": false,
+                "itemLevel": 15,
+                "link": "|cnIQ1:|Hitem:2836::::::::31:1488:::::::::|h[Coarse Stone]|h|r",
+                "marketValueInCopper": 179,
+                "name": "Coarse Stone",
+                "quality": 1,
+                "requiredLevel": 0,
+                "slot": 7,
+                "subType": "Metal & Stone",
+                "tooltipLines": [
+                  "Crafting Reagent",
+                  "Sell Price: 3|A:coin-silver:14:14:2:0|a",
+                  "Sell or List",
+                  "|cff999999Vendor 0.00g|r"
+                ],
+                "type": "Trade Goods",
+                "vendorPriceInCopper": 15,
+                "verdict": "auction"
+              },
+              {
+                "count": 4,
+                "icon": 135235,
+                "id": 2836,
+                "isBound": false,
+                "itemLevel": 15,
+                "link": "|cnIQ1:|Hitem:2836::::::::31:1488:::::::::|h[Coarse Stone]|h|r",
+                "marketValueInCopper": 179,
+                "name": "Coarse Stone",
+                "quality": 1,
+                "requiredLevel": 0,
+                "slot": 8,
+                "subType": "Metal & Stone",
+                "tooltipLines": [
+                  "Crafting Reagent",
+                  "Sell Price: 60|A:coin-copper:14:14:2:0|a",
+                  "Sell or List",
+                  "|cff999999Vendor 0.00g|r"
+                ],
+                "type": "Trade Goods",
+                "vendorPriceInCopper": 15,
+                "verdict": "vendor"
+              },
+              {
+                "count": 4,
+                "icon": 133024,
+                "id": 4371,
+                "isBound": false,
+                "itemLevel": 21,
+                "link": "|cnIQ1:|Hitem:4371::::::::31:1488:::::::::|h[Bronze Tube]|h|r",
+                "marketValueInCopper": 751,
+                "name": "Bronze Tube",
+                "quality": 1,
+                "requiredLevel": 0,
+                "slot": 9,
+                "subType": "Parts",
+                "tooltipLines": [
+                  "Crafting Reagent",
+                  "Sell Price: 8|A:coin-silver:14:14:2:0|a",
+                  "Sell or List",
+                  "|cff999999Vendor 0.02g|r"
+                ],
+                "type": "Trade Goods",
+                "vendorPriceInCopper": 200,
+                "verdict": "auction"
+              },
+              {
+                "count": 16,
+                "icon": 133849,
+                "id": 4364,
+                "isBound": false,
+                "itemLevel": 15,
+                "link": "|cnIQ1:|Hitem:4364::::::::31:1488:::::::::|h[Coarse Blasting Powder]|h|r",
+                "marketValueInCopper": 156,
+                "name": "Coarse Blasting Powder",
+                "quality": 1,
+                "requiredLevel": 0,
+                "slot": 10,
+                "subType": "Parts",
+                "tooltipLines": [
+                  "Crafting Reagent",
+                  "Sell Price: 1|A:coin-silver:14:14:2:0|a 92|A:coin-copper:14:14:2:0|a",
+                  "Sell or List",
+                  "|cff999999Vendor 0.00g|r"
+                ],
+                "type": "Trade Goods",
+                "vendorPriceInCopper": 12,
+                "verdict": "auction"
+              },
+              {
+                "count": 10,
+                "icon": 134387,
+                "id": 5140,
+                "isBound": false,
+                "itemLevel": 20,
+                "link": "|cnIQ1:|Hitem:5140::::::::31:1488:::::::::|h[Flash Powder]|h|r",
+                "marketValueInCopper": 173,
+                "name": "Flash Powder",
+                "quality": 1,
+                "requiredLevel": 0,
+                "slot": 11,
+                "subType": "Reagent",
+                "tooltipLines": [
+                  "Sell Price: 60|A:coin-copper:14:14:2:0|a",
+                  "Sell or List",
+                  "|cff999999Vendor 0.00g|r"
+                ],
+                "type": "Miscellaneous",
+                "vendorPriceInCopper": 6,
+                "verdict": "vendor"
+              },
+              {
+                "count": 10,
+                "icon": 133218,
+                "id": 4404,
+                "isBound": false,
+                "itemLevel": 18,
+                "link": "|cnIQ1:|Hitem:4404::::::::31:1488:::::::::|h[Silver Contact]|h|r",
+                "marketValueInCopper": 69,
+                "name": "Silver Contact",
+                "quality": 1,
+                "requiredLevel": 0,
+                "slot": 12,
+                "subType": "Parts",
+                "tooltipLines": [
+                  "Crafting Reagent",
+                  "Sell Price: 2|A:coin-silver:14:14:2:0|a 50|A:coin-copper:14:14:2:0|a",
+                  "Sell or List",
+                  "|cff999999Vendor 0.00g|r"
+                ],
+                "type": "Trade Goods",
+                "vendorPriceInCopper": 25,
+                "verdict": "vendor"
+              },
+              {
+                "count": 9,
+                "icon": 132273,
+                "id": 6947,
+                "isBound": true,
+                "itemLevel": 20,
+                "link": "|cnIQ1:|Hitem:6947::::::::31:1488:::::::::|h[Instant Poison]|h|r",
+                "name": "Instant Poison",
+                "quality": 1,
+                "requiredLevel": 20,
+                "slot": 40,
+                "subType": "Other",
+                "tooltipLines": [
+                  "Soulbound",
+                  "Use: Coats a weapon with poison that lasts for 30 minutes.\r\nEach strike has a 20% chance of poisoning the enemy which instantly inflicts 16 to 20 Nature damage.  60 charges.",
+                  "Classes: Rogue",
+                  "Requires Level 20",
+                  "Sell or List"
+                ],
+                "type": "Consumable",
+                "vendorPriceInCopper": 0,
+                "verdict": "vendor"
+              },
+              {
+                "count": 20,
+                "icon": 132273,
+                "id": 6947,
+                "isBound": true,
+                "itemLevel": 20,
+                "link": "|cnIQ1:|Hitem:6947::::::::31:1488:::::::::|h[Instant Poison]|h|r",
+                "name": "Instant Poison",
+                "quality": 1,
+                "requiredLevel": 20,
+                "slot": 44,
+                "subType": "Other",
+                "tooltipLines": [
+                  "Soulbound",
+                  "Use: Coats a weapon with poison that lasts for 30 minutes.\r\nEach strike has a 20% chance of poisoning the enemy which instantly inflicts 16 to 20 Nature damage.  60 charges.",
+                  "Classes: Rogue",
+                  "Requires Level 20",
+                  "Sell or List"
+                ],
+                "type": "Consumable",
+                "vendorPriceInCopper": 0,
+                "verdict": "vendor"
+              },
+              {
+                "count": 20,
+                "icon": 132273,
+                "id": 6947,
+                "isBound": true,
+                "itemLevel": 20,
+                "link": "|cnIQ1:|Hitem:6947::::::::31:1488:::::::::|h[Instant Poison]|h|r",
+                "name": "Instant Poison",
+                "quality": 1,
+                "requiredLevel": 20,
+                "slot": 45,
+                "subType": "Other",
+                "tooltipLines": [
+                  "Soulbound",
+                  "Use: Coats a weapon with poison that lasts for 30 minutes.\r\nEach strike has a 20% chance of poisoning the enemy which instantly inflicts 16 to 20 Nature damage.  60 charges.",
+                  "Classes: Rogue",
+                  "Requires Level 20",
+                  "Sell or List"
+                ],
+                "type": "Consumable",
+                "vendorPriceInCopper": 0,
+                "verdict": "vendor"
+              },
+              {
+                "count": 20,
+                "icon": 132273,
+                "id": 6947,
+                "isBound": true,
+                "itemLevel": 20,
+                "link": "|cnIQ1:|Hitem:6947::::::::31:1488:::::::::|h[Instant Poison]|h|r",
+                "name": "Instant Poison",
+                "quality": 1,
+                "requiredLevel": 20,
+                "slot": 46,
+                "subType": "Other",
+                "tooltipLines": [
+                  "Soulbound",
+                  "Use: Coats a weapon with poison that lasts for 30 minutes.\r\nEach strike has a 20% chance of poisoning the enemy which instantly inflicts 16 to 20 Nature damage.  60 charges.",
+                  "Classes: Rogue",
+                  "Requires Level 20",
+                  "Sell or List"
+                ],
+                "type": "Consumable",
+                "vendorPriceInCopper": 0,
+                "verdict": "vendor"
+              },
+              {
+                "count": 20,
+                "icon": 132273,
+                "id": 6947,
+                "isBound": true,
+                "itemLevel": 20,
+                "link": "|cnIQ1:|Hitem:6947::::::::31:1488:::::::::|h[Instant Poison]|h|r",
+                "name": "Instant Poison",
+                "quality": 1,
+                "requiredLevel": 20,
+                "slot": 47,
+                "subType": "Other",
+                "tooltipLines": [
+                  "Soulbound",
+                  "Use: Coats a weapon with poison that lasts for 30 minutes.\r\nEach strike has a 20% chance of poisoning the enemy which instantly inflicts 16 to 20 Nature damage.  60 charges.",
+                  "Classes: Rogue",
+                  "Requires Level 20",
+                  "Sell or List"
+                ],
+                "type": "Consumable",
+                "vendorPriceInCopper": 0,
+                "verdict": "vendor"
+              },
+              {
+                "count": 20,
+                "icon": 132273,
+                "id": 6947,
+                "isBound": true,
+                "itemLevel": 20,
+                "link": "|cnIQ1:|Hitem:6947::::::::31:1488:::::::::|h[Instant Poison]|h|r",
+                "name": "Instant Poison",
+                "quality": 1,
+                "requiredLevel": 20,
+                "slot": 48,
+                "subType": "Other",
+                "tooltipLines": [
+                  "Soulbound",
+                  "Use: Coats a weapon with poison that lasts for 30 minutes.\r\nEach strike has a 20% chance of poisoning the enemy which instantly inflicts 16 to 20 Nature damage.  60 charges.",
+                  "Classes: Rogue",
+                  "Requires Level 20",
+                  "Sell or List"
+                ],
+                "type": "Consumable",
+                "vendorPriceInCopper": 0,
+                "verdict": "vendor"
+              }
+            ],
+            "name": "Character Bank Tab Bag (DNT)",
+            "quality": 1,
+            "slots": 48
+          }
+        ],
+        "savedAt": "2026-12-28 01:12:51"
+      },
       "completedQuests": [
         {
           "id": 9,
@@ -3319,7 +3339,7 @@
         "name": "Plow Cushion",
         "race": "Dwarf",
         "realm": "Forever",
-        "restedXp": 8092,
+        "restedXp": 8122,
         "sex": "Male",
         "xp": 29750,
         "xpMax": 50800
@@ -3860,13 +3880,13 @@
         "trainerName": "Fenthwick"
       },
       "location": {
-        "subZone": "Ironforge",
+        "subZone": "The Great Forge",
         "zone": "Ironforge"
       },
-      "money": 209438,
+      "money": 215013,
       "played": {
-        "levelSeconds": 12515,
-        "totalSeconds": 288479
+        "levelSeconds": 13194,
+        "totalSeconds": 289158
       },
       "professionRecipes": {
         "Cooking": {
@@ -5575,8 +5595,8 @@
           "value": 700
         }
       ],
-      "savedAt": "2026-12-28 01:10:06",
-      "savedAtEpoch": 1798438206,
+      "savedAt": "2026-12-28 01:15:31",
+      "savedAtEpoch": 1798438531,
       "sectionErrors": {},
       "skills": [
         {
@@ -6605,6 +6625,6 @@
       ]
     }
   },
-  "generatedAt": "2026-12-28T06:10:08+00:00",
+  "generatedAt": "2026-12-28T06:15:48+00:00",
   "player": "matt"
 }
