@@ -433,37 +433,9 @@
       ],
       "bags": [
         {
-          "freeSlots": 9,
+          "freeSlots": 10,
           "index": 0,
           "items": [
-            {
-              "count": 1,
-              "icon": 134939,
-              "id": 18160,
-              "isBound": true,
-              "itemLevel": 15,
-              "link": "|cnIQ2:|Hitem:18160::::::::31:1488::11:::::::|h[Recipe: Thistle Tea]|h|r",
-              "name": "Recipe: Thistle Tea",
-              "quality": 2,
-              "requiredLevel": 0,
-              "slot": 1,
-              "subType": "Cooking",
-              "tooltipLines": [
-                "Soulbound",
-                "\nThistle Tea",
-                "Use: Instantly restores 100 energy. (5 Min Cooldown)",
-                "Classes: Rogue, Druid",
-                "Requires Level 5",
-                "Use: Teaches you how to brew a Thistle Tea.",
-                "Swiftthistle, Refreshing Spring Water",
-                "Requires Cooking (60)",
-                "Sell Price: 50|A:coin-copper:14:14:2:0|a",
-                "Sell or List"
-              ],
-              "type": "Recipe",
-              "vendorPriceInCopper": 50,
-              "verdict": "vendor"
-            },
             {
               "count": 1,
               "icon": 134414,
@@ -479,7 +451,8 @@
               "tooltipLines": [
                 "Soulbound",
                 "Unique",
-                "Use: Returns you to Thunderbrew Distillery.  Speak to an Innkeeper in a different place to change your home location. (1 Hr Cooldown)",
+                "Use: Returns you to Stormwind City.  Speak to an Innkeeper in a different place to change your home location. (1 Hr Cooldown)",
+                "Cooldown remaining: 59 Min 49 Sec",
                 "Sell or List"
               ],
               "type": "Miscellaneous",
@@ -695,7 +668,7 @@
           "slots": 20
         },
         {
-          "freeSlots": 5,
+          "freeSlots": 6,
           "id": 5765,
           "index": 1,
           "items": [
@@ -715,9 +688,7 @@
               "tooltipLines": [
                 "Use: Builds a basic campfire that allows cooking and the placement of up to 3 additional camp features. Players sitting or crafting nearby for 1 min will gain benefits from other camp features.",
                 "Requires Cooking (1)",
-                "Sell or List",
-                "Sell or List",
-                "|cff999999Vendor 0.00g|r"
+                "Sell or List"
               ],
               "type": "Consumable",
               "vendorPriceInCopper": 0,
@@ -739,28 +710,6 @@
                 "Soulbound",
                 "Unique (30)",
                 "\"Medal awarded for fighting in Warsong Gulch\"",
-                "Sell or List"
-              ],
-              "type": "Consumable",
-              "vendorPriceInCopper": 0,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 441146,
-              "id": 279276,
-              "isBound": false,
-              "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:279276::::::::31:1488:::::::::|h[Mathystral Amulet Fragment]|h|r",
-              "marketValueInCopper": 41,
-              "name": "Mathystral Amulet Fragment",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 8,
-              "subType": "Other",
-              "tooltipLines": [
-                "Unique (20)",
-                "Use: Combine 20 Mathystral Amulet Fragments into a restored Mathystral Amulet.",
                 "Sell or List"
               ],
               "type": "Consumable",
@@ -1353,7 +1302,7 @@
           "slots": 12
         },
         {
-          "freeSlots": 4,
+          "freeSlots": 3,
           "id": 253664,
           "index": 5,
           "items": [
@@ -1399,6 +1348,29 @@
               ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 10,
+              "verdict": "vendor"
+            },
+            {
+              "count": 3,
+              "icon": 132905,
+              "id": 4306,
+              "isBound": false,
+              "itemLevel": 30,
+              "link": "|cnIQ1:|Hitem:4306::::::::31:1488:::::::::|h[Silk Cloth]|h|r",
+              "marketValueInCopper": 211,
+              "name": "Silk Cloth",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 3,
+              "subType": "Cloth",
+              "tooltipLines": [
+                "Crafting Reagent",
+                "Sell Price: 4|A:coin-silver:14:14:2:0|a 50|A:coin-copper:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.01g|r"
+              ],
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 150,
               "verdict": "vendor"
             }
           ],
@@ -2529,6 +2501,14 @@
           "title": "Mathias and the Defias"
         },
         {
+          "id": 2607,
+          "title": "The Touch of Zanzil"
+        },
+        {
+          "id": 2608,
+          "title": "The Touch of Zanzil"
+        },
+        {
           "id": 2745,
           "title": "Infiltrating the Castle"
         },
@@ -3339,9 +3319,9 @@
         "name": "Plow Cushion",
         "race": "Dwarf",
         "realm": "Forever",
-        "restedXp": 8122,
+        "restedXp": 8166,
         "sex": "Male",
-        "xp": 29750,
+        "xp": 29825,
         "xpMax": 50800
       },
       "lastTrainerVisit": {
@@ -3880,13 +3860,13 @@
         "trainerName": "Fenthwick"
       },
       "location": {
-        "subZone": "The Great Forge",
-        "zone": "Ironforge"
+        "subZone": "Trade District",
+        "zone": "Stormwind City"
       },
-      "money": 215013,
+      "money": 215063,
       "played": {
-        "levelSeconds": 13194,
-        "totalSeconds": 289158
+        "levelSeconds": 13593,
+        "totalSeconds": 289557
       },
       "professionRecipes": {
         "Cooking": {
@@ -5052,6 +5032,28 @@
           "isHeader": true,
           "level": 0,
           "objectives": {},
+          "title": "City of Dalaran"
+        },
+        {
+          "id": 92489,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 33,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/1 Arcanic Enigma slain"
+            }
+          ],
+          "title": "Power Overwhelming",
+          "zone": "City of Dalaran"
+        },
+        {
+          "id": 0,
+          "isComplete": false,
+          "isHeader": true,
+          "level": 0,
+          "objectives": {},
           "title": "Duskwood"
         },
         {
@@ -5433,11 +5435,28 @@
           "title": "Rogue"
         },
         {
-          "id": 2607,
-          "isComplete": true,
+          "id": 2609,
+          "isComplete": false,
           "isHeader": false,
           "level": 20,
-          "objectives": {},
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/1 Simple Wildflowers"
+            },
+            {
+              "isFinished": true,
+              "text": "1/1 Leaded Vial"
+            },
+            {
+              "isFinished": false,
+              "text": "0/1 Bronze Tube"
+            },
+            {
+              "isFinished": false,
+              "text": "0/1 Spool of Light Chartreuse Silk Thread"
+            }
+          ],
           "title": "The Touch of Zanzil",
           "zone": "Rogue"
         },
@@ -5595,8 +5614,8 @@
           "value": 700
         }
       ],
-      "savedAt": "2026-12-28 01:15:31",
-      "savedAtEpoch": 1798438531,
+      "savedAt": "2026-12-28 01:28:34",
+      "savedAtEpoch": 1798439314,
       "sectionErrors": {},
       "skills": [
         {
@@ -6625,6 +6644,6 @@
       ]
     }
   },
-  "generatedAt": "2026-12-28T06:15:48+00:00",
+  "generatedAt": "2026-12-28T06:28:41+00:00",
   "player": "matt"
 }
