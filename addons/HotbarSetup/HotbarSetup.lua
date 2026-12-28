@@ -2,6 +2,9 @@ local NORMAL_BAR_FIRST_SLOT = 1
 local STEALTH_BAR_FIRST_SLOT = 73
 local LOWER_BAR_FIRST_SLOT = 61
 local SLOTS_PER_BAR = 12
+local MAIN_HAND_INVENTORY_SLOT = 16
+local WEAPON_ITEM_CLASS_ID = 2
+local DAGGER_ITEM_SUBCLASS_ID = 15
 local HEARTHSTONE_ITEM_ID = 6948
 local BANDAGE_ITEM_IDS = { 14530, 14529, 8545, 8544, 6451, 6450, 3531, 3530, 2581, 1251 }
 local HEALING_POTION_ITEM_IDS = { 13446, 3928, 1710, 929, 858, 118 }
@@ -9,6 +12,10 @@ local KEYS_IN_BAR_ORDER = { "1", "2", "3", "4", "5", "6", "7", "8", "9", "0", "-
 local CHAT_PREFIX = "|cff33ff99Hotbar Setup|r "
 
 local function spell(spellName) return { spellName = spellName } end
+local function firstKnown(spellNames) return { knownSpellNames = spellNames, label = table.concat(spellNames, " or ") } end
+local function byMainHand(daggerSpellName, otherSpellName)
+  return { daggerSpellName = daggerSpellName, otherSpellName = otherSpellName, label = daggerSpellName .. " (dagger) or " .. otherSpellName }
+end
 local function item(itemId, label) return { itemId = itemId, label = label } end
 local function firstCarried(itemIds, label) return { carriedItemIds = itemIds, label = label } end
 
@@ -17,16 +24,16 @@ local ROGUE_LAYOUT = {
     name = "Bar 1 (keys 1 to =)",
     firstSlot = NORMAL_BAR_FIRST_SLOT,
     entries = {
-      spell("Sinister Strike"), spell("Eviscerate"), spell("Slice and Dice"), spell("Kick"), spell("Gouge"), spell("Rupture"),
-      spell("Evasion"), spell("Sprint"), spell("Throw"), spell("Feint"), spell("Expose Armor"), spell("Stealth"),
+      spell("Sinister Strike"), spell("Eviscerate"), spell("Slice and Dice"), spell("Kick"), byMainHand("Backstab", "Shank"), byMainHand("Shank", "Kidney Shot"),
+      spell("Evasion"), spell("Sprint"), firstKnown({ "Riposte", "Throw" }), firstKnown({ "Blade Flurry", "Feint" }), spell("Expose Armor"), spell("Stealth"),
     },
   },
   {
     name = "Bar 1 in Stealth (keys 1 to =)",
     firstSlot = STEALTH_BAR_FIRST_SLOT,
     entries = {
-      spell("Cheap Shot"), spell("Garrote"), spell("Sap"), spell("Pick Pocket"), spell("Distract"), spell("Sinister Strike"),
-      spell("Evasion"), spell("Sprint"), spell("Throw"), false, false, spell("Stealth"),
+      spell("Cheap Shot"), byMainHand("Ambush", "Garrote"), spell("Sap"), spell("Pick Pocket"), spell("Distract"), spell("Sinister Strike"),
+      spell("Evasion"), spell("Sprint"), spell("Throw"), spell("Garrote"), false, spell("Stealth"),
     },
   },
   {
@@ -35,7 +42,7 @@ local ROGUE_LAYOUT = {
     bindingPrefix = "MULTIACTIONBAR1BUTTON",
     entries = {
       spell("Vanish"), spell("Stoneform"), firstCarried(BANDAGE_ITEM_IDS, "Bandage"), firstCarried(HEALING_POTION_ITEM_IDS, "Healing Potion"),
-      spell("Shank"), spell("Pick Lock"), spell("Find Minerals"), item(HEARTHSTONE_ITEM_ID, "Hearthstone"),
+      spell("Gouge"), byMainHand("Kidney Shot", "Rupture"), spell("Find Minerals"), item(HEARTHSTONE_ITEM_ID, "Hearthstone"),
       false, false, false, false,
     },
   },
@@ -57,6 +64,14 @@ local function findCarriedItemId(itemIds)
   return nil
 end
 
+local function hasDaggerInMainHand()
+  local itemId = GetInventoryItemID("player", MAIN_HAND_INVENTORY_SLOT)
+  if not itemId then return false end
+  local readItemInfo = (C_Item and C_Item.GetItemInfoInstant) or GetItemInfoInstant
+  local _, _, _, _, _, itemClassId, itemSubclassId = readItemInfo(itemId)
+  return itemClassId == WEAPON_ITEM_CLASS_ID and itemSubclassId == DAGGER_ITEM_SUBCLASS_ID
+end
+
 local function pickUpSpell(spellName)
   local pickup = (C_Spell and C_Spell.PickupSpell) or PickupSpell
   pcall(pickup, spellName)
@@ -71,6 +86,18 @@ local function pickUpEntry(entry)
   if entry.spellName then
     pickUpSpell(entry.spellName)
     return entry.spellName
+  end
+  if entry.daggerSpellName then
+    local spellName = hasDaggerInMainHand() and entry.daggerSpellName or entry.otherSpellName
+    pickUpSpell(spellName)
+    return spellName
+  end
+  if entry.knownSpellNames then
+    for _, spellName in ipairs(entry.knownSpellNames) do
+      pickUpSpell(spellName)
+      if GetCursorInfo() then break end
+    end
+    return entry.label
   end
   local itemId = entry.itemId or findCarriedItemId(entry.carriedItemIds)
   if itemId and countCarried(itemId) > 0 then pickUpItem(itemId) end
