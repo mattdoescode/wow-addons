@@ -57,9 +57,9 @@
           "slot": 9
         },
         {
-          "actionId": 6768,
+          "actionId": 13877,
           "actionType": "spell",
-          "name": "Feint",
+          "name": "Blade Flurry",
           "slot": 10
         },
         {
@@ -115,6 +115,12 @@
           "actionType": "item",
           "name": "Rough Sharpening Stone",
           "slot": 42
+        },
+        {
+          "actionId": 2481,
+          "actionType": "spell",
+          "name": "Find Treasure",
+          "slot": 44
         },
         {
           "actionId": 1251,
@@ -207,9 +213,9 @@
           "slot": 63
         },
         {
-          "actionId": 1710,
+          "actionId": 929,
           "actionType": "item",
-          "name": "Greater Healing Potion",
+          "name": "Healing Potion",
           "slot": 64
         },
         {
@@ -399,7 +405,7 @@
       ],
       "bags": [
         {
-          "freeSlots": 10,
+          "freeSlots": 7,
           "index": 0,
           "items": [
             {
@@ -484,6 +490,28 @@
               "verdict": "vendor"
             },
             {
+              "count": 2,
+              "icon": 134298,
+              "id": 3931,
+              "isBound": false,
+              "itemLevel": 1,
+              "link": "|cnIQ0:|Hitem:3931::::::::31:1488:::::::::|h[Poisoned Spider Fang]|h|r",
+              "marketValueInCopper": 198,
+              "name": "Poisoned Spider Fang",
+              "quality": 0,
+              "requiredLevel": 0,
+              "slot": 4,
+              "subType": "Junk",
+              "tooltipLines": [
+                "Sell Price: 3|A:coin-silver:14:14:2:0|a 70|A:coin-copper:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.02g|r"
+              ],
+              "type": "Miscellaneous",
+              "vendorPriceInCopper": 185,
+              "verdict": "vendor"
+            },
+            {
               "count": 1,
               "icon": 133748,
               "id": 12346,
@@ -502,6 +530,27 @@
                 "Sell or List"
               ],
               "type": "Quest",
+              "vendorPriceInCopper": 0,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 134328,
+              "id": 7907,
+              "isBound": true,
+              "itemLevel": 16,
+              "link": "|cnIQ1:|Hitem:7907::::::::31:1488:::::::::|h[Certificate of Thievery]|h|r",
+              "name": "Certificate of Thievery",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 6,
+              "subType": "Junk",
+              "tooltipLines": [
+                "Soulbound",
+                "Unique",
+                "<Right Click to Read>"
+              ],
+              "type": "Miscellaneous",
               "vendorPriceInCopper": 0,
               "verdict": "vendor"
             },
@@ -576,6 +625,32 @@
               ],
               "type": "Consumable",
               "vendorPriceInCopper": 10,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 134583,
+              "id": 2906,
+              "isBound": true,
+              "itemLevel": 28,
+              "link": "|cnIQ2:|Hitem:2906::::::::31:1488::11:::::::|h[Darkshire Mail Leggings]|h|r",
+              "name": "Darkshire Mail Leggings",
+              "quality": 2,
+              "requiredLevel": 0,
+              "slot": 10,
+              "subType": "Mail",
+              "tooltipLines": [
+                "Soulbound",
+                "Legs",
+                "168 Armor",
+                "+7 Strength",
+                "+7 Spirit",
+                "Durability 75 / 75",
+                "Sell Price: 22|A:coin-silver:14:14:2:0|a 27|A:coin-copper:14:14:2:0|a",
+                "Sell or List"
+              ],
+              "type": "Armor",
+              "vendorPriceInCopper": 2227,
               "verdict": "vendor"
             },
             {
@@ -936,7 +1011,7 @@
           "slots": 12
         },
         {
-          "freeSlots": 1,
+          "freeSlots": 2,
           "id": 5765,
           "index": 2,
           "items": [
@@ -1153,27 +1228,6 @@
               "type": "Quest",
               "vendorPriceInCopper": 0,
               "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 132943,
-              "id": 3628,
-              "isBound": true,
-              "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:3628::::::::31:1488:::::::::|h[Hand of Dextren Ward]|h|r",
-              "name": "Hand of Dextren Ward",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 12,
-              "subType": "Quest",
-              "tooltipLines": [
-                "Quest Item",
-                "Unique",
-                "Sell or List"
-              ],
-              "type": "Quest",
-              "vendorPriceInCopper": 0,
-              "verdict": "vendor"
             }
           ],
           "name": "Black Silk Pack",
@@ -1308,7 +1362,7 @@
           "slots": 12
         },
         {
-          "freeSlots": 5,
+          "freeSlots": 0,
           "id": 253664,
           "index": 5,
           "items": [
@@ -1333,6 +1387,121 @@
               "type": "Consumable",
               "vendorPriceInCopper": 0,
               "verdict": "auction"
+            },
+            {
+              "count": 4,
+              "icon": 134566,
+              "id": 2770,
+              "isBound": false,
+              "itemLevel": 10,
+              "link": "|cnIQ1:|Hitem:2770::::::::31:1488:::::::::|h[Copper Ore]|h|r",
+              "marketValueInCopper": 159,
+              "name": "Copper Ore",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 2,
+              "subType": "Metal & Stone",
+              "tooltipLines": [
+                "Crafting Reagent",
+                "Sell Price: 20|A:coin-copper:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
+              ],
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 5,
+              "verdict": "vendor"
+            },
+            {
+              "count": 4,
+              "icon": 135232,
+              "id": 2835,
+              "isBound": false,
+              "itemLevel": 5,
+              "link": "|cnIQ1:|Hitem:2835::::::::31:1488:::::::::|h[Rough Stone]|h|r",
+              "marketValueInCopper": 11,
+              "name": "Rough Stone",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 3,
+              "subType": "Metal & Stone",
+              "tooltipLines": [
+                "Crafting Reagent",
+                "Sell Price: 8|A:coin-copper:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
+              ],
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 2,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 132911,
+              "id": 2592,
+              "isBound": false,
+              "itemLevel": 15,
+              "link": "|cnIQ1:|Hitem:2592::::::::31:1488:::::::::|h[Wool Cloth]|h|r",
+              "marketValueInCopper": 142,
+              "name": "Wool Cloth",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 4,
+              "subType": "Cloth",
+              "tooltipLines": [
+                "Crafting Reagent",
+                "Sell Price: 33|A:coin-copper:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
+              ],
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 33,
+              "verdict": "vendor"
+            },
+            {
+              "count": 3,
+              "icon": 132889,
+              "id": 2589,
+              "isBound": false,
+              "itemLevel": 5,
+              "link": "|cnIQ1:|Hitem:2589::::::::31:1488:::::::::|h[Linen Cloth]|h|r",
+              "marketValueInCopper": 25,
+              "name": "Linen Cloth",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 5,
+              "subType": "Cloth",
+              "tooltipLines": [
+                "Crafting Reagent",
+                "Sell Price: 39|A:coin-copper:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
+              ],
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 13,
+              "verdict": "vendor"
+            },
+            {
+              "count": 2,
+              "icon": 134437,
+              "id": 3174,
+              "isBound": false,
+              "itemLevel": 10,
+              "link": "|cnIQ1:|Hitem:3174::::::::31:1488:::::::::|h[Spider Ichor]|h|r",
+              "marketValueInCopper": 28,
+              "name": "Spider Ichor",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 6,
+              "subType": "Cooking",
+              "tooltipLines": [
+                "Crafting Reagent",
+                "Sell Price: 32|A:coin-copper:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
+              ],
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 16,
+              "verdict": "vendor"
             }
           ],
           "name": "Linen Reagent Bag",
@@ -1706,6 +1875,10 @@
           "title": "The Unsent Letter"
         },
         {
+          "id": 377,
+          "title": "Crime and Punishment"
+        },
+        {
           "id": 385,
           "title": "Crocolisk Hunting"
         },
@@ -1980,6 +2153,10 @@
         {
           "id": 2281,
           "title": "Redridge Rendezvous"
+        },
+        {
+          "id": 2282,
+          "title": "Alther's Mill"
         },
         {
           "id": 2298,
@@ -2502,7 +2679,7 @@
       "equipment": [
         {
           "count": 1,
-          "durability": 50,
+          "durability": 49,
           "durabilityMax": 50,
           "icon": 133117,
           "id": 4052,
@@ -2592,7 +2769,7 @@
         },
         {
           "count": 1,
-          "durability": 46,
+          "durability": 45,
           "durabilityMax": 60,
           "icon": 134587,
           "id": 14574,
@@ -2782,7 +2959,7 @@
         "realm": "Forever",
         "restedXp": 7684,
         "sex": "Male",
-        "xp": 21707,
+        "xp": 26950,
         "xpMax": 50800
       },
       "lastTrainerVisit": {
@@ -2791,13 +2968,13 @@
         "trainerName": "Woo Ping"
       },
       "location": {
-        "subZone": "Lakeshire",
-        "zone": "Redridge Mountains"
+        "subZone": "",
+        "zone": "Westfall"
       },
-      "money": 242416,
+      "money": 242254,
       "played": {
-        "levelSeconds": 5558,
-        "totalSeconds": 281522
+        "levelSeconds": 6137,
+        "totalSeconds": 282101
       },
       "professionRecipes": {},
       "professionSpells": [
@@ -3049,28 +3226,6 @@
           ],
           "title": "You're Hired!",
           "zone": "Redridge Mountains"
-        },
-        {
-          "id": 0,
-          "isComplete": false,
-          "isHeader": true,
-          "level": 0,
-          "objectives": {},
-          "title": "The Stockade"
-        },
-        {
-          "id": 377,
-          "isComplete": true,
-          "isHeader": false,
-          "level": 26,
-          "objectives": [
-            {
-              "isFinished": true,
-              "text": "1/1 Hand of Dextren Ward"
-            }
-          ],
-          "title": "Crime and Punishment",
-          "zone": "The Stockade"
         },
         {
           "id": 0,
@@ -3353,20 +3508,6 @@
           "title": "Rogue"
         },
         {
-          "id": 2282,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 20,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "0/1 Token of Thievery"
-            }
-          ],
-          "title": "Alther's Mill",
-          "zone": "Rogue"
-        },
-        {
           "id": 2359,
           "isComplete": false,
           "isHeader": false,
@@ -3432,15 +3573,15 @@
           "min": 3000,
           "name": "Alliance",
           "standingLabel": "Friendly",
-          "value": 6195
+          "value": 6220
         },
         {
           "isHeader": false,
-          "max": 9000,
-          "min": 3000,
+          "max": 21000,
+          "min": 9000,
           "name": "Darnassus",
-          "standingLabel": "Friendly",
-          "value": 8996
+          "standingLabel": "Honored",
+          "value": 9021
         },
         {
           "isHeader": false,
@@ -3448,7 +3589,7 @@
           "min": 9000,
           "name": "Gnomeregan Exiles",
           "standingLabel": "Honored",
-          "value": 9918
+          "value": 9943
         },
         {
           "isHeader": false,
@@ -3456,7 +3597,7 @@
           "min": 9000,
           "name": "Ironforge",
           "standingLabel": "Honored",
-          "value": 12148
+          "value": 12173
         },
         {
           "isHeader": false,
@@ -3464,7 +3605,7 @@
           "min": 9000,
           "name": "Stormwind",
           "standingLabel": "Honored",
-          "value": 9681
+          "value": 9781
         },
         {
           "isHeader": true,
@@ -3515,8 +3656,8 @@
           "value": 700
         }
       ],
-      "savedAt": "2026-12-27 23:09:48",
-      "savedAtEpoch": 1798430988,
+      "savedAt": "2026-12-27 23:40:42",
+      "savedAtEpoch": 1798432842,
       "sectionErrors": {},
       "skills": [
         {
@@ -3818,7 +3959,7 @@
           "modifier": 0,
           "name": "Lockpicking",
           "parentSkillLineID": 0,
-          "rank": 3,
+          "rank": 81,
           "rankCost": 0,
           "skillID": 633,
           "skillLineCategoryID": 9,
@@ -4405,33 +4546,33 @@
         }
       ],
       "stats": {
-        "agility": 87,
-        "armor": 1008,
-        "attackPower": 244,
+        "agility": 76,
+        "armor": 723,
+        "attackPower": 222,
         "blockChance": 0,
-        "critChance": 6.450200080871582,
-        "dodgeChance": 15.86910057067871,
+        "critChance": 5.629600048065186,
+        "dodgeChance": 14.22679996490479,
         "health": null,
-        "healthMax": 1956,
-        "intellect": 53,
+        "healthMax": 1791,
+        "intellect": 42,
         "parryChance": 4.880000114440918,
         "power": null,
         "powerMax": 100,
         "powerType": "ENERGY",
-        "rangedAttackPower": 239,
-        "rangedCritChance": 5.93019962310791,
+        "rangedAttackPower": 217,
+        "rangedCritChance": 5.109599590301514,
         "resistances": {
-          "Arcane": 14,
-          "Fire": 14,
-          "Frost": 14,
+          "Arcane": 0,
+          "Fire": 0,
+          "Frost": 0,
           "Holy": 0,
-          "Nature": 14,
-          "Shadow": 14
+          "Nature": 0,
+          "Shadow": 0
         },
         "spellCritChance": 0,
-        "spirit": 56,
-        "stamina": 99,
-        "strength": 61
+        "spirit": 45,
+        "stamina": 88,
+        "strength": 50
       },
       "talents": [
         {
@@ -4509,6 +4650,6 @@
       ]
     }
   },
-  "generatedAt": "2026-12-28T04:09:50+00:00",
+  "generatedAt": "2026-12-28T04:40:44+00:00",
   "player": "matt"
 }
