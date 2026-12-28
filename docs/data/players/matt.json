@@ -433,7 +433,7 @@
       ],
       "bags": [
         {
-          "freeSlots": 5,
+          "freeSlots": 1,
           "index": 0,
           "items": [
             {
@@ -480,7 +480,6 @@
                 "Soulbound",
                 "Unique",
                 "Use: Returns you to Thunderbrew Distillery.  Speak to an Innkeeper in a different place to change your home location. (1 Hr Cooldown)",
-                "Cooldown remaining: 6 Min 11 Sec",
                 "Sell or List"
               ],
               "type": "Miscellaneous",
@@ -512,29 +511,6 @@
               ],
               "type": "Weapon",
               "vendorPriceInCopper": 5435,
-              "verdict": "vendor"
-            },
-            {
-              "count": 5,
-              "icon": 132832,
-              "id": 6889,
-              "isBound": false,
-              "itemLevel": 5,
-              "link": "|cnIQ1:|Hitem:6889::::::::31:1488:::::::::|h[Small Egg]|h|r",
-              "marketValueInCopper": 170,
-              "name": "Small Egg",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 4,
-              "subType": "Cooking",
-              "tooltipLines": [
-                "Crafting Reagent",
-                "Sell Price: 20|A:coin-copper:14:14:2:0|a",
-                "Sell or List",
-                "|cff999999Vendor 0.00g|r"
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 4,
               "verdict": "vendor"
             },
             {
@@ -699,25 +675,51 @@
               "verdict": "vendor"
             },
             {
-              "count": 5,
-              "icon": 134018,
-              "id": 21254,
-              "isBound": true,
-              "itemLevel": 55,
-              "link": "|cnIQ1:|Hitem:21254::::::::31:1488:::::::::|h[Winter Veil Cookie]|h|r",
-              "name": "Winter Veil Cookie",
+              "count": 19,
+              "icon": 133849,
+              "id": 2928,
+              "isBound": false,
+              "itemLevel": 20,
+              "link": "|cnIQ1:|Hitem:2928::::::::31:1488:::::::::|h[Dust of Decay]|h|r",
+              "marketValueInCopper": 39,
+              "name": "Dust of Decay",
               "quality": 1,
               "requiredLevel": 0,
               "slot": 12,
-              "subType": "Food & Drink",
+              "subType": "Reagent",
               "tooltipLines": [
-                "Soulbound",
-                "Use: Restores 2% of your health per second for 24 sec.  Must remain seated while eating.  If you spend at least 10 seconds eating you will become well fed and gain Stamina and Spirit for 15 min.",
-                "\"Fresh from the oven.\"",
-                "Sell or List"
+                "Classes: Rogue",
+                "\"Used by rogues to brew poison.\"",
+                "Sell Price: 95|A:coin-copper:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
               ],
-              "type": "Consumable",
-              "vendorPriceInCopper": 0,
+              "type": "Miscellaneous",
+              "vendorPriceInCopper": 5,
+              "verdict": "vendor"
+            },
+            {
+              "count": 20,
+              "icon": 133849,
+              "id": 2928,
+              "isBound": false,
+              "itemLevel": 20,
+              "link": "|cnIQ1:|Hitem:2928::::::::31:1488:::::::::|h[Dust of Decay]|h|r",
+              "marketValueInCopper": 39,
+              "name": "Dust of Decay",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 13,
+              "subType": "Reagent",
+              "tooltipLines": [
+                "Classes: Rogue",
+                "\"Used by rogues to brew poison.\"",
+                "Sell Price: 1|A:coin-silver:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
+              ],
+              "type": "Miscellaneous",
+              "vendorPriceInCopper": 5,
               "verdict": "vendor"
             },
             {
@@ -762,6 +764,54 @@
               "verdict": "vendor"
             },
             {
+              "count": 20,
+              "icon": 133849,
+              "id": 2928,
+              "isBound": false,
+              "itemLevel": 20,
+              "link": "|cnIQ1:|Hitem:2928::::::::31:1488:::::::::|h[Dust of Decay]|h|r",
+              "marketValueInCopper": 39,
+              "name": "Dust of Decay",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 16,
+              "subType": "Reagent",
+              "tooltipLines": [
+                "Classes: Rogue",
+                "\"Used by rogues to brew poison.\"",
+                "Sell Price: 1|A:coin-silver:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
+              ],
+              "type": "Miscellaneous",
+              "vendorPriceInCopper": 5,
+              "verdict": "vendor"
+            },
+            {
+              "count": 20,
+              "icon": 133849,
+              "id": 2928,
+              "isBound": false,
+              "itemLevel": 20,
+              "link": "|cnIQ1:|Hitem:2928::::::::31:1488:::::::::|h[Dust of Decay]|h|r",
+              "marketValueInCopper": 39,
+              "name": "Dust of Decay",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 17,
+              "subType": "Reagent",
+              "tooltipLines": [
+                "Classes: Rogue",
+                "\"Used by rogues to brew poison.\"",
+                "Sell Price: 1|A:coin-silver:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
+              ],
+              "type": "Miscellaneous",
+              "vendorPriceInCopper": 5,
+              "verdict": "vendor"
+            },
+            {
               "count": 1,
               "icon": 133057,
               "id": 5956,
@@ -784,6 +834,53 @@
               ],
               "type": "Weapon",
               "vendorPriceInCopper": 3,
+              "verdict": "vendor"
+            },
+            {
+              "count": 20,
+              "icon": 133849,
+              "id": 2928,
+              "isBound": false,
+              "itemLevel": 20,
+              "link": "|cnIQ1:|Hitem:2928::::::::31:1488:::::::::|h[Dust of Decay]|h|r",
+              "marketValueInCopper": 39,
+              "name": "Dust of Decay",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 19,
+              "subType": "Reagent",
+              "tooltipLines": [
+                "Classes: Rogue",
+                "\"Used by rogues to brew poison.\"",
+                "Sell Price: 1|A:coin-silver:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
+              ],
+              "type": "Miscellaneous",
+              "vendorPriceInCopper": 5,
+              "verdict": "vendor"
+            },
+            {
+              "count": 16,
+              "icon": 132273,
+              "id": 6947,
+              "isBound": true,
+              "itemLevel": 20,
+              "link": "|cnIQ1:|Hitem:6947::::::::31:1488:::::::::|h[Instant Poison]|h|r",
+              "name": "Instant Poison",
+              "quality": 1,
+              "requiredLevel": 20,
+              "slot": 20,
+              "subType": "Other",
+              "tooltipLines": [
+                "Soulbound",
+                "Use: Coats a weapon with poison that lasts for 30 minutes.\r\nEach strike has a 20% chance of poisoning the enemy which instantly inflicts 16 to 20 Nature damage.  60 charges.",
+                "Classes: Rogue",
+                "Requires Level 20",
+                "Sell or List"
+              ],
+              "type": "Consumable",
+              "vendorPriceInCopper": 0,
               "verdict": "vendor"
             }
           ],
@@ -1344,7 +1441,7 @@
           "slots": 12
         },
         {
-          "freeSlots": 11,
+          "freeSlots": 1,
           "id": 5765,
           "index": 3,
           "items": [
@@ -1369,6 +1466,236 @@
               "type": "Miscellaneous",
               "vendorPriceInCopper": 0,
               "verdict": "vendor"
+            },
+            {
+              "count": 20,
+              "icon": 134865,
+              "id": 3372,
+              "isBound": false,
+              "itemLevel": 25,
+              "link": "|cnIQ1:|Hitem:3372::::::::31:1488:::::::::|h[Leaded Vial]|h|r",
+              "marketValueInCopper": 86,
+              "name": "Leaded Vial",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 2,
+              "subType": "Other",
+              "tooltipLines": [
+                "Crafting Reagent",
+                "Sell Price: 2|A:coin-silver:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
+              ],
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 10,
+              "verdict": "vendor"
+            },
+            {
+              "count": 20,
+              "icon": 134865,
+              "id": 3372,
+              "isBound": false,
+              "itemLevel": 25,
+              "link": "|cnIQ1:|Hitem:3372::::::::31:1488:::::::::|h[Leaded Vial]|h|r",
+              "marketValueInCopper": 86,
+              "name": "Leaded Vial",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 3,
+              "subType": "Other",
+              "tooltipLines": [
+                "Crafting Reagent",
+                "Sell Price: 2|A:coin-silver:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
+              ],
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 10,
+              "verdict": "vendor"
+            },
+            {
+              "count": 20,
+              "icon": 134865,
+              "id": 3372,
+              "isBound": false,
+              "itemLevel": 25,
+              "link": "|cnIQ1:|Hitem:3372::::::::31:1488:::::::::|h[Leaded Vial]|h|r",
+              "marketValueInCopper": 86,
+              "name": "Leaded Vial",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 4,
+              "subType": "Other",
+              "tooltipLines": [
+                "Crafting Reagent",
+                "Sell Price: 2|A:coin-silver:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
+              ],
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 10,
+              "verdict": "vendor"
+            },
+            {
+              "count": 20,
+              "icon": 134865,
+              "id": 3372,
+              "isBound": false,
+              "itemLevel": 25,
+              "link": "|cnIQ1:|Hitem:3372::::::::31:1488:::::::::|h[Leaded Vial]|h|r",
+              "marketValueInCopper": 86,
+              "name": "Leaded Vial",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 5,
+              "subType": "Other",
+              "tooltipLines": [
+                "Crafting Reagent",
+                "Sell Price: 2|A:coin-silver:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
+              ],
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 10,
+              "verdict": "vendor"
+            },
+            {
+              "count": 20,
+              "icon": 134865,
+              "id": 3372,
+              "isBound": false,
+              "itemLevel": 25,
+              "link": "|cnIQ1:|Hitem:3372::::::::31:1488:::::::::|h[Leaded Vial]|h|r",
+              "marketValueInCopper": 86,
+              "name": "Leaded Vial",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 6,
+              "subType": "Other",
+              "tooltipLines": [
+                "Crafting Reagent",
+                "Sell Price: 2|A:coin-silver:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
+              ],
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 10,
+              "verdict": "vendor"
+            },
+            {
+              "count": 19,
+              "icon": 134864,
+              "id": 3371,
+              "isBound": false,
+              "itemLevel": 1,
+              "link": "|cnIQ1:|Hitem:3371::::::::31:1488:::::::::|h[Empty Vial]|h|r",
+              "marketValueInCopper": 21,
+              "name": "Empty Vial",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 8,
+              "subType": "Other",
+              "tooltipLines": [
+                "Crafting Reagent",
+                "Sell Price: 19|A:coin-copper:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
+              ],
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 1,
+              "verdict": "vendor"
+            },
+            {
+              "count": 20,
+              "icon": 134864,
+              "id": 3371,
+              "isBound": false,
+              "itemLevel": 1,
+              "link": "|cnIQ1:|Hitem:3371::::::::31:1488:::::::::|h[Empty Vial]|h|r",
+              "marketValueInCopper": 21,
+              "name": "Empty Vial",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 9,
+              "subType": "Other",
+              "tooltipLines": [
+                "Crafting Reagent",
+                "Sell Price: 20|A:coin-copper:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
+              ],
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 1,
+              "verdict": "vendor"
+            },
+            {
+              "count": 20,
+              "icon": 134864,
+              "id": 3371,
+              "isBound": false,
+              "itemLevel": 1,
+              "link": "|cnIQ1:|Hitem:3371::::::::31:1488:::::::::|h[Empty Vial]|h|r",
+              "marketValueInCopper": 21,
+              "name": "Empty Vial",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 10,
+              "subType": "Other",
+              "tooltipLines": [
+                "Crafting Reagent",
+                "Sell Price: 20|A:coin-copper:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
+              ],
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 1,
+              "verdict": "vendor"
+            },
+            {
+              "count": 20,
+              "icon": 134864,
+              "id": 3371,
+              "isBound": false,
+              "itemLevel": 1,
+              "link": "|cnIQ1:|Hitem:3371::::::::31:1488:::::::::|h[Empty Vial]|h|r",
+              "marketValueInCopper": 21,
+              "name": "Empty Vial",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 11,
+              "subType": "Other",
+              "tooltipLines": [
+                "Crafting Reagent",
+                "Sell Price: 20|A:coin-copper:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
+              ],
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 1,
+              "verdict": "vendor"
+            },
+            {
+              "count": 20,
+              "icon": 134864,
+              "id": 3371,
+              "isBound": false,
+              "itemLevel": 1,
+              "link": "|cnIQ1:|Hitem:3371::::::::31:1488:::::::::|h[Empty Vial]|h|r",
+              "marketValueInCopper": 21,
+              "name": "Empty Vial",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 12,
+              "subType": "Other",
+              "tooltipLines": [
+                "Crafting Reagent",
+                "Sell Price: 20|A:coin-copper:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
+              ],
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 1,
+              "verdict": "vendor"
             }
           ],
           "name": "Black Silk Pack",
@@ -1376,10 +1703,33 @@
           "slots": 12
         },
         {
-          "freeSlots": 8,
+          "freeSlots": 6,
           "id": 5765,
           "index": 4,
           "items": [
+            {
+              "count": 20,
+              "icon": 132273,
+              "id": 6947,
+              "isBound": true,
+              "itemLevel": 20,
+              "link": "|cnIQ1:|Hitem:6947::::::::31:1488:::::::::|h[Instant Poison]|h|r",
+              "name": "Instant Poison",
+              "quality": 1,
+              "requiredLevel": 20,
+              "slot": 2,
+              "subType": "Other",
+              "tooltipLines": [
+                "Soulbound",
+                "Use: Coats a weapon with poison that lasts for 30 minutes.\r\nEach strike has a 20% chance of poisoning the enemy which instantly inflicts 16 to 20 Nature damage.  60 charges.",
+                "Classes: Rogue",
+                "Requires Level 20",
+                "Sell or List"
+              ],
+              "type": "Consumable",
+              "vendorPriceInCopper": 0,
+              "verdict": "vendor"
+            },
             {
               "count": 5,
               "icon": 134006,
@@ -1395,6 +1745,28 @@
               "tooltipLines": [
                 "Soulbound",
                 "Use: Restores 2% of your health per second for 25 sec.  Must remain seated while eating.",
+                "Sell or List"
+              ],
+              "type": "Consumable",
+              "vendorPriceInCopper": 0,
+              "verdict": "vendor"
+            },
+            {
+              "count": 5,
+              "icon": 134018,
+              "id": 21254,
+              "isBound": true,
+              "itemLevel": 55,
+              "link": "|cnIQ1:|Hitem:21254::::::::31:1488:::::::::|h[Winter Veil Cookie]|h|r",
+              "name": "Winter Veil Cookie",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 5,
+              "subType": "Food & Drink",
+              "tooltipLines": [
+                "Soulbound",
+                "Use: Restores 2% of your health per second for 24 sec.  Must remain seated while eating.  If you spend at least 10 seconds eating you will become well fed and gain Stamina and Spirit for 15 min.",
+                "\"Fresh from the oven.\"",
                 "Sell or List"
               ],
               "type": "Consumable",
@@ -1472,25 +1844,26 @@
           "index": 5,
           "items": [
             {
-              "count": 5,
-              "icon": 133644,
-              "id": 17194,
+              "count": 20,
+              "icon": 134865,
+              "id": 3372,
               "isBound": false,
-              "itemLevel": 5,
-              "link": "|cnIQ1:|Hitem:17194::::::::31:1488:::::::::|h[Holiday Spices]|h|r",
-              "marketValueInCopper": 14,
-              "name": "Holiday Spices",
+              "itemLevel": 25,
+              "link": "|cnIQ1:|Hitem:3372::::::::31:1488:::::::::|h[Leaded Vial]|h|r",
+              "marketValueInCopper": 86,
+              "name": "Leaded Vial",
               "quality": 1,
               "requiredLevel": 0,
               "slot": 1,
-              "subType": "Holiday",
+              "subType": "Other",
               "tooltipLines": [
                 "Crafting Reagent",
+                "Sell Price: 2|A:coin-silver:14:14:2:0|a",
                 "Sell or List",
                 "|cff999999Vendor 0.00g|r"
               ],
-              "type": "Miscellaneous",
-              "vendorPriceInCopper": 0,
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 10,
               "verdict": "vendor"
             },
             {
@@ -2412,6 +2785,10 @@
           "title": "Greatfather Winter is Here!"
         },
         {
+          "id": 7025,
+          "title": "Treats for Greatfather Winter"
+        },
+        {
           "id": 7062,
           "title": "The Reason for the Season"
         },
@@ -3086,9 +3463,9 @@
         "name": "Plow Cushion",
         "race": "Dwarf",
         "realm": "Forever",
-        "restedXp": 7928,
+        "restedXp": 8032,
         "sex": "Male",
-        "xp": 28100,
+        "xp": 29750,
         "xpMax": 50800
       },
       "lastTrainerVisit": {
@@ -3645,15 +4022,815 @@
         "trainerName": "Osborne the Night Man"
       },
       "location": {
-        "subZone": "Ironforge",
+        "subZone": "The Forlorn Cavern",
         "zone": "Ironforge"
       },
-      "money": 232966,
+      "money": 225664,
       "played": {
-        "levelSeconds": 11184,
-        "totalSeconds": 287148
+        "levelSeconds": 11325,
+        "totalSeconds": 287289
       },
       "professionRecipes": {
+        "Cooking": {
+          "maxSkillLevel": 75,
+          "professionName": "Cooking",
+          "recipes": [
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Baked Salmon",
+              "recipeId": 18247
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Barbecued Buzzard Wing",
+              "recipeId": 4094
+            },
+            {
+              "difficulty": "gray",
+              "isLearned": true,
+              "name": "Basic Campfire",
+              "recipeId": 1229737
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Bat Hachee",
+              "recipeId": 1250144
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Bear Brisket",
+              "recipeId": 1250151
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Bear Bruscitti",
+              "recipeId": 1250147
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Beer Basted Boar Ribs",
+              "recipeId": 2795
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Big Bear Steak",
+              "recipeId": 3397
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Blood Sausage",
+              "recipeId": 3371
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Boiled Clams",
+              "recipeId": 6499
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Breakfast Omelette",
+              "recipeId": 1250157
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": true,
+              "name": "Brilliant Smallfish",
+              "recipeId": 7751
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Briny Seafood Stew",
+              "recipeId": 1295805
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Bristle Whisker Catfish",
+              "recipeId": 7755
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Calcified Smoothie",
+              "recipeId": 1249966
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Carrion Surprise",
+              "recipeId": 15863
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": true,
+              "name": "Charred Wolf Meat",
+              "recipeId": 2538
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Clam Chowder",
+              "recipeId": 6501
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Clam Linguine",
+              "recipeId": 1250158
+            },
+            {
+              "difficulty": "gray",
+              "isLearned": false,
+              "name": "Cleansing Stew",
+              "recipeId": 1255241
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Cooked Crab Claw",
+              "recipeId": 2545
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Cooked Glossy Mightfish",
+              "recipeId": 18239
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Cookie's Feast",
+              "recipeId": 1262978
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Coyote Steak",
+              "recipeId": 2541
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Crab Cake",
+              "recipeId": 2544
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Crispy Bat Wing",
+              "recipeId": 15935
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Crispy Lizard Tail",
+              "recipeId": 6418
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Critter Cookie",
+              "recipeId": 1270632
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Crocolisk Gumbo",
+              "recipeId": 3373
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Crocolisk Steak",
+              "recipeId": 3370
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Curiously Tasty Omelet",
+              "recipeId": 3376
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Darkclaw Bisque",
+              "recipeId": 470359
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Dig Rat Stew",
+              "recipeId": 6417
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Dirge's Kickin' Chimaerok Chops",
+              "recipeId": 25659
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Dragonbreath Chili",
+              "recipeId": 15906
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Dry Pork Ribs",
+              "recipeId": 2546
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Egg Nog",
+              "recipeId": 21144
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Expert Campfire",
+              "recipeId": 1291341
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Filet o' Flank",
+              "recipeId": 1225759
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Filet of Redgill",
+              "recipeId": 18241
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Fillet of Frenzy",
+              "recipeId": 6415
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Flank au Poivre",
+              "recipeId": 1250146
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Giant Clam Scorcho",
+              "recipeId": 7213
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Giant Scrambled Eggs",
+              "recipeId": 1250155
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": true,
+              "name": "Gingerbread Cookie",
+              "recipeId": 21143
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Goblin Deviled Clams",
+              "recipeId": 6500
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Goldthorn Tea",
+              "recipeId": 13028
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Gooey Spider Cake",
+              "recipeId": 3377
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Goretusk Liver Pie",
+              "recipeId": 2542
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Grand Lobster Banquet",
+              "recipeId": 1225763
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Grilled Squid",
+              "recipeId": 18240
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Heavy Crocolisk Stew",
+              "recipeId": 24418
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Heavy Kodo Stew",
+              "recipeId": 15910
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": true,
+              "name": "Herb Baked Egg",
+              "recipeId": 8604
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Hot Lion Chops",
+              "recipeId": 3398
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Hot Smoked Bass",
+              "recipeId": 18242
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Hot Wolf Ribs",
+              "recipeId": 15856
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Iron Oven",
+              "recipeId": 1263067
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Journeyman Campfire",
+              "recipeId": 1283400
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Jungle Stew",
+              "recipeId": 15861
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Kaldorei Spider Kabob",
+              "recipeId": 6412
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Lean Venison",
+              "recipeId": 6419
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Lean Wolf Steak",
+              "recipeId": 15853
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Lobster Stew",
+              "recipeId": 18245
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Loch Frenzy Delight",
+              "recipeId": 7754
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Longjaw Mud Snapper",
+              "recipeId": 7753
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Mightfish Steak",
+              "recipeId": 18246
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Mithril Headed Trout",
+              "recipeId": 20916
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Monster Omelet",
+              "recipeId": 15933
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Mrrggl Smrrthle",
+              "recipeId": 1249965
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Murloc Fin Soup",
+              "recipeId": 3372
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Mystery Stew",
+              "recipeId": 15865
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Nightfin Soup",
+              "recipeId": 18243
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Peace Tea",
+              "recipeId": 1249957
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Pincer Bites",
+              "recipeId": 1270635
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Plain Ol' Paletusk",
+              "recipeId": 1295834
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Plated Armorfish",
+              "recipeId": 1319313
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Poached Sunscale Salmon",
+              "recipeId": 18244
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Prehistoric Pulled Raptor",
+              "recipeId": 1250152
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Prowler Steak",
+              "recipeId": 1225758
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Raging Raptor Ribs",
+              "recipeId": 1250150
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Rainbow Fin Albacore",
+              "recipeId": 7827
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Raptor Rouladen",
+              "recipeId": 1250153
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Redridge Goulash",
+              "recipeId": 2547
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Roast Raptor",
+              "recipeId": 15855
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": true,
+              "name": "Roasted Boar Meat",
+              "recipeId": 2540
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Roasted Kodo Meat",
+              "recipeId": 6414
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Rockscale Cod",
+              "recipeId": 7828
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Root Tea",
+              "recipeId": 1249959
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Royal Tea",
+              "recipeId": 1249958
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Runn Tum Tuber Surprise",
+              "recipeId": 22761
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Sage's Tea",
+              "recipeId": 1249962
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Sagefish Delight",
+              "recipeId": 25954
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Savory Deviate Delight",
+              "recipeId": 8238
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Savory Stag Sliders",
+              "recipeId": 1250142
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Savory Turtle Stew",
+              "recipeId": 1250145
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Savory Whimsyfin Delight",
+              "recipeId": 1252566
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Scorpid Surprise",
+              "recipeId": 6413
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Seasoned Wolf Kabob",
+              "recipeId": 2549
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Skywall Souffle",
+              "recipeId": 1270633
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Slimy Smoothie",
+              "recipeId": 1249964
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Slitherskin Mackerel",
+              "recipeId": 7752
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Smoked Bear Meat",
+              "recipeId": 8607
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Smoked Desert Dumplings",
+              "recipeId": 24801
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Smoked Redgill",
+              "recipeId": 470370
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Smoked Sagefish",
+              "recipeId": 25704
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Soaring Pamplona",
+              "recipeId": 1250143
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Soothing Turtle Bisque",
+              "recipeId": 3400
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Specklefin Feast",
+              "recipeId": 1225762
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Spiced Chili Crab",
+              "recipeId": 15915
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Spiced Wolf Meat",
+              "recipeId": 2539
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Spicy Smoothie",
+              "recipeId": 1249967
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Spider Sausage",
+              "recipeId": 21175
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Spinefin Halibut",
+              "recipeId": 1247741
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Spotted Yellowtail",
+              "recipeId": 18238
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Steaming Stag Steak",
+              "recipeId": 1250148
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Strider Stew",
+              "recipeId": 6416
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Succulent Pork Ribs",
+              "recipeId": 2548
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Sunny Tea",
+              "recipeId": 1249961
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Sunrise Omelette",
+              "recipeId": 1225760
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Sweetpaw Jam",
+              "recipeId": 1294014
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Swiftstrike Steak",
+              "recipeId": 1250149
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Tasty Lion Steak",
+              "recipeId": 3399
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Tasty Raptor Bites",
+              "recipeId": 1250156
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Tender Wolf Steak",
+              "recipeId": 22480
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Thistle Tea",
+              "recipeId": 9513
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Triage Tea",
+              "recipeId": 1249960
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Twice-Spiced Raptor Slice",
+              "recipeId": 1250154
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Undermine Clam Chowder",
+              "recipeId": 20626
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Venomous Smoothie",
+              "recipeId": 1249963
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Westfall Stew",
+              "recipeId": 2543
+            },
+            {
+              "difficulty": "orange",
+              "isLearned": false,
+              "name": "Wicked Smoothie",
+              "recipeId": 1249968
+            }
+          ],
+          "savedAt": "2026-12-28 00:56:38",
+          "skillLevel": 12
+        },
         "Poisons": {
           "maxSkillLevel": 155,
           "professionName": "Poisons",
@@ -3672,7 +4849,7 @@
             },
             {
               "difficulty": "orange",
-              "isLearned": false,
+              "isLearned": true,
               "name": "Crippling Poison",
               "recipeId": 3420
             },
@@ -3815,8 +4992,8 @@
               "recipeId": 13230
             }
           ],
-          "savedAt": "2026-12-28 00:07:37",
-          "skillLevel": 1
+          "savedAt": "2026-12-28 00:58:45",
+          "skillLevel": 37
         }
       },
       "professionSpells": [
@@ -4039,6 +5216,32 @@
           "isHeader": true,
           "level": 0,
           "objectives": {},
+          "title": "Ironforge"
+        },
+        {
+          "id": 1453,
+          "isComplete": true,
+          "isHeader": false,
+          "level": 33,
+          "objectives": {},
+          "title": "Reclaimers' Business in Desolace",
+          "zone": "Ironforge"
+        },
+        {
+          "id": 707,
+          "isComplete": true,
+          "isHeader": false,
+          "level": 37,
+          "objectives": {},
+          "title": "Ironband Wants You!",
+          "zone": "Ironforge"
+        },
+        {
+          "id": 0,
+          "isComplete": false,
+          "isHeader": true,
+          "level": 0,
+          "objectives": {},
           "title": "Redridge Mountains"
         },
         {
@@ -4068,6 +5271,28 @@
           ],
           "title": "You're Hired!",
           "zone": "Redridge Mountains"
+        },
+        {
+          "id": 0,
+          "isComplete": false,
+          "isHeader": true,
+          "level": 0,
+          "objectives": {},
+          "title": "Scarlet Monastery"
+        },
+        {
+          "id": 1050,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 38,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/1 Mythology of the Titans"
+            }
+          ],
+          "title": "Mythology of the Titans",
+          "zone": "Scarlet Monastery"
         },
         {
           "id": 0,
@@ -4388,24 +5613,6 @@
           "objectives": {},
           "title": "Stolen Winter Veil Treats",
           "zone": "Seasonal"
-        },
-        {
-          "id": 7025,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 60,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "0/5 Gingerbread Cookie"
-            },
-            {
-              "isFinished": false,
-              "text": "0/1 Ice Cold Milk"
-            }
-          ],
-          "title": "Treats for Greatfather Winter",
-          "zone": "Seasonal"
         }
       ],
       "reputations": [
@@ -4455,7 +5662,23 @@
           "min": 0,
           "name": "Steamwheedle Cartel",
           "standingLabel": "Neutral",
-          "value": 500
+          "value": 525
+        },
+        {
+          "isHeader": false,
+          "max": 3000,
+          "min": 0,
+          "name": "Booty Bay",
+          "standingLabel": "Neutral",
+          "value": 525
+        },
+        {
+          "isHeader": false,
+          "max": 3000,
+          "min": 0,
+          "name": "Everlook",
+          "standingLabel": "Neutral",
+          "value": 525
         },
         {
           "isHeader": false,
@@ -4463,7 +5686,23 @@
           "min": 0,
           "name": "Gadgetzan",
           "standingLabel": "Neutral",
-          "value": 600
+          "value": 625
+        },
+        {
+          "isHeader": false,
+          "max": 3000,
+          "min": 0,
+          "name": "Powderfuse",
+          "standingLabel": "Neutral",
+          "value": 525
+        },
+        {
+          "isHeader": false,
+          "max": 3000,
+          "min": 0,
+          "name": "Ratchet",
+          "standingLabel": "Neutral",
+          "value": 525
         },
         {
           "isHeader": true,
@@ -4498,8 +5737,8 @@
           "value": 700
         }
       ],
-      "savedAt": "2026-12-28 00:38:54",
-      "savedAtEpoch": 1798436334,
+      "savedAt": "2026-12-28 00:58:46",
+      "savedAtEpoch": 1798437526,
       "sectionErrors": {},
       "skills": [
         {
@@ -4693,7 +5932,7 @@
           "modifier": 0,
           "name": "Cooking",
           "parentSkillLineID": 185,
-          "rank": 7,
+          "rank": 12,
           "rankCost": 0,
           "skillID": 2939,
           "skillLineCategoryID": 9,
@@ -4711,7 +5950,7 @@
           "modifier": 0,
           "name": "Cooking",
           "parentSkillLineID": 0,
-          "rank": 7,
+          "rank": 12,
           "rankCost": 0,
           "skillID": 185,
           "skillLineCategoryID": 9,
@@ -4819,7 +6058,7 @@
           "modifier": 0,
           "name": "Poisons",
           "parentSkillLineID": 0,
-          "rank": 1,
+          "rank": 37,
           "rankCost": 0,
           "skillID": 40,
           "skillLineCategoryID": 9,
@@ -4837,7 +6076,7 @@
           "modifier": 0,
           "name": "Poisons",
           "parentSkillLineID": 40,
-          "rank": 1,
+          "rank": 37,
           "rankCost": 0,
           "skillID": 2988,
           "skillLineCategoryID": 9,
@@ -5426,7 +6665,7 @@
       "stats": {
         "agility": 61,
         "armor": 693,
-        "attackPower": 347,
+        "attackPower": 387,
         "blockChance": 0,
         "critChance": 14.51059913635254,
         "dodgeChance": 12.02729988098145,
@@ -5528,6 +6767,6 @@
       ]
     }
   },
-  "generatedAt": "2026-12-28T05:38:58+00:00",
+  "generatedAt": "2026-12-28T05:58:52+00:00",
   "player": "matt"
 }
