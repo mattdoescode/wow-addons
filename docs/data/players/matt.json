@@ -405,40 +405,30 @@
       ],
       "bags": [
         {
-          "freeSlots": 6,
+          "freeSlots": 7,
           "index": 0,
           "items": [
             {
               "count": 1,
-              "icon": 134939,
-              "id": 253978,
+              "icon": 236994,
+              "id": 248686,
               "isBound": false,
-              "itemLevel": 30,
-              "link": "|cnIQ3:|Hitem:253978::::::::31:1488::1::1:28:5250:::::|h[Pattern: Filigreed Silky Circlet]|h|r",
-              "marketValueInCopper": 4971,
-              "name": "Pattern: Filigreed Silky Circlet",
-              "quality": 3,
-              "requiredLevel": 1,
+              "itemLevel": 1,
+              "link": "|cnIQ1:|Hitem:248686::::::::31:1488:::::::::|h[Waylaid Crate: Journeyman Herbs]|h|r",
+              "marketValueInCopper": 4305,
+              "name": "Waylaid Crate: Journeyman Herbs",
+              "quality": 1,
+              "requiredLevel": 10,
               "slot": 1,
-              "subType": "Tailoring",
+              "subType": "Other",
               "tooltipLines": [
-                "\nFiligreed Silky Circlet",
-                "Binds when picked up",
-                "Head",
-                "38 Armor",
-                "+12 Stamina",
-                "Equip: Increases damage done by Frost spells and effects by up to 14.",
-                "Requires Level 25",
-                "You haven't collected this appearance",
-                "Use: Teaches you how to craft Filigreed Silky Circlet.",
-                "Bolt of Silk Cloth (8), Fine Thread (4), Cerulean Dye, Spider's Silk (6)",
-                "Requires Tailoring (125)",
-                "Sell Price: 2|A:coin-silver:14:14:2:0|a 50|A:coin-copper:14:14:2:0|a",
+                "Use: Fill the crate with any bundle from the following list:|cnIQ1:\r\n- 10 Stranglekelp\r\n- 10 Bruiseweed\r\n- 10 Wild Steelbloom\r\n- 10 Grave Moss\r\n- 10 Kingsblood",
+                "Requires Level 10",
                 "Sell or List"
               ],
-              "type": "Recipe",
-              "vendorPriceInCopper": 250,
-              "verdict": "vendor"
+              "type": "Consumable",
+              "vendorPriceInCopper": 0,
+              "verdict": "auction"
             },
             {
               "count": 1,
@@ -456,7 +446,7 @@
                 "Soulbound",
                 "Unique",
                 "Use: Returns you to Thunderbrew Distillery.  Speak to an Innkeeper in a different place to change your home location. (1 Hr Cooldown)",
-                "Cooldown remaining: 52 Min 27 Sec",
+                "Cooldown remaining: 46 Min 56 Sec",
                 "Sell or List"
               ],
               "type": "Miscellaneous",
@@ -491,25 +481,26 @@
               "verdict": "vendor"
             },
             {
-              "count": 2,
-              "icon": 134298,
-              "id": 3931,
+              "count": 5,
+              "icon": 132832,
+              "id": 6889,
               "isBound": false,
-              "itemLevel": 1,
-              "link": "|cnIQ0:|Hitem:3931::::::::31:1488:::::::::|h[Poisoned Spider Fang]|h|r",
-              "marketValueInCopper": 198,
-              "name": "Poisoned Spider Fang",
-              "quality": 0,
+              "itemLevel": 5,
+              "link": "|cnIQ1:|Hitem:6889::::::::31:1488:::::::::|h[Small Egg]|h|r",
+              "marketValueInCopper": 171,
+              "name": "Small Egg",
+              "quality": 1,
               "requiredLevel": 0,
               "slot": 4,
-              "subType": "Junk",
+              "subType": "Cooking",
               "tooltipLines": [
-                "Sell Price: 3|A:coin-silver:14:14:2:0|a 70|A:coin-copper:14:14:2:0|a",
+                "Crafting Reagent",
+                "Sell Price: 20|A:coin-copper:14:14:2:0|a",
                 "Sell or List",
-                "|cff999999Vendor 0.02g|r"
+                "|cff999999Vendor 0.00g|r"
               ],
-              "type": "Miscellaneous",
-              "vendorPriceInCopper": 185,
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 4,
               "verdict": "vendor"
             },
             {
@@ -626,32 +617,6 @@
               ],
               "type": "Consumable",
               "vendorPriceInCopper": 10,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 134583,
-              "id": 2906,
-              "isBound": true,
-              "itemLevel": 28,
-              "link": "|cnIQ2:|Hitem:2906::::::::31:1488::11:::::::|h[Darkshire Mail Leggings]|h|r",
-              "name": "Darkshire Mail Leggings",
-              "quality": 2,
-              "requiredLevel": 0,
-              "slot": 10,
-              "subType": "Mail",
-              "tooltipLines": [
-                "Soulbound",
-                "Legs",
-                "168 Armor",
-                "+7 Strength",
-                "+7 Spirit",
-                "Durability 75 / 75",
-                "Sell Price: 22|A:coin-silver:14:14:2:0|a 27|A:coin-copper:14:14:2:0|a",
-                "Sell or List"
-              ],
-              "type": "Armor",
-              "vendorPriceInCopper": 2227,
               "verdict": "vendor"
             },
             {
@@ -1258,7 +1223,7 @@
           "slots": 12
         },
         {
-          "freeSlots": 8,
+          "freeSlots": 9,
           "id": 5765,
           "index": 3,
           "items": [
@@ -1283,28 +1248,6 @@
               "type": "Miscellaneous",
               "vendorPriceInCopper": 70,
               "verdict": "unknown"
-            },
-            {
-              "count": 1,
-              "icon": 134065,
-              "id": 5060,
-              "isBound": true,
-              "itemLevel": 15,
-              "link": "|cnIQ1:|Hitem:5060::::::::31:1488:::::::::|h[Thieves' Tools]|h|r",
-              "name": "Thieves' Tools",
-              "quality": 1,
-              "requiredLevel": 15,
-              "slot": 2,
-              "subType": "Reagent",
-              "tooltipLines": [
-                "Soulbound",
-                "Unique",
-                "Requires Level 15",
-                "Sell or List"
-              ],
-              "type": "Miscellaneous",
-              "vendorPriceInCopper": 0,
-              "verdict": "vendor"
             },
             {
               "count": 1,
@@ -1359,28 +1302,6 @@
           "items": [
             {
               "count": 1,
-              "icon": 236994,
-              "id": 248687,
-              "isBound": false,
-              "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:248687::::::::31:1488:::::::::|h[Waylaid Crate: Journeyman Ore]|h|r",
-              "marketValueInCopper": 85,
-              "name": "Waylaid Crate: Journeyman Ore",
-              "quality": 1,
-              "requiredLevel": 10,
-              "slot": 3,
-              "subType": "Other",
-              "tooltipLines": [
-                "Use: Fill the crate with any bundle from the following list:|cnIQ1:\r\n- 10 Silver Ore\r\n- 20 Iron Ore",
-                "Requires Level 10",
-                "Sell or List"
-              ],
-              "type": "Consumable",
-              "vendorPriceInCopper": 0,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
               "icon": 236996,
               "id": 248771,
               "isBound": true,
@@ -1420,6 +1341,28 @@
               "type": "Reagent",
               "vendorPriceInCopper": 0,
               "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 134065,
+              "id": 5060,
+              "isBound": true,
+              "itemLevel": 15,
+              "link": "|cnIQ1:|Hitem:5060::::::::31:1488:::::::::|h[Thieves' Tools]|h|r",
+              "name": "Thieves' Tools",
+              "quality": 1,
+              "requiredLevel": 15,
+              "slot": 8,
+              "subType": "Reagent",
+              "tooltipLines": [
+                "Soulbound",
+                "Unique",
+                "Requires Level 15",
+                "Sell or List"
+              ],
+              "type": "Miscellaneous",
+              "vendorPriceInCopper": 0,
+              "verdict": "vendor"
             }
           ],
           "name": "Black Silk Pack",
@@ -1427,10 +1370,33 @@
           "slots": 12
         },
         {
-          "freeSlots": 1,
+          "freeSlots": 0,
           "id": 253664,
           "index": 5,
           "items": [
+            {
+              "count": 10,
+              "icon": 134181,
+              "id": 2453,
+              "isBound": false,
+              "itemLevel": 20,
+              "link": "|cnIQ1:|Hitem:2453::::::::31:1488:::::::::|h[Bruiseweed]|h|r",
+              "marketValueInCopper": 56,
+              "name": "Bruiseweed",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 1,
+              "subType": "Herb",
+              "tooltipLines": [
+                "Crafting Reagent",
+                "Sell Price: 2|A:coin-silver:14:14:2:0|a 50|A:coin-copper:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
+              ],
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 25,
+              "verdict": "vendor"
+            },
             {
               "count": 4,
               "icon": 134566,
@@ -3000,7 +2966,7 @@
         "name": "Plow Cushion",
         "race": "Dwarf",
         "realm": "Forever",
-        "restedXp": 7710,
+        "restedXp": 7738,
         "sex": "Male",
         "xp": 26950,
         "xpMax": 50800
@@ -3014,10 +2980,10 @@
         "subZone": "Ironforge",
         "zone": "Ironforge"
       },
-      "money": 240015,
+      "money": 236901,
       "played": {
-        "levelSeconds": 7997,
-        "totalSeconds": 283961
+        "levelSeconds": 8705,
+        "totalSeconds": 284669
       },
       "professionRecipes": {},
       "professionSpells": [
@@ -3118,6 +3084,106 @@
           "isHeader": true,
           "level": 0,
           "objectives": {},
+          "title": "Arathi Basin"
+        },
+        {
+          "id": 8374,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 29,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/3 Arathi Basin Mark of Honor"
+            }
+          ],
+          "title": "Claiming Arathi Basin",
+          "zone": "Arathi Basin"
+        },
+        {
+          "id": 0,
+          "isComplete": false,
+          "isHeader": true,
+          "level": 0,
+          "objectives": {},
+          "title": "Ashenvale"
+        },
+        {
+          "id": 1010,
+          "isComplete": true,
+          "isHeader": false,
+          "level": 20,
+          "objectives": [
+            {
+              "isFinished": true,
+              "text": "5/5 Bathran's Hair"
+            }
+          ],
+          "title": "Bathran's Hair",
+          "zone": "Ashenvale"
+        },
+        {
+          "id": 1009,
+          "isComplete": true,
+          "isHeader": false,
+          "level": 25,
+          "objectives": [
+            {
+              "isFinished": true,
+              "text": "1/1 Ring of Zoram"
+            }
+          ],
+          "title": "Ruuzel",
+          "zone": "Ashenvale"
+        },
+        {
+          "id": 1026,
+          "isComplete": true,
+          "isHeader": false,
+          "level": 27,
+          "objectives": [
+            {
+              "isFinished": true,
+              "text": "1/1 Iron Shaft"
+            }
+          ],
+          "title": "Raene's Cleansing",
+          "zone": "Ashenvale"
+        },
+        {
+          "id": 1011,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 29,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/1 Bottle of Disease"
+            }
+          ],
+          "title": "Forsaken Diseases",
+          "zone": "Ashenvale"
+        },
+        {
+          "id": 1022,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 30,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/1 View the Tome of Mel'Thandris"
+            }
+          ],
+          "title": "The Howling Vale",
+          "zone": "Ashenvale"
+        },
+        {
+          "id": 0,
+          "isComplete": false,
+          "isHeader": true,
+          "level": 0,
+          "objectives": {},
           "title": "Duskwood"
         },
         {
@@ -3169,6 +3235,28 @@
           ],
           "title": "You're Hired!",
           "zone": "Redridge Mountains"
+        },
+        {
+          "id": 0,
+          "isComplete": false,
+          "isHeader": true,
+          "level": 0,
+          "objectives": {},
+          "title": "Warsong Gulch"
+        },
+        {
+          "id": 8399,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 29,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "1/3 Warsong Gulch Mark of Honor"
+            }
+          ],
+          "title": "Fight for Warsong Gulch",
+          "zone": "Warsong Gulch"
         },
         {
           "id": 0,
@@ -3426,128 +3514,6 @@
           "isHeader": true,
           "level": 0,
           "objectives": {},
-          "title": "Arathi Basin"
-        },
-        {
-          "id": 8374,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 29,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "0/3 Arathi Basin Mark of Honor"
-            }
-          ],
-          "title": "Claiming Arathi Basin",
-          "zone": "Arathi Basin"
-        },
-        {
-          "id": 0,
-          "isComplete": false,
-          "isHeader": true,
-          "level": 0,
-          "objectives": {},
-          "title": "Ashenvale"
-        },
-        {
-          "id": 1010,
-          "isComplete": true,
-          "isHeader": false,
-          "level": 20,
-          "objectives": [
-            {
-              "isFinished": true,
-              "text": "5/5 Bathran's Hair"
-            }
-          ],
-          "title": "Bathran's Hair",
-          "zone": "Ashenvale"
-        },
-        {
-          "id": 1009,
-          "isComplete": true,
-          "isHeader": false,
-          "level": 25,
-          "objectives": [
-            {
-              "isFinished": true,
-              "text": "1/1 Ring of Zoram"
-            }
-          ],
-          "title": "Ruuzel",
-          "zone": "Ashenvale"
-        },
-        {
-          "id": 1026,
-          "isComplete": true,
-          "isHeader": false,
-          "level": 27,
-          "objectives": [
-            {
-              "isFinished": true,
-              "text": "1/1 Iron Shaft"
-            }
-          ],
-          "title": "Raene's Cleansing",
-          "zone": "Ashenvale"
-        },
-        {
-          "id": 1011,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 29,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "0/1 Bottle of Disease"
-            }
-          ],
-          "title": "Forsaken Diseases",
-          "zone": "Ashenvale"
-        },
-        {
-          "id": 1022,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 30,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "0/1 View the Tome of Mel'Thandris"
-            }
-          ],
-          "title": "The Howling Vale",
-          "zone": "Ashenvale"
-        },
-        {
-          "id": 0,
-          "isComplete": false,
-          "isHeader": true,
-          "level": 0,
-          "objectives": {},
-          "title": "Warsong Gulch"
-        },
-        {
-          "id": 8399,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 29,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "1/3 Warsong Gulch Mark of Honor"
-            }
-          ],
-          "title": "Fight for Warsong Gulch",
-          "zone": "Warsong Gulch"
-        },
-        {
-          "id": 0,
-          "isComplete": false,
-          "isHeader": true,
-          "level": 0,
-          "objectives": {},
           "title": "Rogue"
         },
         {
@@ -3699,8 +3665,8 @@
           "value": 700
         }
       ],
-      "savedAt": "2026-12-27 23:52:40",
-      "savedAtEpoch": 1798433560,
+      "savedAt": "2026-12-27 23:58:10",
+      "savedAtEpoch": 1798433890,
       "sectionErrors": {},
       "skills": [
         {
@@ -4591,9 +4557,9 @@
       "stats": {
         "agility": 61,
         "armor": 693,
-        "attackPower": 207,
+        "attackPower": 347,
         "blockChance": 0,
-        "critChance": 4.510599613189697,
+        "critChance": 14.51059913635254,
         "dodgeChance": 12.02729988098145,
         "health": null,
         "healthMax": 1941,
@@ -4602,8 +4568,8 @@
         "power": null,
         "powerMax": 100,
         "powerType": "ENERGY",
-        "rangedAttackPower": 187,
-        "rangedCritChance": 3.990599632263184,
+        "rangedAttackPower": 327,
+        "rangedCritChance": 13.99059867858887,
         "resistances": {
           "Arcane": 0,
           "Fire": 0,
@@ -4612,7 +4578,7 @@
           "Nature": 0,
           "Shadow": 0
         },
-        "spellCritChance": 0,
+        "spellCritChance": 9.999999046325684,
         "spirit": 45,
         "stamina": 98,
         "strength": 50
@@ -4693,6 +4659,6 @@
       ]
     }
   },
-  "generatedAt": "2026-12-28T04:52:43+00:00",
+  "generatedAt": "2026-12-28T04:58:13+00:00",
   "player": "matt"
 }
