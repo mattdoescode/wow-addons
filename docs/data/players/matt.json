@@ -480,7 +480,7 @@
                 "Soulbound",
                 "Unique",
                 "Use: Returns you to Thunderbrew Distillery.  Speak to an Innkeeper in a different place to change your home location. (1 Hr Cooldown)",
-                "Cooldown remaining: 11 Min 20 Sec",
+                "Cooldown remaining: 6 Min 11 Sec",
                 "Sell or List"
               ],
               "type": "Miscellaneous",
@@ -521,7 +521,7 @@
               "isBound": false,
               "itemLevel": 5,
               "link": "|cnIQ1:|Hitem:6889::::::::31:1488:::::::::|h[Small Egg]|h|r",
-              "marketValueInCopper": 171,
+              "marketValueInCopper": 170,
               "name": "Small Egg",
               "quality": 1,
               "requiredLevel": 0,
@@ -587,7 +587,7 @@
               "isBound": false,
               "itemLevel": 10,
               "link": "|cnIQ1:|Hitem:6219::::::::31:1488::::::::Player-6935-0305653F:|h[Arclight Spanner]|h|r",
-              "marketValueInCopper": 530,
+              "marketValueInCopper": 548,
               "name": "Arclight Spanner",
               "quality": 1,
               "requiredLevel": 0,
@@ -735,8 +735,7 @@
               "tooltipLines": [
                 "Soulbound",
                 "Use: Fills targets with holiday cheer. (2 Min Cooldown)",
-                "Duration: 10 days",
-                "Cooldown remaining: 42 Sec"
+                "Duration: 10 days"
               ],
               "type": "Miscellaneous",
               "vendorPriceInCopper": 0,
@@ -802,7 +801,7 @@
               "isBound": false,
               "itemLevel": 4,
               "link": "|cnIQ1:|Hitem:279981::::::::31:1488:::::::::|h[Basic Campfire Kit]|h|r",
-              "marketValueInCopper": 186,
+              "marketValueInCopper": 187,
               "name": "Basic Campfire Kit",
               "quality": 1,
               "requiredLevel": 0,
@@ -824,7 +823,7 @@
               "isBound": false,
               "itemLevel": 1,
               "link": "|cnIQ3:|Hitem:262889::::::::31:1488:::::::::|h[Sealed Expert's Writ]|h|r",
-              "marketValueInCopper": 363,
+              "marketValueInCopper": 361,
               "name": "Sealed Expert's Writ",
               "quality": 3,
               "requiredLevel": 10,
@@ -847,7 +846,7 @@
               "isBound": false,
               "itemLevel": 1,
               "link": "|cnIQ3:|Hitem:262888::::::::31:1488:::::::::|h[Sealed Journeyman's Writ]|h|r",
-              "marketValueInCopper": 909,
+              "marketValueInCopper": 905,
               "name": "Sealed Journeyman's Writ",
               "quality": 3,
               "requiredLevel": 10,
@@ -892,7 +891,7 @@
               "isBound": false,
               "itemLevel": 1,
               "link": "|cnIQ1:|Hitem:279276::::::::31:1488:::::::::|h[Mathystral Amulet Fragment]|h|r",
-              "marketValueInCopper": 38,
+              "marketValueInCopper": 41,
               "name": "Mathystral Amulet Fragment",
               "quality": 1,
               "requiredLevel": 0,
@@ -1006,7 +1005,7 @@
               "isBound": false,
               "itemLevel": 4,
               "link": "|cnIQ1:|Hitem:2901::::::::31:1488::14:::::::|h[Mining Pick]|h|r",
-              "marketValueInCopper": 136,
+              "marketValueInCopper": 135,
               "name": "Mining Pick",
               "quality": 1,
               "requiredLevel": 1,
@@ -1032,7 +1031,7 @@
               "isBound": false,
               "itemLevel": 1,
               "link": "|cnIQ1:|Hitem:6256::::::::31:1488::14:::::::|h[Fishing Pole]|h|r",
-              "marketValueInCopper": 85,
+              "marketValueInCopper": 84,
               "name": "Fishing Pole",
               "quality": 1,
               "requiredLevel": 0,
@@ -2816,7 +2815,7 @@
           "isBound": true,
           "itemLevel": 35,
           "link": "|cnIQ2:|Hitem:4052::::::::31:1488::1::1:28:5242:::::|h[Insignia Cap]|h|r",
-          "marketValueInCopper": 4606,
+          "marketValueInCopper": 4603,
           "name": "Insignia Cap",
           "quality": 2,
           "requiredLevel": 30,
@@ -2835,7 +2834,7 @@
           "isBound": true,
           "itemLevel": 25,
           "link": "|cnIQ2:|Hitem:4709::::::::31:1488::1::1:28:5250:::::|h[Forest Leather Mantle]|h|r",
-          "marketValueInCopper": 4060,
+          "marketValueInCopper": 4055,
           "name": "Forest Leather Mantle",
           "quality": 2,
           "requiredLevel": 20,
@@ -2906,7 +2905,7 @@
           "isBound": true,
           "itemLevel": 26,
           "link": "|cnIQ2:|Hitem:14574::::::::31:1488::1::1:28:5237:::::|h[Bristlebark Britches]|h|r",
-          "marketValueInCopper": 4999,
+          "marketValueInCopper": 5025,
           "name": "Bristlebark Britches",
           "quality": 2,
           "requiredLevel": 21,
@@ -2943,7 +2942,7 @@
           "isBound": true,
           "itemLevel": 29,
           "link": "|cnIQ2:|Hitem:9829::::::::31:1488::1:1:12733:1:28:5242:::::|h[Scaled Leather Bracers of Power]|h|r",
-          "marketValueInCopper": 2309,
+          "marketValueInCopper": 2303,
           "name": "Scaled Leather Bracers of Power",
           "quality": 2,
           "requiredLevel": 24,
@@ -2962,7 +2961,7 @@
           "isBound": true,
           "itemLevel": 27,
           "link": "|cnIQ2:|Hitem:15334::::::::31:1488::1:1:12751:1:28:5237:::::|h[Wrangler's Gloves of the Bandit]|h|r",
-          "marketValueInCopper": 6624,
+          "marketValueInCopper": 6581,
           "name": "Wrangler's Gloves of the Bandit",
           "quality": 2,
           "requiredLevel": 22,
@@ -2995,7 +2994,7 @@
           "isBound": true,
           "itemLevel": 22,
           "link": "|cnIQ2:|Hitem:12006::::::::31:1488::1:1:12724::::::|h[Meadow Ring of the Falcon]|h|r",
-          "marketValueInCopper": 11245,
+          "marketValueInCopper": 11288,
           "name": "Meadow Ring of the Falcon",
           "quality": 2,
           "requiredLevel": 17,
@@ -3012,7 +3011,7 @@
           "isBound": true,
           "itemLevel": 24,
           "link": "|cnIQ2:|Hitem:9805::::::::31:1488:::1:12723:1:28:5242:::::|h[Superior Cloak of the Gorilla]|h|r",
-          "marketValueInCopper": 1144,
+          "marketValueInCopper": 1145,
           "name": "Superior Cloak of the Gorilla",
           "quality": 2,
           "requiredLevel": 19,
@@ -3049,7 +3048,7 @@
           "isBound": true,
           "itemLevel": 27,
           "link": "|cnIQ2:|Hitem:5752::::::::31:1488:::::::::|h[Wyvern Tailspike]|h|r",
-          "marketValueInCopper": 6669,
+          "marketValueInCopper": 6658,
           "name": "Wyvern Tailspike",
           "quality": 2,
           "requiredLevel": 22,
@@ -3087,7 +3086,7 @@
         "name": "Plow Cushion",
         "race": "Dwarf",
         "realm": "Forever",
-        "restedXp": 7902,
+        "restedXp": 7928,
         "sex": "Male",
         "xp": 28100,
         "xpMax": 50800
@@ -3651,8 +3650,8 @@
       },
       "money": 232966,
       "played": {
-        "levelSeconds": 9702,
-        "totalSeconds": 285666
+        "levelSeconds": 11184,
+        "totalSeconds": 287148
       },
       "professionRecipes": {
         "Poisons": {
@@ -4499,8 +4498,8 @@
           "value": 700
         }
       ],
-      "savedAt": "2026-12-28 00:33:47",
-      "savedAtEpoch": 1798436027,
+      "savedAt": "2026-12-28 00:38:54",
+      "savedAtEpoch": 1798436334,
       "sectionErrors": {},
       "skills": [
         {
@@ -5529,6 +5528,6 @@
       ]
     }
   },
-  "generatedAt": "2026-12-28T05:34:11+00:00",
+  "generatedAt": "2026-12-28T05:38:58+00:00",
   "player": "matt"
 }
