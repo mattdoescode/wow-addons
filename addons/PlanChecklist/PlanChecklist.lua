@@ -63,6 +63,7 @@ local CONDITION_CHECKS = {
     local skillLine = findSkill(condition.skillName)
     return skillLine ~= nil and (skillLine.rank or 0) >= condition.rank
   end,
+  levelAtLeast = function(condition) return (UnitLevel("player") or 0) >= condition.level end,
   skillCapAtLeast = function(condition)
     local skillLine = findSkill(condition.skillName)
     return skillLine ~= nil and (skillLine.maxRank or 0) >= condition.cap
@@ -74,6 +75,10 @@ local CONDITION_CHECKS = {
   questGone = function(condition) return not C_QuestLog.IsOnQuest(condition.questId) end,
   onQuest = function(condition) return C_QuestLog.IsOnQuest(condition.questId) end,
   questTurnedIn = function(condition) return C_QuestLog.IsQuestFlaggedCompleted(condition.questId) end,
+  questReady = function(condition)
+    if C_QuestLog.IsQuestFlaggedCompleted(condition.questId) then return true end
+    return C_QuestLog.IsOnQuest(condition.questId) and C_QuestLog.IsComplete(condition.questId)
+  end,
   actionSlotHolds = function(condition) return readActionSpellName(condition.slot) == condition.spellName end,
   allOf = function(condition)
     for _, innerCondition in ipairs(condition.conditions) do
@@ -235,7 +240,7 @@ end
 
 local REFRESH_EVENTS = {
   "SKILL_LINES_CHANGED", "BAG_UPDATE_DELAYED", "SPELLS_CHANGED", "LEARNED_SPELL_IN_TAB", "QUEST_LOG_UPDATE",
-  "ACTIONBAR_SLOT_CHANGED", "TRADE_SKILL_LIST_UPDATE", "CHAT_MSG_SKILL",
+  "ACTIONBAR_SLOT_CHANGED", "TRADE_SKILL_LIST_UPDATE", "CHAT_MSG_SKILL", "PLAYER_LEVEL_UP",
 }
 
 local eventFrame = CreateFrame("Frame")

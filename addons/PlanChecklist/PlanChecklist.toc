@@ -1,7 +1,7 @@
 ## Interface: 16001
 ## Title: Plan Checklist
 ## Notes: On-screen step list for your current plan. Each step checks itself and disappears when done. /plan for commands.
-## Version: 1.5
+## Version: 2.0
 ## X-Website: https://mattdoescode.github.io/wow-addons/addons/
 ## Category: Quests
 ## SavedVariables: PlanChecklistDB

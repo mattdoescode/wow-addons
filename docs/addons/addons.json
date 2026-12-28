@@ -48,7 +48,7 @@
       "folder": "PlanChecklist",
       "title": "Plan Checklist",
       "summary": "A small on-screen list of your next plan steps. Each step checks itself (skill, recipe, bag contents, quest log, action bar) and disappears the moment it is done, so you never have to verify anything.",
-      "version": "1.5",
+      "version": "2.0",
       "interface": "16001",
       "screenshot": "",
       "commands": [
