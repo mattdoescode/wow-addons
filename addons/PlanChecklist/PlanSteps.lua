@@ -5,10 +5,12 @@ local HOLIDAY_SPICES_ITEM_ID = 17194
 local GINGERBREAD_COOKIE_ITEM_ID = 17197
 local ICE_COLD_MILK_ITEM_ID = 1179
 local SEALED_APPRENTICE_CRATE_ITEM_ID = 248765
+local FABRICS_CRATE_ITEM_ID = 248705
 local KLAVEN_JOURNAL_ITEM_ID = 7908
 local ARCANE_MOTE_ITEM_ID = 251961
 
 local GREATFATHER_TREATS_QUEST_ID = 7025
+local YOURE_HIRED_QUEST_ID = 100360
 local KLAVENS_TOWER_QUEST_ID = 2359
 local POWER_OVERWHELMING_QUEST_ID = 92489
 local ALARMING_REQUEST_QUEST_ID = 92432
@@ -33,22 +35,24 @@ local hasStartedBaking = anyOf(carryingAtLeast(GINGERBREAD_COOKIE_ITEM_ID, 1), q
 
 addonTable.planTitle = "Plow's next steps"
 addonTable.planSteps = {
-  { id = "l31-bars", text = "Type /hotbar apply (puts Blade Flurry on 0)", doneWhen = actionSlotHolds(BLADE_FLURRY_SLOT, "Blade Flurry") },
-  { id = "l31-power-take", text = "Take Power Overwhelming from High Sorcerer Andromath", way = "Stormwind City 48.8 87.6 High Sorcerer Andromath", doneWhen = questTaken(POWER_OVERWHELMING_QUEST_ID) },
-  { id = "l31-eggs", text = "Buy 5 Small Eggs at the Auction House", way = "Stormwind City 61.2 71.3 Auctioneer Fitch", doneWhen = anyOf(carryingAtLeast(SMALL_EGG_ITEM_ID, 5), hasStartedBaking) },
-  { id = "l31-presents", text = "Ironforge: open the Winter's Veil presents by Jan 2 (right-click when done)", way = "Ironforge 33.1 65.4 Greatfather Winter", doneWhen = manual() },
-  { id = "l31-spices", text = "Buy and learn the Gingerbread Cookie recipe, buy 5 Holiday Spices", way = "Ironforge 33.7 67.3 Wulmort Jinglepocket", doneWhen = anyOf(carryingAtLeast(HOLIDAY_SPICES_ITEM_ID, 5), hasStartedBaking) },
-  { id = "l31-cookies", text = "Cook 5 Gingerbread Cookies (use a Basic Campfire Kit)", doneWhen = anyOf(carryingAtLeast(GINGERBREAD_COOKIE_ITEM_ID, 5), questGone(GREATFATHER_TREATS_QUEST_ID)) },
-  { id = "l31-milk", text = "Buy 1 Ice Cold Milk at the Ironforge inn", doneWhen = anyOf(carryingAtLeast(ICE_COLD_MILK_ITEM_ID, 1), questGone(GREATFATHER_TREATS_QUEST_ID)) },
-  { id = "l31-treats", text = "Treats for Greatfather Winter: turn in by Jan 2", way = "Ironforge 33.1 65.4 Greatfather Winter", doneWhen = questGone(GREATFATHER_TREATS_QUEST_ID) },
-  { id = "l31-greench", text = "Optional, needs a group: Stolen Winter Veil Treats from Wulmort (right-click to skip)", way = "Ironforge 33.7 67.3 Wulmort Jinglepocket", doneWhen = manual() },
-  { id = "l31-crate", text = "Turn in the Sealed Apprentice Crate to Marcy Baker", way = "Redridge Mountains 9.7 70.9 Marcy Baker", doneWhen = carryingNone(SEALED_APPRENTICE_CRATE_ITEM_ID) },
   { id = "l31-lockpick", text = "Pick Practice Lockboxes at Alther's Mill until Lockpicking 80", way = "Redridge Mountains 46.9 45.3 Practice Lockbox", doneWhen = skillAtLeast("Lockpicking", 80) },
-  { id = "l31-alther", text = "Alther's Mill: open Lucius's Lockbox beside them, return the Token of Thievery to Lucius", way = "Redridge Mountains 28.2 52.2 Lucius", doneWhen = questGone(2282) },
+  { id = "l31-alther", text = "Alther's Mill: open Lucius's Lockbox beside them, return the Token of Thievery to Lucius", way = "Redridge Mountains 23.0 52.0 Lucius", doneWhen = questGone(2282) },
+  { id = "l31-bars", text = "Type /hotbar apply (puts Blade Flurry on 0)", doneWhen = actionSlotHolds(BLADE_FLURRY_SLOT, "Blade Flurry") },
   { id = "l31-dextren", text = "Crime and Punishment: turn in to Councilman Millstipe", way = "Duskwood 72.0 47.8 Councilman Millstipe", doneWhen = questGone(377) },
   { id = "l31-klaven-chest", text = "Klaven's Tower: Sap Klaven, open the Duskwood Chest", way = "Westfall 70.4 73.9 Duskwood Chest", doneWhen = anyOf(carryingAtLeast(KLAVEN_JOURNAL_ITEM_ID, 1), questGone(KLAVENS_TOWER_QUEST_ID)) },
   { id = "l31-klaven", text = "Klaven's Tower: turn in to Mathias Shaw to learn Poisons", way = "Stormwind City 78.3 70.7 Master Mathias Shaw", doneWhen = questGone(KLAVENS_TOWER_QUEST_ID) },
   { id = "l31-poisons", text = "Train Instant Poison II, Deadly and Crippling Poison, about 1g 92s (right-click when done)", way = "Stormwind City 77.4 65.3 Osborne the Night Man", doneWhen = manual() },
+  { id = "l31-fabrics", text = "Fill your Fabrics crate: 6 Bolts of Woolen Cloth or 2 Cured Medium Hides", way = "Stormwind City 61.2 71.3 Auctioneer Fitch", doneWhen = anyOf(carryingNone(FABRICS_CRATE_ITEM_ID), questGone(YOURE_HIRED_QUEST_ID)) },
+  { id = "l31-crate2", text = "Buy and fill 1 more Journeyman crate, Ingots or Herbs (right-click when done)", way = "Stormwind City 61.2 71.3 Auctioneer Fitch", doneWhen = questGone(YOURE_HIRED_QUEST_ID) },
+  { id = "l31-eggs", text = "Buy 5 Small Eggs at the Auction House", way = "Stormwind City 61.2 71.3 Auctioneer Fitch", doneWhen = anyOf(carryingAtLeast(SMALL_EGG_ITEM_ID, 5), hasStartedBaking) },
+  { id = "l31-power-take", text = "Take Power Overwhelming from High Sorcerer Andromath", way = "Stormwind City 48.8 87.6 High Sorcerer Andromath", doneWhen = questTaken(POWER_OVERWHELMING_QUEST_ID) },
+  { id = "l31-crate", text = "You're Hired!: give all 3 crates to Marcy Baker at Three Corners", way = "Redridge Mountains 9.7 70.9 Marcy Baker", doneWhen = allOf(carryingNone(SEALED_APPRENTICE_CRATE_ITEM_ID), questGone(YOURE_HIRED_QUEST_ID)) },
+  { id = "l31-presents", text = "Ironforge: open the Winter's Veil presents by Jan 2 (right-click when done)", way = "Ironforge 33.1 65.4 Greatfather Winter", doneWhen = manual() },
+  { id = "l31-spices", text = "Buy and learn the Gingerbread Cookie recipe, buy 5 Holiday Spices", way = "Ironforge 33.7 67.3 Wulmort Jinglepocket", doneWhen = anyOf(carryingAtLeast(HOLIDAY_SPICES_ITEM_ID, 5), hasStartedBaking) },
+  { id = "l31-cookies", text = "Cook 5 Gingerbread Cookies (use a Basic Campfire Kit)", doneWhen = anyOf(carryingAtLeast(GINGERBREAD_COOKIE_ITEM_ID, 5), questGone(GREATFATHER_TREATS_QUEST_ID)) },
+  { id = "l31-milk", text = "Buy 1 Ice Cold Milk at the Ironforge inn", way = "Ironforge 18.2 51.5 Innkeeper Firebrew", doneWhen = anyOf(carryingAtLeast(ICE_COLD_MILK_ITEM_ID, 1), questGone(GREATFATHER_TREATS_QUEST_ID)) },
+  { id = "l31-treats", text = "Treats for Greatfather Winter: turn in by Jan 2", way = "Ironforge 33.1 65.4 Greatfather Winter", doneWhen = questGone(GREATFATHER_TREATS_QUEST_ID) },
+  { id = "l31-greench", text = "Optional, needs a group: Stolen Winter Veil Treats from Wulmort (right-click to skip)", way = "Ironforge 33.7 67.3 Wulmort Jinglepocket", doneWhen = manual() },
   { id = "l31-jacques", text = "Southshore: take An Alarming Request from Emissary Jacques", way = "Hillsbrad Foothills 48.4 60.2 Emissary Jacques", doneWhen = questTaken(ALARMING_REQUEST_QUEST_ID) },
   { id = "l31-ravenholdt", text = "The Manor, Ravenholdt: walk past the trapped chest in the cave, see Fahrad", way = "Alterac Mountains 84.5 80.3 Fahrad", doneWhen = questGone(6681) },
   { id = "l31-modera", text = "Take Starving Arcane and Heart of Disruption (gives the Sewer Key) from Archmage Modera", way = "Alterac Mountains 7.7 58.8 Image of Archmage Modera", doneWhen = allOf(questTaken(STARVING_ARCANE_QUEST_ID), questTaken(HEART_OF_DISRUPTION_QUEST_ID)) },
