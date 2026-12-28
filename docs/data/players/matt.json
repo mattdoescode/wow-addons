@@ -399,9 +399,41 @@
       ],
       "bags": [
         {
-          "freeSlots": 8,
+          "freeSlots": 10,
           "index": 0,
           "items": [
+            {
+              "count": 1,
+              "icon": 134939,
+              "id": 253978,
+              "isBound": false,
+              "itemLevel": 30,
+              "link": "|cnIQ3:|Hitem:253978::::::::31:1488::1::1:28:5250:::::|h[Pattern: Filigreed Silky Circlet]|h|r",
+              "marketValueInCopper": 4386,
+              "name": "Pattern: Filigreed Silky Circlet",
+              "quality": 3,
+              "requiredLevel": 1,
+              "slot": 1,
+              "subType": "Tailoring",
+              "tooltipLines": [
+                "\nFiligreed Silky Circlet",
+                "Binds when picked up",
+                "Head",
+                "38 Armor",
+                "+12 Stamina",
+                "Equip: Increases damage done by Frost spells and effects by up to 14.",
+                "Requires Level 25",
+                "You haven't collected this appearance",
+                "Use: Teaches you how to craft Filigreed Silky Circlet.",
+                "Bolt of Silk Cloth (8), Fine Thread (4), Cerulean Dye, Spider's Silk (6)",
+                "Requires Tailoring (125)",
+                "Sell Price: 2|A:coin-silver:14:14:2:0|a 50|A:coin-copper:14:14:2:0|a",
+                "Sell or List"
+              ],
+              "type": "Recipe",
+              "vendorPriceInCopper": 250,
+              "verdict": "vendor"
+            },
             {
               "count": 1,
               "icon": 134414,
@@ -418,7 +450,6 @@
                 "Soulbound",
                 "Unique",
                 "Use: Returns you to Thunderbrew Distillery.  Speak to an Innkeeper in a different place to change your home location. (1 Hr Cooldown)",
-                "Cooldown remaining: 45 Min 33 Sec",
                 "Sell or List"
               ],
               "type": "Miscellaneous",
@@ -481,7 +512,7 @@
               "isBound": false,
               "itemLevel": 10,
               "link": "|cnIQ1:|Hitem:6219::::::::31:1488::::::::Player-6935-0305653F:|h[Arclight Spanner]|h|r",
-              "marketValueInCopper": 471,
+              "marketValueInCopper": 526,
               "name": "Arclight Spanner",
               "quality": 1,
               "requiredLevel": 0,
@@ -531,7 +562,7 @@
               "isBound": false,
               "itemLevel": 1,
               "link": "|cnIQ1:|Hitem:1251::::::::31:1488:::::::::|h[Linen Bandage]|h|r",
-              "marketValueInCopper": 17,
+              "marketValueInCopper": 16,
               "name": "Linen Bandage",
               "quality": 1,
               "requiredLevel": 0,
@@ -554,7 +585,7 @@
               "isBound": false,
               "itemLevel": 1,
               "link": "|cnIQ1:|Hitem:1251::::::::31:1488:::::::::|h[Linen Bandage]|h|r",
-              "marketValueInCopper": 17,
+              "marketValueInCopper": 16,
               "name": "Linen Bandage",
               "quality": 1,
               "requiredLevel": 0,
@@ -568,75 +599,6 @@
               ],
               "type": "Consumable",
               "vendorPriceInCopper": 10,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 133725,
-              "id": 7073,
-              "isBound": false,
-              "itemLevel": 1,
-              "link": "|cnIQ0:|Hitem:7073::::::::31:1488:::::::::|h[Broken Fang]|h|r",
-              "marketValueInCopper": 65,
-              "name": "Broken Fang",
-              "quality": 0,
-              "requiredLevel": 0,
-              "slot": 12,
-              "subType": "Junk",
-              "tooltipLines": [
-                "Sell Price: 6|A:coin-copper:14:14:2:0|a",
-                "Sell or List",
-                "|cff999999Vendor 0.00g|r"
-              ],
-              "type": "Miscellaneous",
-              "vendorPriceInCopper": 6,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 133970,
-              "id": 2672,
-              "isBound": false,
-              "itemLevel": 5,
-              "link": "|cnIQ1:|Hitem:2672::::::::31:1488:::::::::|h[Stringy Wolf Meat]|h|r",
-              "marketValueInCopper": 95,
-              "name": "Stringy Wolf Meat",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 13,
-              "subType": "Cooking",
-              "tooltipLines": [
-                "Crafting Reagent",
-                "Sell Price: 4|A:coin-copper:14:14:2:0|a",
-                "Sell or List",
-                "|cff999999Vendor 0.00g|r"
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 4,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 134851,
-              "id": 3385,
-              "isBound": false,
-              "itemLevel": 24,
-              "link": "|cnIQ1:|Hitem:3385::::::::31:1488:::::::::|h[Lesser Mana Potion]|h|r",
-              "marketValueInCopper": 56,
-              "name": "Lesser Mana Potion",
-              "quality": 1,
-              "requiredLevel": 14,
-              "slot": 14,
-              "subType": "Potions",
-              "tooltipLines": [
-                "Use: Restores 280 to 360 mana.",
-                "Requires Level 14",
-                "Sell Price: 30|A:coin-copper:14:14:2:0|a",
-                "Sell or List",
-                "|cff999999Vendor 0.00g|r"
-              ],
-              "type": "Consumable",
-              "vendorPriceInCopper": 30,
               "verdict": "vendor"
             },
             {
@@ -666,7 +628,7 @@
               "isBound": false,
               "itemLevel": 1,
               "link": "|cnIQ1:|Hitem:5956::::::::31:1488::14:::::::|h[Blacksmith Hammer]|h|r",
-              "marketValueInCopper": 375,
+              "marketValueInCopper": 326,
               "name": "Blacksmith Hammer",
               "quality": 1,
               "requiredLevel": 1,
@@ -688,7 +650,7 @@
           "slots": 20
         },
         {
-          "freeSlots": 2,
+          "freeSlots": 0,
           "id": 5765,
           "index": 1,
           "items": [
@@ -699,7 +661,7 @@
               "isBound": false,
               "itemLevel": 4,
               "link": "|cnIQ1:|Hitem:279981::::::::31:1488:::::::::|h[Basic Campfire Kit]|h|r",
-              "marketValueInCopper": 152,
+              "marketValueInCopper": 185,
               "name": "Basic Campfire Kit",
               "quality": 1,
               "requiredLevel": 0,
@@ -716,6 +678,52 @@
             },
             {
               "count": 1,
+              "icon": 134328,
+              "id": 262889,
+              "isBound": false,
+              "itemLevel": 1,
+              "link": "|cnIQ3:|Hitem:262889::::::::31:1488:::::::::|h[Sealed Expert's Writ]|h|r",
+              "marketValueInCopper": 365,
+              "name": "Sealed Expert's Writ",
+              "quality": 3,
+              "requiredLevel": 10,
+              "slot": 2,
+              "subType": "Other",
+              "tooltipLines": [
+                "Use: Tear open the envelope to reveal the writ. The resulting order will be for an Expert craftsman.",
+                "Requires Level 10",
+                "\"A pending crafting order intercepted in transit. Perhaps you can be the means to its end.\"",
+                "Sell or List"
+              ],
+              "type": "Consumable",
+              "vendorPriceInCopper": 0,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 134328,
+              "id": 262888,
+              "isBound": false,
+              "itemLevel": 1,
+              "link": "|cnIQ3:|Hitem:262888::::::::31:1488:::::::::|h[Sealed Journeyman's Writ]|h|r",
+              "marketValueInCopper": 914,
+              "name": "Sealed Journeyman's Writ",
+              "quality": 3,
+              "requiredLevel": 10,
+              "slot": 3,
+              "subType": "Other",
+              "tooltipLines": [
+                "Use: Tear open the envelope to reveal the writ. The resulting order will be for a Journeyman craftsman.",
+                "Requires Level 10",
+                "\"A pending crafting order intercepted in transit. Perhaps you can be the means to its end.\"",
+                "Sell or List"
+              ],
+              "type": "Consumable",
+              "vendorPriceInCopper": 0,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
               "icon": 134420,
               "id": 20558,
               "isBound": true,
@@ -724,7 +732,7 @@
               "name": "Warsong Gulch Mark of Honor",
               "quality": 2,
               "requiredLevel": 0,
-              "slot": 2,
+              "slot": 4,
               "subType": "Other",
               "tooltipLines": [
                 "Soulbound",
@@ -743,11 +751,11 @@
               "isBound": false,
               "itemLevel": 1,
               "link": "|cnIQ1:|Hitem:279276::::::::31:1488:::::::::|h[Mathystral Amulet Fragment]|h|r",
-              "marketValueInCopper": 44,
+              "marketValueInCopper": 38,
               "name": "Mathystral Amulet Fragment",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 3,
+              "slot": 5,
               "subType": "Other",
               "tooltipLines": [
                 "Unique (20)",
@@ -769,7 +777,7 @@
               "name": "Heavy Linen Bandage",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 4,
+              "slot": 6,
               "subType": "Bandages",
               "tooltipLines": [
                 "Use: Heals 144 damage over 6 sec.",
@@ -792,7 +800,7 @@
               "name": "Heavy Linen Bandage",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 5,
+              "slot": 7,
               "subType": "Bandages",
               "tooltipLines": [
                 "Use: Heals 144 damage over 6 sec.",
@@ -811,11 +819,11 @@
               "isBound": false,
               "itemLevel": 22,
               "link": "|cnIQ1:|Hitem:929::::::::31:1488:::::::::|h[Healing Potion]|h|r",
-              "marketValueInCopper": 127,
+              "marketValueInCopper": 121,
               "name": "Healing Potion",
               "quality": 1,
               "requiredLevel": 12,
-              "slot": 6,
+              "slot": 8,
               "subType": "Potions",
               "tooltipLines": [
                 "Use: Restores 350 to 450 health.",
@@ -834,11 +842,11 @@
               "isBound": false,
               "itemLevel": 22,
               "link": "|cnIQ1:|Hitem:929::::::::31:1488:::::::::|h[Healing Potion]|h|r",
-              "marketValueInCopper": 127,
+              "marketValueInCopper": 121,
               "name": "Healing Potion",
               "quality": 1,
               "requiredLevel": 12,
-              "slot": 7,
+              "slot": 9,
               "subType": "Potions",
               "tooltipLines": [
                 "Use: Restores 350 to 450 health.",
@@ -857,11 +865,11 @@
               "isBound": false,
               "itemLevel": 4,
               "link": "|cnIQ1:|Hitem:2901::::::::31:1488::14:::::::|h[Mining Pick]|h|r",
-              "marketValueInCopper": 111,
+              "marketValueInCopper": 137,
               "name": "Mining Pick",
               "quality": 1,
               "requiredLevel": 1,
-              "slot": 8,
+              "slot": 10,
               "subType": "Miscellaneous",
               "tooltipLines": [
                 "Main Hand",
@@ -883,11 +891,11 @@
               "isBound": false,
               "itemLevel": 1,
               "link": "|cnIQ1:|Hitem:6256::::::::31:1488::14:::::::|h[Fishing Pole]|h|r",
-              "marketValueInCopper": 98,
+              "marketValueInCopper": 85,
               "name": "Fishing Pole",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 9,
+              "slot": 11,
               "subType": "Fishing Pole",
               "tooltipLines": [
                 "Two-Hand",
@@ -928,29 +936,30 @@
           "slots": 12
         },
         {
-          "freeSlots": 2,
+          "freeSlots": 1,
           "id": 5765,
           "index": 2,
           "items": [
             {
               "count": 1,
-              "icon": 237450,
-              "id": 209848,
+              "icon": 135230,
+              "id": 9326,
               "isBound": true,
-              "itemLevel": 25,
-              "link": "|cnIQ1:|Hitem:209848::::::::31:1488:::::::::|h[Goaz Scrolls]|h|r",
-              "name": "Goaz Scrolls",
+              "itemLevel": 28,
+              "link": "|cnIQ1:|Hitem:9326::::::::31:1488:::::::::|h[Grime-Encrusted Ring]|h|r",
+              "name": "Grime-Encrusted Ring",
               "quality": 1,
-              "requiredLevel": 0,
-              "slot": 1,
-              "subType": "Reagent",
+              "requiredLevel": 28,
+              "slot": 2,
+              "subType": "Quest",
               "tooltipLines": [
                 "Soulbound",
                 "Unique",
-                "\"Written in lost Titan script, but nevertheless a fine addition to any library's collection.\"",
+                "This Item Begins a Quest",
+                "Requires Level 28",
                 "Sell or List"
               ],
-              "type": "Reagent",
+              "type": "Quest",
               "vendorPriceInCopper": 0,
               "verdict": "vendor"
             },
@@ -964,7 +973,7 @@
               "name": "Goaz Stone",
               "quality": 1,
               "requiredLevel": 1,
-              "slot": 2,
+              "slot": 3,
               "subType": "Quest",
               "tooltipLines": [
                 "Quest Item",
@@ -985,7 +994,7 @@
               "name": "Nord'el",
               "quality": 1,
               "requiredLevel": 1,
-              "slot": 3,
+              "slot": 4,
               "subType": "Quest",
               "tooltipLines": [
                 "Quest Item",
@@ -1006,7 +1015,7 @@
               "name": "Titan Relic",
               "quality": 1,
               "requiredLevel": 1,
-              "slot": 4,
+              "slot": 5,
               "subType": "Quest",
               "tooltipLines": [
                 "Soulbound",
@@ -1029,7 +1038,7 @@
               "name": "Seal of Ravenholdt",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 5,
+              "slot": 6,
               "subType": "Quest",
               "tooltipLines": [
                 "Quest Item",
@@ -1047,11 +1056,11 @@
               "isBound": false,
               "itemLevel": 1,
               "link": "|cnIQ1:|Hitem:9308::::::::31:1488:::::::::|h[Grime-Encrusted Object]|h|r",
-              "marketValueInCopper": 71,
+              "marketValueInCopper": 72,
               "name": "Grime-Encrusted Object",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 6,
+              "slot": 7,
               "subType": "Quest",
               "tooltipLines": [
                 "\"Caked grime obscures the true identity of this object.\"",
@@ -1072,7 +1081,7 @@
               "name": "Teronis' Journal",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 9,
+              "slot": 8,
               "subType": "Quest",
               "tooltipLines": [
                 "Quest Item",
@@ -1095,7 +1104,7 @@
               "name": "Ring of Zoram",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 10,
+              "slot": 9,
               "subType": "Quest",
               "tooltipLines": [
                 "Quest Item",
@@ -1115,7 +1124,7 @@
               "name": "Bathran's Hair",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 11,
+              "slot": 10,
               "subType": "Quest",
               "tooltipLines": [
                 "Quest Item",
@@ -1135,10 +1144,31 @@
               "name": "Stone of Relu",
               "quality": 1,
               "requiredLevel": 0,
+              "slot": 11,
+              "subType": "Quest",
+              "tooltipLines": [
+                "Quest Item",
+                "Sell or List"
+              ],
+              "type": "Quest",
+              "vendorPriceInCopper": 0,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 132943,
+              "id": 3628,
+              "isBound": true,
+              "itemLevel": 1,
+              "link": "|cnIQ1:|Hitem:3628::::::::31:1488:::::::::|h[Hand of Dextren Ward]|h|r",
+              "name": "Hand of Dextren Ward",
+              "quality": 1,
+              "requiredLevel": 0,
               "slot": 12,
               "subType": "Quest",
               "tooltipLines": [
                 "Quest Item",
+                "Unique",
                 "Sell or List"
               ],
               "type": "Quest",
@@ -1151,31 +1181,10 @@
           "slots": 12
         },
         {
-          "freeSlots": 7,
+          "freeSlots": 8,
           "id": 5765,
           "index": 3,
           "items": [
-            {
-              "count": 1,
-              "icon": 132943,
-              "id": 3628,
-              "isBound": true,
-              "itemLevel": 1,
-              "link": "|cnIQ1:|Hitem:3628::::::::31:1488:::::::::|h[Hand of Dextren Ward]|h|r",
-              "name": "Hand of Dextren Ward",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 1,
-              "subType": "Quest",
-              "tooltipLines": [
-                "Quest Item",
-                "Unique",
-                "Sell or List"
-              ],
-              "type": "Quest",
-              "vendorPriceInCopper": 0,
-              "verdict": "vendor"
-            },
             {
               "count": 1,
               "icon": 134344,
@@ -1186,7 +1195,7 @@
               "name": "Heavy Bronze Lockbox",
               "quality": 2,
               "requiredLevel": 0,
-              "slot": 2,
+              "slot": 1,
               "subType": "Junk",
               "tooltipLines": [
                 "Locked",
@@ -1208,7 +1217,7 @@
               "name": "Thieves' Tools",
               "quality": 1,
               "requiredLevel": 15,
-              "slot": 3,
+              "slot": 2,
               "subType": "Reagent",
               "tooltipLines": [
                 "Soulbound",
@@ -1230,7 +1239,7 @@
               "name": "Sealed Apprentice Crate",
               "quality": 1,
               "requiredLevel": 1,
-              "slot": 4,
+              "slot": 3,
               "subType": "Junk",
               "tooltipLines": [
                 "Soulbound",
@@ -1250,7 +1259,7 @@
               "name": "Defias Tower Key",
               "quality": 1,
               "requiredLevel": 0,
-              "slot": 5,
+              "slot": 4,
               "subType": "Key",
               "tooltipLines": [
                 "Quest Item",
@@ -1267,103 +1276,30 @@
           "slots": 12
         },
         {
-          "freeSlots": 8,
+          "freeSlots": 11,
           "id": 5765,
           "index": 4,
           "items": [
             {
               "count": 1,
-              "icon": 134328,
-              "id": 262889,
-              "isBound": false,
-              "itemLevel": 1,
-              "link": "|cnIQ3:|Hitem:262889::::::::31:1488:::::::::|h[Sealed Expert's Writ]|h|r",
-              "marketValueInCopper": 417,
-              "name": "Sealed Expert's Writ",
-              "quality": 3,
-              "requiredLevel": 10,
-              "slot": 3,
-              "subType": "Other",
-              "tooltipLines": [
-                "Use: Tear open the envelope to reveal the writ. The resulting order will be for an Expert craftsman.",
-                "Requires Level 10",
-                "\"A pending crafting order intercepted in transit. Perhaps you can be the means to its end.\"",
-                "Sell or List"
-              ],
-              "type": "Consumable",
-              "vendorPriceInCopper": 0,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 135230,
-              "id": 9326,
+              "icon": 237450,
+              "id": 209848,
               "isBound": true,
-              "itemLevel": 28,
-              "link": "|cnIQ1:|Hitem:9326::::::::31:1488:::::::::|h[Grime-Encrusted Ring]|h|r",
-              "name": "Grime-Encrusted Ring",
+              "itemLevel": 25,
+              "link": "|cnIQ1:|Hitem:209848::::::::31:1488:::::::::|h[Goaz Scrolls]|h|r",
+              "name": "Goaz Scrolls",
               "quality": 1,
-              "requiredLevel": 28,
-              "slot": 4,
-              "subType": "Quest",
+              "requiredLevel": 0,
+              "slot": 6,
+              "subType": "Reagent",
               "tooltipLines": [
                 "Soulbound",
                 "Unique",
-                "This Item Begins a Quest",
-                "Requires Level 28",
+                "\"Written in lost Titan script, but nevertheless a fine addition to any library's collection.\"",
                 "Sell or List"
               ],
-              "type": "Quest",
+              "type": "Reagent",
               "vendorPriceInCopper": 0,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 134328,
-              "id": 262888,
-              "isBound": false,
-              "itemLevel": 1,
-              "link": "|cnIQ3:|Hitem:262888::::::::31:1488:::::::::|h[Sealed Journeyman's Writ]|h|r",
-              "marketValueInCopper": 1065,
-              "name": "Sealed Journeyman's Writ",
-              "quality": 3,
-              "requiredLevel": 10,
-              "slot": 5,
-              "subType": "Other",
-              "tooltipLines": [
-                "Use: Tear open the envelope to reveal the writ. The resulting order will be for a Journeyman craftsman.",
-                "Requires Level 10",
-                "\"A pending crafting order intercepted in transit. Perhaps you can be the means to its end.\"",
-                "Sell or List"
-              ],
-              "type": "Consumable",
-              "vendorPriceInCopper": 0,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 133694,
-              "id": 7997,
-              "isBound": true,
-              "itemLevel": 15,
-              "link": "|cnIQ0:|Hitem:7997::::::::31:1488:::::::::|h[Red Defias Mask]|h|r",
-              "name": "Red Defias Mask",
-              "quality": 0,
-              "requiredLevel": 0,
-              "slot": 6,
-              "subType": "Leather",
-              "tooltipLines": [
-                "Soulbound",
-                "Head",
-                "51 Armor",
-                "Durability 34 / 40",
-                "Classes: Rogue",
-                "Sell Price: 70|A:coin-copper:14:14:2:0|a",
-                "|cff999999Rogue score 1, worn 4|r",
-                "Sell or List"
-              ],
-              "type": "Armor",
-              "vendorPriceInCopper": 81,
               "verdict": "vendor"
             }
           ],
@@ -1372,7 +1308,7 @@
           "slots": 12
         },
         {
-          "freeSlots": 0,
+          "freeSlots": 5,
           "id": 253664,
           "index": 5,
           "items": [
@@ -1383,7 +1319,7 @@
               "isBound": false,
               "itemLevel": 1,
               "link": "|cnIQ2:|Hitem:248705::::::::31:1488:::::::::|h[Waylaid Crate: Journeyman Fabrics]|h|r",
-              "marketValueInCopper": 9159,
+              "marketValueInCopper": 9058,
               "name": "Waylaid Crate: Journeyman Fabrics",
               "quality": 2,
               "requiredLevel": 10,
@@ -1397,121 +1333,6 @@
               "type": "Consumable",
               "vendorPriceInCopper": 0,
               "verdict": "auction"
-            },
-            {
-              "count": 1,
-              "icon": 134134,
-              "id": 1529,
-              "isBound": false,
-              "itemLevel": 35,
-              "link": "|cnIQ2:|Hitem:1529::::::::31:1488:::::::::|h[Jade]|h|r",
-              "marketValueInCopper": 1166,
-              "name": "Jade",
-              "quality": 2,
-              "requiredLevel": 0,
-              "slot": 2,
-              "subType": "Other",
-              "tooltipLines": [
-                "Crafting Reagent",
-                "Sell Price: 7|A:coin-silver:14:14:2:0|a",
-                "Sell or List",
-                "|cff999999Vendor 0.07g|r"
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 700,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 134579,
-              "id": 2771,
-              "isBound": false,
-              "itemLevel": 20,
-              "link": "|cnIQ1:|Hitem:2771::::::::31:1488:::::::::|h[Tin Ore]|h|r",
-              "marketValueInCopper": 247,
-              "name": "Tin Ore",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 3,
-              "subType": "Metal & Stone",
-              "tooltipLines": [
-                "Crafting Reagent",
-                "Sell Price: 25|A:coin-copper:14:14:2:0|a",
-                "Sell or List",
-                "|cff999999Vendor 0.00g|r"
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 25,
-              "verdict": "vendor"
-            },
-            {
-              "count": 1,
-              "icon": 135242,
-              "id": 2775,
-              "isBound": false,
-              "itemLevel": 10,
-              "link": "|cnIQ2:|Hitem:2775::::::::31:1488:::::::::|h[Silver Ore]|h|r",
-              "marketValueInCopper": 1224,
-              "name": "Silver Ore",
-              "quality": 2,
-              "requiredLevel": 0,
-              "slot": 4,
-              "subType": "Metal & Stone",
-              "tooltipLines": [
-                "Crafting Reagent",
-                "Sell Price: 75|A:coin-copper:14:14:2:0|a",
-                "Sell or List",
-                "|cff999999Vendor 0.01g|r"
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 75,
-              "verdict": "auction"
-            },
-            {
-              "count": 20,
-              "icon": 132905,
-              "id": 4306,
-              "isBound": false,
-              "itemLevel": 30,
-              "link": "|cnIQ1:|Hitem:4306::::::::31:1488:::::::::|h[Silk Cloth]|h|r",
-              "marketValueInCopper": 214,
-              "name": "Silk Cloth",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 5,
-              "subType": "Cloth",
-              "tooltipLines": [
-                "Crafting Reagent",
-                "Sell Price: 30|A:coin-silver:14:14:2:0|a",
-                "Sell or List",
-                "|cff999999Vendor 0.01g|r"
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 150,
-              "verdict": "vendor"
-            },
-            {
-              "count": 10,
-              "icon": 132911,
-              "id": 2592,
-              "isBound": false,
-              "itemLevel": 15,
-              "link": "|cnIQ1:|Hitem:2592::::::::31:1488:::::::::|h[Wool Cloth]|h|r",
-              "marketValueInCopper": 142,
-              "name": "Wool Cloth",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 6,
-              "subType": "Cloth",
-              "tooltipLines": [
-                "Crafting Reagent",
-                "Sell Price: 3|A:coin-silver:14:14:2:0|a 30|A:coin-copper:14:14:2:0|a",
-                "Sell or List",
-                "|cff999999Vendor 0.00g|r"
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 33,
-              "verdict": "vendor"
             }
           ],
           "name": "Linen Reagent Bag",
@@ -2688,7 +2509,7 @@
           "isBound": true,
           "itemLevel": 35,
           "link": "|cnIQ2:|Hitem:4052::::::::31:1488::1::1:28:5242:::::|h[Insignia Cap]|h|r",
-          "marketValueInCopper": 4775,
+          "marketValueInCopper": 4614,
           "name": "Insignia Cap",
           "quality": 2,
           "requiredLevel": 30,
@@ -2707,7 +2528,7 @@
           "isBound": true,
           "itemLevel": 25,
           "link": "|cnIQ2:|Hitem:4709::::::::31:1488::1::1:28:5250:::::|h[Forest Leather Mantle]|h|r",
-          "marketValueInCopper": 4072,
+          "marketValueInCopper": 4036,
           "name": "Forest Leather Mantle",
           "quality": 2,
           "requiredLevel": 20,
@@ -2778,7 +2599,7 @@
           "isBound": true,
           "itemLevel": 26,
           "link": "|cnIQ2:|Hitem:14574::::::::31:1488::1::1:28:5237:::::|h[Bristlebark Britches]|h|r",
-          "marketValueInCopper": 4906,
+          "marketValueInCopper": 4981,
           "name": "Bristlebark Britches",
           "quality": 2,
           "requiredLevel": 21,
@@ -2815,7 +2636,7 @@
           "isBound": true,
           "itemLevel": 29,
           "link": "|cnIQ2:|Hitem:9829::::::::31:1488::1:1:12733:1:28:5242:::::|h[Scaled Leather Bracers of Power]|h|r",
-          "marketValueInCopper": 2388,
+          "marketValueInCopper": 2314,
           "name": "Scaled Leather Bracers of Power",
           "quality": 2,
           "requiredLevel": 24,
@@ -2834,7 +2655,7 @@
           "isBound": true,
           "itemLevel": 27,
           "link": "|cnIQ2:|Hitem:15334::::::::31:1488::1:1:12751:1:28:5237:::::|h[Wrangler's Gloves of the Bandit]|h|r",
-          "marketValueInCopper": 5847,
+          "marketValueInCopper": 6672,
           "name": "Wrangler's Gloves of the Bandit",
           "quality": 2,
           "requiredLevel": 22,
@@ -2867,7 +2688,7 @@
           "isBound": true,
           "itemLevel": 22,
           "link": "|cnIQ2:|Hitem:12006::::::::31:1488::1:1:12724::::::|h[Meadow Ring of the Falcon]|h|r",
-          "marketValueInCopper": 11103,
+          "marketValueInCopper": 11193,
           "name": "Meadow Ring of the Falcon",
           "quality": 2,
           "requiredLevel": 17,
@@ -2884,7 +2705,7 @@
           "isBound": true,
           "itemLevel": 24,
           "link": "|cnIQ2:|Hitem:9805::::::::31:1488:::1:12723:1:28:5242:::::|h[Superior Cloak of the Gorilla]|h|r",
-          "marketValueInCopper": 1157,
+          "marketValueInCopper": 1144,
           "name": "Superior Cloak of the Gorilla",
           "quality": 2,
           "requiredLevel": 19,
@@ -2921,7 +2742,7 @@
           "isBound": true,
           "itemLevel": 27,
           "link": "|cnIQ2:|Hitem:5752::::::::31:1488:::::::::|h[Wyvern Tailspike]|h|r",
-          "marketValueInCopper": 6940,
+          "marketValueInCopper": 6691,
           "name": "Wyvern Tailspike",
           "quality": 2,
           "requiredLevel": 22,
@@ -2959,581 +2780,24 @@
         "name": "Plow Cushion",
         "race": "Dwarf",
         "realm": "Forever",
-        "restedXp": 50,
+        "restedXp": 7684,
         "sex": "Male",
         "xp": 21707,
         "xpMax": 50800
       },
       "lastTrainerVisit": {
-        "savedAt": "2026-12-26 22:49:34",
-        "services": [
-          {
-            "costInCopper": 3870,
-            "levelRequired": 20,
-            "name": "Crippling Poison",
-            "rank": "unavailable",
-            "requiredSkillName": "Poisons",
-            "requiredSkillRank": 1,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 5400,
-            "levelRequired": 24,
-            "name": "Mind-numbing Poison",
-            "rank": "unavailable",
-            "requiredSkillName": "Poisons",
-            "requiredSkillRank": 100,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 7200,
-            "levelRequired": 28,
-            "name": "Instant Poison II",
-            "rank": "unavailable",
-            "requiredSkillName": "Poisons",
-            "requiredSkillRank": 120,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 8100,
-            "levelRequired": 30,
-            "name": "Deadly Poison",
-            "rank": "unavailable",
-            "requiredSkillName": "Poisons",
-            "requiredSkillRank": 130,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 11700,
-            "levelRequired": 32,
-            "name": "Eviscerate",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 11700,
-            "levelRequired": 32,
-            "name": "Gouge",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 11700,
-            "levelRequired": 32,
-            "name": "Wound Poison",
-            "rank": "unavailable",
-            "requiredSkillName": "Poisons",
-            "requiredSkillRank": 140,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 12600,
-            "levelRequired": 34,
-            "name": "Ambush",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 12600,
-            "levelRequired": 34,
-            "name": "Blind",
-            "rank": "unavailable",
-            "requiredSkillName": "Poisons",
-            "requiredSkillRank": 1,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 12600,
-            "levelRequired": 34,
-            "name": "Blinding Powder",
-            "rank": "unavailable",
-            "requiredSkillName": "Poisons",
-            "requiredSkillRank": 150,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 12600,
-            "levelRequired": 34,
-            "name": "Sprint",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 13500,
-            "levelRequired": 36,
-            "name": "Backstab",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 13500,
-            "levelRequired": 36,
-            "name": "Expose Armor",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 13500,
-            "levelRequired": 36,
-            "name": "Instant Poison III",
-            "rank": "unavailable",
-            "requiredSkillName": "Poisons",
-            "requiredSkillRank": 160,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 13500,
-            "levelRequired": 36,
-            "name": "Rupture",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 14400,
-            "levelRequired": 38,
-            "name": "Deadly Poison II",
-            "rank": "unavailable",
-            "requiredSkillName": "Poisons",
-            "requiredSkillRank": 170,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 14400,
-            "levelRequired": 38,
-            "name": "Garrote",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 14400,
-            "levelRequired": 38,
-            "name": "Mind-numbing Poison II",
-            "rank": "unavailable",
-            "requiredSkillName": "Poisons",
-            "requiredSkillRank": 170,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 14400,
-            "levelRequired": 38,
-            "name": "Sinister Strike",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 17100,
-            "levelRequired": 40,
-            "name": "Eviscerate",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 17100,
-            "levelRequired": 40,
-            "name": "Feint",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 17100,
-            "levelRequired": 40,
-            "name": "Safe Fall",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 17100,
-            "levelRequired": 40,
-            "name": "Stealth",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 17100,
-            "levelRequired": 40,
-            "name": "Wound Poison II",
-            "rank": "unavailable",
-            "requiredSkillName": "Poisons",
-            "requiredSkillRank": 180,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 19800,
-            "levelRequired": 42,
-            "name": "Ambush",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 19800,
-            "levelRequired": 42,
-            "name": "Kick",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 19800,
-            "levelRequired": 42,
-            "name": "Slice and Dice",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 19800,
-            "levelRequired": 42,
-            "name": "Vanish",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 20700,
-            "levelRequired": 44,
-            "name": "Backstab",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 20700,
-            "levelRequired": 44,
-            "name": "Instant Poison IV",
-            "rank": "unavailable",
-            "requiredSkillName": "Poisons",
-            "requiredSkillRank": 200,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 20700,
-            "levelRequired": 44,
-            "name": "Rupture",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 20700,
-            "levelRequired": 44,
-            "name": "Shank",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 22500,
-            "levelRequired": 46,
-            "name": "Deadly Poison III",
-            "rank": "unavailable",
-            "requiredSkillName": "Poisons",
-            "requiredSkillRank": 210,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 22500,
-            "levelRequired": 46,
-            "name": "Expose Armor",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 22500,
-            "levelRequired": 46,
-            "name": "Garrote",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 22500,
-            "levelRequired": 46,
-            "name": "Gouge",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 22500,
-            "levelRequired": 46,
-            "name": "Sinister Strike",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 38700,
-            "levelRequired": 48,
-            "name": "Death Mark",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 38700,
-            "levelRequired": 48,
-            "name": "Eviscerate",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 38700,
-            "levelRequired": 48,
-            "name": "Sap",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 38700,
-            "levelRequired": 48,
-            "name": "Wound Poison III",
-            "rank": "unavailable",
-            "requiredSkillName": "Poisons",
-            "requiredSkillRank": 220,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 39600,
-            "levelRequired": 50,
-            "name": "Ambush",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 39600,
-            "levelRequired": 50,
-            "name": "Crippling Poison II",
-            "rank": "unavailable",
-            "requiredSkillName": "Poisons",
-            "requiredSkillRank": 230,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 39600,
-            "levelRequired": 50,
-            "name": "Kidney Shot",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 39600,
-            "levelRequired": 50,
-            "name": "Mutilate",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 40500,
-            "levelRequired": 52,
-            "name": "Backstab",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 40500,
-            "levelRequired": 52,
-            "name": "Feint",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 40500,
-            "levelRequired": 52,
-            "name": "Instant Poison V",
-            "rank": "unavailable",
-            "requiredSkillName": "Poisons",
-            "requiredSkillRank": 240,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 40500,
-            "levelRequired": 52,
-            "name": "Mind-numbing Poison III",
-            "rank": "unavailable",
-            "requiredSkillName": "Poisons",
-            "requiredSkillRank": 240,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 40500,
-            "levelRequired": 52,
-            "name": "Rupture",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 41400,
-            "levelRequired": 54,
-            "name": "Deadly Poison IV",
-            "rank": "unavailable",
-            "requiredSkillName": "Poisons",
-            "requiredSkillRank": 250,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 41400,
-            "levelRequired": 54,
-            "name": "Garrote",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 41400,
-            "levelRequired": 54,
-            "name": "Sinister Strike",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 43200,
-            "levelRequired": 56,
-            "name": "Death Mark",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 43200,
-            "levelRequired": 56,
-            "name": "Eviscerate",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 43200,
-            "levelRequired": 56,
-            "name": "Expose Armor",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 43200,
-            "levelRequired": 56,
-            "name": "Wound Poison IV",
-            "rank": "unavailable",
-            "requiredSkillName": "Poisons",
-            "requiredSkillRank": 260,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 45000,
-            "levelRequired": 58,
-            "name": "Ambush",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 45000,
-            "levelRequired": 58,
-            "name": "Kick",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 45000,
-            "levelRequired": 58,
-            "name": "Sprint",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 45900,
-            "levelRequired": 60,
-            "name": "Backstab",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 45900,
-            "levelRequired": 60,
-            "name": "Death Mark",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 45900,
-            "levelRequired": 60,
-            "name": "Gouge",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 45900,
-            "levelRequired": 60,
-            "name": "Instant Poison VI",
-            "rank": "unavailable",
-            "requiredSkillName": "Poisons",
-            "requiredSkillRank": 280,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 45900,
-            "levelRequired": 60,
-            "name": "Mutilate",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 45900,
-            "levelRequired": 60,
-            "name": "Rupture",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
-            "status": "unavailable"
-          },
-          {
-            "costInCopper": 45900,
-            "levelRequired": 60,
-            "name": "Stealth",
-            "rank": "unavailable",
-            "requiredSkillRank": 0,
-            "status": "unavailable"
-          }
-        ],
-        "trainerName": "Hogral Bakkan"
+        "savedAt": "2026-12-27 23:04:52",
+        "services": {},
+        "trainerName": "Woo Ping"
       },
       "location": {
-        "subZone": "Trade District",
-        "zone": "Stormwind City"
+        "subZone": "Lakeshire",
+        "zone": "Redridge Mountains"
       },
-      "money": 230558,
+      "money": 242416,
       "played": {
-        "levelSeconds": 320,
-        "totalSeconds": 276284
+        "levelSeconds": 5558,
+        "totalSeconds": 281522
       },
       "professionRecipes": {},
       "professionSpells": [
@@ -3757,6 +3021,20 @@
           "level": 0,
           "objectives": {},
           "title": "Redridge Mountains"
+        },
+        {
+          "id": 128,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 25,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/15 Blackrock Champion slain"
+            }
+          ],
+          "title": "Blackrock Bounty",
+          "zone": "Redridge Mountains"
         },
         {
           "id": 100360,
@@ -4237,8 +3515,8 @@
           "value": 700
         }
       ],
-      "savedAt": "2026-12-26 23:03:39",
-      "savedAtEpoch": 1798344219,
+      "savedAt": "2026-12-27 23:09:48",
+      "savedAtEpoch": 1798430988,
       "sectionErrors": {},
       "skills": [
         {
@@ -5127,21 +4405,21 @@
         }
       ],
       "stats": {
-        "agility": 95,
-        "armor": 1024,
-        "attackPower": 258,
+        "agility": 87,
+        "armor": 1008,
+        "attackPower": 244,
         "blockChance": 0,
-        "critChance": 7.046999931335449,
-        "dodgeChance": 17.06349945068359,
+        "critChance": 6.450200080871582,
+        "dodgeChance": 15.86910057067871,
         "health": null,
-        "healthMax": 2091,
-        "intellect": 58,
+        "healthMax": 1956,
+        "intellect": 53,
         "parryChance": 4.880000114440918,
         "power": null,
         "powerMax": 100,
         "powerType": "ENERGY",
-        "rangedAttackPower": 255,
-        "rangedCritChance": 6.526999950408936,
+        "rangedAttackPower": 239,
+        "rangedCritChance": 5.93019962310791,
         "resistances": {
           "Arcane": 14,
           "Fire": 14,
@@ -5151,9 +4429,9 @@
           "Shadow": 14
         },
         "spellCritChance": 0,
-        "spirit": 61,
-        "stamina": 108,
-        "strength": 67
+        "spirit": 56,
+        "stamina": 99,
+        "strength": 61
       },
       "talents": [
         {
@@ -5231,6 +4509,6 @@
       ]
     }
   },
-  "generatedAt": "2026-12-27T04:03:44+00:00",
+  "generatedAt": "2026-12-28T04:09:50+00:00",
   "player": "matt"
 }
