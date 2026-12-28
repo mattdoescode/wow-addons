@@ -22,15 +22,7 @@ local hasStartedBaking = anyOf(carryingAtLeast(GINGERBREAD_COOKIE_ITEM_ID, 1), q
 
 addonTable.planTitle = "Plow's plan to level 40"
 addonTable.planSteps = {
-  -- Stormwind: level your Poisons
-  { id = "l31-poison-skill", text = "Buy 135 Dust of Decay and 135 Empty Vials, craft Instant Poison until Poisons 130", way = "Stormwind City 78.6 70.9 Sloan McCoy", doneWhen = skillAtLeast("Poisons", 130) },
-  { id = "l31-poisons", text = "Train Instant Poison II (72s) and Deadly Poison (81s) (right-click: done)", way = "Stormwind City 77.4 65.3 Osborne the Night Man", doneWhen = manual() },
-  { id = "p-zanzil", text = "Turn in The Touch of Zanzil to Doc Mixilpixil", way = "Stormwind City 80.1 69.9 Doc Mixilpixil", doneWhen = questGone(2607) },
-  { id = "l31-power-take", text = "Take Power Overwhelming from High Sorcerer Andromath", way = "Stormwind City 48.8 87.6 High Sorcerer Andromath", doneWhen = questTaken(92489) },
-  { id = "p-diplomat", text = "The Missing Diplomat: Bishop DeLavey, then Jorgen, then Elling Trias", way = "Stormwind City 80.2 44.1 Bishop DeLavey", doneWhen = questTaken(1243) },
-  -- Three Corners: turn in every crate at once
-  { id = "l31-crate", text = "You're Hired!: give all 3 crates to Marcy Baker at Three Corners", way = "Redridge Mountains 9.7 70.9 Marcy Baker", doneWhen = allOf(carryingNone(248765), carryingNone(248766), carryingNone(248771), questGone(100360)) },
-  -- Ironforge: Winter's Veil, by January 2
+  -- Ironforge: Winter's Veil by January 2, and Poisons
   { id = "l31-presents", text = "Open the Winter's Veil presents under the tree by Jan 2 (right-click: done)", way = "Ironforge 33.1 65.4 Greatfather Winter", doneWhen = manual() },
   { id = "l31-spices", text = "Buy and learn the Gingerbread Cookie recipe, buy 5 Holiday Spices", way = "Ironforge 33.7 67.3 Wulmort Jinglepocket", doneWhen = anyOf(carryingAtLeast(HOLIDAY_SPICES_ITEM_ID, 5), hasStartedBaking) },
   { id = "l31-cookies", text = "Cook 5 Gingerbread Cookies (use a Basic Campfire Kit)", doneWhen = anyOf(carryingAtLeast(GINGERBREAD_COOKIE_ITEM_ID, 5), questGone(7025)) },
@@ -38,6 +30,16 @@ addonTable.planSteps = {
   { id = "l31-treats", text = "Treats for Greatfather Winter: turn in by Jan 2", way = "Ironforge 33.1 65.4 Greatfather Winter", doneWhen = questGone(7025) },
   { id = "l31-greench", text = "Optional, group: Stolen Winter Veil Treats, ends Jan 2 (right-click: skip)", way = "Ironforge 33.7 67.3 Wulmort Jinglepocket", doneWhen = manual() },
   { id = "p-myth", text = "Take Mythology of the Titans from Librarian Mae Paledust", way = "Ironforge 75.0 12.5 Librarian Mae Paledust", doneWhen = questTaken(1050) },
+  { id = "l31-poison-skill", text = "Buy 135 Dust of Decay and 135 Empty Vials, craft Instant Poison until Poisons 130", way = "Ironforge 52.9 13.7 Tynnus Venomsprout", doneWhen = skillAtLeast("Poisons", 130) },
+  { id = "l31-poisons", text = "Train Instant Poison II (72s) and Deadly Poison (81s) (right-click: done)", way = "Ironforge 51.5 15.3 Fenthwick", doneWhen = manual() },
+  -- Stormwind: quests and a new ring
+  { id = "p-zanzil", text = "Turn in The Touch of Zanzil to Doc Mixilpixil", way = "Stormwind City 80.1 69.9 Doc Mixilpixil", doneWhen = questGone(2607) },
+  { id = "l31-power-take", text = "Take Power Overwhelming from High Sorcerer Andromath", way = "Stormwind City 48.8 87.6 High Sorcerer Andromath", doneWhen = questTaken(92489) },
+  { id = "p-diplomat", text = "The Missing Diplomat: Bishop DeLavey, then Jorgen, then Elling Trias", way = "Stormwind City 80.2 44.1 Bishop DeLavey", doneWhen = questTaken(1243) },
+  { id = "p-tyrion", text = "Tyrion in Stormwind: bring 3 Silk Cloth and 2 of Clara's Fresh Apples, take The Attack!", way = "Stormwind City 73.2 35.6 Tyrion", doneWhen = questTaken(434) },
+  { id = "p-king", text = "Beat Lescovar and Marzon, then Trias, Shaw, Alexston and Lady Prestor", way = "Stormwind City 66.0 74.1 Elling Trias", doneWhen = questTurnedIn(396) },
+  -- Three Corners: turn in every crate at once
+  { id = "l31-crate", text = "You're Hired!: give all 3 crates to Marcy Baker at Three Corners", way = "Redridge Mountains 9.7 70.9 Marcy Baker", doneWhen = allOf(carryingNone(248765), carryingNone(248766), carryingNone(248771), questGone(100360)) },
   -- Duskwood
   { id = "p-dusk", text = "Darkshire: see Watcher Backus, Madame Eva, Clerk Daltry and Calor", way = "Duskwood 74.8 44.2 Watcher Backus", doneWhen = allOf(questTaken(1244), questTaken(67), questTaken(173)) },
   { id = "p-worgen", text = "Worgen in the Woods: all four parts for Calor", way = "Duskwood 75.8 47.6 Calor", doneWhen = questTurnedIn(223) },
@@ -141,6 +143,7 @@ addonTable.planSteps = {
   { id = "p-stromgarde", text = "Optional, group: Stromgarde: badges and Marez Cowl for Captain Nials (right-click: skip)", way = "Arathi Highlands 45.8 47.6 Captain Nials", doneWhen = allOf(questTurnedIn(682), questTurnedIn(684)) },
   { id = "p-library", text = "Optional, group: Scarlet Monastery Library, two quests (right-click: skip)", doneWhen = allOf(questTurnedIn(1050), questTurnedIn(96800)) },
   { id = "later-nordel", text = "Optional: Bloom of the Heavens: take Nord'el to Thundris Windweaver (right-click: skip)", way = "Darkshore 37.4 40.1 Thundris Windweaver", doneWhen = questGone(98209) },
+  { id = "p-necklace", text = "Optional: Ashenvale: take the Gleaming Crescent Pendant to Maliynn in Astranaar (right-click: skip)", way = "Ashenvale 63.0 71.6 Gleaming Crescent Pendant", doneWhen = questTurnedIn(98027) },
   { id = "later-bathran", text = "Optional: Turn in Bathran's Hair to Orendil Broadleaf (right-click: skip)", way = "Ashenvale 26.4 38.6 Orendil Broadleaf", doneWhen = questGone(1010) },
   { id = "later-raene", text = "Optional: Turn in Raene's Cleansing to Shael'dryn (right-click: skip)", way = "Ashenvale 53.5 46.2 Shael'dryn", doneWhen = questGone(1026) },
   { id = "later-ruuzel", text = "Optional: Turn in Ruuzel to Talen (right-click: skip)", way = "Ashenvale 14.8 31.3 Talen", doneWhen = questGone(1009) },
