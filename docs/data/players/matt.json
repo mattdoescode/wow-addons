@@ -513,7 +513,7 @@
               "isBound": false,
               "itemLevel": 1,
               "link": "|cnIQ3:|Hitem:262888::::::::31:1488:::::::::|h[Sealed Journeyman's Writ]|h|r",
-              "marketValueInCopper": 834,
+              "marketValueInCopper": 833,
               "name": "Sealed Journeyman's Writ",
               "quality": 3,
               "requiredLevel": 10,
@@ -536,7 +536,7 @@
               "isBound": false,
               "itemLevel": 30,
               "link": "|cnIQ2:|Hitem:3577::::::::31:1488:::::::::|h[Gold Bar]|h|r",
-              "marketValueInCopper": 1444,
+              "marketValueInCopper": 1445,
               "name": "Gold Bar",
               "quality": 2,
               "requiredLevel": 0,
@@ -550,7 +550,7 @@
               ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 600,
-              "verdict": "auction"
+              "verdict": "vendor"
             },
             {
               "count": 1,
@@ -580,7 +580,7 @@
               "isBound": false,
               "itemLevel": 10,
               "link": "|cnIQ1:|Hitem:6219::::::::31:1488::::::::Player-6935-0305653F:|h[Arclight Spanner]|h|r",
-              "marketValueInCopper": 605,
+              "marketValueInCopper": 607,
               "name": "Arclight Spanner",
               "quality": 1,
               "requiredLevel": 0,
@@ -653,7 +653,7 @@
               "isBound": false,
               "itemLevel": 5,
               "link": "|cnIQ1:|Hitem:17202::::::::31:1488:::::::::|h[Snowball]|h|r",
-              "marketValueInCopper": 42,
+              "marketValueInCopper": 41,
               "name": "Snowball",
               "quality": 1,
               "requiredLevel": 0,
@@ -722,7 +722,7 @@
               "isBound": false,
               "itemLevel": 23,
               "link": "|cnIQ0:|Hitem:2765::::::::31:1488::::1:28:2180:::::|h[Hunting Knife]|h|r",
-              "marketValueInCopper": 1186,
+              "marketValueInCopper": 1188,
               "name": "Hunting Knife",
               "quality": 0,
               "requiredLevel": 18,
@@ -815,7 +815,7 @@
               "isBound": false,
               "itemLevel": 1,
               "link": "|cnIQ0:|Hitem:3402::::::::31:1488:::::::::|h[Soft Patch of Fur]|h|r",
-              "marketValueInCopper": 672,
+              "marketValueInCopper": 670,
               "name": "Soft Patch of Fur",
               "quality": 0,
               "requiredLevel": 0,
@@ -837,7 +837,7 @@
               "isBound": false,
               "itemLevel": 1,
               "link": "|cnIQ1:|Hitem:5956::::::::31:1488::14:::::::|h[Blacksmith Hammer]|h|r",
-              "marketValueInCopper": 289,
+              "marketValueInCopper": 291,
               "name": "Blacksmith Hammer",
               "quality": 1,
               "requiredLevel": 1,
@@ -880,7 +880,7 @@
               "verdict": "vendor"
             },
             {
-              "count": 5,
+              "count": 6,
               "icon": 132911,
               "id": 2592,
               "isBound": false,
@@ -894,7 +894,7 @@
               "subType": "Cloth",
               "tooltipLines": [
                 "Crafting Reagent",
-                "Sell Price: 1|A:coin-silver:14:14:2:0|a 65|A:coin-copper:14:14:2:0|a",
+                "Sell Price: 1|A:coin-silver:14:14:2:0|a 98|A:coin-copper:14:14:2:0|a",
                 "Sell or List",
                 "|cff999999Vendor 0.00g|r"
               ],
@@ -986,7 +986,7 @@
               "isBound": false,
               "itemLevel": 4,
               "link": "|cnIQ1:|Hitem:279981::::::::31:1488:::::::::|h[Basic Campfire Kit]|h|r",
-              "marketValueInCopper": 187,
+              "marketValueInCopper": 185,
               "name": "Basic Campfire Kit",
               "quality": 1,
               "requiredLevel": 0,
@@ -1165,7 +1165,7 @@
               "isBound": false,
               "itemLevel": 4,
               "link": "|cnIQ1:|Hitem:2901::::::::31:1488::14:::::::|h[Mining Pick]|h|r",
-              "marketValueInCopper": 152,
+              "marketValueInCopper": 151,
               "name": "Mining Pick",
               "quality": 1,
               "requiredLevel": 1,
@@ -1519,7 +1519,7 @@
               "isBound": false,
               "itemLevel": 25,
               "link": "|cnIQ0:|Hitem:1796::::::::31:1488:::::::::|h[Rawhide Boots]|h|r",
-              "marketValueInCopper": 1437,
+              "marketValueInCopper": 1424,
               "name": "Rawhide Boots",
               "quality": 0,
               "requiredLevel": 20,
@@ -1546,7 +1546,7 @@
               "isBound": false,
               "itemLevel": 24,
               "link": "|cnIQ1:|Hitem:6579::::::::31:1488:::::::::|h[Defender Spaulders]|h|r",
-              "marketValueInCopper": 1231,
+              "marketValueInCopper": 1219,
               "name": "Defender Spaulders",
               "quality": 1,
               "requiredLevel": 19,
@@ -1566,7 +1566,7 @@
               "verdict": "vendor"
             },
             {
-              "count": 9,
+              "count": 10,
               "icon": 133718,
               "id": 2378,
               "isBound": true,
@@ -1609,7 +1609,7 @@
               "verdict": "vendor"
             },
             {
-              "count": 7,
+              "count": 8,
               "icon": 132905,
               "id": 4306,
               "isBound": false,
@@ -1623,7 +1623,7 @@
               "subType": "Cloth",
               "tooltipLines": [
                 "Crafting Reagent",
-                "Sell Price: 10|A:coin-silver:14:14:2:0|a 50|A:coin-copper:14:14:2:0|a",
+                "Sell Price: 12|A:coin-silver:14:14:2:0|a",
                 "Sell or List",
                 "|cff999999Vendor 0.01g|r"
               ],
@@ -1638,7 +1638,7 @@
               "isBound": false,
               "itemLevel": 20,
               "link": "|cnIQ1:|Hitem:211855::::::::31:1488:::::::::|h[Scroll: STHENIC LUNATE]|h|r",
-              "marketValueInCopper": 911,
+              "marketValueInCopper": 927,
               "name": "Scroll: STHENIC LUNATE",
               "quality": 1,
               "requiredLevel": 1,
@@ -1663,7 +1663,7 @@
               "isBound": false,
               "itemLevel": 30,
               "link": "|cnIQ1:|Hitem:2290::::::::31:1488:::::::::|h[Scroll of Intellect II]|h|r",
-              "marketValueInCopper": 313,
+              "marketValueInCopper": 308,
               "name": "Scroll of Intellect II",
               "quality": 1,
               "requiredLevel": 20,
@@ -1711,7 +1711,7 @@
               "isBound": false,
               "itemLevel": 27,
               "link": "|cnIQ0:|Hitem:1810::::::::31:1488:::::::::|h[Tough Leather Armor]|h|r",
-              "marketValueInCopper": 989,
+              "marketValueInCopper": 987,
               "name": "Tough Leather Armor",
               "quality": 0,
               "requiredLevel": 22,
@@ -1759,10 +1759,35 @@
           "slots": 12
         },
         {
-          "freeSlots": 12,
+          "freeSlots": 11,
           "id": 5765,
           "index": 4,
-          "items": {},
+          "items": [
+            {
+              "count": 1,
+              "icon": 134851,
+              "id": 3385,
+              "isBound": false,
+              "itemLevel": 24,
+              "link": "|cnIQ1:|Hitem:3385::::::::31:1488:::::::::|h[Lesser Mana Potion]|h|r",
+              "marketValueInCopper": 52,
+              "name": "Lesser Mana Potion",
+              "quality": 1,
+              "requiredLevel": 14,
+              "slot": 1,
+              "subType": "Potions",
+              "tooltipLines": [
+                "Use: Restores 280 to 360 mana.",
+                "Requires Level 14",
+                "Sell Price: 30|A:coin-copper:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
+              ],
+              "type": "Consumable",
+              "vendorPriceInCopper": 30,
+              "verdict": "vendor"
+            }
+          ],
           "name": "Black Silk Pack",
           "quality": 1,
           "slots": 12
@@ -1779,7 +1804,7 @@
               "isBound": false,
               "itemLevel": 25,
               "link": "|cnIQ1:|Hitem:3372::::::::31:1488:::::::::|h[Leaded Vial]|h|r",
-              "marketValueInCopper": 83,
+              "marketValueInCopper": 82,
               "name": "Leaded Vial",
               "quality": 1,
               "requiredLevel": 0,
@@ -1801,7 +1826,7 @@
               "isBound": false,
               "itemLevel": 25,
               "link": "|cnIQ1:|Hitem:3372::::::::31:1488:::::::::|h[Leaded Vial]|h|r",
-              "marketValueInCopper": 83,
+              "marketValueInCopper": 82,
               "name": "Leaded Vial",
               "quality": 1,
               "requiredLevel": 0,
@@ -1823,7 +1848,7 @@
               "isBound": false,
               "itemLevel": 30,
               "link": "|cnIQ1:|Hitem:5637::::::::31:1488:::::::::|h[Large Fang]|h|r",
-              "marketValueInCopper": 380,
+              "marketValueInCopper": 381,
               "name": "Large Fang",
               "quality": 1,
               "requiredLevel": 0,
@@ -3619,7 +3644,7 @@
           "isBound": true,
           "itemLevel": 35,
           "link": "|cnIQ2:|Hitem:4052::::::::31:1488::1::1:28:5242:::::|h[Insignia Cap]|h|r",
-          "marketValueInCopper": 4464,
+          "marketValueInCopper": 4458,
           "name": "Insignia Cap",
           "quality": 2,
           "requiredLevel": 30,
@@ -3631,14 +3656,14 @@
         },
         {
           "count": 1,
-          "durability": 34,
+          "durability": 33,
           "durabilityMax": 45,
           "icon": 135039,
           "id": 4709,
           "isBound": true,
           "itemLevel": 25,
           "link": "|cnIQ2:|Hitem:4709::::::::31:1488::1::1:28:5250:::::|h[Forest Leather Mantle]|h|r",
-          "marketValueInCopper": 4094,
+          "marketValueInCopper": 4118,
           "name": "Forest Leather Mantle",
           "quality": 2,
           "requiredLevel": 20,
@@ -3709,7 +3734,7 @@
           "isBound": true,
           "itemLevel": 26,
           "link": "|cnIQ2:|Hitem:14574::::::::31:1488::1::1:28:5237:::::|h[Bristlebark Britches]|h|r",
-          "marketValueInCopper": 5676,
+          "marketValueInCopper": 5699,
           "name": "Bristlebark Britches",
           "quality": 2,
           "requiredLevel": 21,
@@ -3746,7 +3771,7 @@
           "isBound": true,
           "itemLevel": 29,
           "link": "|cnIQ2:|Hitem:9829::::::::31:1488::1:1:12733:1:28:5242:::::|h[Scaled Leather Bracers of Power]|h|r",
-          "marketValueInCopper": 2195,
+          "marketValueInCopper": 2191,
           "name": "Scaled Leather Bracers of Power",
           "quality": 2,
           "requiredLevel": 24,
@@ -3765,7 +3790,7 @@
           "isBound": true,
           "itemLevel": 27,
           "link": "|cnIQ2:|Hitem:15334::::::::31:1488::1:1:12751:1:28:5237:::::|h[Wrangler's Gloves of the Bandit]|h|r",
-          "marketValueInCopper": 6708,
+          "marketValueInCopper": 6711,
           "name": "Wrangler's Gloves of the Bandit",
           "quality": 2,
           "requiredLevel": 22,
@@ -3798,7 +3823,7 @@
           "isBound": true,
           "itemLevel": 22,
           "link": "|cnIQ2:|Hitem:12006::::::::31:1488::1:1:12724::::::|h[Meadow Ring of the Falcon]|h|r",
-          "marketValueInCopper": 11942,
+          "marketValueInCopper": 11986,
           "name": "Meadow Ring of the Falcon",
           "quality": 2,
           "requiredLevel": 17,
@@ -3815,7 +3840,7 @@
           "isBound": true,
           "itemLevel": 24,
           "link": "|cnIQ2:|Hitem:9805::::::::31:1488:::1:12723:1:28:5242:::::|h[Superior Cloak of the Gorilla]|h|r",
-          "marketValueInCopper": 1102,
+          "marketValueInCopper": 1101,
           "name": "Superior Cloak of the Gorilla",
           "quality": 2,
           "requiredLevel": 19,
@@ -3827,7 +3852,7 @@
         },
         {
           "count": 1,
-          "durability": 46,
+          "durability": 45,
           "durabilityMax": 65,
           "icon": 135638,
           "id": 9453,
@@ -3845,14 +3870,14 @@
         },
         {
           "count": 1,
-          "durability": 32,
+          "durability": 30,
           "durabilityMax": 50,
           "icon": 135652,
           "id": 5752,
           "isBound": true,
           "itemLevel": 27,
           "link": "|cnIQ2:|Hitem:5752::::::::31:1488:::::::::|h[Wyvern Tailspike]|h|r",
-          "marketValueInCopper": 8652,
+          "marketValueInCopper": 8561,
           "name": "Wyvern Tailspike",
           "quality": 2,
           "requiredLevel": 22,
@@ -3890,9 +3915,9 @@
         "name": "Plow Cushion",
         "race": "Dwarf",
         "realm": "Forever",
-        "restedXp": 6310,
+        "restedXp": 5384,
         "sex": "Male",
-        "xp": 42864,
+        "xp": 43884,
         "xpMax": 50800
       },
       "lastTrainerVisit": {
@@ -4431,13 +4456,13 @@
         "trainerName": "Fenthwick"
       },
       "location": {
-        "subZone": "Dawning Wood Catacombs",
+        "subZone": "The Hushed Bank",
         "zone": "Duskwood"
       },
-      "money": 219442,
+      "money": 219799,
       "played": {
-        "levelSeconds": 18598,
-        "totalSeconds": 294562
+        "levelSeconds": 19149,
+        "totalSeconds": 295113
       },
       "professionRecipes": {
         "Cooking": {
@@ -5674,6 +5699,15 @@
           "zone": "Duskwood"
         },
         {
+          "id": 95,
+          "isComplete": true,
+          "isHeader": false,
+          "level": 25,
+          "objectives": {},
+          "title": "Sven's Revenge",
+          "zone": "Duskwood"
+        },
+        {
           "id": 101,
           "isComplete": false,
           "isHeader": false,
@@ -5688,8 +5722,8 @@
               "text": "0/5 Vial of Spider Venom"
             },
             {
-              "isFinished": false,
-              "text": "9/10 Skeleton Finger"
+              "isFinished": true,
+              "text": "10/10 Skeleton Finger"
             }
           ],
           "title": "The Totem of Infliction",
@@ -6316,8 +6350,8 @@
           "value": 700
         }
       ],
-      "savedAt": "2026-12-28 23:24:00",
-      "savedAtEpoch": 1798518240,
+      "savedAt": "2026-12-28 23:28:08",
+      "savedAtEpoch": 1798518488,
       "sectionErrors": {},
       "skills": [
         {
@@ -7346,6 +7380,6 @@
       ]
     }
   },
-  "generatedAt": "2026-12-29T04:24:02+00:00",
+  "generatedAt": "2026-12-29T04:28:13+00:00",
   "player": "matt"
 }
