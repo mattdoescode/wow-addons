@@ -479,6 +479,7 @@
                 "Soulbound",
                 "Unique",
                 "Use: Returns you to Darkshire.  Speak to an Innkeeper in a different place to change your home location. (1 Hr Cooldown)",
+                "Cooldown remaining: 55 Min 18 Sec",
                 "Sell or List"
               ],
               "type": "Miscellaneous",
@@ -880,7 +881,7 @@
               "verdict": "vendor"
             },
             {
-              "count": 6,
+              "count": 8,
               "icon": 132911,
               "id": 2592,
               "isBound": false,
@@ -894,7 +895,7 @@
               "subType": "Cloth",
               "tooltipLines": [
                 "Crafting Reagent",
-                "Sell Price: 1|A:coin-silver:14:14:2:0|a 98|A:coin-copper:14:14:2:0|a",
+                "Sell Price: 2|A:coin-silver:14:14:2:0|a 64|A:coin-copper:14:14:2:0|a",
                 "Sell or List",
                 "|cff999999Vendor 0.00g|r"
               ],
@@ -1136,7 +1137,7 @@
               "verdict": "vendor"
             },
             {
-              "count": 3,
+              "count": 2,
               "icon": 134831,
               "id": 929,
               "isBound": false,
@@ -1151,7 +1152,7 @@
               "tooltipLines": [
                 "Use: Restores 350 to 450 health.",
                 "Requires Level 12",
-                "Sell Price: 2|A:coin-silver:14:14:2:0|a 25|A:coin-copper:14:14:2:0|a",
+                "Sell Price: 1|A:coin-silver:14:14:2:0|a 50|A:coin-copper:14:14:2:0|a",
                 "Sell or List"
               ],
               "type": "Consumable",
@@ -1759,7 +1760,7 @@
           "slots": 12
         },
         {
-          "freeSlots": 11,
+          "freeSlots": 0,
           "id": 5765,
           "index": 4,
           "items": [
@@ -1785,6 +1786,248 @@
               ],
               "type": "Consumable",
               "vendorPriceInCopper": 30,
+              "verdict": "vendor"
+            },
+            {
+              "count": 2,
+              "icon": 134321,
+              "id": 2251,
+              "isBound": false,
+              "itemLevel": 25,
+              "link": "|cnIQ1:|Hitem:2251::::::::31:1488:::::::::|h[Gooey Spider Leg]|h|r",
+              "marketValueInCopper": 73,
+              "name": "Gooey Spider Leg",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 2,
+              "subType": "Cooking",
+              "tooltipLines": [
+                "Crafting Reagent",
+                "Sell Price: 24|A:coin-copper:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
+              ],
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 12,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 134949,
+              "id": 281147,
+              "isBound": true,
+              "itemLevel": 1,
+              "link": "|cnIQ1:|Hitem:281147::::::::31:1488:::::::::|h[Grant's Shield]|h|r",
+              "name": "Grant's Shield",
+              "quality": 1,
+              "requiredLevel": 18,
+              "slot": 3,
+              "subType": "Other",
+              "tooltipLines": [
+                "Soulbound",
+                "Unique",
+                "This Item Begins a Quest",
+                "Requires Level 18"
+              ],
+              "type": "Miscellaneous",
+              "vendorPriceInCopper": 0,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 133743,
+              "id": 281149,
+              "isBound": true,
+              "itemLevel": 1,
+              "link": "|cnIQ0:|Hitem:281149::::::::31:1488:::::::::|h[Memories of Valor]|h|r",
+              "name": "Memories of Valor",
+              "quality": 0,
+              "requiredLevel": 0,
+              "slot": 4,
+              "subType": "Junk",
+              "tooltipLines": [
+                "Soulbound",
+                "Unique",
+                "<Right Click to Read>"
+              ],
+              "type": "Miscellaneous",
+              "vendorPriceInCopper": 0,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 134321,
+              "id": 878,
+              "isBound": false,
+              "itemLevel": 20,
+              "link": "|cnIQ0:|Hitem:878::::::::31:1488:::::::::|h[Fist-sized Spinneret]|h|r",
+              "marketValueInCopper": 95,
+              "name": "Fist-sized Spinneret",
+              "quality": 0,
+              "requiredLevel": 0,
+              "slot": 5,
+              "subType": "Other",
+              "tooltipLines": [
+                "Sell Price: 56|A:coin-copper:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.01g|r"
+              ],
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 56,
+              "verdict": "vendor"
+            },
+            {
+              "count": 2,
+              "icon": 134437,
+              "id": 3174,
+              "isBound": false,
+              "itemLevel": 10,
+              "link": "|cnIQ1:|Hitem:3174::::::::31:1488:::::::::|h[Spider Ichor]|h|r",
+              "marketValueInCopper": 29,
+              "name": "Spider Ichor",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 6,
+              "subType": "Cooking",
+              "tooltipLines": [
+                "Crafting Reagent",
+                "Sell Price: 32|A:coin-copper:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
+              ],
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 16,
+              "verdict": "vendor"
+            },
+            {
+              "count": 2,
+              "icon": 132796,
+              "id": 1205,
+              "isBound": false,
+              "itemLevel": 25,
+              "link": "|cnIQ1:|Hitem:1205::::::::31:1488:::::::::|h[Melon Juice]|h|r",
+              "marketValueInCopper": 79,
+              "name": "Melon Juice",
+              "quality": 1,
+              "requiredLevel": 15,
+              "slot": 7,
+              "subType": "Food & Drink",
+              "tooltipLines": [
+                "Use: Restores 1,046 mana over 24 sec.  Must remain seated while drinking.",
+                "Requires Level 15",
+                "Sell Price: 50|A:coin-copper:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
+              ],
+              "type": "Consumable",
+              "vendorPriceInCopper": 25,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 134799,
+              "id": 1130,
+              "isBound": true,
+              "itemLevel": 1,
+              "link": "|cnIQ1:|Hitem:1130::::::::31:1488:::::::::|h[Vial of Spider Venom]|h|r",
+              "name": "Vial of Spider Venom",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 8,
+              "subType": "Quest",
+              "tooltipLines": [
+                "Quest Item",
+                "Sell or List"
+              ],
+              "type": "Quest",
+              "vendorPriceInCopper": 0,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 134321,
+              "id": 1081,
+              "isBound": false,
+              "itemLevel": 15,
+              "link": "|cnIQ1:|Hitem:1081::::::::31:1488:::::::::|h[Crisp Spider Meat]|h|r",
+              "marketValueInCopper": 50,
+              "name": "Crisp Spider Meat",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 9,
+              "subType": "Cooking",
+              "tooltipLines": [
+                "Crafting Reagent",
+                "Sell Price: 50|A:coin-copper:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.01g|r"
+              ],
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 50,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 134188,
+              "id": 1274,
+              "isBound": false,
+              "itemLevel": 1,
+              "link": "|cnIQ1:|Hitem:1274::::::::31:1488:::::::::|h[Hops]|h|r",
+              "marketValueInCopper": 17,
+              "name": "Hops",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 10,
+              "subType": "Quest",
+              "tooltipLines": [
+                "Sell Price: 8|A:coin-copper:14:14:2:0|a",
+                "Sell or List"
+              ],
+              "type": "Quest",
+              "vendorPriceInCopper": 8,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 4548890,
+              "id": 255007,
+              "isBound": false,
+              "itemLevel": 1,
+              "link": "|cnIQ1:|Hitem:255007::::::::31:1488:::::::::|h[Golem Isospring]|h|r",
+              "marketValueInCopper": 79,
+              "name": "Golem Isospring",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 11,
+              "subType": "Parts",
+              "tooltipLines": [
+                "Crafting Reagent",
+                "Sell Price: 22|A:coin-copper:14:14:2:0|a",
+                "Sell or List",
+                "|cff999999Vendor 0.00g|r"
+              ],
+              "type": "Trade Goods",
+              "vendorPriceInCopper": 22,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 133741,
+              "id": 2154,
+              "isBound": true,
+              "itemLevel": 1,
+              "link": "|cnIQ0:|Hitem:2154::::::::31:1488:::::::::|h[The Story of Morgan Ladimore]|h|r",
+              "name": "The Story of Morgan Ladimore",
+              "quality": 0,
+              "requiredLevel": 0,
+              "slot": 12,
+              "subType": "Junk",
+              "tooltipLines": [
+                "Soulbound",
+                "<Right Click to Read>"
+              ],
+              "type": "Miscellaneous",
+              "vendorPriceInCopper": 0,
               "verdict": "vendor"
             }
           ],
@@ -2437,6 +2680,14 @@
           "title": "The Legend of Stalvan"
         },
         {
+          "id": 67,
+          "title": "The Legend of Stalvan"
+        },
+        {
+          "id": 68,
+          "title": "The Legend of Stalvan"
+        },
+        {
           "id": 89,
           "title": "The Everstill Bridge"
         },
@@ -2565,6 +2816,10 @@
           "title": "A New Threat"
         },
         {
+          "id": 173,
+          "title": "Worgen in the Woods"
+        },
+        {
           "id": 179,
           "title": "Dwarven Outfitters"
         },
@@ -2587,6 +2842,14 @@
         {
           "id": 218,
           "title": "The Stolen Journal"
+        },
+        {
+          "id": 225,
+          "title": "The Weathered Grave"
+        },
+        {
+          "id": 227,
+          "title": "Morgan Ladimore"
         },
         {
           "id": 233,
@@ -3352,6 +3615,10 @@
           "title": "The Great Outdoors"
         },
         {
+          "id": 96139,
+          "title": "The Valor Family"
+        },
+        {
           "id": 96390,
           "title": "Nip 'Em in the Bud"
         },
@@ -3727,7 +3994,7 @@
         },
         {
           "count": 1,
-          "durability": 38,
+          "durability": 37,
           "durabilityMax": 60,
           "icon": 134587,
           "id": 14574,
@@ -3889,7 +4156,7 @@
         },
         {
           "count": 1,
-          "durability": 187,
+          "durability": 185,
           "durabilityMax": 240,
           "icon": 134427,
           "id": 285292,
@@ -3915,9 +4182,9 @@
         "name": "Plow Cushion",
         "race": "Dwarf",
         "realm": "Forever",
-        "restedXp": 5384,
+        "restedXp": 5216,
         "sex": "Male",
-        "xp": 43884,
+        "xp": 49734,
         "xpMax": 50800
       },
       "lastTrainerVisit": {
@@ -4456,13 +4723,13 @@
         "trainerName": "Fenthwick"
       },
       "location": {
-        "subZone": "The Hushed Bank",
+        "subZone": "Darkshire",
         "zone": "Duskwood"
       },
-      "money": 219799,
+      "money": 221751,
       "played": {
-        "levelSeconds": 19149,
-        "totalSeconds": 295113
+        "levelSeconds": 19398,
+        "totalSeconds": 295362
       },
       "professionRecipes": {
         "Cooking": {
@@ -5653,20 +5920,6 @@
           "title": "Duskwood"
         },
         {
-          "id": 96139,
-          "isComplete": false,
-          "isHeader": false,
-          "level": 23,
-          "objectives": [
-            {
-              "isFinished": false,
-              "text": "0/1 Raven Hill Tome"
-            }
-          ],
-          "title": "The Valor Family",
-          "zone": "Duskwood"
-        },
-        {
           "id": 56,
           "isComplete": false,
           "isHeader": false,
@@ -5719,7 +5972,7 @@
             },
             {
               "isFinished": false,
-              "text": "0/5 Vial of Spider Venom"
+              "text": "1/5 Vial of Spider Venom"
             },
             {
               "isFinished": true,
@@ -5730,7 +5983,7 @@
           "zone": "Duskwood"
         },
         {
-          "id": 67,
+          "id": 69,
           "isComplete": true,
           "isHeader": false,
           "level": 28,
@@ -5739,26 +5992,31 @@
           "zone": "Duskwood"
         },
         {
-          "id": 173,
-          "isComplete": true,
+          "id": 221,
+          "isComplete": false,
           "isHeader": false,
-          "level": 28,
+          "level": 29,
           "objectives": [
             {
-              "isFinished": true,
-              "text": "6/6 Nightbane Shadow Weaver slain"
+              "isFinished": false,
+              "text": "0/12 Nightbane Dark Runner slain"
             }
           ],
           "title": "Worgen in the Woods",
           "zone": "Duskwood"
         },
         {
-          "id": 225,
-          "isComplete": true,
+          "id": 228,
+          "isComplete": false,
           "isHeader": false,
           "level": 35,
-          "objectives": {},
-          "title": "The Weathered Grave",
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/1 Mor'Ladim's Skull"
+            }
+          ],
+          "title": "Mor'Ladim",
           "zone": "Duskwood"
         },
         {
@@ -6235,7 +6493,7 @@
           "min": 3000,
           "name": "Alliance",
           "standingLabel": "Friendly",
-          "value": 6251
+          "value": 6307
         },
         {
           "isHeader": false,
@@ -6243,7 +6501,7 @@
           "min": 9000,
           "name": "Darnassus",
           "standingLabel": "Honored",
-          "value": 9052
+          "value": 9108
         },
         {
           "isHeader": false,
@@ -6251,7 +6509,7 @@
           "min": 9000,
           "name": "Gnomeregan Exiles",
           "standingLabel": "Honored",
-          "value": 9975
+          "value": 10031
         },
         {
           "isHeader": false,
@@ -6259,7 +6517,7 @@
           "min": 9000,
           "name": "Ironforge",
           "standingLabel": "Honored",
-          "value": 12205
+          "value": 12261
         },
         {
           "isHeader": false,
@@ -6267,7 +6525,7 @@
           "min": 9000,
           "name": "Stormwind",
           "standingLabel": "Honored",
-          "value": 9906
+          "value": 10131
         },
         {
           "isHeader": true,
@@ -6350,8 +6608,8 @@
           "value": 700
         }
       ],
-      "savedAt": "2026-12-28 23:28:08",
-      "savedAtEpoch": 1798518488,
+      "savedAt": "2026-12-28 23:41:51",
+      "savedAtEpoch": 1798519311,
       "sectionErrors": {},
       "skills": [
         {
@@ -7380,6 +7638,6 @@
       ]
     }
   },
-  "generatedAt": "2026-12-29T04:28:13+00:00",
+  "generatedAt": "2026-12-29T04:42:03+00:00",
   "player": "matt"
 }
