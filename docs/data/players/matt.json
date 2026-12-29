@@ -692,7 +692,7 @@
               "verdict": "vendor"
             },
             {
-              "count": 1,
+              "count": 3,
               "icon": 133950,
               "id": 4542,
               "isBound": false,
@@ -707,7 +707,7 @@
               "tooltipLines": [
                 "Use: Restores 664 health over 24 sec.  Must remain seated while eating.",
                 "Requires Level 15",
-                "Sell Price: 25|A:coin-copper:14:14:2:0|a",
+                "Sell Price: 75|A:coin-copper:14:14:2:0|a",
                 "Sell or List",
                 "|cff999999Vendor 0.00g|r"
               ],
@@ -911,7 +911,7 @@
           "index": 1,
           "items": [
             {
-              "count": 9,
+              "count": 8,
               "icon": 132290,
               "id": 2892,
               "isBound": true,
@@ -934,7 +934,7 @@
               "verdict": "vendor"
             },
             {
-              "count": 9,
+              "count": 8,
               "icon": 132273,
               "id": 6949,
               "isBound": true,
@@ -1460,7 +1460,7 @@
           "slots": 12
         },
         {
-          "freeSlots": 1,
+          "freeSlots": 0,
           "id": 5765,
           "index": 3,
           "items": [
@@ -1566,7 +1566,7 @@
               "verdict": "vendor"
             },
             {
-              "count": 4,
+              "count": 9,
               "icon": 133718,
               "id": 2378,
               "isBound": true,
@@ -1609,7 +1609,7 @@
               "verdict": "vendor"
             },
             {
-              "count": 2,
+              "count": 7,
               "icon": 132905,
               "id": 4306,
               "isBound": false,
@@ -1623,7 +1623,7 @@
               "subType": "Cloth",
               "tooltipLines": [
                 "Crafting Reagent",
-                "Sell Price: 3|A:coin-silver:14:14:2:0|a",
+                "Sell Price: 10|A:coin-silver:14:14:2:0|a 50|A:coin-copper:14:14:2:0|a",
                 "Sell or List",
                 "|cff999999Vendor 0.01g|r"
               ],
@@ -1729,6 +1729,28 @@
               ],
               "type": "Armor",
               "vendorPriceInCopper": 648,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 133738,
+              "id": 209849,
+              "isBound": true,
+              "itemLevel": 25,
+              "link": "|cnIQ1:|Hitem:209849::::::::31:1488:::::::::|h[Crimes Against Anatomy]|h|r",
+              "name": "Crimes Against Anatomy",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 12,
+              "subType": "Reagent",
+              "tooltipLines": [
+                "Soulbound",
+                "Unique",
+                "\"Written by Doctor Krastinov. A questionable addition to any library's collection.\"",
+                "Sell or List"
+              ],
+              "type": "Reagent",
+              "vendorPriceInCopper": 0,
               "verdict": "vendor"
             }
           ],
@@ -3590,7 +3612,7 @@
       "equipment": [
         {
           "count": 1,
-          "durability": 48,
+          "durability": 42,
           "durabilityMax": 50,
           "icon": 133117,
           "id": 4052,
@@ -3609,7 +3631,7 @@
         },
         {
           "count": 1,
-          "durability": 39,
+          "durability": 34,
           "durabilityMax": 45,
           "icon": 135039,
           "id": 4709,
@@ -3644,7 +3666,7 @@
         },
         {
           "count": 1,
-          "durability": 79,
+          "durability": 68,
           "durabilityMax": 95,
           "icon": 132719,
           "id": 273805,
@@ -3662,7 +3684,7 @@
         },
         {
           "count": 1,
-          "durability": 32,
+          "durability": 28,
           "durabilityMax": 35,
           "icon": 132501,
           "id": 274042,
@@ -3680,7 +3702,7 @@
         },
         {
           "count": 1,
-          "durability": 44,
+          "durability": 38,
           "durabilityMax": 60,
           "icon": 134587,
           "id": 14574,
@@ -3699,7 +3721,7 @@
         },
         {
           "count": 1,
-          "durability": 42,
+          "durability": 36,
           "durabilityMax": 50,
           "icon": 132537,
           "id": 9450,
@@ -3717,7 +3739,7 @@
         },
         {
           "count": 1,
-          "durability": 25,
+          "durability": 22,
           "durabilityMax": 30,
           "icon": 132602,
           "id": 9829,
@@ -3736,7 +3758,7 @@
         },
         {
           "count": 1,
-          "durability": 27,
+          "durability": 24,
           "durabilityMax": 30,
           "icon": 132961,
           "id": 15334,
@@ -3805,7 +3827,7 @@
         },
         {
           "count": 1,
-          "durability": 53,
+          "durability": 46,
           "durabilityMax": 65,
           "icon": 135638,
           "id": 9453,
@@ -3823,7 +3845,7 @@
         },
         {
           "count": 1,
-          "durability": 37,
+          "durability": 32,
           "durabilityMax": 50,
           "icon": 135652,
           "id": 5752,
@@ -3842,7 +3864,7 @@
         },
         {
           "count": 1,
-          "durability": 211,
+          "durability": 187,
           "durabilityMax": 240,
           "icon": 134427,
           "id": 285292,
@@ -3868,9 +3890,9 @@
         "name": "Plow Cushion",
         "race": "Dwarf",
         "realm": "Forever",
-        "restedXp": 8582,
+        "restedXp": 6310,
         "sex": "Male",
-        "xp": 40592,
+        "xp": 42864,
         "xpMax": 50800
       },
       "lastTrainerVisit": {
@@ -4409,13 +4431,13 @@
         "trainerName": "Fenthwick"
       },
       "location": {
-        "subZone": "Forlorn Rowe",
+        "subZone": "Dawning Wood Catacombs",
         "zone": "Duskwood"
       },
-      "money": 218711,
+      "money": 219442,
       "played": {
-        "levelSeconds": 15598,
-        "totalSeconds": 291562
+        "levelSeconds": 18598,
+        "totalSeconds": 294562
       },
       "professionRecipes": {
         "Cooking": {
@@ -5667,7 +5689,7 @@
             },
             {
               "isFinished": false,
-              "text": "4/10 Skeleton Finger"
+              "text": "9/10 Skeleton Finger"
             }
           ],
           "title": "The Totem of Infliction",
@@ -6294,8 +6316,8 @@
           "value": 700
         }
       ],
-      "savedAt": "2026-12-28 23:14:46",
-      "savedAtEpoch": 1798517686,
+      "savedAt": "2026-12-28 23:24:00",
+      "savedAtEpoch": 1798518240,
       "sectionErrors": {},
       "skills": [
         {
@@ -6723,7 +6745,7 @@
           "modifier": 4,
           "name": "Defense",
           "parentSkillLineID": 0,
-          "rank": 150,
+          "rank": 151,
           "rankCost": 0,
           "skillID": 95,
           "skillLineCategoryID": 6,
@@ -7222,19 +7244,19 @@
       "stats": {
         "agility": 76,
         "armor": 723,
-        "attackPower": 402,
+        "attackPower": 222,
         "blockChance": 0,
-        "critChance": 15.66959953308106,
-        "dodgeChance": 14.30679988861084,
+        "critChance": 5.669599533081055,
+        "dodgeChance": 14.34679889678955,
         "health": null,
-        "healthMax": 1746,
+        "healthMax": 1491,
         "intellect": 42,
-        "parryChance": 4.960000038146973,
+        "parryChance": 5,
         "power": null,
         "powerMax": 100,
         "powerType": "ENERGY",
-        "rangedAttackPower": 357,
-        "rangedCritChance": 15.14959907531738,
+        "rangedAttackPower": 217,
+        "rangedCritChance": 5.149600028991699,
         "resistances": {
           "Arcane": 0,
           "Fire": 0,
@@ -7243,9 +7265,9 @@
           "Nature": 0,
           "Shadow": 0
         },
-        "spellCritChance": 9.999999046325684,
+        "spellCritChance": 0,
         "spirit": 45,
-        "stamina": 85,
+        "stamina": 88,
         "strength": 50
       },
       "talents": [
@@ -7324,6 +7346,6 @@
       ]
     }
   },
-  "generatedAt": "2026-12-29T04:14:50+00:00",
+  "generatedAt": "2026-12-29T04:24:02+00:00",
   "player": "matt"
 }
