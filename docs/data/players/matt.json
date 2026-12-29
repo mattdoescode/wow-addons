@@ -433,9 +433,30 @@
       ],
       "bags": [
         {
-          "freeSlots": 10,
+          "freeSlots": 8,
           "index": 0,
           "items": [
+            {
+              "count": 1,
+              "icon": 133468,
+              "id": 5960,
+              "isBound": true,
+              "itemLevel": 1,
+              "link": "|cnIQ1:|Hitem:5960::::::::31:1488:::::::::|h[Sealed Note to Watcher Backus]|h|r",
+              "name": "Sealed Note to Watcher Backus",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 1,
+              "subType": "Quest",
+              "tooltipLines": [
+                "Quest Item",
+                "Unique",
+                "Sell or List"
+              ],
+              "type": "Quest",
+              "vendorPriceInCopper": 0,
+              "verdict": "vendor"
+            },
             {
               "count": 1,
               "icon": 134414,
@@ -452,10 +473,31 @@
                 "Soulbound",
                 "Unique",
                 "Use: Returns you to Stormwind City.  Speak to an Innkeeper in a different place to change your home location. (1 Hr Cooldown)",
-                "Cooldown remaining: 59 Min 49 Sec",
+                "Cooldown remaining: 44 Min 1 Sec",
                 "Sell or List"
               ],
               "type": "Miscellaneous",
+              "vendorPriceInCopper": 0,
+              "verdict": "vendor"
+            },
+            {
+              "count": 1,
+              "icon": 135896,
+              "id": 279598,
+              "isBound": true,
+              "itemLevel": 1,
+              "link": "|cnIQ1:|Hitem:279598::::::::31:1488:::::::::|h[Menethil Statuette]|h|r",
+              "name": "Menethil Statuette",
+              "quality": 1,
+              "requiredLevel": 0,
+              "slot": 3,
+              "subType": "Quest",
+              "tooltipLines": [
+                "Quest Item",
+                "Unique",
+                "Sell or List"
+              ],
+              "type": "Quest",
               "vendorPriceInCopper": 0,
               "verdict": "vendor"
             },
@@ -487,7 +529,7 @@
               "isBound": false,
               "itemLevel": 10,
               "link": "|cnIQ1:|Hitem:6219::::::::31:1488::::::::Player-6935-0305653F:|h[Arclight Spanner]|h|r",
-              "marketValueInCopper": 548,
+              "marketValueInCopper": 604,
               "name": "Arclight Spanner",
               "quality": 1,
               "requiredLevel": 0,
@@ -537,7 +579,7 @@
               "isBound": false,
               "itemLevel": 1,
               "link": "|cnIQ1:|Hitem:1251::::::::31:1488:::::::::|h[Linen Bandage]|h|r",
-              "marketValueInCopper": 16,
+              "marketValueInCopper": 15,
               "name": "Linen Bandage",
               "quality": 1,
               "requiredLevel": 0,
@@ -560,7 +602,7 @@
               "isBound": false,
               "itemLevel": 5,
               "link": "|cnIQ1:|Hitem:17202::::::::31:1488:::::::::|h[Snowball]|h|r",
-              "marketValueInCopper": 60,
+              "marketValueInCopper": 43,
               "name": "Snowball",
               "quality": 1,
               "requiredLevel": 0,
@@ -582,7 +624,7 @@
               "isBound": false,
               "itemLevel": 1,
               "link": "|cnIQ1:|Hitem:1251::::::::31:1488:::::::::|h[Linen Bandage]|h|r",
-              "marketValueInCopper": 16,
+              "marketValueInCopper": 15,
               "name": "Linen Bandage",
               "quality": 1,
               "requiredLevel": 0,
@@ -646,7 +688,7 @@
               "isBound": false,
               "itemLevel": 1,
               "link": "|cnIQ1:|Hitem:5956::::::::31:1488::14:::::::|h[Blacksmith Hammer]|h|r",
-              "marketValueInCopper": 326,
+              "marketValueInCopper": 293,
               "name": "Blacksmith Hammer",
               "quality": 1,
               "requiredLevel": 1,
@@ -679,7 +721,7 @@
               "isBound": false,
               "itemLevel": 4,
               "link": "|cnIQ1:|Hitem:279981::::::::31:1488:::::::::|h[Basic Campfire Kit]|h|r",
-              "marketValueInCopper": 187,
+              "marketValueInCopper": 186,
               "name": "Basic Campfire Kit",
               "quality": 1,
               "requiredLevel": 0,
@@ -822,7 +864,7 @@
               "isBound": false,
               "itemLevel": 22,
               "link": "|cnIQ1:|Hitem:929::::::::31:1488:::::::::|h[Healing Potion]|h|r",
-              "marketValueInCopper": 121,
+              "marketValueInCopper": 127,
               "name": "Healing Potion",
               "quality": 1,
               "requiredLevel": 12,
@@ -845,7 +887,7 @@
               "isBound": false,
               "itemLevel": 22,
               "link": "|cnIQ1:|Hitem:929::::::::31:1488:::::::::|h[Healing Potion]|h|r",
-              "marketValueInCopper": 121,
+              "marketValueInCopper": 127,
               "name": "Healing Potion",
               "quality": 1,
               "requiredLevel": 12,
@@ -868,7 +910,7 @@
               "isBound": false,
               "itemLevel": 4,
               "link": "|cnIQ1:|Hitem:2901::::::::31:1488::14:::::::|h[Mining Pick]|h|r",
-              "marketValueInCopper": 135,
+              "marketValueInCopper": 153,
               "name": "Mining Pick",
               "quality": 1,
               "requiredLevel": 1,
@@ -894,7 +936,7 @@
               "isBound": false,
               "itemLevel": 1,
               "link": "|cnIQ1:|Hitem:6256::::::::31:1488::14:::::::|h[Fishing Pole]|h|r",
-              "marketValueInCopper": 84,
+              "marketValueInCopper": 65,
               "name": "Fishing Pole",
               "quality": 1,
               "requiredLevel": 0,
@@ -1302,7 +1344,7 @@
           "slots": 12
         },
         {
-          "freeSlots": 3,
+          "freeSlots": 4,
           "id": 253664,
           "index": 5,
           "items": [
@@ -1313,7 +1355,7 @@
               "isBound": false,
               "itemLevel": 25,
               "link": "|cnIQ1:|Hitem:3372::::::::31:1488:::::::::|h[Leaded Vial]|h|r",
-              "marketValueInCopper": 86,
+              "marketValueInCopper": 83,
               "name": "Leaded Vial",
               "quality": 1,
               "requiredLevel": 0,
@@ -1335,7 +1377,7 @@
               "isBound": false,
               "itemLevel": 25,
               "link": "|cnIQ1:|Hitem:3372::::::::31:1488:::::::::|h[Leaded Vial]|h|r",
-              "marketValueInCopper": 86,
+              "marketValueInCopper": 83,
               "name": "Leaded Vial",
               "quality": 1,
               "requiredLevel": 0,
@@ -1348,29 +1390,6 @@
               ],
               "type": "Trade Goods",
               "vendorPriceInCopper": 10,
-              "verdict": "vendor"
-            },
-            {
-              "count": 3,
-              "icon": 132905,
-              "id": 4306,
-              "isBound": false,
-              "itemLevel": 30,
-              "link": "|cnIQ1:|Hitem:4306::::::::31:1488:::::::::|h[Silk Cloth]|h|r",
-              "marketValueInCopper": 211,
-              "name": "Silk Cloth",
-              "quality": 1,
-              "requiredLevel": 0,
-              "slot": 3,
-              "subType": "Cloth",
-              "tooltipLines": [
-                "Crafting Reagent",
-                "Sell Price: 4|A:coin-silver:14:14:2:0|a 50|A:coin-copper:14:14:2:0|a",
-                "Sell or List",
-                "|cff999999Vendor 0.01g|r"
-              ],
-              "type": "Trade Goods",
-              "vendorPriceInCopper": 150,
               "verdict": "vendor"
             }
           ],
@@ -2425,6 +2444,14 @@
           "title": "Blackfathom Villainy"
         },
         {
+          "id": 1241,
+          "title": "The Missing Diplomat"
+        },
+        {
+          "id": 1242,
+          "title": "The Missing Diplomat"
+        },
+        {
           "id": 1274,
           "title": "The Missing Diplomat"
         },
@@ -2511,6 +2538,10 @@
         {
           "id": 2745,
           "title": "Infiltrating the Castle"
+        },
+        {
+          "id": 2746,
+          "title": "Items of Some Consequence"
         },
         {
           "id": 2922,
@@ -3048,7 +3079,7 @@
           "isBound": true,
           "itemLevel": 35,
           "link": "|cnIQ2:|Hitem:4052::::::::31:1488::1::1:28:5242:::::|h[Insignia Cap]|h|r",
-          "marketValueInCopper": 4603,
+          "marketValueInCopper": 4472,
           "name": "Insignia Cap",
           "quality": 2,
           "requiredLevel": 30,
@@ -3067,7 +3098,7 @@
           "isBound": true,
           "itemLevel": 25,
           "link": "|cnIQ2:|Hitem:4709::::::::31:1488::1::1:28:5250:::::|h[Forest Leather Mantle]|h|r",
-          "marketValueInCopper": 4055,
+          "marketValueInCopper": 4070,
           "name": "Forest Leather Mantle",
           "quality": 2,
           "requiredLevel": 20,
@@ -3138,7 +3169,7 @@
           "isBound": true,
           "itemLevel": 26,
           "link": "|cnIQ2:|Hitem:14574::::::::31:1488::1::1:28:5237:::::|h[Bristlebark Britches]|h|r",
-          "marketValueInCopper": 5025,
+          "marketValueInCopper": 5627,
           "name": "Bristlebark Britches",
           "quality": 2,
           "requiredLevel": 21,
@@ -3175,7 +3206,7 @@
           "isBound": true,
           "itemLevel": 29,
           "link": "|cnIQ2:|Hitem:9829::::::::31:1488::1:1:12733:1:28:5242:::::|h[Scaled Leather Bracers of Power]|h|r",
-          "marketValueInCopper": 2303,
+          "marketValueInCopper": 2199,
           "name": "Scaled Leather Bracers of Power",
           "quality": 2,
           "requiredLevel": 24,
@@ -3194,7 +3225,7 @@
           "isBound": true,
           "itemLevel": 27,
           "link": "|cnIQ2:|Hitem:15334::::::::31:1488::1:1:12751:1:28:5237:::::|h[Wrangler's Gloves of the Bandit]|h|r",
-          "marketValueInCopper": 6581,
+          "marketValueInCopper": 6710,
           "name": "Wrangler's Gloves of the Bandit",
           "quality": 2,
           "requiredLevel": 22,
@@ -3227,7 +3258,7 @@
           "isBound": true,
           "itemLevel": 22,
           "link": "|cnIQ2:|Hitem:12006::::::::31:1488::1:1:12724::::::|h[Meadow Ring of the Falcon]|h|r",
-          "marketValueInCopper": 11288,
+          "marketValueInCopper": 11900,
           "name": "Meadow Ring of the Falcon",
           "quality": 2,
           "requiredLevel": 17,
@@ -3244,7 +3275,7 @@
           "isBound": true,
           "itemLevel": 24,
           "link": "|cnIQ2:|Hitem:9805::::::::31:1488:::1:12723:1:28:5242:::::|h[Superior Cloak of the Gorilla]|h|r",
-          "marketValueInCopper": 1145,
+          "marketValueInCopper": 1104,
           "name": "Superior Cloak of the Gorilla",
           "quality": 2,
           "requiredLevel": 19,
@@ -3281,7 +3312,7 @@
           "isBound": true,
           "itemLevel": 27,
           "link": "|cnIQ2:|Hitem:5752::::::::31:1488:::::::::|h[Wyvern Tailspike]|h|r",
-          "marketValueInCopper": 6658,
+          "marketValueInCopper": 8725,
           "name": "Wyvern Tailspike",
           "quality": 2,
           "requiredLevel": 22,
@@ -3319,9 +3350,9 @@
         "name": "Plow Cushion",
         "race": "Dwarf",
         "realm": "Forever",
-        "restedXp": 8166,
+        "restedXp": 14798,
         "sex": "Male",
-        "xp": 29825,
+        "xp": 30910,
         "xpMax": 50800
       },
       "lastTrainerVisit": {
@@ -3865,8 +3896,8 @@
       },
       "money": 215063,
       "played": {
-        "levelSeconds": 13593,
-        "totalSeconds": 289557
+        "levelSeconds": 14340,
+        "totalSeconds": 290304
       },
       "professionRecipes": {
         "Cooking": {
@@ -5160,6 +5191,60 @@
           "isHeader": true,
           "level": 0,
           "objectives": {},
+          "title": "Stormwind City"
+        },
+        {
+          "id": 98191,
+          "isComplete": true,
+          "isHeader": false,
+          "level": 25,
+          "objectives": [
+            {
+              "isFinished": true,
+              "text": "Bring the Menethil Statuette to Lord Grayson Shadowbreaker in the Cathedral of Light."
+            }
+          ],
+          "title": "A Friend of the Family",
+          "zone": "Stormwind City"
+        },
+        {
+          "id": 1243,
+          "isComplete": true,
+          "isHeader": false,
+          "level": 28,
+          "objectives": [
+            {
+              "isFinished": true,
+              "text": "Give the Sealed Note to Watcher Backus in Duskwood."
+            }
+          ],
+          "title": "The Missing Diplomat",
+          "zone": "Stormwind City"
+        },
+        {
+          "id": 434,
+          "isComplete": false,
+          "isHeader": false,
+          "level": 31,
+          "objectives": [
+            {
+              "isFinished": false,
+              "text": "0/1 Lord Gregor Lescovar slain"
+            },
+            {
+              "isFinished": false,
+              "text": "0/1 Marzon the Silent Blade slain"
+            }
+          ],
+          "title": "The Attack!",
+          "zone": "Stormwind City"
+        },
+        {
+          "id": 0,
+          "isComplete": false,
+          "isHeader": true,
+          "level": 0,
+          "objectives": {},
           "title": "Warsong Gulch"
         },
         {
@@ -5499,7 +5584,7 @@
           "min": 3000,
           "name": "Alliance",
           "standingLabel": "Friendly",
-          "value": 6220
+          "value": 6226
         },
         {
           "isHeader": false,
@@ -5507,7 +5592,7 @@
           "min": 9000,
           "name": "Darnassus",
           "standingLabel": "Honored",
-          "value": 9021
+          "value": 9027
         },
         {
           "isHeader": false,
@@ -5515,7 +5600,7 @@
           "min": 9000,
           "name": "Gnomeregan Exiles",
           "standingLabel": "Honored",
-          "value": 9943
+          "value": 9950
         },
         {
           "isHeader": false,
@@ -5523,7 +5608,7 @@
           "min": 9000,
           "name": "Ironforge",
           "standingLabel": "Honored",
-          "value": 12173
+          "value": 12180
         },
         {
           "isHeader": false,
@@ -5531,7 +5616,7 @@
           "min": 9000,
           "name": "Stormwind",
           "standingLabel": "Honored",
-          "value": 9781
+          "value": 9806
         },
         {
           "isHeader": true,
@@ -5614,8 +5699,8 @@
           "value": 700
         }
       ],
-      "savedAt": "2026-12-28 01:28:34",
-      "savedAtEpoch": 1798439314,
+      "savedAt": "2026-12-28 22:24:23",
+      "savedAtEpoch": 1798514663,
       "sectionErrors": {},
       "skills": [
         {
@@ -6540,21 +6625,21 @@
         }
       ],
       "stats": {
-        "agility": 61,
-        "armor": 693,
-        "attackPower": 387,
+        "agility": 76,
+        "armor": 723,
+        "attackPower": 362,
         "blockChance": 0,
-        "critChance": 14.51059913635254,
-        "dodgeChance": 12.02729988098145,
+        "critChance": 15.62959861755371,
+        "dodgeChance": 14.2667989730835,
         "health": null,
-        "healthMax": 1941,
+        "healthMax": 2181,
         "intellect": 42,
         "parryChance": 4.920000076293945,
         "power": null,
         "powerMax": 100,
         "powerType": "ENERGY",
-        "rangedAttackPower": 327,
-        "rangedCritChance": 13.99059867858887,
+        "rangedAttackPower": 357,
+        "rangedCritChance": 15.10959815979004,
         "resistances": {
           "Arcane": 0,
           "Fire": 0,
@@ -6565,7 +6650,7 @@
         },
         "spellCritChance": 9.999999046325684,
         "spirit": 45,
-        "stamina": 98,
+        "stamina": 114,
         "strength": 50
       },
       "talents": [
@@ -6644,6 +6729,6 @@
       ]
     }
   },
-  "generatedAt": "2026-12-28T06:28:41+00:00",
+  "generatedAt": "2026-12-29T03:24:27+00:00",
   "player": "matt"
 }
